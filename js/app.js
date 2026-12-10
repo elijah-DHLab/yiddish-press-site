@@ -572,11 +572,28 @@ H.brand = function () {
   $('#siteSub').innerHTML = esc([dsName, cf.subtitle].filter(Boolean).join(' · ')).replace(/(\d{4}[–-]\d{4})/, '<bdi dir="ltr">$1</bdi>');
   document.title = dsName + ' · ' + siteName + ' · מעבדת אליהו, אוניברסיטת חיפה';
   if (cf.description) $('meta[name=description]').setAttribute('content', cf.description);
-  const sel = $('#dsSel');
+  /* בורר מסדים: כפתור בכותרת שפותח רשימה של המסדים, ולכל אחד טווח שנים, מספר כתבות ועיתונים (מתוך datasets.json) */
+  const pick = $('#dsPick'), btn = $('#dsBtn'), panel = $('#dsPanel');
   if (ds.length > 1) {
-    sel.innerHTML = ''; ds.forEach(d => sel.append(h('option', { value: d.id }, d.title || d.id)));
-    sel.value = H.dsId; sel.classList.remove('hide');
-    sel.onchange = () => { location.href = location.pathname + '?d=' + encodeURIComponent(sel.value); };
+    const yrs = d => d.years ? d.years[0] + '–' + d.years[1] : '';
+    const bidiYears = t => esc(t).replace(/(\d{4}[–-]\d{4})/, '<bdi dir="ltr">$1</bdi>');
+    btn.innerHTML = '';
+    btn.append(h('span', { class: 'lbl' }, 'מאגר'), h('b', { html: bidiYears(me.title || H.dsId) }), h('span', { class: 'car', 'aria-hidden': 'true' }, '▾'));
+    btn.setAttribute('aria-label', 'בחירת מאגר נתונים. כעת: ' + (me.title || H.dsId));
+    panel.innerHTML = '';
+    panel.append(h('div', { class: 'dsph' }, 'בחירת מאגר נתונים'));
+    for (const d of ds) {
+      const pp = d.papers || [];
+      panel.append(h('a', { class: 'dscard' + (d.id === H.dsId ? ' on' : ''), href: location.pathname + '?d=' + encodeURIComponent(d.id), 'aria-current': d.id === H.dsId ? 'true' : null },
+        h('div', { class: 'dst', html: bidiYears(d.title || d.id) }),
+        h('div', { class: 'dsm' }, yrs(d) ? h('bdi', { dir: 'ltr' }, yrs(d)) : null, yrs(d) && d.n ? ' · ' : '', d.n ? nf(d.n) + ' כתבות' : '', pp.length ? ' · ' + pp.length + ' עיתונים' : ''),
+        pp.length ? h('div', { class: 'dsp' }, pp.map(p => h('span', { class: 'dschip', style: { '--c': p.color || '#888' } }, p.he || p.id, p.n ? h('small', {}, ' ' + nf(p.n)) : null))) : null));
+    }
+    const close = () => { panel.hidden = true; btn.setAttribute('aria-expanded', 'false'); };
+    btn.onclick = e => { e.stopPropagation(); const open = panel.hidden; panel.hidden = !open; btn.setAttribute('aria-expanded', String(open)); };
+    document.addEventListener('click', e => { if (!pick.contains(e.target)) close(); });
+    document.addEventListener('keydown', e => { if (e.key === 'Escape' && !panel.hidden) { close(); btn.focus(); } });
+    pick.classList.remove('hide');
   }
 };
 /* נושא ברירת המחדל בציר הזמן: מה-config, ואם אינו קיים בנתונים, המקום המוזכר ביותר */

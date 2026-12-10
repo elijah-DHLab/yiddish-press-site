@@ -218,3 +218,16 @@ else:
     cfg = load_json(CFG, {})
     miss = [p for p in papers_seen if p not in (cfg.get('papers') or {})]
     if miss: print('!! עיתונים שמופיעים בגיליון ואינם ב-config.json (יוצגו בקוד שלהם):', ', '.join(miss))
+
+# ---------- תקציר המסד ב-datasets.json (לבורר המסדים: טווח שנים, מספר כתבות, עיתונים) ----------
+_cfgp = (load_json(CFG, {}) or {}).get('papers') or {}
+_pc = collections.Counter(a['p'] for a in arts)
+_years = sorted(a['d'][:4] for a in arts if a.get('d'))
+_entry = next(d for d in man['datasets'] if d['id'] == DS)
+_entry.update({
+    'n': len(arts),
+    'years': [int(_years[0]), int(_years[-1])] if _years else None,
+    'papers': [{'id': p, 'he': (_cfgp.get(p) or {}).get('he') or p, 'en': (_cfgp.get(p) or {}).get('en') or p,
+                'color': (_cfgp.get(p) or {}).get('color') or '#888888', 'n': c} for p, c in _pc.most_common()],
+})
+json.dump(man, open(MAN, 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
