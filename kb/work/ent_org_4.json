@@ -1,0 +1,3240 @@
+{
+ "entities": [
+  {
+   "id": "org:constitutional-democratic-party",
+   "he": "המפלגה הקונסטיטוציונית-דמוקרטית",
+   "en": "Constitutional Democratic Party",
+   "keys": [
+    "וועד הגוברנטורי של הקדטים"
+   ]
+  },
+  {
+   "id": "org:lemberg-democratic-committee",
+   "he": "הוועד הדמוקרטי בלמברג",
+   "en": "Lemberg democratic committee",
+   "desc": "political committee in Lemberg, 1904",
+   "kind": "committee",
+   "country": "pl:austria-hungary",
+   "keys": [
+    "וועד הדמוקרטי בלמברג"
+   ]
+  },
+  {
+   "id": "org:zionist-actions-committee",
+   "he": "הוועד הפועל הציוני",
+   "en": "Zionist Actions Committee",
+   "keys": [
+    "וועד הווינאי",
+    "וועד הווינאי (הוועד הפועל הציוני)",
+    "וועד הפועל",
+    "וועד הפועל (ועד האקציות)",
+    "וועד הפועל (ועד מרכזי)",
+    "וועד הפועל בווינה",
+    "וועד הפועל הגדול",
+    "וועד הפועל הגדול (אקציאנס קאמיטעט)",
+    "וועד הפועל הגדול (ועד האקציות הגדול)",
+    "וועד הפועל הגדול (ועד הפעולה)",
+    "וועד הפועל הווינאי",
+    "וועד הפועל המצומצם",
+    "וועד הפועל הציוני",
+    "וועד הפועל הציוני (הלשכה המרכזית)",
+    "וועד הפועל הציוני (הקולגיום)",
+    "וועד הפועל הציוני (ועד האקציה)",
+    "וועד הפועל הציוני הצר",
+    "וועד הפועל הקטן",
+    "וועד הפועל הקטן (ועד האקציות הקטן)",
+    "וועד הפועל הרחב",
+    "וועד הפעולה הגדול",
+    "וועד של וינה",
+    "וועדה הגדולה של המניות",
+    "וועדה הכספית של וועד הפעולה",
+    "וועידה הציונית השנתית",
+    "ועד אקציות (הבנק הקולוניאלי)",
+    "ועד האקציונרים",
+    "ועד האקציות",
+    "ועד המניות הציוני",
+    "ועד הפועל (אקציאנס קאמיטעט)",
+    "ועד הפועל (ועד האקציות)",
+    "ועד הפועל (ועד הפעולה)",
+    "ועד הפועל (ועדת האקציה)",
+    "ועד הפועל הגדול",
+    "ועד הפועל הגדול (ועד האקציה)",
+    "ועד הפועל הגדול (ועד האקציות)",
+    "ועד הפועל הגדול (ועדת האקציה)",
+    "ועד הפועל הגדול (ועדת האקציות הגדולה)",
+    "ועד הפועל המצומצם (ועדת המניות)",
+    "ועד הפועל הציוני",
+    "ועד הפועל הציוני (ועד האקציות)",
+    "ועד הפועל הציוני (ועדת הפעולה)",
+    "ועד הפועל הציוני (קומיטה האקציה)",
+    "ועד הפועל הציוני בווינה",
+    "ועד הפועל הצר",
+    "ועד הפועל הקטן",
+    "ועד הפועל הרחב",
+    "ועד הפועל של הקונגרס הציוני (ועד האקציות)",
+    "ועד הפעולה",
+    "ועד הפעולה (אקציאנס קאמיטעט)",
+    "ועד הפעולה (האקציה קומיטה)",
+    "ועד הפעולה (הוועד הפועל הציוני)",
+    "ועד הפעולה (הקומיטה האקציה)",
+    "ועד הפעולה (ווינה)",
+    "ועד הפעולה (ועד האקציות)",
+    "ועד הפעולה (ועד המניות) הציוני",
+    "ועד הפעולה (ועדה אקציונית) בווינה",
+    "ועד הפעולה בווינה",
+    "ועד הפעולה הגדול",
+    "ועד הפעולה הגדול (הוועד הפועל)",
+    "ועד הפעולה הווינאי",
+    "ועד הפעולה הציוני",
+    "ועד הפעולה הצר",
+    "ועד הפעולה הקטן",
+    "ועד הפעולה של וינה",
+    "ועדת האקציה (הוועד הפועל)",
+    "ועדת האקציות",
+    "ועדת האקציות (הוועד הפועל הגדול)",
+    "ועדת האקציות (הוועד הפועל המצומצם)",
+    "ועדת האקציות הגדולה",
+    "ועדת המניות",
+    "ועדת הפועל הגדולה (הציונית)",
+    "ועדת הפעולה",
+    "ועדת הפעולה (אקציאנס קאמיטעט)",
+    "ועדת הפעולה (הוועד הפועל)",
+    "ועדת הפעולה (ועד הפועל הגדול)",
+    "ועדת הפעולה (יאהר קאנפערענץ)",
+    "ועדת הפעולה בווינה",
+    "ועדת הפעולה הגדולה",
+    "ועדת הפעולה הגדולה (אקציונס קומיטעט)",
+    "ועדת הפעולה הגדולה הציונית",
+    "ועדת הפעולה הווינאית",
+    "ועדת הפעולה המצומצמת",
+    "ועדת הפעולה הציונית",
+    "ועדת הפעולה הציונית הגדולה",
+    "ועדת השלושה עשר",
+    "ועידת השנה (ברלין)",
+    "ועידת השנה (ועדת הפעולה הרחבה)"
+   ]
+  },
+  {
+   "id": "org:herzl-national-endowment-committee",
+   "he": "הוועד למתנה הלאומית לילדי הרצל",
+   "en": "Herzl National Endowment Committee",
+   "desc": "committee (Vienna/London, 1904–) raising a national fund for Herzl's widow and children",
+   "kind": "committee",
+   "country": "pl:austria-hungary",
+   "parent": "org:world-zionist-organization",
+   "keys": [
+    "וועד הווינאי (לקרן אלמנת הרצל ויתומיו)",
+    "וועד הציוני בלונדון",
+    "ועד ראשי למתנה לאומית לילדי הרצל"
+   ]
+  },
+  {
+   "id": "org:organization-of-the-jews-of-eretz-israel",
+   "he": "הסתדרות יהודי ארץ ישראל",
+   "en": "Organization of the Jews of Eretz Israel",
+   "desc": "organization founded at Usishkin's Zikhron Ya'akov assembly (Knessiya), 1903",
+   "kind": "organization",
+   "country": "pl:ottoman-palestine",
+   "keys": [
+    "וועד החוץ לארצי"
+   ]
+  },
+  {
+   "id": "org:nikolaev-jewish-poor-relief-committee",
+   "he": "הוועד היהודי לעניים בניקולאייב",
+   "en": "Nikolaev Jewish Committee for the Poor",
+   "desc": "Jewish poor-relief committee in Nikolaev",
+   "kind": "charity",
+   "country": "pl:russian-empire",
+   "keys": [
+    "וועד היהודי לעניים בניקולאייב"
+   ]
+  },
+  {
+   "id": "org:greek-macedonian-committee",
+   "he": "הוועד המהפכני היווני",
+   "en": "Greek committee",
+   "keys": [
+    "וועד היווני"
+   ]
+  },
+  {
+   "id": "org:italian-national-earthquake-relief-committee",
+   "he": "הוועד הלאומי האיטלקי לנפגעי רעידת האדמה",
+   "en": "Italian National Committee for Earthquake Relief",
+   "desc": "Italian relief committee after the 1908 Messina earthquake",
+   "kind": "committee",
+   "country": "pl:italy",
+   "keys": [
+    "וועד הלאומי האיטלקי"
+   ]
+  },
+  {
+   "id": "org:armenian-revolutionary-federation",
+   "he": "הפדרציה המהפכנית הארמנית (דשנאק)",
+   "en": "Armenian Revolutionary Federation",
+   "desc": "Armenian nationalist party (Dashnaktsutyun)",
+   "kind": "party",
+   "country": "pl:ottoman-empire",
+   "keys": [
+    "וועד המהפכני הארמני"
+   ]
+  },
+  {
+   "id": "org:mizrachi-religious-zionism",
+   "he": "המזרחי",
+   "en": "Mizrachi (religious Zionism)",
+   "desc": "religious Zionist organization founded 1902",
+   "kind": "party",
+   "parent": "org:world-zionist-organization",
+   "keys": [
+    "וועד המזרחי",
+    "וועדה המסורתית",
+    "וועדה התרבותית האורתודוקסית",
+    "ועדה מארגנת",
+    "ועדת החינוך הלאומי"
+   ]
+  },
+  {
+   "id": "org:zionist-organization-of-austria",
+   "he": "ההסתדרות הציונית באוסטריה",
+   "en": "Zionist Organization of Austria",
+   "desc": "Austrian Zionist federation (Parteitag, Landeskomitee, Vienna district committee)",
+   "kind": "organization",
+   "country": "pl:austria-hungary",
+   "parent": "org:world-zionist-organization",
+   "keys": [
+    "וועד המחוזי של וינה",
+    "וועידה הציונית של אוסטריה",
+    "ועד הארץ האוסטרי"
+   ]
+  },
+  {
+   "id": "org:london-emigration-committee",
+   "he": "ועדת ההגירה של לונדון",
+   "en": "London emigration committee",
+   "keys": [
+    "וועד המידע היהודי להגירה בלונדון",
+    "ועדת ההגירה בלונדון"
+   ]
+  },
+  {
+   "id": "org:jewish-territorial-organization",
+   "he": "ההסתדרות הטריטוריאליסטית היהודית (יט\"א)",
+   "en": "Jewish Territorial Organization",
+   "keys": [
+    "וועד המקומי (של הטריטוריאליסטים)",
+    "וועד המרכזי בלונדון",
+    "חברה הטריטוריאליסטית",
+    "חברה הטריטוריאליסטית היהודית (יטא)",
+    "חברות הטריטוריאליסטיות",
+    "יטא",
+    "יטא (אגודת ההתיישבות היהודית)",
+    "יטא (האיגוד היהודי לטריטוריה)",
+    "יטא (הטריטוריאליסטים)"
+   ]
+  },
+  {
+   "id": "org:zikhron-yaakov-local-committee",
+   "he": "הוועד המקומי של זכרון יעקב",
+   "en": "Zikhron Ya'akov local committee",
+   "desc": "local council of the colony Zikhron Ya'akov",
+   "kind": "local council",
+   "country": "pl:ottoman-palestine",
+   "keys": [
+    "וועד המקומי של זכרון יעקב"
+   ]
+  },
+  {
+   "id": "org:russian-zionist-organization",
+   "he": "ההסתדרות הציונית ברוסיה",
+   "en": "Zionist Organization in Russia",
+   "desc": "Russian Zionist federation and its central committee",
+   "kind": "organization",
+   "country": "pl:russian-empire",
+   "parent": "org:world-zionist-organization",
+   "keys": [
+    "וועד המרכזי הציוני",
+    "וועד המרכזי הציוני ברוסיה",
+    "וועד המרכזי הציוני של רוסיה",
+    "וועד המרכזי הרוסי",
+    "וועד המרכזי הרוסי של הציונים",
+    "וועד המרכזי של הארגון הציוני",
+    "וועד המרכזי של הארגון הציוני ברוסיה",
+    "וועד המרכזי של הארגון הרוסי",
+    "וועד הפועל (הוועד המרכזי)",
+    "וועד הפועל הציוני (צק)",
+    "וועד הפועל הרוסי",
+    "וועד הציוני המרכזי",
+    "וועדה המשפטית היהודית הרוסית",
+    "וועדה לספרות ציונית רוסית",
+    "ועד ארצי של המורשים",
+    "ועדת הארגון של הציונים הרוסים",
+    "ועידת הציונים הרוסים",
+    "ועידת פטרבורג",
+    "כנס הרוסי"
+   ]
+  },
+  {
+   "id": "org:jewish-colonization-association",
+   "he": "יק\"א",
+   "en": "Jewish Colonization Association",
+   "keys": [
+    "וועד המרכזי בפטרבורג",
+    "וועד המרכזי של יקא בפטרבורג",
+    "ועד יקא בקושטא",
+    "יקא (אגודת ההתיישבות היהודית)",
+    "יקא (אגודת ההתיישבות היהודית) – הוועד בפטרבורג",
+    "יקא (החברה להתיישבות יהודית)",
+    "יקא (ייקא)"
+   ]
+  },
+  {
+   "id": "org:federation-of-american-zionists",
+   "he": "הפדרציה של הציונים האמריקאים",
+   "en": "Federation of American Zionists",
+   "desc": "US Zionist federation (1898–1918)",
+   "kind": "organization",
+   "country": "pl:united-states",
+   "parent": "org:world-zionist-organization",
+   "keys": [
+    "וועד המרכזי הציוני האמריקאי",
+    "כנס הציוני בניו יורק"
+   ]
+  },
+  {
+   "id": "org:elisavetgrad-zionist-committee",
+   "he": "הוועד הציוני המרכזי ביליסבטגרד",
+   "en": "Elisavetgrad Zionist central committee",
+   "desc": "local Zionist central committee of Elisavetgrad",
+   "kind": "committee",
+   "country": "pl:russian-empire",
+   "parent": "org:russian-zionist-organization",
+   "keys": [
+    "וועד המרכזי הציוני המקומי"
+   ]
+  },
+  {
+   "id": "org:committee-of-union-and-progress",
+   "he": "ועד האחדות והקדמה",
+   "en": "Committee of Union and Progress",
+   "keys": [
+    "וועד המרכזי של הטורקים הצעירים",
+    "וועד המרכזי של התורכים הצעירים",
+    "וועד התורכי הצעיר",
+    "ועד אחדות והתקדמות",
+    "טורקים הצעירים (ועד האיחוד והקידמה)"
+   ]
+  },
+  {
+   "id": "org:zionistische-vereinigung-fur-deutschland",
+   "he": "ההסתדרות הציונית בגרמניה",
+   "en": "Zionistische Vereinigung für Deutschland",
+   "keys": [
+    "וועד המרכזי של הציונים בגרמניה",
+    "וועד המרכזי של הציונים הגרמנים",
+    "וועד הפועל הגרמני (ועדת האקציות)",
+    "וועד הפועל הציוני הגרמני",
+    "וועד הפועל הציוני המרכזי (גרמניה)",
+    "ועד ברסלאו האזורי",
+    "ועידת הנציגים הגרמנית"
+   ]
+  },
+  {
+   "id": "org:zionist-congress-permanent-committee",
+   "he": "הוועד הקבוע של הקונגרס הציוני",
+   "en": "Permanent Committee of the Zionist Congress",
+   "desc": "Permanenz-Ausschuss of the Zionist Congress",
+   "kind": "committee",
+   "parent": "org:world-zionist-organization",
+   "keys": [
+    "וועד הפועל (ועד קבוע)",
+    "וועד הקבוע",
+    "וועדה הקבועה"
+   ]
+  },
+  {
+   "id": "org:union-for-full-rights-of-the-jewish-people",
+   "he": "אגודה להשגת שוויון זכויות מלא לעם היהודי ברוסיה",
+   "en": "Union for the Attainment of Full Rights for the Jewish People in Russia",
+   "keys": []
+  },
+  {
+   "id": "org:st-petersburg-zionist-committee",
+   "he": "הוועד הציוני בפטרבורג",
+   "en": "St. Petersburg Zionist committee",
+   "desc": "local Zionist committee in St. Petersburg",
+   "kind": "committee",
+   "country": "pl:russian-empire",
+   "parent": "org:russian-zionist-organization",
+   "keys": [
+    "וועד הציוני של פטרבורג"
+   ]
+  },
+  {
+   "id": "org:odessa-committee",
+   "he": "ועד אודסה",
+   "en": "Odessa Committee",
+   "keys": [
+    "וועד הפלסטינאי ביפו",
+    "וועד הפלשתינאי באודסה",
+    "וועד הפלשתינאי של אודסה",
+    "וועד של אודסה",
+    "וועדה הכספית",
+    "ועד אודסה",
+    "ועד ביפו",
+    "ועד פלשתינה",
+    "ועד פלשתינה באודסה",
+    "ועדת הביקורת",
+    "חברה הפלסטינאית",
+    "חברה הפלשתינאית (חברת חובבי ציון באודסה)",
+    "חברה הפלשתינאית באודסה",
+    "חברה הפלשתינאית של אודסה",
+    "חברה לתמיכת בני ישראל עובדי אדמה ובעלי מלאכה בסוריה ופלשתינה",
+    "חברת התמיכה בפלשתינה (ועד אודסה)",
+    "חובבי ציון באודסה"
+   ]
+  },
+  {
+   "id": "org:south-african-zionist-federation",
+   "he": "הפדרציה הציונית של דרום אפריקה",
+   "en": "South African Zionist Federation",
+   "desc": "Zionist federation of South Africa (1898–)",
+   "kind": "organization",
+   "parent": "org:world-zionist-organization",
+   "keys": [
+    "וועד הציוני באפריקה",
+    "וועידה הציונית הכללית ביוהנסבורג"
+   ]
+  },
+  {
+   "id": "org:zionist-federation-of-bulgaria",
+   "he": "ההסתדרות הציונית בבולגריה",
+   "en": "Zionist Federation of Bulgaria",
+   "desc": "Bulgarian Zionist national committee (Plovdiv)",
+   "kind": "organization",
+   "country": "pl:bulgaria",
+   "parent": "org:world-zionist-organization",
+   "keys": [
+    "וועד הציוני הארצי בפלובדיב"
+   ]
+  },
+  {
+   "id": "org:committee-to-aid-poor-jews-in-eastern-lands",
+   "he": "הוועד לעזרת היהודים העניים בארצות המזרח",
+   "en": "Committee to Aid Poor Jews in Eastern Lands",
+   "desc": "American Jewish relief committee (Kishinev funds), 1903",
+   "kind": "committee",
+   "country": "pl:united-states",
+   "keys": [
+    "וועד לעזרת היהודים העניים במזרח"
+   ]
+  },
+  {
+   "id": "org:comite-de-bienfaisance-israelite-de-paris",
+   "he": "ועד הצדקה היהודי בפריז",
+   "en": "Comité de bienfaisance israélite de Paris",
+   "desc": "Jewish charity committee of Paris",
+   "kind": "charity",
+   "country": "pl:france",
+   "keys": [
+    "וועד לצדקה יהודית בפריז"
+   ]
+  },
+  {
+   "id": "org:zionist-east-africa-commission",
+   "he": "הוועדה הציונית לחקר מזרח אפריקה (אוגנדה)",
+   "en": "Zionist East Africa Commission",
+   "desc": "commission and 1904–05 expedition set up by the 6th Zionist Congress to examine the British East Africa (Uganda) offer",
+   "kind": "commission",
+   "parent": "org:world-zionist-organization",
+   "keys": [
+    "וועדה (הציונית לחקירת אוגנדה)",
+    "וועדה (לחקירת אוגנדה)",
+    "וועדה האפריקנית",
+    "וועדה למזרח אפריקה",
+    "וועדה שבחר הקונגרס",
+    "ועדת אוגנדה",
+    "ועדת מזרח אפריקה"
+   ]
+  },
+  {
+   "id": "org:berlin-commission-for-the-haifa-hygiene-institute",
+   "he": "הוועדה הברלינאית למוסד ההיגיינה בחיפה",
+   "en": "Berlin Commission for the Hygiene Institute in Haifa",
+   "desc": "Berlin committee (1910) for a hygiene institute in Haifa",
+   "kind": "committee",
+   "country": "pl:germany",
+   "keys": [
+    "וועדה הברלינאית למוסד ההיגיינה בחיפה"
+   ]
+  },
+  {
+   "id": "org:jewish-historical-ethnographic-commission",
+   "he": "הוועדה ההיסטורית-אתנוגרפית היהודית",
+   "en": "Jewish Historical-Ethnographic Commission",
+   "desc": "commission of the OPE in St. Petersburg (1892–1908), later the Jewish Historical-Ethnographic Society",
+   "kind": "commission",
+   "country": "pl:russian-empire",
+   "parent": "org:society-for-the-promotion-of-culture-among-the-jews-of-russia",
+   "keys": [
+    "וועדה ההיסטורית אתנוגרפית של חברת הפצת ההשכלה"
+   ]
+  },
+  {
+   "id": "org:royal-commission-on-alien-immigration",
+   "he": "הוועדה המלכותית להגירת זרים",
+   "en": "Royal Commission on Alien Immigration",
+   "desc": "British royal commission 1902–1903 on alien immigration",
+   "kind": "commission",
+   "country": "pl:united-kingdom",
+   "keys": [
+    "וועדה המלכותית",
+    "וועדה המלכותית האנגלית",
+    "וועדה המלכותית האנגלית לענייני הגירה",
+    "וועדה המלכותית להגירה",
+    "וועדה המלכותית להגירה זרה",
+    "וועדה המלכותית להגירת זרים",
+    "וועדה המלכותית לחקירת שאלת הזרים",
+    "וועדה הממשלתית האנגלית להגירה",
+    "וועדה הפרלמנטרית הבריטית",
+    "ועדת ההגירה של הפרלמנט",
+    "ועדת הפרלמנט הבריטי"
+   ]
+  },
+  {
+   "id": "org:world-zionist-organization",
+   "he": "ההסתדרות הציונית",
+   "en": "World Zionist Organization",
+   "keys": [
+    "וועדה הסטטיסטית",
+    "וועדה הציונית",
+    "ועדת העיתונות"
+   ]
+  },
+  {
+   "id": "org:supreme-anti-plague-commission-russia",
+   "he": "הוועדה העליונה למלחמה במגפות",
+   "en": "Supreme Commission for Combating Plague and Cholera",
+   "desc": "Russian high commission against epidemics (cholera 1907–1910)",
+   "kind": "commission",
+   "country": "pl:russian-empire",
+   "keys": [
+    "וועדה העליונה למלחמה בכולרה"
+   ]
+  },
+  {
+   "id": "org:zionist-palestine-commission",
+   "he": "הוועדה לארץ ישראל (הציונית)",
+   "en": "Palestine Commission (Zionist Organization)",
+   "desc": "Zionist Palestine Commission (Berlin, Warburg), 1903–",
+   "kind": "commission",
+   "country": "pl:germany",
+   "parent": "org:world-zionist-organization",
+   "keys": [
+    "וועדה הפלשתינאית",
+    "ועד ארץ ישראל",
+    "ועדת ארץ ישראל",
+    "ועדת פלשתינה בברלין"
+   ]
+  },
+  {
+   "id": "org:suwalki-military-commission",
+   "he": "הוועדה הצבאית של סובאלק",
+   "en": "Suwałki military commission",
+   "desc": "military (conscription) commission of Suwałki",
+   "kind": "commission",
+   "country": "pl:russian-empire",
+   "keys": [
+    "וועדה הצבאית של סובאלק"
+   ]
+  },
+  {
+   "id": "org:el-arish-commission",
+   "he": "הוועדה לחקר אל-עריש",
+   "en": "El-Arish Commission",
+   "desc": "1903 Zionist expert commission sent to El-Arish/Sinai",
+   "kind": "commission",
+   "country": "pl:egypt",
+   "parent": "org:world-zionist-organization",
+   "keys": [
+    "וועדה הציונית לחקר אל עריש",
+    "וועדה לחקר סיני",
+    "וועדה של המומחים"
+   ]
+  },
+  {
+   "id": "org:warsaw-medical-council",
+   "he": "המועצה הרפואית של ורשה",
+   "en": "Warsaw medical council",
+   "keys": [
+    "וועדה הרפואית של ווארשה"
+   ]
+  },
+  {
+   "id": "org:society-for-regulating-jewish-emigration",
+   "he": "החברה לוויסות ההגירה היהודית",
+   "en": "Jewish Emigration Society (St. Petersburg)",
+   "desc": "non-party society for regulating Jewish emigration, St. Petersburg 1908–",
+   "kind": "society",
+   "country": "pl:russian-empire",
+   "keys": [
+    "וועדה לענייני הגירה",
+    "חברה היהודית להגירה",
+    "חברה לוויסות ההגירה היהודית"
+   ]
+  },
+  {
+   "id": "org:duma-interpellations-commission",
+   "he": "ועדת השאילתות של הדומה",
+   "en": "State Duma commission on interpellations",
+   "desc": "commission of the Russian State Duma",
+   "kind": "commission",
+   "country": "pl:russian-empire",
+   "parent": "org:state-duma",
+   "keys": [
+    "וועדה לשאילתות",
+    "ועדת השאילתות"
+   ]
+  },
+  {
+   "id": "ev:kharkov-conference",
+   "he": "ועידת חרקוב",
+   "en": "Kharkov Conference",
+   "desc": "conference of Russian Zionist leaders in Kharkov, Nov 1903, against the Uganda scheme",
+   "kind": "conference",
+   "country": "pl:russian-empire",
+   "keys": [
+    "וועידה בחרקוב",
+    "ועידת הצירים בחרקוב",
+    "ועידת חרקוב",
+    "ועידת חרקוב של הנאמנים הרוסים"
+   ]
+  },
+  {
+   "id": "ev:prague-slavic-congress-1908",
+   "he": "הקונגרס הסלאבי בפראג 1908",
+   "en": "Slavic Congress (Prague, 1908)",
+   "desc": "neo-Slavist congress in Prague, July 1908",
+   "kind": "congress",
+   "country": "pl:austria-hungary",
+   "keys": [
+    "וועידה הסלאבית"
+   ],
+   "broader": "top:austro-hungarian-domestic-politics"
+  },
+  {
+   "id": "ev:czernowitz-conference",
+   "he": "ועידת צ'רנוביץ",
+   "en": "Czernowitz Conference",
+   "desc": "first conference on the Yiddish language, Czernowitz 1908",
+   "kind": "conference",
+   "country": "pl:austria-hungary",
+   "keys": [
+    "וועידה הראשונה לשפה היהודית"
+   ]
+  },
+  {
+   "id": "ev:conference-of-zionist-journalists-1907",
+   "he": "ועידת העיתונאים הציונים 1907",
+   "en": "Conference of Zionist journalists (1907)",
+   "desc": "conference of Zionist journalists, 1907",
+   "kind": "conference",
+   "keys": [
+    "וועידה של העיתונאים הציוניים"
+   ],
+   "broader": "top:zionist-propaganda-press"
+  },
+  {
+   "id": "ev:vilna-conference-of-zionist-press-1906",
+   "he": "ועידת העיתונות הציונית בווילנה 1906",
+   "en": "Vilna conference of the Zionist press (1906)",
+   "desc": "conference of Zionist newspapers in Vilna, 1906",
+   "kind": "conference",
+   "country": "pl:russian-empire",
+   "keys": [
+    "וועידה של העיתונים הציוניים בווילנה"
+   ],
+   "broader": "top:zionist-propaganda-press"
+  },
+  {
+   "id": "ev:kiev-rabbinical-conference-1908",
+   "he": "ועידת הרבנים של פלך קייב 1908",
+   "en": "Kiev guberniya rabbinical conference (1908)",
+   "desc": "conference of rabbis of Kiev guberniya, 1908",
+   "kind": "conference",
+   "country": "pl:russian-empire",
+   "keys": [
+    "וועידת הרבנים של גובמיית קייב"
+   ],
+   "broader": "top:jewish-religious-life"
+  },
+  {
+   "id": "org:die-welt-zionist-weekly",
+   "he": "די וועלט",
+   "en": "Die Welt",
+   "keys": [
+    "וועלט (דער וועלט)",
+    "וועלט (עיתון)"
+   ]
+  },
+  {
+   "id": "org:warszawiak",
+   "he": "וורשביאק",
+   "en": "Warszawiak",
+   "desc": "Warsaw firm advertised in 1910",
+   "kind": "firm",
+   "country": "pl:poland",
+   "keys": [
+    "וורשבייאק"
+   ]
+  },
+  {
+   "id": "org:varshavsky-dnevnik",
+   "he": "ורשבסקי דניבניק",
+   "en": "Varshavsky Dnevnik",
+   "desc": "Russian-language official daily of Warsaw",
+   "kind": "newspaper",
+   "country": "pl:russian-empire",
+   "keys": [
+    "וורשבסקי דניבניק",
+    "ורשבסקי דנבניק"
+   ]
+  },
+  {
+   "id": "org:holy-see",
+   "he": "הכס הקדוש",
+   "en": "Holy See",
+   "keys": [
+    "וותיקן / האפיפיור"
+   ]
+  },
+  {
+   "id": "org:vilenskii-vestnik",
+   "he": "וילנסקי וסטניק",
+   "en": "Vilenskii Vestnik",
+   "desc": "Russian-language official newspaper of Vilna",
+   "kind": "newspaper",
+   "country": "pl:russian-empire",
+   "keys": [
+    "וילנסקי וסטניק"
+   ]
+  },
+  {
+   "id": "org:vestnik-prava",
+   "he": "וסטניק פראבה",
+   "en": "Vestnik Prava",
+   "desc": "Russian legal journal (St. Petersburg)",
+   "kind": "journal",
+   "country": "pl:russian-empire",
+   "keys": [
+    "ויסטניק פראבה"
+   ]
+  },
+  {
+   "id": "org:victoria-brauerei-berlin",
+   "he": "אולם ויקטוריה-ברויירַיי (ברלין)",
+   "en": "Victoria-Brauerei (Berlin)",
+   "desc": "brewery hall in Berlin used for mass meetings",
+   "kind": "hall",
+   "country": "pl:germany",
+   "keys": [
+    "ויקטוריה ברויירַיי",
+    "ויקטוריה ברויערי"
+   ]
+  },
+  {
+   "id": "org:voskhod-magazine",
+   "he": "ווסחוד",
+   "en": "Voskhod (magazine)",
+   "desc": "Russian-Jewish periodical, St. Petersburg 1881–1906",
+   "kind": "newspaper",
+   "country": "pl:russian-empire",
+   "keys": [
+    "וסחוד"
+   ]
+  },
+  {
+   "id": "org:vestnik-yuga",
+   "he": "וסטניק יוגה",
+   "en": "Vestnik Yuga",
+   "desc": "Russian newspaper of southern Russia",
+   "kind": "newspaper",
+   "country": "pl:russian-empire",
+   "keys": [
+    "וסטניק יוגה"
+   ]
+  },
+  {
+   "id": "ev:zionist-congress",
+   "he": "הקונגרס הציוני",
+   "en": "Zionist Congress",
+   "desc": "the congresses of the Zionist Organization (from 1897)",
+   "kind": "congress series",
+   "parent": "org:world-zionist-organization",
+   "keys": [
+    "ועד ארגוני של הקונגרס",
+    "ועדת האימות",
+    "ועדת הביקורת של הקונגרס",
+    "ועדת החקירה של הקונגרס",
+    "ועדת המועמדים"
+   ]
+  },
+  {
+   "id": "org:warsaw-exchange-committee",
+   "he": "ועד הבורסה בוורשה",
+   "en": "Warsaw Exchange Committee",
+   "desc": "committee of the Warsaw stock exchange",
+   "kind": "exchange",
+   "country": "pl:russian-empire",
+   "keys": [
+    "ועד הבורסה בוורשה"
+   ]
+  },
+  {
+   "id": "org:lodz-exchange-committee",
+   "he": "ועד הבורסה בלודז'",
+   "en": "Łódź Exchange Committee",
+   "desc": "committee of the Łódź exchange",
+   "kind": "exchange",
+   "country": "pl:russian-empire",
+   "keys": [
+    "ועד הבורסה בלודז"
+   ]
+  },
+  {
+   "id": "org:st-petersburg-jewish-electoral-committee",
+   "he": "ועד הבחירות היהודי בפטרבורג",
+   "en": "St. Petersburg Jewish electoral committee",
+   "desc": "(united) Jewish electoral committee in St. Petersburg for the Duma elections, 1906–1907",
+   "kind": "committee",
+   "country": "pl:russian-empire",
+   "keys": [
+    "ועד הבחירות",
+    "ועד הבחירות היהודי המאוחד"
+   ]
+  },
+  {
+   "id": "org:gomel-talmud-torah",
+   "he": "התלמוד תורה בהומל",
+   "en": "Gomel Talmud Torah",
+   "desc": "Talmud Torah school in Gomel",
+   "kind": "school",
+   "country": "pl:russian-empire",
+   "keys": [
+    "ועד הגבאים של התלמוד תורה"
+   ]
+  },
+  {
+   "id": "org:society-for-the-promotion-of-culture-among-the-jews-of-russia",
+   "he": "חברה מפיצי השכלה",
+   "en": "Society for the Promotion of Culture among the Jews of Russia",
+   "keys": [
+    "ועד החינוך של פטרבורג",
+    "ועד חברת ההשכלה היהודית בפטרבורג",
+    "ועדת המורים",
+    "חברה היהודית של פטרבורג להשכלה (מפיצי השכלה)",
+    "חברה להפצת השכלה",
+    "חברה להפצת השכלה (פטרבורג)",
+    "חברה להפצת השכלה בין היהודים (מפיצי השכלה)",
+    "חברה להפצת השכלה בין היהודים באודסה (ועד החברה)",
+    "חברה מפיצי השכלה",
+    "חברה מפיצי השכלה (סניף קיעב)",
+    "חברת ההשכלה באודסה",
+    "חברת ההשכלה היהודית",
+    "חברת ההשכלה היהודית באודסה",
+    "חברת התרבות"
+   ]
+  },
+  {
+   "id": "org:board-of-deputies-of-british-jews",
+   "he": "ועד שליחי הקהילות היהודיות בבריטניה",
+   "en": "Board of Deputies of British Jews",
+   "desc": "representative body of British Jewry",
+   "kind": "organization",
+   "country": "pl:united-kingdom",
+   "keys": [
+    "ועד הנציגים (Board of Deputies)",
+    "ועד הקהילות היהודיות באנגליה",
+    "ועד שליחי הקהילות (Board of Deputies)"
+   ]
+  },
+  {
+   "id": "org:jewish-board-of-guardians",
+   "he": "ועד האפוטרופסים היהודי (לונדון)",
+   "en": "Jewish Board of Guardians",
+   "desc": "London Jewish poor-relief body",
+   "kind": "charity",
+   "country": "pl:united-kingdom",
+   "keys": [
+    "ועד העזרה ליהודים עניים (Board of Guardians)"
+   ]
+  },
+  {
+   "id": "org:piotrkow-jewish-poor-relief-committee",
+   "he": "ועד העניים היהודי בפיוטרקוב",
+   "en": "Piotrków Jewish committee for the poor",
+   "desc": "Jewish poor-relief committee in Piotrków",
+   "kind": "charity",
+   "country": "pl:russian-empire",
+   "keys": [
+    "ועד העניים היהודי בפיוטרקוב"
+   ]
+  },
+  {
+   "id": "org:kishinev-orphans-committee",
+   "he": "ועד יתומי קישינב",
+   "en": "Kishinev orphans committee",
+   "desc": "committee for the orphans of the 1903 Kishinev pogrom (agricultural school in Palestine)",
+   "kind": "committee",
+   "country": "pl:russian-empire",
+   "keys": [
+    "ועד יתומים",
+    "ועדה מיוחדת לעניין היתומים"
+   ]
+  },
+  {
+   "id": "org:warsaw-committee-for-poor-jewish-mentally-ill",
+   "he": "הוועד לעזרת חולי נפש יהודים עניים (ורשה)",
+   "en": "Warsaw committee for poor Jewish mentally ill",
+   "desc": "Warsaw Jewish charity committee",
+   "kind": "charity",
+   "country": "pl:russian-empire",
+   "keys": [
+    "ועד לעזרת חולי נפש יהודים עניים"
+   ]
+  },
+  {
+   "id": "org:kishinev-reservists-wives-committee",
+   "he": "ועד הסיוע לנשות המילואימניקים בקישינב",
+   "en": "Kishinev committee for reservists' wives",
+   "desc": "Kishinev relief committee for families of reservists, Russo-Japanese War",
+   "kind": "committee",
+   "country": "pl:russian-empire",
+   "keys": [
+    "ועד סיוע לנשי המילואימניקים בקישינב"
+   ]
+  },
+  {
+   "id": "org:kishinev-emigration-committee",
+   "he": "ועד קישינב (הגירה)",
+   "en": "Kishinev committee",
+   "desc": "Kishinev committee organizing emigration of Jews after the pogrom (1904)",
+   "kind": "committee",
+   "country": "pl:russian-empire",
+   "keys": [
+    "ועד קישינב"
+   ]
+  },
+  {
+   "id": "org:jewish-university-bureau",
+   "he": "הלשכה למכללה היהודית (ז'נבה)",
+   "en": "Bureau for the Jewish University (Geneva)",
+   "desc": "committee in Geneva (Weizmann, Buber, Feiwel) for founding a Jewish college, 1902–1903",
+   "kind": "committee",
+   "country": "pl:switzerland",
+   "keys": [
+    "ועדה בזנבה להקמת מכללה יהודית"
+   ]
+  },
+  {
+   "id": "org:state-duma",
+   "he": "הדומה",
+   "en": "State Duma",
+   "keys": [
+    "ועדת הדומה",
+    "ועדת המזון"
+   ]
+  },
+  {
+   "id": "org:jewish-national-fund",
+   "he": "הקרן הקיימת לישראל",
+   "en": "Jewish National Fund",
+   "keys": [
+    "ועדת המערכת",
+    "ועדת הקרן הלאומית",
+    "ועדת קרן הלאום"
+   ]
+  },
+  {
+   "id": "org:odessa-society-for-aid-to-poor-brokers-and-petty-traders",
+   "he": "החברה לעזרת רוכלים וסוחרים קטנים באודסה",
+   "en": "Odessa society for aid to poor brokers and petty traders",
+   "desc": "Jewish mutual-aid society in Odessa",
+   "kind": "society",
+   "country": "pl:russian-empire",
+   "keys": [
+    "ועדת הספרייה",
+    "חברה לעזרת רוכלים וסוחרים קטנים באודסה"
+   ]
+  },
+  {
+   "id": "org:transvaal-labour-commission",
+   "he": "ועדת העבודה של טרנסוואל",
+   "en": "Transvaal Labour Commission",
+   "desc": "1903 Transvaal commission on mine labour",
+   "kind": "commission",
+   "keys": [
+    "ועדת העבודה"
+   ]
+  },
+  {
+   "id": "org:vilna-zionist-committee",
+   "he": "ועדת הציונים של וילנה",
+   "en": "Vilna Zionist committee",
+   "desc": "publishing commission of the Vilna Zionists",
+   "kind": "committee",
+   "country": "pl:russian-empire",
+   "parent": "org:russian-zionist-organization",
+   "keys": [
+    "ועדת הציונים של וילנה"
+   ]
+  },
+  {
+   "id": "org:moscow-famine-relief-committee",
+   "he": "ועדת מוסקבה למלחמה ברעב",
+   "en": "Moscow general committee for famine relief",
+   "desc": "Moscow famine-relief board, 1905",
+   "kind": "committee",
+   "country": "pl:russian-empire",
+   "keys": [
+    "ועדת מוסקבה למלחמה ברעב"
+   ]
+  },
+  {
+   "id": "org:zemstvo-congress",
+   "he": "כינוס הזמסטבו",
+   "en": "Zemstvo congresses",
+   "keys": [
+    "ועידות הזמסטבו"
+   ]
+  },
+  {
+   "id": "ev:kattowitz-conference",
+   "he": "ועידת קטוביץ",
+   "en": "Kattowitz Conference",
+   "desc": "founding conference of Hovevei Zion, Kattowitz 1884",
+   "kind": "conference",
+   "country": "pl:germany",
+   "keys": [
+    "ועידת קטוביץ"
+   ],
+   "broader": "top:zionist-movement"
+  },
+  {
+   "id": "org:ahiasaf",
+   "he": "אחיאסף",
+   "en": "Ahiasaf",
+   "desc": "Hebrew publishing house (Warsaw, 1893–) and its almanac Luah Ahiasaf",
+   "kind": "publisher",
+   "country": "pl:russian-empire",
+   "keys": [
+    "וצאת אחיאסף",
+    "חברת אחיאסף",
+    "חנות הספרים אחיאסף",
+    "לוח אחיאסף"
+   ]
+  },
+  {
+   "id": "org:bruno-cassirer-verlag",
+   "he": "הוצאת ברונו קסירר",
+   "en": "Bruno Cassirer (publisher)",
+   "desc": "Berlin publishing house",
+   "kind": "publisher",
+   "country": "pl:germany",
+   "keys": [
+    "וצאת ברונו קאסירר"
+   ]
+  },
+  {
+   "id": "org:jakob-lust-postcard-publisher",
+   "he": "הוצאת הגלויות יעקב לוסט",
+   "en": "Jakob Lust Postkarten-Verlag",
+   "desc": "postcard publisher (Jakob Lust)",
+   "kind": "publisher",
+   "keys": [
+    "וצאת גלויות יעקב לוסט"
+   ]
+  },
+  {
+   "id": "org:d-gekselman-and-co",
+   "he": "ד. הקסלמן ושות'",
+   "en": "D. Gekselman & Co.",
+   "desc": "firm advertised in Der Fraynd, 1904",
+   "kind": "firm",
+   "country": "pl:russian-empire",
+   "keys": [
+    "וצאת ד. הקסלמן ושות"
+   ]
+  },
+  {
+   "id": "org:haor-publishing-warsaw",
+   "he": "הוצאת האור (ורשה)",
+   "en": "HaOr publishing house (Warsaw)",
+   "desc": "Warsaw publisher of Hebrew textbooks",
+   "kind": "publisher",
+   "country": "pl:russian-empire",
+   "keys": [
+    "וצאת הַאוֹר",
+    "וצאת האור"
+   ]
+  },
+  {
+   "id": "org:judischer-verlag",
+   "he": "הוצאת יודישער פרלאג",
+   "en": "Jüdischer Verlag",
+   "desc": "Jewish publishing house founded in Berlin 1902",
+   "kind": "publisher",
+   "country": "pl:germany",
+   "keys": [
+    "וצאת הספרים היהודית (יידישער פערלאג)"
+   ]
+  },
+  {
+   "id": "org:der-fraynd",
+   "he": "דער פריינד",
+   "en": "Der Fraynd",
+   "keys": [
+    "וצאת העיתון דער פריינד (חנות ספרים)",
+    "וצאת וחנות הספרים דער פרײַנד",
+    "חנות הספרים דער פריינד",
+    "חנות הספרים של דער פריינד",
+    "חנות הספרים של העיתון דער פריינד",
+    "חנות הספרים של העיתון דער פרײַנד"
+   ]
+  },
+  {
+   "id": "org:warsaw-jewish-theatre",
+   "he": "התיאטרון היהודי בוורשה",
+   "en": "Warsaw Jewish theatre",
+   "desc": "Yiddish theatre in Warsaw (publications)",
+   "kind": "theatre",
+   "country": "pl:russian-empire",
+   "keys": [
+    "וצאת התיאטרון היהודי הוורשאי"
+   ]
+  },
+  {
+   "id": "org:tushiya",
+   "he": "תושיה",
+   "en": "Tushiya",
+   "desc": "Hebrew publishing house in Warsaw (Ben-Avigdor, 1896–)",
+   "kind": "publisher",
+   "country": "pl:russian-empire",
+   "keys": [
+    "וצאת טושיה",
+    "וצאת תושיה",
+    "חנות הספרים תושיה"
+   ]
+  },
+  {
+   "id": "org:licht-publishing",
+   "he": "הוצאת ליכט",
+   "en": "Licht (publisher)",
+   "desc": "Yiddish publishing house, 1904",
+   "kind": "publisher",
+   "keys": [
+    "וצאת ליכט"
+   ]
+  },
+  {
+   "id": "org:magen-david-ben-tahkemoni-publishing",
+   "he": "הוצאת מגן דוד בן תחכמוני",
+   "en": "Magen David ben Tahkemoni (publisher)",
+   "desc": "Odessa publisher of an anti-Uganda pamphlet, 1904",
+   "kind": "publisher",
+   "country": "pl:russian-empire",
+   "keys": [
+    "וצאת מגן דוד בן תחכמוני"
+   ]
+  },
+  {
+   "id": "org:moriah-publishing-house",
+   "he": "הוצאת מוריה",
+   "en": "Moriah (publishing house)",
+   "desc": "Hebrew publishing house (Odessa, Bialik and Ravnitzky)",
+   "kind": "publisher",
+   "country": "pl:russian-empire",
+   "keys": [
+    "וצאת מוריה",
+    "חברת מוריה"
+   ]
+  },
+  {
+   "id": "org:martynov-publishing",
+   "he": "הוצאת מרטינוב",
+   "en": "N. K. Martynov (publisher)",
+   "desc": "Russian publisher",
+   "kind": "publisher",
+   "country": "pl:russian-empire",
+   "keys": [
+    "וצאת מרטינוב"
+   ]
+  },
+  {
+   "id": "org:folksbildung-publishing",
+   "he": "הוצאת פולקסבילדונג",
+   "en": "Folksbildung (publisher)",
+   "desc": "Yiddish publishing house (Kraków), 1903",
+   "kind": "publisher",
+   "country": "pl:austria-hungary",
+   "keys": [
+    "וצאת פאלקס בילדונג",
+    "וצאת פאלקסבילדונג",
+    "וצאת פולקסבילדונג"
+   ]
+  },
+  {
+   "id": "org:progress-publishing",
+   "he": "הוצאת פרוגרס",
+   "en": "Progress (publisher)",
+   "desc": "Yiddish publishing house in Warsaw",
+   "kind": "publisher",
+   "country": "pl:russian-empire",
+   "keys": [
+    "וצאת פראגרעס",
+    "וצאת פרוגרס"
+   ]
+  },
+  {
+   "id": "org:r-mazin-and-co",
+   "he": "ר. מאזין ושות'",
+   "en": "R. Mazin & Co.",
+   "desc": "London Jewish publisher/bookseller",
+   "kind": "publisher",
+   "country": "pl:united-kingdom",
+   "keys": [
+    "וצאת ר. מאזין ושות"
+   ]
+  },
+  {
+   "id": "org:varshavskoe-slovo",
+   "he": "ורשבסקויה סלובו",
+   "en": "Varshavskoe Slovo",
+   "desc": "Russian-language Warsaw daily",
+   "kind": "newspaper",
+   "country": "pl:russian-empire",
+   "keys": [
+    "ורשבסקי סלובו"
+   ]
+  },
+  {
+   "id": "org:yevreysky-zhurnal",
+   "he": "יברייסקי ז'ורנל",
+   "en": "Evreiskii Zhurnal",
+   "desc": "Russian-Jewish journal, 1904",
+   "kind": "journal",
+   "country": "pl:russian-empire",
+   "keys": [
+    "זורנאל היהודי"
+   ]
+  },
+  {
+   "id": "org:journal-de-salonique",
+   "he": "ז'ורנל דה סלוניק",
+   "en": "Journal de Salonique",
+   "desc": "French-language newspaper in Salonica",
+   "kind": "newspaper",
+   "country": "pl:ottoman-empire",
+   "keys": [
+    "זורנל דה סלוניק"
+   ]
+  },
+  {
+   "id": "org:singer-corporation",
+   "he": "זינגר",
+   "en": "Singer Corporation",
+   "keys": [
+    "זינגר",
+    "חברת זינגר"
+   ]
+  },
+  {
+   "id": "org:hazomir",
+   "he": "הזמיר",
+   "en": "HaZamir (Warsaw)",
+   "desc": "Jewish music and literary society in Warsaw (1908–)",
+   "kind": "society",
+   "country": "pl:russian-empire",
+   "keys": [
+    "זמיר"
+   ]
+  },
+  {
+   "id": "org:hazman",
+   "he": "הזמן",
+   "en": "HaZman",
+   "desc": "Hebrew newspaper (St. Petersburg/Vilna, 1903–1915)",
+   "kind": "newspaper",
+   "country": "pl:russian-empire",
+   "keys": [
+    "זמן",
+    "זמן (ירחון)"
+   ]
+  },
+  {
+   "id": "org:rassvet",
+   "he": "רזסווט",
+   "en": "Rassvet",
+   "desc": "Russian-language Zionist weekly (1907–)",
+   "kind": "newspaper",
+   "country": "pl:russian-empire",
+   "parent": "org:russian-zionist-organization",
+   "keys": [
+    "זמן (שבועון ציוני)"
+   ]
+  },
+  {
+   "id": "org:ottoman-gendarmerie",
+   "he": "הז׳נדרמריה העות׳מאנית",
+   "en": "Ottoman Gendarmerie",
+   "keys": []
+  },
+  {
+   "id": "org:separate-corps-of-gendarmes",
+   "he": "הז׳נדרמריה הרוסית",
+   "en": "Special Corps of Gendarmes",
+   "keys": [
+    "זנדרמריה הרוסית"
+   ]
+  },
+  {
+   "id": "org:znamya-newspaper",
+   "he": "זנמיה",
+   "en": "Znamya",
+   "desc": "antisemitic Russian daily of P. Krushevan (St. Petersburg, 1902–1904)",
+   "kind": "newspaper",
+   "country": "pl:russian-empire",
+   "keys": [
+    "זנמיה (עיתון)"
+   ]
+  },
+  {
+   "id": "grp:chabad",
+   "he": "חסידי חב\"ד",
+   "en": "Chabad",
+   "desc": "Chabad-Lubavitch Hasidim",
+   "kind": "religious group",
+   "parent": "grp:jews",
+   "keys": [
+    "חבד"
+   ]
+  },
+  {
+   "id": "org:havatzelet",
+   "he": "החבצלת",
+   "en": "HaHavatzelet",
+   "desc": "Hebrew newspaper in Jerusalem",
+   "kind": "newspaper",
+   "country": "pl:ottoman-palestine",
+   "keys": [
+    "חבצלת"
+   ]
+  },
+  {
+   "id": "org:messageries-maritimes",
+   "he": "מסז'רי מריטים",
+   "en": "Messageries Maritimes",
+   "desc": "French shipping company",
+   "kind": "shipping company",
+   "country": "pl:france",
+   "keys": [
+    "חברה Messageries Maritimes"
+   ]
+  },
+  {
+   "id": "org:warsaw-society-for-jewish-apprentice-girls",
+   "he": "החברה בוורשה לתמיכה בשוליות יהודיות",
+   "en": "Warsaw society for support of Jewish apprentice girls",
+   "desc": "Warsaw Jewish charity",
+   "kind": "charity",
+   "country": "pl:russian-empire",
+   "keys": [
+    "חברה בווארשה לתמיכה בשוליות יהודיות"
+   ]
+  },
+  {
+   "id": "org:palestine-trading-company-hamburg",
+   "he": "חברת המסחר הפלשתינאית (המבורג)",
+   "en": "Palästina-Handelsgesellschaft (Hamburg)",
+   "desc": "Hamburg trading/colonization company for Palestine, reported 1904",
+   "kind": "company",
+   "country": "pl:germany",
+   "keys": [
+    "חברה האמבורג פלשתינה",
+    "חברה ההמבורגית להתיישבות",
+    "חברת המסחר הפלשתינאית (המבורג)",
+    "חברת המסחר פלשתינה"
+   ]
+  },
+  {
+   "id": "org:american-jewish-society-for-regulating-immigration",
+   "he": "החברה האמריקנית-יהודית להסדרת ההגירה",
+   "en": "American Jewish society for regulating immigration",
+   "desc": "American Jewish society founded 1909 (New York conference)",
+   "kind": "society",
+   "country": "pl:united-states",
+   "keys": [
+    "חברה האמריקנית יהודית להסדרת ההגירה"
+   ]
+  },
+  {
+   "id": "org:anglo-palestine-bank",
+   "he": "בנק אנגלו-פלשתינאי",
+   "en": "Anglo-Palestine Bank",
+   "keys": [
+    "חברה האנגלו פלשתינאית",
+    "חברה האנגלו פלשתינאית (האנגלו פלשתינה בנק)",
+    "חברה האנגלו פלשתינית",
+    "חברת אנגלו פלשתינה"
+   ]
+  },
+  {
+   "id": "org:belgian-colonization-society-in-africa",
+   "he": "החברה הבלגית לקולוניזציה באפריקה",
+   "en": "Belgian colonization society in Africa",
+   "desc": "Belgian colonial company (Congo)",
+   "kind": "company",
+   "country": "pl:belgium",
+   "keys": [
+    "חברה הבלגית לקולוניזציה באפריקה"
+   ]
+  },
+  {
+   "id": "org:deutsch-asiatische-gesellschaft",
+   "he": "החברה הגרמנית-אסייתית",
+   "en": "Deutsch-Asiatische Gesellschaft",
+   "desc": "German-Asiatic Society (Berlin)",
+   "kind": "society",
+   "country": "pl:germany",
+   "keys": [
+    "חברה הגרמנית אסייתית"
+   ]
+  },
+  {
+   "id": "org:jewish-association-for-the-protection-of-girls-and-women",
+   "he": "הוועד היהודי למלחמה בסחר בנשים",
+   "en": "Jewish Association for the Protection of Girls and Women",
+   "keys": [
+    "חברה היהודית להגנה על נשים ונערות"
+   ]
+  },
+  {
+   "id": "org:world-ort",
+   "he": "אורט",
+   "en": "World ORT",
+   "desc": "Society for the Promotion of Crafts and Agriculture among Jews (ORT), St. Petersburg 1880–",
+   "kind": "society",
+   "country": "pl:russian-empire",
+   "keys": [
+    "חברה היהודית להפצת מלאכות",
+    "חברה להפצת העבודה החקלאית והמלאכה בקרב היהודים"
+   ]
+  },
+  {
+   "id": "org:jewish-prikazchiki-society",
+   "he": "החברה היהודית של הפריקאשצ'יקים",
+   "en": "Jewish shop-assistants' society",
+   "desc": "society of Jewish shop clerks (prikazchiki)",
+   "kind": "society",
+   "country": "pl:russian-empire",
+   "keys": [
+    "חברה היהודית של פריקאשטשיקים"
+   ]
+  },
+  {
+   "id": "org:general-jewish-colonization-organization",
+   "he": "החברה הכללית ליישוב יהודי (נוסיג)",
+   "en": "Allgemeine Jüdische Kolonisations-Organisation",
+   "desc": "Alfred Nossig's colonization/emigration society (1908–)",
+   "kind": "society",
+   "country": "pl:germany",
+   "keys": [
+    "חברה הכללית החדשה ליישוב יהודי",
+    "חברת ההגירה היהודית",
+    "חברת ההגירה של נוסיג"
+   ]
+  },
+  {
+   "id": "org:orient-colonization-society",
+   "he": "החברה המזרחית להתיישבות",
+   "en": "Orient-Kolonisations-Gesellschaft",
+   "desc": "Davis Trietsch's colonization company for the Orient",
+   "kind": "company",
+   "keys": [
+    "חברה המזרחית",
+    "חברה המזרחית להתיישבות (Orient Colonisations Gesellschaft)",
+    "חברת ההתיישבות המזרחית (שערי ציון)"
+   ]
+  },
+  {
+   "id": "org:st-petersburg-juridical-society",
+   "he": "החברה המשפטית בפטרבורג",
+   "en": "St. Petersburg Juridical Society",
+   "desc": "legal society attached to the Russian Ministry of Justice",
+   "kind": "society",
+   "country": "pl:russian-empire",
+   "keys": [
+    "חברה המשפטית לצד משרד המשפטים"
+   ]
+  },
+  {
+   "id": "org:jewish-literary-society-st-petersburg",
+   "he": "החברה הספרותית היהודית",
+   "en": "Jewish Literary Society (St. Petersburg)",
+   "keys": [
+    "חברה הספרותית היהודית בפטרבורג"
+   ]
+  },
+  {
+   "id": "org:russian-steam-navigation-and-trading-company",
+   "he": "החברה הרוסית לספנות ולמסחר",
+   "en": "Russian Steam Navigation and Trading Company",
+   "desc": "Russian shipping company (ROPiT), Odessa",
+   "kind": "shipping company",
+   "country": "pl:russian-empire",
+   "keys": [
+    "חברה הרוסית לספנות ולמסחר"
+   ]
+  },
+  {
+   "id": "org:the-judaeans-london",
+   "he": "הג'ודיאנס (לונדון)",
+   "en": "The Judaeans (London)",
+   "desc": "London Jewish society",
+   "kind": "society",
+   "country": "pl:united-kingdom",
+   "keys": [
+    "חברה יהודים"
+   ]
+  },
+  {
+   "id": "org:russian-society-for-the-protection-of-women",
+   "he": "החברה הרוסית להגנת הנשים",
+   "en": "Russian Society for the Protection of Women",
+   "desc": "society against trafficking in women (St. Petersburg, branches)",
+   "kind": "society",
+   "country": "pl:russian-empire",
+   "keys": [
+    "חברה להגנה ותמיכה בנשים",
+    "חברת הגנת הנשים"
+   ]
+  },
+  {
+   "id": "org:palestine-land-development-company",
+   "he": "חברת הכשרת היישוב",
+   "en": "Palestine Land Development Company",
+   "desc": "Zionist land company founded 1908",
+   "kind": "company",
+   "country": "pl:ottoman-palestine",
+   "parent": "org:world-zionist-organization",
+   "keys": [
+    "חברה להכשרת הישוב",
+    "חברת הכשרת היישוב (פלשתינה דעוועלעפמענט קאמפאניע)",
+    "חברת לנד דוולופמנט"
+   ]
+  },
+  {
+   "id": "org:hamburg-society-for-sick-jewish-children",
+   "he": "החברה בהמבורג לילדים יהודים חולים",
+   "en": "Hamburg society for sick Jewish children",
+   "desc": "Hamburg Jewish charity",
+   "kind": "charity",
+   "country": "pl:germany",
+   "keys": [
+    "חברה להמבורג לטיפול בילדים יהודים חולים"
+   ]
+  },
+  {
+   "id": "org:society-for-spreading-true-knowledge-about-jews",
+   "he": "החברה להפצת ידיעות נכונות על יהודים ויהדות",
+   "en": "Society for spreading true knowledge about Jews and Judaism",
+   "desc": "Russian-Jewish society, 1908",
+   "kind": "society",
+   "country": "pl:russian-empire",
+   "keys": [
+    "חברה להפצת ידיעות נכונות על יהודים ויהדות"
+   ]
+  },
+  {
+   "id": "org:jewish-agricultural-society",
+   "he": "החברה היהודית לעבודת אדמה (אמריקה)",
+   "en": "Jewish Agricultural Society",
+   "desc": "Jewish Agricultural and Industrial Aid Society (USA)",
+   "kind": "society",
+   "country": "pl:united-states",
+   "keys": [
+    "חברה להפצת עבודת אדמה בין יהודים באמריקה"
+   ]
+  },
+  {
+   "id": "org:society-for-cheap-housing-for-poor-jews",
+   "he": "החברה להקמת דירות זולות ובריאות לעניים יהודים",
+   "en": "Society for cheap and healthy housing for poor Jews",
+   "desc": "Russian-Jewish housing charity, 1903",
+   "kind": "charity",
+   "country": "pl:russian-empire",
+   "keys": [
+    "חברה להקמת דירות זולות ובריאות לעניים יהודים"
+   ]
+  },
+  {
+   "id": "org:society-for-palestine-research",
+   "he": "החברה לחקר ארץ ישראל",
+   "en": "Society for Palestine Research",
+   "desc": "German Zionist society for research of Palestine (1910)",
+   "kind": "society",
+   "country": "pl:germany",
+   "keys": [
+    "חברה לחקר ארץ ישראל"
+   ]
+  },
+  {
+   "id": "org:society-to-combat-illiteracy",
+   "he": "החברה למלחמה באנאלפבתיות",
+   "en": "Society to combat illiteracy",
+   "desc": "Russian society, 1908",
+   "kind": "society",
+   "country": "pl:russian-empire",
+   "keys": [
+    "חברה למלחמה באנאלפבתיות"
+   ]
+  },
+  {
+   "id": "org:minsk-society-for-poor-jewish-children",
+   "he": "החברה למען ילדים יהודים עניים במינסק",
+   "en": "Minsk society for poor Jewish children",
+   "desc": "Minsk Jewish charity",
+   "kind": "charity",
+   "country": "pl:russian-empire",
+   "keys": [
+    "חברה למען ילדים יהודים עניים במינסק"
+   ]
+  },
+  {
+   "id": "org:verein-fur-judische-statistik",
+   "he": "החברה לסטטיסטיקה יהודית",
+   "en": "Verein für jüdische Statistik",
+   "desc": "Association for Jewish Statistics (Berlin, 1902–)",
+   "kind": "society",
+   "country": "pl:germany",
+   "keys": [
+    "חברה לסטטיסטיקה יהודית"
+   ]
+  },
+  {
+   "id": "org:elisavetgrad-jewish-poor-relief-society",
+   "he": "החברה לעזרת עניי יהודי יליסבטגרד",
+   "en": "Elisavetgrad society for poor Jews",
+   "desc": "Elisavetgrad Jewish charity",
+   "kind": "charity",
+   "country": "pl:russian-empire",
+   "keys": [
+    "חברה לעזרת עניי יהודי יליסבטגרד"
+   ]
+  },
+  {
+   "id": "org:nikolaev-society-for-prikazchiki",
+   "he": "החברה לתמיכה בפריקשציקים ובסוחרים קטנים (ניקולייב)",
+   "en": "Nikolaev society for poor Jewish shop-assistants and petty traders",
+   "desc": "Nikolaev Jewish society",
+   "kind": "society",
+   "country": "pl:russian-empire",
+   "keys": [
+    "חברה לתמיכה בפריקשציקים ובסוחרים קטנים (ניקולייב)"
+   ]
+  },
+  {
+   "id": "org:hilfe-durch-arbeit",
+   "he": "עזרה דרך עבודה",
+   "en": "Hilfe durch Arbeit",
+   "desc": "Jewish 'help through work' society",
+   "kind": "society",
+   "keys": [
+    "חברה עזרה דרך עבודה",
+    "חברת עזרה דרך עבודה"
+   ]
+  },
+  {
+   "id": "org:minsk-zionist-society",
+   "he": "חברה ציונית במינסק",
+   "en": "Minsk Zionist society",
+   "desc": "Zionist society in Minsk",
+   "kind": "society",
+   "country": "pl:russian-empire",
+   "parent": "org:russian-zionist-organization",
+   "keys": [
+    "חברה ציונית במינסק"
+   ]
+  },
+  {
+   "id": "org:bnai-brith",
+   "he": "בני ברית",
+   "en": "B'nai B'rith",
+   "keys": [
+    "חברות בני ברית"
+   ]
+  },
+  {
+   "id": "org:english-zionist-federation",
+   "he": "ההסתדרות הציונית האנגלית",
+   "en": "English Zionist Federation",
+   "keys": [
+    "חברות הציוניות באנגליה"
+   ]
+  },
+  {
+   "id": "org:hovevei-zion",
+   "he": "חובבי ציון",
+   "en": "Hovevei Zion",
+   "desc": "proto-Zionist movement (Hibbat Zion)",
+   "kind": "movement",
+   "keys": [
+    "חברת אוהבי ציון",
+    "חבת ציון",
+    "חובבי ציון",
+    "חיבת ציון"
+   ]
+  },
+  {
+   "id": "org:echo-company",
+   "he": "חברת אכו",
+   "en": "Echo company (Tovarishchestvo Ekho)",
+   "desc": "firm advertised in Der Fraynd 1909",
+   "kind": "firm",
+   "country": "pl:russian-empire",
+   "keys": [
+    "חברת אכו"
+   ]
+  },
+  {
+   "id": "org:ekonomiya",
+   "he": "חברת אקונומיה",
+   "en": "Ekonomiya",
+   "desc": "firm advertised in Der Fraynd 1904",
+   "kind": "firm",
+   "country": "pl:russian-empire",
+   "keys": [
+    "חברת אקונומיה"
+   ]
+  },
+  {
+   "id": "org:geula-company",
+   "he": "חברת גאולה",
+   "en": "Geula (land company)",
+   "desc": "Zionist land-purchase company founded 1904",
+   "kind": "company",
+   "country": "pl:ottoman-palestine",
+   "keys": [
+    "חברת גאולה"
+   ]
+  },
+  {
+   "id": "org:john-carle-and-co",
+   "he": "ג'ון קארלה ושות'",
+   "en": "John Carle & Co.",
+   "desc": "watch and jewellery firm",
+   "kind": "firm",
+   "country": "pl:russian-empire",
+   "keys": [
+    "חברת גון קארלה ושות"
+   ]
+  },
+  {
+   "id": "org:branobel",
+   "he": "חברת האחים נובל",
+   "en": "Branobel",
+   "desc": "Nobel Brothers Petroleum Company",
+   "kind": "company",
+   "country": "pl:russian-empire",
+   "keys": [
+    "חברת האחים נובל מזוט"
+   ]
+  },
+  {
+   "id": "org:nadezhda-insurance-company",
+   "he": "חברת הביטוח נדז'דה",
+   "en": "Nadezhda insurance company",
+   "desc": "Russian insurance company",
+   "kind": "company",
+   "country": "pl:russian-empire",
+   "keys": [
+    "חברת הביטוח נדזדה"
+   ]
+  },
+  {
+   "id": "org:st-petersburg-insurance-company",
+   "he": "חברת הביטוח סנט פטרבורג",
+   "en": "St. Petersburg Insurance Company",
+   "desc": "Russian insurance company",
+   "kind": "company",
+   "country": "pl:russian-empire",
+   "keys": [
+    "חברת הביטוח סנט פטרבורג"
+   ]
+  },
+  {
+   "id": "org:huch-i-piesch",
+   "he": "הוך ופיש",
+   "en": "Huch i Piesch",
+   "desc": "match factory",
+   "kind": "firm",
+   "country": "pl:russian-empire",
+   "keys": [
+    "חברת הגפרורים הוך ופיש"
+   ]
+  },
+  {
+   "id": "org:tsyrbakov-textile-company",
+   "he": "חברת הטקסטיל צרבקוב",
+   "en": "Moscow textile manufactory (1903 ad)",
+   "desc": "Moscow textile firm",
+   "kind": "firm",
+   "country": "pl:russian-empire",
+   "keys": [
+    "חברת הטקסטיל צרבקוב במוסקבה"
+   ]
+  },
+  {
+   "id": "org:heinrich-welt-company",
+   "he": "חברת המניות הנריך וולט",
+   "en": "Heinrich Welt joint-stock company",
+   "desc": "firm advertised 1909",
+   "kind": "firm",
+   "country": "pl:russian-empire",
+   "keys": [
+    "חברת המניות הנריך וולט"
+   ]
+  },
+  {
+   "id": "org:cedergren-telephone-company",
+   "he": "חברת הטלפונים צדרגרן",
+   "en": "Cedergren telephone company",
+   "desc": "Swedish-owned telephone company in Warsaw/Moscow",
+   "kind": "company",
+   "country": "pl:russian-empire",
+   "keys": [
+    "חברת המניות לטלפונים Cedergren"
+   ]
+  },
+  {
+   "id": "org:s-fenigstein",
+   "he": "ס. פניגשטיין",
+   "en": "S. Fenigstein (firm)",
+   "desc": "trading firm",
+   "kind": "firm",
+   "country": "pl:russian-empire",
+   "keys": [
+    "חברת המסחר ס. פניגשטיין"
+   ]
+  },
+  {
+   "id": "org:soczewka",
+   "he": "סוצ'בקה",
+   "en": "Soczewka",
+   "desc": "paper firm, Warsaw",
+   "kind": "firm",
+   "country": "pl:russian-empire",
+   "keys": [
+    "חברת הנייר SOCZEWKA"
+   ]
+  },
+  {
+   "id": "org:british-india-steam-navigation-company",
+   "he": "חברת הספנות הבריטית-הודית",
+   "en": "British India Steam Navigation Company",
+   "desc": "British shipping company",
+   "kind": "shipping company",
+   "country": "pl:united-kingdom",
+   "keys": [
+    "חברת הספנות הבריטית הודית"
+   ]
+  },
+  {
+   "id": "org:hias",
+   "he": "היא\"ס",
+   "en": "HIAS",
+   "desc": "Hebrew Immigrant Aid Society (New York)",
+   "kind": "society",
+   "country": "pl:united-states",
+   "keys": [
+    "חברת העזרה למהגרים העבריים (היאס)"
+   ]
+  },
+  {
+   "id": "org:portuguese-jewish-charity-amsterdam",
+   "he": "חברת הצדקה הפורטוגזית באמסטרדם",
+   "en": "Portuguese Jewish charity in Amsterdam",
+   "desc": "Sephardi charity in Amsterdam",
+   "kind": "charity",
+   "country": "pl:netherlands",
+   "keys": [
+    "חברת הצדקה הפורטוגזית באמסטרדם"
+   ]
+  },
+  {
+   "id": "org:oppenheimer-cooperative-settlement-society",
+   "he": "חברת ההתיישבות של ד\"ר אופנהיימר",
+   "en": "Oppenheimer cooperative settlement society",
+   "desc": "Franz Oppenheimer's cooperative colonization society (Merhavia), 1910",
+   "kind": "society",
+   "country": "pl:ottoman-palestine",
+   "keys": [
+    "חברת הקולוניזציה של דר אופנהיימר"
+   ]
+  },
+  {
+   "id": "org:volga-company",
+   "he": "חברת וולגה",
+   "en": "Volga company",
+   "desc": "firm advertised 1903",
+   "kind": "firm",
+   "country": "pl:russian-empire",
+   "keys": [
+    "חברת וולגה"
+   ]
+  },
+  {
+   "id": "org:i-b-segal-company",
+   "he": "חברת י. ב. סגל",
+   "en": "I. B. Segal company",
+   "desc": "firm advertised 1903",
+   "kind": "firm",
+   "country": "pl:russian-empire",
+   "keys": [
+    "חברת י ב סגל",
+    "חברת י. ב. סגל"
+   ]
+  },
+  {
+   "id": "org:d-b-jakobson-firm",
+   "he": "חברת יעקבסון",
+   "en": "D. B. Jakobson (firm)",
+   "desc": "trading firm",
+   "kind": "firm",
+   "country": "pl:russian-empire",
+   "keys": [
+    "חברת יעקבסון"
+   ]
+  },
+  {
+   "id": "org:carmel-winery",
+   "he": "כרמל (יקבי)",
+   "en": "Carmel Winery",
+   "desc": "wine company of the Palestine colonies (Carmel Oriental, Rothschild cellars)",
+   "kind": "company",
+   "country": "pl:ottoman-palestine",
+   "keys": [
+    "חברת כרמל",
+    "יקבי רוטשילד",
+    "כרמל",
+    "כרמל מזרחי"
+   ]
+  },
+  {
+   "id": "org:laferme",
+   "he": "לאפרם",
+   "en": "Laferme",
+   "desc": "tobacco company",
+   "kind": "firm",
+   "country": "pl:russian-empire",
+   "keys": [
+    "חברת לאפרם"
+   ]
+  },
+  {
+   "id": "org:levanon-company",
+   "he": "חברת לבנון",
+   "en": "Levanon company",
+   "desc": "Warsaw firm publishing postcards of Palestine",
+   "kind": "firm",
+   "country": "pl:russian-empire",
+   "keys": [
+    "חברת לבנון",
+    "חברת ליבנון"
+   ]
+  },
+  {
+   "id": "org:linat-tzedek",
+   "he": "לינת צדק",
+   "en": "Linat Tzedek",
+   "keys": [
+    "חברת לינת הצדק"
+   ]
+  },
+  {
+   "id": "org:myasnik-zak",
+   "he": "מיאסניק זק",
+   "en": "Myasnik Zak (firm)",
+   "desc": "firm advertised 1904",
+   "kind": "firm",
+   "country": "pl:russian-empire",
+   "keys": [
+    "חברת מיאסניק זק"
+   ]
+  },
+  {
+   "id": "org:union-of-archangel-michael",
+   "he": "אגודת מיכאל המלאך",
+   "en": "Union of Archangel Michael",
+   "keys": [
+    "חברת מיכאל המלאך"
+   ]
+  },
+  {
+   "id": "org:nathan-land-company",
+   "he": "חברת נתן לנד",
+   "en": "Nathan Land Company",
+   "desc": "company advertised 1904",
+   "kind": "company",
+   "keys": [
+    "חברת נתן לנד"
+   ]
+  },
+  {
+   "id": "org:segalovich-and-co",
+   "he": "סגלוביץ ושות'",
+   "en": "Segalovich & Co.",
+   "desc": "firm advertised 1904",
+   "kind": "firm",
+   "country": "pl:russian-empire",
+   "keys": [
+    "חברת סגלוביץ ושות"
+   ]
+  },
+  {
+   "id": "org:simons-company",
+   "he": "חברת סימונס",
+   "en": "Simons company",
+   "desc": "firm advertised 1903",
+   "kind": "firm",
+   "country": "pl:russian-empire",
+   "keys": [
+    "חברת סימונס"
+   ]
+  },
+  {
+   "id": "org:polza-company",
+   "he": "חברת פולזה",
+   "en": "Polza company",
+   "desc": "firm advertised 1904",
+   "kind": "firm",
+   "country": "pl:russian-empire",
+   "keys": [
+    "חברת פולזה"
+   ]
+  },
+  {
+   "id": "org:zion-society-vienna",
+   "he": "חברת ציון בווינה",
+   "en": "Zion society (Vienna)",
+   "desc": "Zionist society in Vienna",
+   "kind": "society",
+   "country": "pl:austria-hungary",
+   "keys": [
+    "חברת ציון בווינה"
+   ]
+  },
+  {
+   "id": "org:k-marks",
+   "he": "חברת ק. מרקס",
+   "en": "K. Marks (firm)",
+   "desc": "firm advertised 1904",
+   "kind": "firm",
+   "keys": [
+    "חברת ק. מרקס"
+   ]
+  },
+  {
+   "id": "org:kremenchug-society-for-poor-melamdim",
+   "he": "חברת קרמנצ'וג לתמיכה במלמדים עניים",
+   "en": "Kremenchug society for poor melamdim",
+   "desc": "Jewish charity in Kremenchug",
+   "kind": "charity",
+   "country": "pl:russian-empire",
+   "keys": [
+    "חברת קרמנצוג לתמיכה במלמדים עניים"
+   ]
+  },
+  {
+   "id": "org:rabotnik-company",
+   "he": "חברת רבוטניק",
+   "en": "Rabotnik company",
+   "desc": "firm advertised 1904",
+   "kind": "firm",
+   "country": "pl:russian-empire",
+   "keys": [
+    "חברת רבוטניק"
+   ]
+  },
+  {
+   "id": "org:rentgen-company",
+   "he": "חברת רנטגן",
+   "en": "Rentgen company",
+   "desc": "firm advertised 1904",
+   "kind": "firm",
+   "country": "pl:russian-empire",
+   "keys": [
+    "חברת רנטגן"
+   ]
+  },
+  {
+   "id": "org:shivat-zion-society",
+   "he": "חברת שיבת ציון",
+   "en": "Shivat Zion society",
+   "desc": "Zionist society, 1903",
+   "kind": "society",
+   "country": "pl:russian-empire",
+   "keys": [
+    "חברת שיבת ציון"
+   ]
+  },
+  {
+   "id": "org:k-m-schroeder",
+   "he": "ק. מ. שרדר",
+   "en": "K. M. Schröder (firm)",
+   "desc": "firm advertised 1905",
+   "kind": "firm",
+   "country": "pl:russian-empire",
+   "keys": [
+    "חברת שרדר"
+   ]
+  },
+  {
+   "id": "org:vilna-society-for-sick-jews",
+   "he": "חברת תמיכה בחולים יהודים בווילנה",
+   "en": "Vilna society for supporting sick Jews",
+   "desc": "Vilna Jewish charity",
+   "kind": "charity",
+   "country": "pl:russian-empire",
+   "keys": [
+    "חברת תמיכה בחולים יהודים בווילנה"
+   ]
+  },
+  {
+   "id": "org:hovevei-sfat-ever",
+   "he": "חובבי שפת עבר",
+   "en": "Hovevei Sfat Ever",
+   "desc": "society of lovers of the Hebrew language (Russia, 1907–)",
+   "kind": "society",
+   "country": "pl:russian-empire",
+   "keys": [
+    "חובבי שפת עבר"
+   ]
+  },
+  {
+   "id": "org:dobry-put-circle",
+   "he": "חוג הדרך הטובה",
+   "en": "Dobry Put circle",
+   "desc": "circle advertised 1904",
+   "kind": "society",
+   "country": "pl:russian-empire",
+   "keys": [
+    "חוג הדרך הטובה"
+   ]
+  },
+  {
+   "id": "org:khidekel-stationery",
+   "he": "חנות הניירת של י. חידקל",
+   "en": "I. Khidekel stationery shop",
+   "desc": "shop",
+   "kind": "shop",
+   "country": "pl:russian-empire",
+   "keys": [
+    "חנות הניירת של י. חידקל"
+   ]
+  },
+  {
+   "id": "org:izraelit-bookshop",
+   "he": "חנות הספרים איזראעליט",
+   "en": "Izrailit bookshop",
+   "desc": "Jewish bookshop",
+   "kind": "shop",
+   "country": "pl:russian-empire",
+   "keys": [
+    "חנות הספרים איזראעליט"
+   ]
+  },
+  {
+   "id": "org:p-gantser-hebrew-bookshop",
+   "he": "חנות הספרים העברית של פ. גנצר",
+   "en": "P. Gantser Hebrew bookshop",
+   "desc": "bookshop",
+   "kind": "shop",
+   "keys": [
+    "חנות הספרים העברית של פ. גנצר"
+   ]
+  },
+  {
+   "id": "org:hatzefirah",
+   "he": "הצפירה",
+   "en": "HaTzfira",
+   "keys": [
+    "חנות הספרים הצפירה",
+    "חנות הספרים „הצפירה"
+   ]
+  },
+  {
+   "id": "org:ya-lidsky-bookshop",
+   "he": "חנות הספרים של י. לידסקי",
+   "en": "Ya. Lidsky bookshop",
+   "desc": "Jewish book and picture shop (Warsaw)",
+   "kind": "shop",
+   "country": "pl:russian-empire",
+   "keys": [
+    "חנות הספרים והתמונות של י. לידסקי",
+    "חנות הספרים י. ליצקי",
+    "חנות הספרים של י. לידסקי",
+    "חנות ספרים ותמונות של י. לידסקי"
+   ]
+  },
+  {
+   "id": "org:ezro-bookshop",
+   "he": "חנות הספרים עזרו",
+   "en": "Ezro bookshop",
+   "desc": "bookshop",
+   "kind": "shop",
+   "country": "pl:russian-empire",
+   "keys": [
+    "חנות הספרים עזרו"
+   ]
+  },
+  {
+   "id": "org:knizhnoe-delo",
+   "he": "קניז'נויה דלו",
+   "en": "Knizhnoe Delo",
+   "desc": "bookshop",
+   "kind": "shop",
+   "country": "pl:russian-empire",
+   "keys": [
+    "חנות הספרים קניזנה דלו"
+   ]
+  },
+  {
+   "id": "org:z-sh-srebrk-bookshop",
+   "he": "חנות הספרים של ז. ש. סרברק",
+   "en": "Z. Sh. Srebrk bookshop",
+   "desc": "bookshop",
+   "kind": "shop",
+   "country": "pl:russian-empire",
+   "keys": [
+    "חנות הספרים של ז. ש. סרברק"
+   ]
+  },
+  {
+   "id": "org:isaac-funk-bookshop",
+   "he": "חנות הספרים של יצחק פונק",
+   "en": "Isaac Funk bookshop",
+   "desc": "bookshop",
+   "kind": "shop",
+   "country": "pl:russian-empire",
+   "keys": [
+    "חנות הספרים של יצחק פונק"
+   ]
+  },
+  {
+   "id": "org:m-aronov-bookshop",
+   "he": "חנות הספרים של מ. ארונוב",
+   "en": "M. Aronov bookshop",
+   "desc": "bookshop",
+   "kind": "shop",
+   "country": "pl:russian-empire",
+   "keys": [
+    "חנות הספרים של מ. ארונוב"
+   ]
+  },
+  {
+   "id": "org:mordechai-katzenelenbogen-bookshop",
+   "he": "חנות הספרים של מרדכי קצנלנבוגן",
+   "en": "Mordechai Katzenelenbogen bookshop",
+   "desc": "Hebrew bookshop (Vilna)",
+   "kind": "shop",
+   "country": "pl:russian-empire",
+   "keys": [
+    "חנות הספרים של מרדכי קצנלנבוגן",
+    "חנות הספרים של מרדכי קצנלנבויגן"
+   ]
+  },
+  {
+   "id": "org:grozovsky-brothers",
+   "he": "האחים גרוזובסקי",
+   "en": "Grozovsky Brothers",
+   "desc": "watch shop",
+   "kind": "shop",
+   "country": "pl:russian-empire",
+   "keys": [
+    "חנות השעונים של האחים גרוזובסקי"
+   ]
+  },
+  {
+   "id": "org:heitler-and-co",
+   "he": "היטלר ושות'",
+   "en": "Heitler & Co.",
+   "desc": "furniture shop",
+   "kind": "shop",
+   "country": "pl:russian-empire",
+   "keys": [
+    "חנות רהיטים היטלר ושות"
+   ]
+  },
+  {
+   "id": "org:government-of-austria-hungary",
+   "he": "ממשלת אוסטריה-הונגריה",
+   "en": "Government of Austria-Hungary",
+   "keys": [
+    "חצר הווינאית"
+   ]
+  },
+  {
+   "id": "org:government-of-the-ottoman-empire",
+   "he": "הממשלה העות׳מאנית",
+   "en": "Government of the Ottoman Empire",
+   "keys": [
+    "חצר הסולטאנית"
+   ]
+  },
+  {
+   "id": "org:harbinsky-vestnik",
+   "he": "חרבינסקי וסטניק",
+   "en": "Kharbinskii Vestnik",
+   "desc": "Russian newspaper in Harbin",
+   "kind": "newspaper",
+   "country": "pl:china",
+   "keys": [
+    "חרבינסקי וסטניק"
+   ]
+  },
+  {
+   "id": "org:der-tog-1903",
+   "he": "טאג",
+   "en": "Tog (1903)",
+   "desc": "Yiddish newspaper with book store advertised 1903",
+   "kind": "newspaper",
+   "keys": [
+    "טאג"
+   ]
+  },
+  {
+   "id": "org:yidishes-tageblatt",
+   "he": "טאגעבלאט (ניו יורק)",
+   "en": "Yidishes Tageblatt",
+   "desc": "Yiddish daily in New York (1885–1928)",
+   "kind": "newspaper",
+   "country": "pl:united-states",
+   "keys": [
+    "טאגעבלאט (Tageblatt)"
+   ]
+  },
+  {
+   "id": "org:tahorat-hakodesh-synagogue",
+   "he": "בית הכנסת טהרת הקודש",
+   "en": "Tahorat HaKodesh synagogue",
+   "desc": "synagogue",
+   "kind": "synagogue",
+   "keys": [
+    "טהרת הקודש (בית כנסת)"
+   ]
+  },
+  {
+   "id": "org:toynbee-hall-vienna",
+   "he": "טוינבי-הול (וינה)",
+   "en": "Toynbee Hall (Vienna)",
+   "desc": "Jewish people's hall in Vienna (1900–)",
+   "kind": "hall",
+   "country": "pl:austria-hungary",
+   "keys": [
+    "טוינבי הול (בית העם היהודי) בווינה"
+   ]
+  },
+  {
+   "id": "org:el-tiempo-constantinople",
+   "he": "אל טיימפו",
+   "en": "El Tiempo (Constantinople)",
+   "desc": "Ladino newspaper in Constantinople",
+   "kind": "newspaper",
+   "country": "pl:ottoman-empire",
+   "keys": [
+    "טיעמפא"
+   ]
+  },
+  {
+   "id": "org:teatr-i-iskusstvo",
+   "he": "טאטר אי איסקוסטבו",
+   "en": "Teatr i Iskusstvo",
+   "desc": "Russian theatre weekly (St. Petersburg)",
+   "kind": "journal",
+   "country": "pl:russian-empire",
+   "keys": [
+    "טעאטר אי איסקוסטוא"
+   ]
+  },
+  {
+   "id": "org:trud-society",
+   "he": "חברת טרוד",
+   "en": "Trud society",
+   "keys": [
+    "טרוד (אגודה)"
+   ]
+  },
+  {
+   "id": "org:trudoviks",
+   "he": "טרודוביקים",
+   "en": "Trudoviks",
+   "keys": [
+    "טרודובקים"
+   ]
+  },
+  {
+   "id": "grp:territorialists",
+   "he": "טריטוריאליסטים",
+   "en": "Jewish Territorialism",
+   "keys": [
+    "טריטוריאליסטים"
+   ]
+  },
+  {
+   "id": "org:yevreyskaya-zhizn",
+   "he": "יברייסקאיה ז'יזן",
+   "en": "Yevreyskaya Zhizn",
+   "keys": [
+    "יבְּרֵיסקיָה זשיזן (Еврейская Жизнь)",
+    "יברייסקאיה זיזן",
+    "יעווריייסקאיה זיזן",
+    "יעוורייסקאיא זשיזן"
+   ]
+  },
+  {
+   "id": "org:friends-of-jewish-freedom",
+   "he": "ידידי החירות היהודית",
+   "en": "Friends of Jewish Freedom",
+   "desc": "London society (1904) favouring Jewish settlement in East Africa",
+   "kind": "society",
+   "country": "pl:united-kingdom",
+   "keys": [
+    "ידידי החירות היהודית"
+   ]
+  },
+  {
+   "id": "org:yug-newspaper",
+   "he": "יוג",
+   "en": "Yug",
+   "desc": "Russian newspaper (southern Russia)",
+   "kind": "newspaper",
+   "country": "pl:russian-empire",
+   "keys": [
+    "יוג"
+   ]
+  },
+  {
+   "id": "org:di-yidishe-velt-new-york",
+   "he": "די יודישע וועלט (ניו יורק)",
+   "en": "Di Yidishe Velt (New York)",
+   "desc": "Yiddish newspaper in New York",
+   "kind": "newspaper",
+   "country": "pl:united-states",
+   "keys": [
+    "יודישע וועלט"
+   ]
+  },
+  {
+   "id": "org:judisches-volksblatt-breslau",
+   "he": "יודישער פאלקסבלאט (ברסלאו)",
+   "en": "Jüdisches Volksblatt (Breslau)",
+   "desc": "Jewish weekly in Breslau",
+   "kind": "newspaper",
+   "country": "pl:germany",
+   "keys": [
+    "יודישע פאלקס בלאט",
+    "יודישער פאלקס בלאט (ברסלאו)"
+   ]
+  },
+  {
+   "id": "org:yidishe-folkstsaytung",
+   "he": "יודישע פאלקס צייטונג",
+   "en": "Yidishe Folkstsaytung",
+   "desc": "Yiddish Zionist newspaper (1903)",
+   "kind": "newspaper",
+   "keys": [
+    "יודישע פאלקס צייטונג",
+    "יודישע פאלקסצייטונג"
+   ]
+  },
+  {
+   "id": "org:judische-presse",
+   "he": "יודישע פרעסע",
+   "en": "Jüdische Presse",
+   "desc": "Orthodox Jewish weekly in Berlin",
+   "kind": "newspaper",
+   "country": "pl:germany",
+   "keys": [
+    "יודישע פרעסע"
+   ]
+  },
+  {
+   "id": "org:judische-zeitung-vienna",
+   "he": "יודישע צייטונג (וינה)",
+   "en": "Jüdische Zeitung (Vienna)",
+   "desc": "Jewish weekly in Vienna",
+   "kind": "newspaper",
+   "country": "pl:austria-hungary",
+   "keys": [
+    "יודישע צייטונג"
+   ]
+  },
+  {
+   "id": "org:judische-rundschau",
+   "he": "יודישע רונדשאו",
+   "en": "Jüdische Rundschau",
+   "desc": "German Zionist weekly, Berlin",
+   "kind": "newspaper",
+   "country": "pl:germany",
+   "parent": "org:zionistische-vereinigung-fur-deutschland",
+   "keys": [
+    "יודישע רונדשאו",
+    "יודישע רונדשוי",
+    "יודישער רונדשוי (העיתון)"
+   ]
+  },
+  {
+   "id": "pl:pletzl",
+   "he": "הפלצל (פריז)",
+   "en": "Pletzl",
+   "desc": "Jewish quarter in the Marais, Paris",
+   "kind": "quarter",
+   "country": "pl:france",
+   "keys": [
+    "יודישען פלעצעל"
+   ]
+  },
+  {
+   "id": "org:jewish-legal-consultation",
+   "he": "הייעוץ המשפטי היהודי",
+   "en": "Jewish legal consultation",
+   "desc": "Jewish legal-aid bureau (Russia), 1909",
+   "kind": "bureau",
+   "country": "pl:russian-empire",
+   "keys": [
+    "ייעוץ המשפטי היהודי"
+   ]
+  },
+  {
+   "id": "org:berlin-philharmonie",
+   "he": "היכל הפילהרמוניה (ברלין)",
+   "en": "Philharmonie (Berlin)",
+   "desc": "concert hall in Berlin",
+   "kind": "hall",
+   "country": "pl:germany",
+   "keys": [
+    "יכל הפילהרמוניה"
+   ]
+  },
+  {
+   "id": "org:hilfsverein-der-deutschen-juden",
+   "he": "עזרה (הילפספריין)",
+   "en": "Hilfsverein der deutschen Juden",
+   "keys": [
+    "ילפסוורייך (אגודת העזרה)",
+    "ילפסוורין של יהודי גרמניה",
+    "ילפספראיין (אגודת העזרה של יהודי גרמניה)",
+    "ילפספראיין הגרמני"
+   ]
+  },
+  {
+   "id": "org:yeni-asir",
+   "he": "ייני אסיר",
+   "en": "Yeni Asır",
+   "desc": "Turkish newspaper in Salonica",
+   "kind": "newspaper",
+   "country": "pl:ottoman-empire",
+   "keys": [
+    "יני אסרי"
+   ]
+  },
+  {
+   "id": "org:yevreysky-golos",
+   "he": "יברייסקי גולוס",
+   "en": "Evreiskii Golos",
+   "desc": "Russian-Jewish weekly (1907)",
+   "kind": "newspaper",
+   "country": "pl:russian-empire",
+   "keys": [
+    "יעוורייסקי גולוס"
+   ]
+  },
+  {
+   "id": "pl:herzl-forest",
+   "he": "יער הרצל",
+   "en": "Herzl Forest",
+   "desc": "JNF forest planted in Herzl's memory (Hulda/Ben Shemen), 1908–",
+   "kind": "forest",
+   "country": "pl:ottoman-palestine",
+   "keys": [
+    "יער הרצל"
+   ]
+  },
+  {
+   "id": "org:evreiskaya-biblioteka",
+   "he": "יברייסקאיה ביבליוטקה",
+   "en": "Evreiskaya Biblioteka",
+   "desc": "Russian-Jewish periodical collection",
+   "kind": "journal",
+   "country": "pl:russian-empire",
+   "keys": [
+    "ירחון הספרייה היהודית"
+   ]
+  },
+  {
+   "id": "org:lida-yeshiva",
+   "he": "ישיבת לידא",
+   "en": "Lida yeshiva",
+   "desc": "modern yeshiva founded by Rabbi Reines in Lida (1905)",
+   "kind": "yeshiva",
+   "country": "pl:russian-empire",
+   "keys": [
+    "ישיבה בלידה",
+    "ישיבת לידא"
+   ]
+  },
+  {
+   "id": "org:lomza-yeshiva",
+   "he": "ישיבת לומז'ה",
+   "en": "Łomża yeshiva",
+   "desc": "yeshiva in Łomża",
+   "kind": "yeshiva",
+   "country": "pl:russian-empire",
+   "keys": [
+    "ישיבת לומזה"
+   ]
+  },
+  {
+   "id": "org:tomchei-temimim",
+   "he": "ישיבת תומכי תמימים",
+   "en": "Tomchei Temimim",
+   "desc": "Lubavitch yeshiva",
+   "kind": "yeshiva",
+   "country": "pl:russian-empire",
+   "keys": [
+    "ישיבת ליובאוויטש"
+   ]
+  },
+  {
+   "id": "org:leszno-yeshiva",
+   "he": "ישיבת ליסא",
+   "en": "Lissa yeshiva",
+   "desc": "yeshiva in Lissa (Leszno)",
+   "kind": "yeshiva",
+   "country": "pl:germany",
+   "keys": [
+    "ישיבת ליסא"
+   ]
+  },
+  {
+   "id": "org:yeshiva-etz-chaim-new-york",
+   "he": "ישיבת עץ חיים (ניו יורק)",
+   "en": "Yeshiva Etz Chaim (New York)",
+   "desc": "yeshiva in New York",
+   "kind": "yeshiva",
+   "country": "pl:united-states",
+   "keys": [
+    "ישיבת עץ חיים"
+   ]
+  },
+  {
+   "id": "org:izraelita",
+   "he": "איזראעליטא",
+   "en": "Izraelita",
+   "desc": "Polish-language assimilationist Jewish weekly in Warsaw",
+   "kind": "newspaper",
+   "country": "pl:russian-empire",
+   "keys": [
+    "ישראלי"
+   ]
+  },
+  {
+   "id": "org:alliance-israelite-universelle",
+   "he": "כל ישראל חברים",
+   "en": "Alliance Israélite Universelle",
+   "keys": [
+    "כיח (אליאנס איזראעליט)",
+    "כיח / אליאנס",
+    "כיח/אליאנס",
+    "כל ישראל חברים (כיח)"
+   ]
+  },
+  {
+   "id": "org:kol-hanearim",
+   "he": "כל הנערים",
+   "en": "Kol HaNearim",
+   "desc": "Hebrew children's periodical, 1904",
+   "kind": "newspaper",
+   "keys": [
+    "כל הנערים (מערכת)"
+   ]
+  },
+  {
+   "id": "org:alliance-israelite-universelle-german-branch",
+   "he": "הסניף הגרמני של כי\"ח",
+   "en": "Alliance Israélite Universelle, German branch",
+   "keys": [
+    "כל ישראל חברים (אליאנס הגרמנית)"
+   ]
+  },
+  {
+   "id": "org:kinor-zion-minsk",
+   "he": "כנור ציון (מינסק)",
+   "en": "Kinor Zion (Minsk)",
+   "desc": "Zionist music society in Minsk",
+   "kind": "society",
+   "country": "pl:russian-empire",
+   "keys": [
+    "כנור ציון"
+   ]
+  },
+  {
+   "id": "ev:vilna-zionist-conference-1905",
+   "he": "הכנס הציוני בווילנה 1905",
+   "en": "Vilna Zionist conference (1905)",
+   "desc": "conference of Russian Zionists in Vilna, Jan 1905",
+   "kind": "conference",
+   "country": "pl:russian-empire",
+   "keys": [
+    "כנס הציוני בווילנה"
+   ],
+   "broader": "top:zionist-local-activity"
+  },
+  {
+   "id": "ev:first-zionist-congress",
+   "he": "הקונגרס הציוני הראשון",
+   "en": "First Zionist Congress",
+   "desc": "first Zionist Congress, Basel 1897",
+   "kind": "congress",
+   "country": "pl:switzerland",
+   "keys": [
+    "כנס ציוני ראשון"
+   ]
+  },
+  {
+   "id": "org:asien-journal",
+   "he": "אזיין (כתב עת)",
+   "en": "Asien (journal)",
+   "desc": "journal of the Deutsch-Asiatische Gesellschaft",
+   "kind": "journal",
+   "country": "pl:germany",
+   "keys": [
+    "כתב העת אסיה"
+   ]
+  },
+  {
+   "id": "org:literarische-monatsschriften",
+   "he": "ליטערארישע מאנאטשריפטען",
+   "en": "Literarishe Monatshriftn",
+   "desc": "Yiddish literary journal (Vilna, 1908)",
+   "kind": "journal",
+   "country": "pl:russian-empire",
+   "keys": [
+    "כתב העת ליטערארישע מאנאטשריפטען"
+   ]
+  },
+  {
+   "id": "org:zion-journal-1907",
+   "he": "ציון (כתב עת)",
+   "en": "Zion (journal, 1907)",
+   "desc": "journal advertised in 1907",
+   "kind": "journal",
+   "keys": [
+    "כתב העת ציון"
+   ]
+  },
+  {
+   "id": "org:laurore",
+   "he": "ל'אורור",
+   "en": "L'Aurore",
+   "keys": [
+    "לאורור"
+   ]
+  },
+  {
+   "id": "org:halevanon",
+   "he": "הלבנון",
+   "en": "HaLevanon",
+   "desc": "Hebrew newspaper (Jerusalem/Paris/Mainz/London)",
+   "kind": "newspaper",
+   "keys": [
+    "לבנון"
+   ]
+  },
+  {
+   "id": "org:heldt-and-wien",
+   "he": "הלדט ווין",
+   "en": "Heldt & Wien",
+   "desc": "firm advertised 1905",
+   "kind": "firm",
+   "country": "pl:russian-empire",
+   "keys": [
+    "לדט ווין"
+   ]
+  },
+  {
+   "id": "org:la-epoca",
+   "he": "לה אפוקה",
+   "en": "La Época",
+   "keys": [
+    "לה אפוקה"
+   ]
+  },
+  {
+   "id": "org:la-libre-parole",
+   "he": "לה ליבר פרול",
+   "en": "La Libre Parole",
+   "keys": [
+    "לה ליברה פארול",
+    "ליברה פארול"
+   ]
+  },
+  {
+   "id": "org:la-petite-republique",
+   "he": "לה פטיט רפובליק",
+   "en": "La Petite République",
+   "desc": "French socialist daily",
+   "kind": "newspaper",
+   "country": "pl:france",
+   "keys": [
+    "לה פטיט רפובליק"
+   ]
+  },
+  {
+   "id": "org:la-fronde",
+   "he": "לה פרונד",
+   "en": "La Fronde",
+   "desc": "French feminist daily",
+   "kind": "newspaper",
+   "country": "pl:france",
+   "keys": [
+    "לה פרונד"
+   ]
+  },
+  {
+   "id": "org:la-revue",
+   "he": "לה רוו",
+   "en": "La Revue",
+   "desc": "French review",
+   "kind": "journal",
+   "country": "pl:france",
+   "keys": [
+    "לה רוו"
+   ]
+  },
+  {
+   "id": "org:lodzer-tageblatt",
+   "he": "לודזער טאגבלאט",
+   "en": "Lodzer Tageblatt",
+   "desc": "Yiddish daily in Łódź",
+   "kind": "newspaper",
+   "country": "pl:russian-empire",
+   "keys": [
+    "לודזער טאגבלאט"
+   ]
+  },
+  {
+   "id": "org:lodzer-zeitung",
+   "he": "לודזער צייטונג",
+   "en": "Lodzer Zeitung",
+   "desc": "German-language daily in Łódź",
+   "kind": "newspaper",
+   "country": "pl:russian-empire",
+   "keys": [
+    "לודזער צייטונג"
+   ]
+  },
+  {
+   "id": "org:warsaw-government-lottery",
+   "he": "הלוטריה הממשלתית של ורשה",
+   "en": "Warsaw government lottery",
+   "desc": "state lottery in Warsaw",
+   "kind": "lottery",
+   "country": "pl:russian-empire",
+   "keys": [
+    "לוטריה הממשלתית של ורשה"
+   ]
+  },
+  {
+   "id": "org:international-arbitration-and-peace-association",
+   "he": "האגודה הבינלאומית לבוררות ולשלום",
+   "en": "International Arbitration and Peace Association",
+   "desc": "British peace association",
+   "kind": "association",
+   "country": "pl:united-kingdom",
+   "keys": [
+    "ליגה האנגלית לידידות"
+   ]
+  },
+  {
+   "id": "org:international-arbitration-league",
+   "he": "הליגה הבינלאומית לבוררות",
+   "en": "International Arbitration League",
+   "desc": "British peace league (Cremer)",
+   "kind": "association",
+   "country": "pl:united-kingdom",
+   "keys": [
+    "ליגה הבינלאומית לבוררות"
+   ]
+  },
+  {
+   "id": "org:british-brothers-league",
+   "he": "ליגת האחים הבריטים",
+   "en": "British Brothers' League",
+   "desc": "British anti-alien league (1901–)",
+   "kind": "association",
+   "country": "pl:united-kingdom",
+   "keys": [
+    "ליגה נגד זרים"
+   ]
+  }
+ ],
+ "contextual": [
+  {
+   "key": "וועד המרכזי",
+   "articles": {
+    "dfr19030930-01.2.15": "org:organization-of-the-jews-of-eretz-israel",
+    "dfr19031026-01.2.13": "org:organization-of-the-jews-of-eretz-israel",
+    "dfr19030625-01.2.13": "org:russian-zionist-organization",
+    "dfr19070705-01.2.5": null
+   }
+  },
+  {
+   "key": "וועד הפטרבורגי",
+   "articles": {
+    "dfr19070409-01.2.8": "org:union-for-full-rights-of-the-jewish-people",
+    "dfr19040705-01.2.10": "org:st-petersburg-zionist-committee"
+   }
+  },
+  {
+   "key": "ועדת הכספים",
+   "articles": {
+    "hyt19110411-01.2.13": null,
+    "dfr19030827-01.2.12": "ev:zionist-congress"
+   }
+  },
+  {
+   "key": "זנדרמריה",
+   "articles": {
+    "hyt19100810-01.2.8": null,
+    "unzerleben19110608-01.2.4": "org:ottoman-gendarmerie",
+    "unzerleben19080623-01.2.11": "org:separate-corps-of-gendarmes",
+    "dfr19060808-01.2.12": "org:separate-corps-of-gendarmes"
+   }
+  },
+  {
+   "key": "חברה קדישא",
+   "articles": {
+    "hyt19120507-01.2.15": null,
+    "hyt19120513-01.2.9": null,
+    "dfr19030624-01.2.9": null,
+    "dfr19030930-01.2.24": null,
+    "dfr19030320-01.2.7": null,
+    "dfr19041219-01.2.11": null,
+    "dfr19030426-01.2.9": null
+   }
+  },
+  {
+   "key": "טאגעבלאט",
+   "articles": {
+    "hyt19090318-01.2.20.1": null,
+    "hyt19081021-01.2.29.1": null,
+    "hyt19090606-01.2.22.1": null,
+    "unzerleben19080419-01.2.10": null,
+    "unzerleben19080709-01.2.17": "org:yidishes-tageblatt"
+   }
+  }
+ ],
+ "drop": [
+  {
+   "key": "וועד היהודי",
+   "why": "generic committee/society type with no identifiable referent"
+  },
+  {
+   "key": "וועד הסיוע הישראלי",
+   "why": "generic committee/society type with no identifiable referent"
+  },
+  {
+   "key": "וועדה היהודית",
+   "why": "generic satirical reference, no referent"
+  },
+  {
+   "key": "וועדה המארגנת של הנשף",
+   "why": "ad-hoc organizing committee of a ball, no stable referent"
+  },
+  {
+   "key": "וועדה המדינית",
+   "why": "generic committee/society type with no identifiable referent"
+  },
+  {
+   "key": "וועדה המיוחדת לסיוע לנפגעי המלחמה",
+   "why": "proposed ad-hoc committee, no stable referent"
+  },
+  {
+   "key": "וועדים (הפילנתרופיים)",
+   "why": "generic plural (philanthropic committees)"
+  },
+  {
+   "key": "וועדים הארציים",
+   "why": "generic plural (national committees)"
+  },
+  {
+   "key": "ומור",
+   "why": "unintelligible fragment on an ad page"
+  },
+  {
+   "key": "ועד בית הכנסת",
+   "why": "generic committee/society type with no identifiable referent"
+  },
+  {
+   "key": "ועד בית הכנסת ברחוב פנקנה",
+   "why": "unnamed synagogue committee"
+  },
+  {
+   "key": "ועד הגלות",
+   "why": "unidentified committee"
+  },
+  {
+   "key": "ועד ההגנה העצמית",
+   "why": "generic (self-defence committees in various towns)"
+  },
+  {
+   "key": "ועד ההספד",
+   "why": "ad-hoc eulogy committee"
+  },
+  {
+   "key": "ועד החברה",
+   "why": "generic committee/society type with no identifiable referent"
+  },
+  {
+   "key": "ועד הציונים",
+   "why": "generic local Zionist committee"
+  },
+  {
+   "key": "ועד מרכזי",
+   "why": "unidentified central committee"
+  },
+  {
+   "key": "ועד סוציאל דמוקרטי של 16 במאי",
+   "why": "unidentified committee in a telegram"
+  },
+  {
+   "key": "ועדת היובל",
+   "why": "ad-hoc jubilee committee"
+  },
+  {
+   "key": "ועדת הנשים",
+   "why": "ad-hoc relief committee"
+  },
+  {
+   "key": "ועדת העיר לענייני אגודות",
+   "why": "generic committee/society type with no identifiable referent"
+  },
+  {
+   "key": "ועדת הפיזור",
+   "why": "unidentified committee"
+  },
+  {
+   "key": "ועדת קבלת הפנים המצומצמת",
+   "why": "ad-hoc reception committee"
+  },
+  {
+   "key": "וצאת הדימה",
+   "why": "unidentified name (possibly OCR error)"
+  },
+  {
+   "key": "זפיובקה",
+   "why": "unidentified name in local news"
+  },
+  {
+   "key": "זרגון",
+   "why": "language name (Yiddish), not an organization"
+  },
+  {
+   "key": "חברה בח",
+   "why": "generic committee/society type with no identifiable referent"
+  },
+  {
+   "key": "חברה ביקור חולים הכללי",
+   "why": "generic committee/society type with no identifiable referent"
+  },
+  {
+   "key": "חברה גמילות חסדים",
+   "why": "generic committee/society type with no identifiable referent"
+  },
+  {
+   "key": "חברה הכנסת כלה",
+   "why": "generic committee/society type with no identifiable referent"
+  },
+  {
+   "key": "חברה הציונית המקומית",
+   "why": "generic satirical reference"
+  },
+  {
+   "key": "חברה חסד של אמת",
+   "why": "generic committee/society type with no identifiable referent"
+  },
+  {
+   "key": "חברה לאשראי הדדי",
+   "why": "generic committee/society type with no identifiable referent"
+  },
+  {
+   "key": "חברה לגמילות חסדים",
+   "why": "generic committee/society type with no identifiable referent"
+  },
+  {
+   "key": "חברה להגנת ילדים",
+   "why": "generic committee/society type with no identifiable referent"
+  },
+  {
+   "key": "חברה לעזרת עניים",
+   "why": "generic committee/society type with no identifiable referent"
+  },
+  {
+   "key": "חברה לתמיכה בעניים יהודים",
+   "why": "generic committee/society type with no identifiable referent"
+  },
+  {
+   "key": "חברה קדישא בית הקברות",
+   "why": "generic committee/society type with no identifiable referent"
+  },
+  {
+   "key": "חברה קדישא חסד של אמת",
+   "why": "generic committee/society type with no identifiable referent"
+  },
+  {
+   "key": "חברה קדישא של גלופסק",
+   "why": "satirical fictional town (Glupsk)"
+  },
+  {
+   "key": "חברות הגירה",
+   "why": "generic plural (emigration companies)"
+  },
+  {
+   "key": "חברות הציוניות בליבוי",
+   "why": "generic plural (local Zionist societies)"
+  },
+  {
+   "key": "חברות צדקה",
+   "why": "generic plural (charity societies)"
+  },
+  {
+   "key": "חברות צדקה יהודיות בהולנד",
+   "why": "generic plural (charity societies)"
+  },
+  {
+   "key": "חברות שומרי שבת",
+   "why": "generic plural"
+  },
+  {
+   "key": "חבריא (האופוזיציה החרקובאית)",
+   "why": "informal nickname for an opposition group"
+  },
+  {
+   "key": "חברת אהבת אחים",
+   "why": "generic committee/society type with no identifiable referent"
+  },
+  {
+   "key": "חברת ביקור חולים",
+   "why": "generic committee/society type with no identifiable referent"
+  },
+  {
+   "key": "חברת גמח צדקה",
+   "why": "generic committee/society type with no identifiable referent"
+  },
+  {
+   "key": "חברת גמילות חסדים",
+   "why": "generic committee/society type with no identifiable referent"
+  },
+  {
+   "key": "חברת הצדקה היהודית",
+   "why": "generic committee/society type with no identifiable referent"
+  },
+  {
+   "key": "חברת הציונים",
+   "why": "generic satirical reference"
+  },
+  {
+   "key": "חברת מלמדים",
+   "why": "generic committee/society type with no identifiable referent"
+  },
+  {
+   "key": "חברת צדקה גדולה",
+   "why": "generic committee/society type with no identifiable referent"
+  },
+  {
+   "key": "חדר המתוקן הציוני",
+   "why": "generic (a local improved heder)"
+  },
+  {
+   "key": "חדר הקריאה הסטודנטי",
+   "why": "generic committee/society type with no identifiable referent"
+  },
+  {
+   "key": "חוג ציוני",
+   "why": "generic (a Zionist circle)"
+  },
+  {
+   "key": "חונן דלים",
+   "why": "generic committee/society type with no identifiable referent"
+  },
+  {
+   "key": "חזוק הדת",
+   "why": "generic committee/society type with no identifiable referent"
+  },
+  {
+   "key": "טויבע גלאק (עיתון)",
+   "why": "satirical nickname for antisemitic press"
+  },
+  {
+   "key": "טרנסוואל לידר",
+   "why": "title of a song collection, not an organization"
+  },
+  {
+   "key": "יאקאר",
+   "why": "unidentified fragment on an ad page"
+  },
+  {
+   "key": "יד הרצל",
+   "why": "unclear satirical reference"
+  },
+  {
+   "key": "ידיד בעל מלאכות",
+   "why": "unclear satirical reference"
+  },
+  {
+   "key": "יהודים הבריטיים (בית כנסת)",
+   "why": "misextracted group label"
+  },
+  {
+   "key": "יהודית קולטור",
+   "why": "unclear reference"
+  },
+  {
+   "key": "ישוב ארץ ישראל (ועד העניים)",
+   "why": "donation-list heading, no specific body"
+  },
+  {
+   "key": "כוכב",
+   "why": "unidentified name"
+  },
+  {
+   "key": "כוכבי העתים",
+   "why": "unidentified name"
+  },
+  {
+   "key": "כנסת ישראל",
+   "why": "allegorical personification (Knesset Israel)"
+  },
+  {
+   "key": "להקה היהודית גרמנית",
+   "why": "unnamed theatre troupe"
+  },
+  {
+   "key": "לחם עניים",
+   "why": "generic committee/society type with no identifiable referent"
+  }
+ ]
+}

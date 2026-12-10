@@ -1,0 +1,4804 @@
+{
+ "entities": [
+  {
+   "id": "ppl:winston-churchill",
+   "he": "וינסטון צ'רצ'יל",
+   "en": "Winston Churchill",
+   "keys": [
+    "וינסטון צרציל"
+   ]
+  },
+  {
+   "id": "ppl:grand-duke-konstantin-konstantinovich-of-russia",
+   "he": "הדוכס הגדול קונסטנטין קונסטנטינוביץ'",
+   "en": "Grand Duke Konstantin Konstantinovich of Russia",
+   "keys": [
+    "נסיך הגדול קונסטנטין קונסטנטינוביץ"
+   ]
+  },
+  {
+   "id": "ppl:vladimir-korolenko",
+   "he": "ולדימיר קורולנקו",
+   "en": "Vladimir Korolenko",
+   "keys": [
+    "ולדימיר קורולנקו"
+   ]
+  },
+  {
+   "id": "ppl:robert-koch",
+   "he": "רוברט קוך",
+   "en": "Robert Koch",
+   "keys": [
+    "דר קוך",
+    "רו베ר קוך"
+   ]
+  },
+  {
+   "id": "ppl:alexandra-feodorovna-alix-of-hesse",
+   "he": "אלכסנדרה פיודורובנה",
+   "en": "Alexandra Feodorovna (Alix of Hesse)",
+   "keys": [
+    "קיסרית"
+   ]
+  },
+  {
+   "id": "ppl:herbert-kitchener-1st-earl-kitchener",
+   "he": "לורד קיצ'נר",
+   "en": "Herbert Kitchener, 1st Earl Kitchener",
+   "keys": [
+    "לורד קיצנר"
+   ]
+  },
+  {
+   "id": "ppl:esther-rachel-kaminska",
+   "he": "אסתר רחל קמינסקה",
+   "en": "Esther Rachel Kamińska",
+   "keys": [
+    "מאדאם קמינסקה"
+   ]
+  },
+  {
+   "id": "ppl:yuskevich-kraskovsky",
+   "he": "יוסקביץ'-קרסקובסקי",
+   "en": "Yuskevich-Kraskovsky",
+   "keys": [
+    "יוסקביץ קראסקובסקי"
+   ]
+  },
+  {
+   "id": "ppl:nikolay-karabchevsky",
+   "he": "ניקולאי קרבצ'בסקי",
+   "en": "Nikolay Karabchevsky",
+   "keys": [
+    "קרבצבסקי"
+   ]
+  },
+  {
+   "id": "ppl:john-of-kronstadt",
+   "he": "יוחנן מקרונשטדט",
+   "en": "John of Kronstadt",
+   "keys": [
+    "יוהאן קרונשטדט"
+   ]
+  },
+  {
+   "id": "ppl:pavel-krushevan",
+   "he": "פבל קרושבן",
+   "en": "Pavel Krushevan",
+   "keys": [
+    "קרושבסקי"
+   ]
+  },
+  {
+   "id": "ppl:adolphe-cremieux",
+   "he": "אדולף כרמיה",
+   "en": "Adolphe Crémieux",
+   "keys": [
+    "יצחק קרמיה"
+   ]
+  },
+  {
+   "id": "ppl:moses",
+   "he": "משה רבנו",
+   "en": "Moses",
+   "keys": [
+    "משה רבינו"
+   ]
+  },
+  {
+   "id": "ppl:albert-salomon-von-rothschild",
+   "he": "אלברט שלמה רוטשילד",
+   "en": "Albert Salomon von Rothschild",
+   "keys": [
+    "אלברט רוטשילד"
+   ]
+  },
+  {
+   "id": "ppl:edmond-james-de-rothschild",
+   "he": "הברון אדמונד דה רוטשילד",
+   "en": "Edmond James de Rothschild",
+   "keys": [
+    "בארון רוטשילד"
+   ]
+  },
+  {
+   "id": "ppl:nathan-rothschild-1st-baron-rothschild",
+   "he": "נתן רוטשילד",
+   "en": "Nathan Rothschild, 1st Baron Rothschild",
+   "keys": [
+    "לורד נתן מאיר רוטשילד",
+    "לורד רוטשילד"
+   ]
+  },
+  {
+   "id": "ppl:john-d-rockefeller",
+   "he": "ג'ון ד. רוקפלר",
+   "en": "John D. Rockefeller",
+   "keys": [
+    "גון רוקפלר"
+   ]
+  },
+  {
+   "id": "ppl:abraham-harkavy",
+   "he": "אברהם הרכבי",
+   "en": "Abraham Harkavy",
+   "keys": [
+    "רקאוי"
+   ]
+  },
+  {
+   "id": "ppl:walther-rathenau",
+   "he": "ולטר רתנאו",
+   "en": "Walther Rathenau",
+   "keys": [
+    "דר רתנאו"
+   ]
+  },
+  {
+   "id": "ppl:adolf-stand",
+   "he": "אדולף שטנד",
+   "en": "Adolf Stand",
+   "keys": [
+    "דר שטנד",
+    "שטנד",
+    "דר אדולף שמאנד"
+   ]
+  },
+  {
+   "id": "ppl:august-strindberg",
+   "he": "אוגוסט סטרינדברג",
+   "en": "August Strindberg",
+   "keys": [
+    "שטרינדברג"
+   ]
+  },
+  {
+   "id": "ppl:menachem-sheinkin",
+   "he": "מנחם שינקין",
+   "en": "Menachem Sheinkin",
+   "keys": [
+    "דר שיינקין",
+    "מ. שיינקין",
+    "שיינקין",
+    "דר שינקין",
+    "שינקין"
+   ]
+  },
+  {
+   "id": "ppl:andrei-shingarev",
+   "he": "אנדריי שינגריוב",
+   "en": "Andrei Shingarev",
+   "keys": [
+    "שינגרב",
+    "שינגרייב"
+   ]
+  },
+  {
+   "id": "ppl:jacob-schiff",
+   "he": "יעקב שיף",
+   "en": "Jacob Schiff",
+   "keys": [
+    "יעקב ה שיף"
+   ]
+  },
+  {
+   "id": "ppl:baruch-spinoza",
+   "he": "ברוך שפינוזה",
+   "en": "Baruch Spinoza",
+   "keys": [
+    "ברוך שפינוזה"
+   ]
+  },
+  {
+   "id": "ppl:moshe-kleinman",
+   "he": "משה קליינמן",
+   "en": "Moshe Kleinman",
+   "keys": [
+    "מ. קליינמן",
+    "משה קליינמן",
+    "קלינמן"
+   ]
+  },
+  {
+   "id": "ppl:yitzhak-katzenelson",
+   "he": "יצחק קצנלסון",
+   "en": "Yitzhak Katzenelson",
+   "keys": [
+    "י. קצנלסון"
+   ]
+  },
+  {
+   "id": "ppl:joseph-reinach",
+   "he": "יוסף ריינאך",
+   "en": "Joseph Reinach",
+   "keys": [
+    "זאק דה ריינאק",
+    "יוסף ריינאק"
+   ]
+  },
+  {
+   "id": "ppl:shmuel-tchernowitz",
+   "he": "שמואל צ'רנוביץ",
+   "en": "Shmuel Tchernowitz",
+   "desc": "Russian-Jewish Hebrew and Yiddish journalist, author of the brochure \"Der politisher tsionizm\" (1879–1929)",
+   "kind": "journalist",
+   "country": "pl:russian-empire",
+   "keys": [
+    "ש צרנוביץ",
+    "ש. צרנוביץ"
+   ]
+  },
+  {
+   "id": "ppl:camillo-benso-count-of-cavour",
+   "he": "קמילו בנסו די קאבור",
+   "en": "Camillo Benso, Count of Cavour",
+   "desc": "Italian statesman, architect of Italian unification (1810–1861)",
+   "en_alt": [
+    "Cavour"
+   ],
+   "kind": "statesman",
+   "country": "pl:italy",
+   "keys": [
+    "קאבור"
+   ]
+  },
+  {
+   "id": "ppl:jacobus-kann",
+   "he": "יעקבוס קאן",
+   "en": "Jacobus Kann",
+   "desc": "Dutch Jewish banker, Zionist leader and director of the Jewish Colonial Trust (1872–1944)",
+   "kind": "banker",
+   "role": "חבר הוועד הפועל הציוני",
+   "country": "pl:netherlands",
+   "keys": [
+    "יעקבוס קאהן",
+    "רב קאהן",
+    "דר קוהן"
+   ]
+  },
+  {
+   "id": "ppl:leopold-kahn-vienna",
+   "he": "לאופולד קאהן",
+   "en": "Leopold Kahn",
+   "desc": "Viennese Zionist, member of the Zionist Actions Committee",
+   "kind": "Zionist activist",
+   "country": "pl:austria-hungary",
+   "keys": [
+    "לאופולד קאהן",
+    "ליאופולד קאהן",
+    "ליאופולד קהן"
+   ]
+  },
+  {
+   "id": "ppl:joseph-cowen-zionist",
+   "he": "יוסף קוון",
+   "en": "Joseph Cowen",
+   "desc": "British Zionist, friend of Herzl and director of the Jewish Colonial Trust (1868–1932)",
+   "en_alt": [
+    "Joseph Cowen (Zionist)"
+   ],
+   "kind": "Zionist leader",
+   "country": "pl:united-kingdom",
+   "keys": [
+    "צבי בש קאוון (זק קאהן)",
+    "קאווען",
+    "קאוען",
+    "קוהן",
+    "קוואן",
+    "יוסף קוון",
+    "קוון"
+   ]
+  },
+  {
+   "id": "ppl:wenzel-anton-prince-of-kaunitz-rietberg",
+   "he": "ונצל אנטון פון קאוניץ",
+   "en": "Wenzel Anton, Prince of Kaunitz-Rietberg",
+   "desc": "Austrian chancellor under Maria Theresa (1711–1794)",
+   "en_alt": [
+    "Count Kaunitz"
+   ],
+   "kind": "statesman",
+   "country": "pl:austria-hungary",
+   "keys": [
+    "רוזן קאוניץ"
+   ]
+  },
+  {
+   "id": "ppl:yosef-kaluzhinsky",
+   "he": "יוסף קלוזינסקי",
+   "en": "Yosef Kaluzhinsky",
+   "desc": "Jewish labourer in Palestine, author of a \"Diary of a Palestinian worker\" in Unzer Leben (1908–1910)",
+   "kind": "writer",
+   "country": "pl:ottoman-palestine",
+   "keys": [
+    "יוסף קאלוינסקי",
+    "יוסף קלוזינסקי"
+   ]
+  },
+  {
+   "id": "ppl:zvi-hirsch-kalischer",
+   "he": "צבי הירש קלישר",
+   "en": "Zvi Hirsch Kalischer",
+   "desc": "rabbi and forerunner of religious Zionism (1795–1874)",
+   "kind": "rabbi",
+   "keys": [
+    "צבי הירש קאלישר",
+    "רבי הירש קלישר",
+    "רבי צבי הירש קלישר"
+   ]
+  },
+  {
+   "id": "ppl:a-g-kompaneets",
+   "he": "א. ג. קומפנייץ",
+   "en": "A. G. Kompaneets",
+   "desc": "Russian-Jewish publisher of Jewish music and periodicals (advertised 1907–1908)",
+   "kind": "publisher",
+   "country": "pl:russian-empire",
+   "keys": [
+    "א. ג. קאמפאניעץ",
+    "א. ג. קמפניץ",
+    "א. נ. קמפניץ"
+   ]
+  },
+  {
+   "id": "ppl:s-m-kompaneets",
+   "he": "ס. מ. קומפנייץ",
+   "en": "S. M. Kompaneets",
+   "desc": "Kiev publisher of a Herzl memorial brochure edited by Sholem Aleichem (1904)",
+   "kind": "publisher",
+   "country": "pl:russian-empire",
+   "keys": [
+    "ס. מ. קומפאנייץ",
+    "ס. מ. קומפנייץ"
+   ]
+  },
+  {
+   "id": "ppl:immanuel-kant",
+   "he": "עמנואל קאנט",
+   "en": "Immanuel Kant",
+   "desc": "German philosopher (1724–1804)",
+   "kind": "philosopher",
+   "country": "pl:germany",
+   "keys": [
+    "קאנט"
+   ]
+  },
+  {
+   "id": "ppl:bruno-cassirer",
+   "he": "ברונו קסירר",
+   "en": "Bruno Cassirer",
+   "desc": "German-Jewish publisher and art dealer (1872–1941)",
+   "kind": "publisher",
+   "country": "pl:germany",
+   "keys": [
+    "ברונו קאסירר"
+   ]
+  },
+  {
+   "id": "ppl:tamar-jabotinsky-kopp",
+   "he": "תמר ז'בוטינסקי-קופ",
+   "en": "Tamar Jabotinsky-Kopp",
+   "desc": "sister of Ze'ev Jabotinsky, Odessa educator",
+   "kind": "educator",
+   "country": "pl:russian-empire",
+   "keys": [
+    "גב זבוטינסקה קאפ"
+   ]
+  },
+  {
+   "id": "ppl:oser-kokesch",
+   "he": "עוזר קוקש",
+   "en": "Oser Kokesch",
+   "desc": "Viennese Zionist leader, member of the Zionist Actions Committee (1859–1905)",
+   "kind": "Zionist leader",
+   "country": "pl:austria-hungary",
+   "keys": [
+    "קאקש",
+    "דר קוקש",
+    "דר קקש"
+   ]
+  },
+  {
+   "id": "ppl:maksim-kovalevsky",
+   "he": "מקסים קובלבסקי",
+   "en": "Maksim Kovalevsky",
+   "desc": "Russian sociologist, liberal politician and member of the State Council (1851–1916)",
+   "kind": "scholar",
+   "country": "pl:russian-empire",
+   "keys": [
+    "מקסים קובלבסקי",
+    "פרופסור קובלבסקי",
+    "קובלבסקי"
+   ]
+  },
+  {
+   "id": "ppl:alexander-kaulbars",
+   "he": "אלכסנדר קאולבארס",
+   "en": "Alexander Kaulbars",
+   "desc": "Russian general, governor-general of Odessa (1844–1929)",
+   "kind": "general",
+   "country": "pl:russian-empire",
+   "keys": [
+    "גנרל קולבארס"
+   ]
+  },
+  {
+   "id": "ppl:christopher-columbus",
+   "he": "כריסטופר קולומבוס",
+   "en": "Christopher Columbus",
+   "desc": "Genoese navigator (1451–1506)",
+   "kind": "explorer",
+   "keys": [
+    "קולומבוס"
+   ]
+  },
+  {
+   "id": "ppl:aleksey-koltsov",
+   "he": "אלכסיי קולצוב",
+   "en": "Aleksey Koltsov",
+   "desc": "Russian poet (1809–1842)",
+   "kind": "poet",
+   "country": "pl:russian-empire",
+   "keys": [
+    "קולצוב"
+   ]
+  },
+  {
+   "id": "ppl:pavel-kamarovsky",
+   "he": "הרוזן פאבל קמרובסקי",
+   "en": "Pavel Kamarovsky",
+   "desc": "Russian count murdered in Venice in 1907 (Tarnowska affair)",
+   "en_alt": [
+    "Count Komarovsky"
+   ],
+   "kind": "nobleman",
+   "country": "pl:russian-empire",
+   "keys": [
+    "רוזן קומרובסקי"
+   ]
+  },
+  {
+   "id": "ppl:aleksei-konovnitsyn",
+   "he": "הרוזן קונובניצין",
+   "en": "Aleksei Konovnitsyn",
+   "desc": "Russian count, leader of the Union of the Russian People in Odessa",
+   "en_alt": [
+    "Count Konovnitsyn"
+   ],
+   "kind": "politician",
+   "country": "pl:russian-empire",
+   "keys": [
+    "רוזן קונובניצין",
+    "רוזן קנוניצין"
+   ]
+  },
+  {
+   "id": "ppl:anatoly-koni",
+   "he": "אנטולי קוני",
+   "en": "Anatoly Koni",
+   "desc": "Russian jurist and member of the State Council (1844–1927)",
+   "kind": "jurist",
+   "country": "pl:russian-empire",
+   "keys": [
+    "א. פ. קוני"
+   ]
+  },
+  {
+   "id": "ppl:avraham-kunin",
+   "he": "אברהם קונין",
+   "en": "Avraham Kunin",
+   "desc": "Poalei Zion publicist who polemicized with Lilienblum (1903)",
+   "kind": "publicist",
+   "country": "pl:russian-empire",
+   "keys": [
+    "אברהם קונין",
+    "קונין"
+   ]
+  },
+  {
+   "id": "ppl:nicolaus-copernicus",
+   "he": "ניקולאוס קופרניקוס",
+   "en": "Nicolaus Copernicus",
+   "desc": "Polish astronomer (1473–1543)",
+   "kind": "astronomer",
+   "country": "pl:poland",
+   "keys": [
+    "קופרניק"
+   ]
+  },
+  {
+   "id": "ppl:alfred-kaiser",
+   "he": "אלפרד קייזר",
+   "en": "Alfred Kaiser",
+   "desc": "Swiss naturalist, member of the 1904–05 Zionist Uganda expedition",
+   "kind": "scientist",
+   "country": "pl:switzerland",
+   "keys": [
+    "פרופ קייזר"
+   ]
+  },
+  {
+   "id": "ppl:alfred-klee",
+   "he": "אלפרד קלה",
+   "en": "Alfred Klee",
+   "desc": "German Zionist leader and Berlin lawyer (1875–1943)",
+   "kind": "Zionist leader",
+   "country": "pl:germany",
+   "keys": [
+    "דר קלה",
+    "קלה",
+    "דר קליי",
+    "דר קלייז",
+    "דר א. קלעה",
+    "דר קלעה",
+    "רבי א. קעע"
+   ]
+  },
+  {
+   "id": "ppl:haim-margalit-kalvarisky",
+   "he": "חיים מרגליות-קלווריסקי",
+   "en": "Haim Margalit-Kalvarisky",
+   "desc": "agronomist and ICA colony administrator in Palestine (1868–1947)",
+   "kind": "agronomist",
+   "country": "pl:ottoman-palestine",
+   "keys": [
+    "מרגלות קלווריסקי",
+    "קלווריסקי",
+    "ריקלים"
+   ]
+  },
+  {
+   "id": "ppl:joseph-klausner",
+   "he": "יוסף קלוזנר",
+   "en": "Joseph Klausner",
+   "desc": "Hebrew scholar, editor of Ha-Shiloah and Zionist (1874–1958)",
+   "kind": "scholar",
+   "country": "pl:russian-empire",
+   "keys": [
+    "דר יוסף קלוזנר",
+    "דר קלוזנר",
+    "י. קלוזנר",
+    "יוסף קלוזנר",
+    "קלוזנר",
+    "קלויזנר",
+    "דר י. קלוינגר",
+    "דר קלוינזה",
+    "דר קלוינר"
+   ]
+  },
+  {
+   "id": "ppl:philip-hillel-klein",
+   "he": "פיליפ הלל קליין",
+   "en": "Philip Hillel Klein",
+   "desc": "New York rabbi and American Zionist leader (1849–1926)",
+   "kind": "rabbi",
+   "country": "pl:united-states",
+   "keys": [
+    "דר פיליפ קליין"
+   ]
+  },
+  {
+   "id": "ppl:dr-kalmus",
+   "he": "ד\"ר קלמוס",
+   "en": "Dr. Kalmus",
+   "desc": "Zionist delegate at the 7th and 9th Zionist Congresses",
+   "kind": "Zionist activist",
+   "country": "pl:austria-hungary",
+   "keys": [
+    "דר קלמוס",
+    "דר קלמן"
+   ]
+  },
+  {
+   "id": "ppl:leon-kellner",
+   "he": "לאון קלנר",
+   "en": "Leon Kellner",
+   "desc": "Austrian-Jewish anglicist, Herzl associate and Zionist (1859–1928)",
+   "kind": "scholar",
+   "country": "pl:austria-hungary",
+   "keys": [
+    "פרופ ל. קלנר",
+    "פרופ קלנר"
+   ]
+  },
+  {
+   "id": "ppl:armand-kaminka",
+   "he": "אהרן קמינקא",
+   "en": "Armand Kaminka",
+   "desc": "Austrian rabbi and Hebrew writer, author of a report on the 5th Zionist Congress (1866–1950)",
+   "kind": "rabbi",
+   "country": "pl:austria-hungary",
+   "keys": [
+    "דר קמאיקה",
+    "קמאיקה",
+    "דר קמייקה",
+    "דר קמיקא",
+    "קמיקא",
+    "דר קמיקה",
+    "קמיקה"
+   ]
+  },
+  {
+   "id": "ppl:abraham-izaak-kaminski",
+   "he": "אברהם יצחק קמינסקי",
+   "en": "Abraham Izaak Kaminski",
+   "desc": "Yiddish theatre director in Warsaw, husband of Esther Rachel Kamińska (1867–1918)",
+   "kind": "theatre director",
+   "country": "pl:russian-empire",
+   "keys": [
+    "קמינסקי"
+   ]
+  },
+  {
+   "id": "ppl:jan-kemp",
+   "he": "יאן קמפ",
+   "en": "Jan Kemp",
+   "desc": "Boer general (1872–1946)",
+   "kind": "general",
+   "keys": [
+    "גנרל קמפ"
+   ]
+  },
+  {
+   "id": "ppl:bar-kamsa",
+   "he": "בר קמצא",
+   "en": "Bar Kamsa",
+   "desc": "figure of the Talmudic legend of Kamsa and Bar Kamsa",
+   "kind": "legendary figure",
+   "keys": [
+    "בר קמצא"
+   ]
+  },
+  {
+   "id": "ppl:kamsa",
+   "he": "קמצא",
+   "en": "Kamsa",
+   "desc": "figure of the Talmudic legend of Kamsa and Bar Kamsa",
+   "kind": "legendary figure",
+   "keys": [
+    "קמצא"
+   ]
+  },
+  {
+   "id": "ppl:judah-leib-kantor",
+   "he": "יהודה לייב קנטור",
+   "en": "Judah Leib Kantor",
+   "desc": "Hebrew journalist and crown rabbi of Libau (1849–1915)",
+   "kind": "rabbi",
+   "country": "pl:russian-empire",
+   "keys": [
+    "דר י. ל. קנטור",
+    "דר קנטור"
+   ]
+  },
+  {
+   "id": "ppl:leopold-kessler",
+   "he": "לאופולד קסלר",
+   "en": "Leopold Kessler",
+   "desc": "German mining engineer, head of the 1903 Zionist El-Arish expedition",
+   "kind": "engineer",
+   "country": "pl:germany",
+   "keys": [
+    "מהנדס קסלר",
+    "קסלר"
+   ]
+  },
+  {
+   "id": "ppl:xerxes-i",
+   "he": "חשיארש הראשון",
+   "en": "Xerxes I",
+   "desc": "king of Persia (r. 486–465 BC), identified with Ahasuerus",
+   "kind": "king",
+   "country": "pl:persia",
+   "keys": [
+    "קסרקסס"
+   ]
+  },
+  {
+   "id": "ppl:nissan-katzenelson",
+   "he": "ניסן קצנלסון",
+   "en": "Nissan Katzenelson",
+   "desc": "Libau banker, Herzl associate and Zionist leader (1862–1923)",
+   "kind": "Zionist leader",
+   "country": "pl:russian-empire",
+   "keys": [
+    "קצנלזון",
+    "דר נ קצנלסון",
+    "דר נ. קצנלסון",
+    "דר קצנלסון",
+    "קצנלסון"
+   ]
+  },
+  {
+   "id": "ppl:judah-leib-katzenelson",
+   "he": "יהודה לייב קצנלסון",
+   "en": "Judah Leib Katzenelson",
+   "desc": "Hebrew writer (Buki ben Yogli) and physician in St. Petersburg (1846–1917)",
+   "en_alt": [
+    "Buki ben Yogli"
+   ],
+   "kind": "writer",
+   "country": "pl:russian-empire",
+   "keys": [
+    "דר י. ל. קצנלסון",
+    "י. ל. קצנלסון"
+   ]
+  },
+  {
+   "id": "ppl:mordechai-katzenellenbogen",
+   "he": "מרדכי קצנלנבוגן",
+   "en": "Mordechai Katzenellenbogen",
+   "desc": "Vilna bookseller and publisher",
+   "kind": "bookseller",
+   "country": "pl:russian-empire",
+   "keys": [
+    "מרדכי קצנלנבוגן",
+    "מרדכי קצנלנבויגן"
+   ]
+  },
+  {
+   "id": "ppl:vladimir-kuzmin-karavayev",
+   "he": "ולדימיר קוזמין-קרבייב",
+   "en": "Vladimir Kuzmin-Karavayev",
+   "desc": "Russian jurist and liberal Duma deputy (1859–1927)",
+   "kind": "politician",
+   "country": "pl:russian-empire",
+   "keys": [
+    "קוזמין קרבייב"
+   ]
+  },
+  {
+   "id": "ppl:ernest-von-koerber",
+   "he": "ארנסט פון קרבר",
+   "en": "Ernest von Koerber",
+   "desc": "Prime Minister of Austria 1900–1904",
+   "kind": "prime minister",
+   "role": "ראש ממשלת אוסטריה",
+   "country": "pl:austria-hungary",
+   "keys": [
+    "קרבר"
+   ]
+  },
+  {
+   "id": "ppl:evelyn-baring-1st-earl-of-cromer",
+   "he": "לורד קרומר",
+   "en": "Evelyn Baring, 1st Earl of Cromer",
+   "desc": "British Consul-General in Egypt 1883–1907",
+   "en_alt": [
+    "Lord Cromer"
+   ],
+   "kind": "colonial administrator",
+   "role": "הקונסול הכללי הבריטי במצרים",
+   "country": "pl:united-kingdom",
+   "keys": [
+    "לורד קרומר"
+   ]
+  },
+  {
+   "id": "ppl:piet-cronje",
+   "he": "פיט קרונייה",
+   "en": "Piet Cronjé",
+   "desc": "Boer general (1836–1911)",
+   "kind": "general",
+   "keys": [
+    "גנרל קרוניה"
+   ]
+  },
+  {
+   "id": "ppl:ludwik-krzywicki",
+   "he": "לודוויק קשיביצקי",
+   "en": "Ludwik Krzywicki",
+   "desc": "Polish sociologist and socialist (1859–1941)",
+   "kind": "scholar",
+   "country": "pl:poland",
+   "keys": [
+    "לודוויק קרושבסקי",
+    "לודוויק קריוויצקי"
+   ]
+  },
+  {
+   "id": "ppl:nachman-krochmal",
+   "he": "נחמן קרוכמל",
+   "en": "Nachman Krochmal",
+   "desc": "Galician Jewish philosopher and historian (1785–1840)",
+   "kind": "philosopher",
+   "keys": [
+    "קרחמל"
+   ]
+  },
+  {
+   "id": "ppl:meir-kreinin",
+   "he": "מאיר קריינין",
+   "en": "Meir Kreinin",
+   "desc": "Russian-Jewish communal leader, co-founder of the Folkspartei (1866–1939)",
+   "kind": "politician",
+   "country": "pl:russian-empire",
+   "keys": [
+    "מ. קריינין",
+    "קריינין"
+   ]
+  },
+  {
+   "id": "ppl:magnus-krinski",
+   "he": "מגנוס קרינסקי",
+   "en": "Magnus Krinski",
+   "desc": "Warsaw Hebrew publisher and textbook author (1863–1916)",
+   "kind": "publisher",
+   "country": "pl:russian-empire",
+   "keys": [
+    "מ. קרינסקי",
+    "קרינסקי"
+   ]
+  },
+  {
+   "id": "ppl:johann-kremenezky",
+   "he": "יוהאן קרמנצקי",
+   "en": "Johann Kremenezky",
+   "desc": "Viennese engineer and industrialist, first head of the Jewish National Fund (1850–1934)",
+   "kind": "engineer",
+   "country": "pl:austria-hungary",
+   "keys": [
+    "קרמיניצקי",
+    "י. קרמניצקי",
+    "מהנדס קרמנצקי",
+    "קרמנצקי"
+   ]
+  },
+  {
+   "id": "ppl:salomon-kronberger",
+   "he": "ד\"ר שלמה קרנברגר",
+   "en": "Salomon Kronberger",
+   "desc": "Viennese Zionist who lectured on the coming congress after Herzl's death (1904)",
+   "kind": "Zionist activist",
+   "country": "pl:austria-hungary",
+   "keys": [
+    "דר קרנברגר",
+    "דר שלמה קרנברגר"
+   ]
+  },
+  {
+   "id": "ppl:saul-pinchas-rabinowitz",
+   "he": "שאול פנחס רבינוביץ",
+   "en": "Saul Pinchas Rabinowitz",
+   "desc": "Hebrew historian and Hovevei Zion leader known as Shefer (1845–1910)",
+   "en_alt": [
+    "Shefer"
+   ],
+   "kind": "historian",
+   "country": "pl:russian-empire",
+   "keys": [
+    "שאול פינחס ראבינאוביץ",
+    "שפר"
+   ]
+  },
+  {
+   "id": "ppl:yehoshua-hana-rawnitzki",
+   "he": "יהושע חנא רבניצקי",
+   "en": "Yehoshua Hana Rawnitzki",
+   "desc": "Hebrew writer and publisher in Odessa (1859–1944)",
+   "kind": "writer",
+   "country": "pl:russian-empire",
+   "keys": [
+    "ראבניצקי",
+    "י. ה. רבניצקי",
+    "י. ח. רבניצקי",
+    "רבניצקי"
+   ]
+  },
+  {
+   "id": "ppl:shimshon-rosenbaum",
+   "he": "שמשון רוזנבאום",
+   "en": "Shimshon Rosenbaum",
+   "desc": "Minsk lawyer and Russian Zionist leader (1859–1934)",
+   "kind": "Zionist leader",
+   "country": "pl:russian-empire",
+   "keys": [
+    "עוד ראוענבוים",
+    "דר ראזנבוים",
+    "דר רוזנבאום",
+    "ס. רוזנבאום",
+    "עוד רוזנבאום",
+    "רוזנבאום",
+    "רוזנבוים"
+   ]
+  },
+  {
+   "id": "ppl:shmuel-rosenfeld",
+   "he": "שמואל רוזנפלד",
+   "en": "Shmuel Rosenfeld",
+   "desc": "Russian-Jewish journalist and Der Fraynd publicist (1869–1943)",
+   "kind": "journalist",
+   "country": "pl:russian-empire",
+   "keys": [
+    "ראזענפעלד",
+    "ש. ראזענפעלד",
+    "ש. רוזנפלד"
+   ]
+  },
+  {
+   "id": "ppl:alexander-ziskind-rabinovitz",
+   "he": "אלכסנדר זיסקינד רבינוביץ",
+   "en": "Alexander Ziskind Rabinovitz",
+   "desc": "Hebrew writer (Azar) (1854–1945)",
+   "en_alt": [
+    "Azar"
+   ],
+   "kind": "writer",
+   "keys": [
+    "א. ז. רבינוביץ"
+   ]
+  },
+  {
+   "id": "ppl:eliyahu-akiva-rabinovich",
+   "he": "אליהו עקיבא רבינוביץ",
+   "en": "Eliyahu Akiva Rabinovich",
+   "desc": "rabbi of Poltava and anti-Zionist editor of Ha-Peles (1861–1917)",
+   "kind": "rabbi",
+   "country": "pl:russian-empire",
+   "keys": [
+    "עקיבא רבינוביץ"
+   ]
+  },
+  {
+   "id": "ppl:samuel-jacob-rabinowitz",
+   "he": "שמואל יעקב רבינוביץ",
+   "en": "Samuel Jacob Rabinowitz",
+   "desc": "rabbi of Sopotkin, later Liverpool; Mizrachi leader (1857–1921)",
+   "kind": "rabbi",
+   "country": "pl:russian-empire",
+   "keys": [
+    "רב רבינוביץ",
+    "ש. י. רבינוביץ",
+    "יצחק יעקב רבינוביץ"
+   ]
+  },
+  {
+   "id": "ppl:j-j-rogaler",
+   "he": "י. י. רוגלר",
+   "en": "J. J. Rogaler",
+   "desc": "American correspondent of Der Fraynd",
+   "kind": "journalist",
+   "country": "pl:united-states",
+   "keys": [
+    "י. י. רגולר",
+    "י. י. רוגלר"
+   ]
+  },
+  {
+   "id": "ppl:emile-roux",
+   "he": "אמיל רו",
+   "en": "Émile Roux",
+   "desc": "French physician and bacteriologist of the Pasteur Institute (1853–1933)",
+   "kind": "physician",
+   "country": "pl:france",
+   "keys": [
+    "אמיל רו"
+   ]
+  },
+  {
+   "id": "ppl:harry-johnston",
+   "he": "הארי ג'ונסטון",
+   "en": "Harry Johnston",
+   "desc": "British explorer and Special Commissioner of Uganda (1858–1927)",
+   "kind": "colonial administrator",
+   "country": "pl:united-kingdom",
+   "keys": [
+    "רואנסטון"
+   ]
+  },
+  {
+   "id": "ppl:y-z-rubinstein",
+   "he": "י. ז. רובינשטיין",
+   "en": "Y. Z. Rubinstein",
+   "desc": "correspondent reporting on the 1903 Mizrachi conference in Lida",
+   "kind": "journalist",
+   "country": "pl:russian-empire",
+   "keys": [
+    "י. ז. רובינשטיין",
+    "יז רובינשטיין"
+   ]
+  },
+  {
+   "id": "ppl:frederick-roberts-1st-earl-roberts",
+   "he": "לורד רוברטס",
+   "en": "Frederick Roberts, 1st Earl Roberts",
+   "desc": "British field marshal (1832–1914)",
+   "en_alt": [
+    "Lord Roberts"
+   ],
+   "kind": "field marshal",
+   "country": "pl:united-kingdom",
+   "keys": [
+    "לורד רוברטס"
+   ]
+  },
+  {
+   "id": "ppl:archibald-primrose-5th-earl-of-rosebery",
+   "he": "לורד רוזברי",
+   "en": "Archibald Primrose, 5th Earl of Rosebery",
+   "desc": "British Prime Minister 1894–1895",
+   "en_alt": [
+    "Lord Rosebery"
+   ],
+   "kind": "politician",
+   "country": "pl:united-kingdom",
+   "keys": [
+    "לורד רוזברי"
+   ]
+  },
+  {
+   "id": "ppl:israel-rosov",
+   "he": "ישראל רוזוב",
+   "en": "Israel Rosov",
+   "desc": "Russian Zionist leader, member of the Greater Actions Committee (1869–1948)",
+   "kind": "Zionist leader",
+   "country": "pl:russian-empire",
+   "keys": [
+    "י. רוזוב"
+   ]
+  },
+  {
+   "id": "ppl:pinchas-rozovsky",
+   "he": "הרב פנחס רוזובסקי",
+   "en": "Pinchas Rozovsky",
+   "desc": "rabbi and Mizrachi activist (1903)",
+   "kind": "rabbi",
+   "country": "pl:russian-empire",
+   "keys": [
+    "רב פנחס רוזובסקי",
+    "רב רוזובסקי"
+   ]
+  },
+  {
+   "id": "ppl:morris-rosenfeld",
+   "he": "מוריס רוזנפלד",
+   "en": "Morris Rosenfeld",
+   "desc": "American Yiddish poet (1862–1923)",
+   "kind": "poet",
+   "country": "pl:united-states",
+   "keys": [
+    "מארים רוזנפלד",
+    "מוריס רוזנפלד",
+    "פריץ (פאריס) רוזנפלד"
+   ]
+  },
+  {
+   "id": "ppl:gustave-de-rothschild",
+   "he": "גוסטב דה רוטשילד",
+   "en": "Gustave de Rothschild",
+   "desc": "French banker (1829–1911)",
+   "kind": "banker",
+   "country": "pl:france",
+   "keys": [
+    "גוסטב רוטשילד"
+   ]
+  },
+  {
+   "id": "ppl:leopold-de-rothschild",
+   "he": "לאופולד דה רוטשילד",
+   "en": "Leopold de Rothschild",
+   "desc": "British banker (1845–1917)",
+   "kind": "banker",
+   "country": "pl:united-kingdom",
+   "keys": [
+    "לאופולד דה רוטשילד"
+   ]
+  },
+  {
+   "id": "ppl:emma-louise-von-rothschild",
+   "he": "ליידי אמה רוטשילד",
+   "en": "Emma Louise von Rothschild",
+   "desc": "Lady Rothschild, wife of Nathan, 1st Baron Rothschild (1844–1935)",
+   "en_alt": [
+    "Lady Rothschild"
+   ],
+   "kind": "philanthropist",
+   "country": "pl:united-kingdom",
+   "keys": [
+    "ליידי רוטשילד"
+   ]
+  },
+  {
+   "id": "ppl:nathan-mayer-rothschild",
+   "he": "נתן מאיר רוטשילד",
+   "en": "Nathan Mayer Rothschild",
+   "desc": "founder of the London Rothschild bank (1777–1836)",
+   "kind": "banker",
+   "country": "pl:united-kingdom",
+   "keys": [
+    "נתן רוטשילד"
+   ]
+  },
+  {
+   "id": "ppl:nissim-russo",
+   "he": "ניסים רוסו",
+   "en": "Nissim Russo",
+   "keys": [
+    "נסים אפנדי רוסה"
+   ]
+  },
+  {
+   "id": "ppl:arthur-ruppin",
+   "he": "ארתור רופין",
+   "en": "Arthur Ruppin",
+   "desc": "Zionist sociologist, head of the Palestine Office in Jaffa (1876–1943)",
+   "kind": "Zionist leader",
+   "country": "pl:ottoman-palestine",
+   "keys": [
+    "דר רופין",
+    "רופין"
+   ]
+  },
+  {
+   "id": "ppl:rehoboam",
+   "he": "רחבעם",
+   "en": "Rehoboam",
+   "desc": "biblical king of Judah",
+   "kind": "king",
+   "keys": [
+    "רחבעם"
+   ]
+  },
+  {
+   "id": "ppl:abraham-reisen",
+   "he": "אברהם רייזן",
+   "en": "Abraham Reisen",
+   "desc": "Yiddish poet and writer (1876–1953)",
+   "kind": "writer",
+   "keys": [
+    "אברהם ריזן",
+    "ריזן (פולמוס עם ה ריזן)",
+    "אברהם רייזין",
+    "אברהם רייזן",
+    "א. רייזען",
+    "אברהם רייזען",
+    "אברהם ריינען"
+   ]
+  },
+  {
+   "id": "ppl:sarah-reisen",
+   "he": "שרה רייזן",
+   "en": "Sarah Reisen",
+   "desc": "Yiddish writer, sister of Abraham Reisen (1885–1974)",
+   "kind": "writer",
+   "keys": [
+    "שרה רייזן"
+   ]
+  },
+  {
+   "id": "ppl:orville-wright",
+   "he": "אורוויל רייט",
+   "en": "Orville Wright",
+   "desc": "American aviation pioneer (1871–1948)",
+   "kind": "aviator",
+   "country": "pl:united-states",
+   "keys": [
+    "אורוויל רייט"
+   ]
+  },
+  {
+   "id": "ppl:reich-congress-secretary",
+   "he": "רייך",
+   "en": "Reich",
+   "desc": "secretary at the 6th Zionist Congress (1903) who distributed the tickets",
+   "kind": "Zionist official",
+   "keys": [
+    "דר רייך",
+    "רייך"
+   ]
+  },
+  {
+   "id": "ppl:koppel-reich",
+   "he": "קופל רייך",
+   "en": "Koppel Reich",
+   "desc": "Orthodox chief rabbi of Budapest (1838–1929)",
+   "kind": "rabbi",
+   "country": "pl:austria-hungary",
+   "keys": [
+    "קופל רייך"
+   ]
+  },
+  {
+   "id": "ppl:dr-reimist",
+   "he": "ד\"ר ריימיסט",
+   "en": "Dr. Reimist",
+   "desc": "member of the Odessa Committee (Hovevei Zion), 1906–1909",
+   "kind": "physician",
+   "country": "pl:russian-empire",
+   "keys": [
+    "דר ריימיסט",
+    "דר רימסט"
+   ]
+  },
+  {
+   "id": "ppl:anatoly-reinbot",
+   "he": "אנטולי ריינבוט",
+   "en": "Anatoly Reinbot",
+   "keys": [
+    "רייןבות"
+   ]
+  },
+  {
+   "id": "ppl:salomon-reinach",
+   "he": "סלומון ריינאך",
+   "en": "Salomon Reinach",
+   "desc": "French archaeologist and historian of religion (1858–1932)",
+   "kind": "scholar",
+   "country": "pl:france",
+   "keys": [
+    "שלמה ריינאך"
+   ]
+  },
+  {
+   "id": "ppl:yitzchak-yaakov-reines",
+   "he": "יצחק יעקב ריינס",
+   "en": "Yitzchak Yaakov Reines",
+   "desc": "rabbi of Lida, founder of the Mizrachi movement (1839–1915)",
+   "kind": "rabbi",
+   "country": "pl:russian-empire",
+   "keys": [
+    "יצחק יעקב ריינס",
+    "ר ריינס",
+    "רב יר ריינס",
+    "רב ריינס",
+    "ריינס",
+    "דר רינס",
+    "רב רינס"
+   ]
+  },
+  {
+   "id": "ppl:avraham-dov-reines",
+   "he": "אברהם דב ריינס",
+   "en": "Avraham Dov Reines",
+   "desc": "son of Rabbi Y. Y. Reines, Mizrachi activist",
+   "kind": "rabbi",
+   "country": "pl:russian-empire",
+   "keys": [
+    "רב אברהם ריינס"
+   ]
+  },
+  {
+   "id": "ppl:count-ronikier",
+   "he": "הרוזן רוניקר",
+   "en": "Count Ronikier",
+   "desc": "Polish count suspected in the 1910 Warsaw murder of a student",
+   "kind": "nobleman",
+   "country": "pl:poland",
+   "keys": [
+    "גרף רניקר",
+    "רוזן רניקר"
+   ]
+  },
+  {
+   "id": "ppl:rashi",
+   "he": "רש\"י",
+   "en": "Rashi",
+   "desc": "medieval French commentator on the Bible and Talmud (1040–1105)",
+   "kind": "rabbi",
+   "keys": [
+    "רשי"
+   ]
+  },
+  {
+   "id": "ppl:isidor-schalit",
+   "he": "איזידור שליט",
+   "en": "Isidor Schalit",
+   "desc": "Viennese Zionist, Herzl associate (1871–1954)",
+   "kind": "Zionist activist",
+   "country": "pl:austria-hungary",
+   "keys": [
+    "דר שאליט"
+   ]
+  },
+  {
+   "id": "ppl:y-shar",
+   "he": "י. שאר",
+   "en": "Y. Shar",
+   "desc": "Vienna correspondent of Der Fraynd (1903–1904)",
+   "kind": "journalist",
+   "country": "pl:austria-hungary",
+   "keys": [
+    "י. שאר"
+   ]
+  },
+  {
+   "id": "ppl:george-bernard-shaw",
+   "he": "ג'ורג' ברנרד שו",
+   "en": "George Bernard Shaw",
+   "desc": "Irish playwright (1856–1950)",
+   "kind": "playwright",
+   "country": "pl:united-kingdom",
+   "keys": [
+    "ברנרד שו"
+   ]
+  },
+  {
+   "id": "ppl:david-schub",
+   "he": "דוד שוב",
+   "en": "David Schub",
+   "desc": "Rosh Pinna settler and educator",
+   "kind": "settler",
+   "country": "pl:ottoman-palestine",
+   "keys": [
+    "דוד שוב"
+   ]
+  },
+  {
+   "id": "ppl:nikolai-shubinsky",
+   "he": "ניקולאי שובינסקי",
+   "en": "Nikolai Shubinsky",
+   "desc": "Octobrist deputy in the Russian State Duma (1853–1921)",
+   "kind": "politician",
+   "country": "pl:russian-empire",
+   "keys": [
+    "שובינסקי"
+   ]
+  },
+  {
+   "id": "ppl:simon-leon-schwabacher",
+   "he": "שמעון לאון שוואבאכר",
+   "en": "Simon Leon Schwabacher",
+   "desc": "rabbi of Odessa (1819–1888)",
+   "kind": "rabbi",
+   "country": "pl:russian-empire",
+   "keys": [
+    "שוואבאכר"
+   ]
+  },
+  {
+   "id": "ppl:eduard-von-schweitzer",
+   "he": "אדוארד פון שווייצר",
+   "en": "Eduard von Schweitzer",
+   "desc": "Jewish general in the Austro-Hungarian army (1844–1920)",
+   "kind": "general",
+   "country": "pl:austria-hungary",
+   "keys": [
+    "גנרל שווייצר"
+   ]
+  },
+  {
+   "id": "ppl:samuel-schwarz",
+   "he": "שמואל שוורץ",
+   "en": "Samuel Schwarz",
+   "desc": "Polish-Jewish mining engineer, discoverer of the Portuguese crypto-Jews (1880–1953)",
+   "kind": "engineer",
+   "keys": [
+    "שמואל שוורץ"
+   ]
+  },
+  {
+   "id": "ppl:nahum-meir-shaikevitch",
+   "he": "נחום מאיר שייקביץ (שמ\"ר)",
+   "en": "Nahum Meir Shaikevitch",
+   "desc": "popular Yiddish novelist known as Shomer (1849–1905)",
+   "en_alt": [
+    "Shomer"
+   ],
+   "kind": "writer",
+   "keys": [
+    "שומר"
+   ]
+  },
+  {
+   "id": "ppl:arthur-schopenhauer",
+   "he": "ארתור שופנהאואר",
+   "en": "Arthur Schopenhauer",
+   "desc": "German philosopher (1788–1860)",
+   "kind": "philosopher",
+   "country": "pl:germany",
+   "keys": [
+    "שופנהאואר"
+   ]
+  },
+  {
+   "id": "ppl:boris-sturmer",
+   "he": "בוריס שטירמר",
+   "en": "Boris Stürmer",
+   "desc": "Russian official, later Prime Minister (1848–1917)",
+   "kind": "official",
+   "country": "pl:russian-empire",
+   "keys": [
+    "שטורמר"
+   ]
+  },
+  {
+   "id": "ppl:ludwig-stein",
+   "he": "לודוויג שטיין",
+   "en": "Ludwig Stein",
+   "desc": "Hungarian-Jewish philosopher in Bern and Berlin (1859–1930)",
+   "kind": "philosopher",
+   "keys": [
+    "לודוויג שטיין"
+   ]
+  },
+  {
+   "id": "ppl:yehuda-steinberg",
+   "he": "יהודה שטיינברג",
+   "en": "Yehuda Steinberg",
+   "desc": "Hebrew and Yiddish writer (1863–1908)",
+   "kind": "writer",
+   "country": "pl:russian-empire",
+   "keys": [
+    "יהודה שטיינברג"
+   ]
+  },
+  {
+   "id": "ppl:joshua-steinberg",
+   "he": "יהושע שטיינברג",
+   "en": "Joshua Steinberg",
+   "desc": "Hebrew grammarian and lexicographer in Vilna (1839–1908)",
+   "kind": "lexicographer",
+   "country": "pl:russian-empire",
+   "keys": [
+    "יהושע שטיינברג"
+   ]
+  },
+  {
+   "id": "ppl:yaakov-steinberg",
+   "he": "יעקב שטיינברג",
+   "en": "Yaakov Steinberg",
+   "desc": "Hebrew and Yiddish poet (1887–1947)",
+   "kind": "poet",
+   "keys": [
+    "יעקב שטיינברג"
+   ]
+  },
+  {
+   "id": "ppl:marguerite-steinheil",
+   "he": "מרגריט שטיינהייל",
+   "en": "Marguerite Steinheil",
+   "desc": "French woman at the centre of the 1908 Steinheil affair (1869–1954)",
+   "kind": "socialite",
+   "country": "pl:france",
+   "keys": [
+    "שטיינהייל"
+   ]
+  },
+  {
+   "id": "ppl:heinrich-york-steiner",
+   "he": "היינריך יורק-שטיינר",
+   "en": "Heinrich York-Steiner",
+   "desc": "Austrian Zionist journalist and Herzl associate (1859–1934)",
+   "kind": "journalist",
+   "country": "pl:austria-hungary",
+   "keys": [
+    "י יארק שטיינער",
+    "יארק שטיינער",
+    "יורק שטיינר",
+    "יורק שמייגר"
+   ]
+  },
+  {
+   "id": "ppl:steineck-altneuland",
+   "he": "שטיינק",
+   "en": "Steineck",
+   "desc": "architect character in Herzl's novel Altneuland, modelled on Oskar Marmorek",
+   "kind": "fictional character",
+   "keys": [
+    "שטיינק"
+   ]
+  },
+  {
+   "id": "ppl:yehoshua-stampfer",
+   "he": "יהושע שטמפפר",
+   "en": "Yehoshua Stampfer",
+   "desc": "a founder of Petah Tikva (1852–1908)",
+   "kind": "settler",
+   "country": "pl:ottoman-palestine",
+   "keys": [
+    "שטמפר"
+   ]
+  },
+  {
+   "id": "ppl:benno-straucher",
+   "he": "בנו שטרויכר",
+   "en": "Benno Straucher",
+   "desc": "Jewish deputy from Czernowitz in the Austrian Reichsrat (1854–1940)",
+   "kind": "politician",
+   "country": "pl:austria-hungary",
+   "keys": [
+    "דר שטרויכר",
+    "דר שמריכער"
+   ]
+  },
+  {
+   "id": "ppl:hermann-struck",
+   "he": "הרמן שטרוק",
+   "en": "Hermann Struck",
+   "desc": "German-Jewish artist and Zionist (1876–1944)",
+   "kind": "artist",
+   "country": "pl:germany",
+   "keys": [
+    "רמן שטרוק",
+    "שטרוק"
+   ]
+  },
+  {
+   "id": "ppl:alfred-stern-vienna",
+   "he": "אלפרד שטרן",
+   "en": "Alfred Stern",
+   "desc": "president of the Vienna Jewish community (1831–1918)",
+   "kind": "communal leader",
+   "country": "pl:austria-hungary",
+   "keys": [
+    "אלפרד שטרן"
+   ]
+  },
+  {
+   "id": "ppl:sergei-shidlovsky",
+   "he": "סרגיי שידלובסקי",
+   "en": "Sergei Shidlovsky",
+   "desc": "Octobrist politician, Duma deputy (1861–1922)",
+   "kind": "politician",
+   "country": "pl:russian-empire",
+   "keys": [
+    "שידלובסקי"
+   ]
+  },
+  {
+   "id": "ppl:elie-scheid",
+   "he": "אלי שייד",
+   "en": "Elie Scheid",
+   "desc": "administrator of Baron Edmond de Rothschild's colonies in Palestine (1841–1922)",
+   "kind": "administrator",
+   "country": "pl:ottoman-palestine",
+   "keys": [
+    "שייד"
+   ]
+  },
+  {
+   "id": "ppl:shylock",
+   "he": "שיילוק",
+   "en": "Shylock",
+   "desc": "Jewish moneylender in Shakespeare's The Merchant of Venice",
+   "kind": "fictional character",
+   "keys": [
+    "שיילוק"
+   ]
+  },
+  {
+   "id": "ppl:sheyne-sheyndl",
+   "he": "שיינה שיינדל",
+   "en": "Sheyne-Sheyndl",
+   "desc": "wife of Menakhem-Mendl in Sholem Aleichem's stories",
+   "kind": "fictional character",
+   "keys": [
+    "שיינה שיינדל"
+   ]
+  },
+  {
+   "id": "ppl:william-shakespeare",
+   "he": "ויליאם שייקספיר",
+   "en": "William Shakespeare",
+   "desc": "English playwright (1564–1616)",
+   "kind": "playwright",
+   "country": "pl:united-kingdom",
+   "keys": [
+    "שייקספיר"
+   ]
+  },
+  {
+   "id": "ppl:dmitry-shipov",
+   "he": "דמיטרי שיפוב",
+   "en": "Dmitry Shipov",
+   "desc": "Russian zemstvo liberal, Octobrist leader (1851–1920)",
+   "kind": "politician",
+   "country": "pl:russian-empire",
+   "keys": [
+    "ד. נ. שיפוב"
+   ]
+  },
+  {
+   "id": "ppl:ivan-shipov",
+   "he": "איוואן שיפוב",
+   "en": "Ivan Shipov",
+   "desc": "Russian Minister of Finance 1905–1906 and of Trade 1908–1909",
+   "kind": "minister",
+   "country": "pl:russian-empire",
+   "keys": []
+  },
+  {
+   "id": "ppl:zalman-shneour",
+   "he": "זלמן שניאור",
+   "en": "Zalman Shneour",
+   "desc": "Hebrew and Yiddish poet (1887–1959)",
+   "kind": "poet",
+   "keys": [
+    "ז. שניאור"
+   ]
+  },
+  {
+   "id": "ppl:arthur-schnitzler",
+   "he": "ארתור שניצלר",
+   "en": "Arthur Schnitzler",
+   "desc": "Austrian-Jewish writer (1862–1931)",
+   "kind": "writer",
+   "country": "pl:austria-hungary",
+   "keys": [
+    "ארתור שניצלר"
+   ]
+  },
+  {
+   "id": "ppl:moritz-tobias-schnirer",
+   "he": "משה טוביה שנירר",
+   "en": "Moritz Tobias Schnirer",
+   "desc": "Viennese physician, co-founder of Kadimah and Zionist Actions Committee member (1861–1941)",
+   "kind": "physician",
+   "country": "pl:austria-hungary",
+   "keys": [
+    "דר שנירר"
+   ]
+  },
+  {
+   "id": "ppl:hermann-schapira",
+   "he": "צבי הרמן שפירא",
+   "en": "Hermann Schapira",
+   "desc": "mathematician, originator of the Jewish National Fund idea (1840–1898)",
+   "kind": "mathematician",
+   "country": "pl:germany",
+   "keys": [
+    "פרופסור שפירא",
+    "רמן שפירא"
+   ]
+  },
+  {
+   "id": "ppl:boris-schatz",
+   "he": "בוריס שץ",
+   "en": "Boris Schatz",
+   "desc": "sculptor, founder of the Bezalel school (1867–1932)",
+   "kind": "artist",
+   "country": "pl:ottoman-palestine",
+   "keys": [
+    "בוריס שץ",
+    "פרופסור שץ",
+    "שץ"
+   ]
+  },
+  {
+   "id": "ppl:mikhail-saltykov-shchedrin",
+   "he": "מיכאיל סלטיקוב-שצ'דרין",
+   "en": "Mikhail Saltykov-Shchedrin",
+   "desc": "Russian satirist (1826–1889)",
+   "kind": "writer",
+   "country": "pl:russian-empire",
+   "keys": [
+    "שצדרין"
+   ]
+  },
+  {
+   "id": "ppl:sir-edward-sassoon-2nd-baronet",
+   "he": "אדוארד ששון",
+   "en": "Sir Edward Sassoon, 2nd Baronet",
+   "desc": "British businessman and MP (1856–1912)",
+   "kind": "politician",
+   "country": "pl:united-kingdom",
+   "keys": [
+    "אדוארד ששון"
+   ]
+  },
+  {
+   "id": "ppl:aline-caroline-de-rothschild",
+   "he": "ליידי ששון",
+   "en": "Aline Caroline de Rothschild",
+   "desc": "Lady Sassoon, daughter of Gustave de Rothschild (1867–1909)",
+   "en_alt": [
+    "Lady Sassoon"
+   ],
+   "kind": "socialite",
+   "country": "pl:united-kingdom",
+   "keys": [
+    "ליידי ששון"
+   ]
+  },
+  {
+   "id": "ppl:shethar",
+   "he": "שתר",
+   "en": "Shethar",
+   "desc": "Persian prince in the Book of Esther",
+   "kind": "biblical figure",
+   "keys": [
+    "שתר"
+   ]
+  },
+  {
+   "id": "ppl:tarshish-esther",
+   "he": "תרשיש",
+   "en": "Tarshish",
+   "desc": "Persian prince in the Book of Esther",
+   "kind": "biblical figure",
+   "keys": [
+    "תרשיש"
+   ]
+  },
+  {
+   "id": "ppl:eliyahu-david-rabinowitz-teomim",
+   "he": "אליהו דוד רבינוביץ-תאומים",
+   "en": "Eliyahu David Rabinowitz-Teomim",
+   "desc": "rabbi of Ponevezh, Mir and Jerusalem (the Aderet) (1843–1905)",
+   "kind": "rabbi",
+   "keys": [
+    "אליהו דוד רבינוביץ תאומים"
+   ]
+  },
+  {
+   "id": "ppl:camilla-theimer",
+   "he": "קמילה תיימר",
+   "en": "Camilla Theimer",
+   "desc": "Austrian antisemitic writer, once an admirer of Herzl",
+   "kind": "writer",
+   "country": "pl:austria-hungary",
+   "keys": [
+    "קמילה תיימר"
+   ]
+  },
+  {
+   "id": "ppl:m-henem",
+   "he": "מ. הענעם",
+   "en": "M. Henem",
+   "desc": "Vienna correspondent of Der Fraynd (1904)",
+   "kind": "journalist",
+   "country": "pl:austria-hungary",
+   "keys": [
+    "מ. תענעם"
+   ]
+  },
+  {
+   "id": "ppl:maria-theresa",
+   "he": "מריה תרזיה",
+   "en": "Maria Theresa",
+   "desc": "Habsburg empress (1717–1780)",
+   "kind": "empress",
+   "country": "pl:austria-hungary",
+   "keys": [
+    "מריה תרזיה"
+   ]
+  },
+  {
+   "id": "ppl:count-romashkan",
+   "he": "הרוזן רומאשקן",
+   "en": "Count Romashkan",
+   "desc": "Galician landowner satirized in Der Fraynd",
+   "kind": "nobleman",
+   "country": "pl:austria-hungary",
+   "keys": [
+    "רוזן רומאשקן"
+   ]
+  },
+  {
+   "id": "ppl:a-k-correspondent",
+   "he": "א. ק.",
+   "en": "A. K.",
+   "desc": "Der Fraynd correspondent (signed \"A. K.\") at the 6th Zionist Congress (mentioned in Der Fraynd, 1903-08)",
+   "kind": "journalist",
+   "keys": [
+    "א. ק."
+   ]
+  },
+  {
+   "id": "ppl:dr-g-kahn",
+   "he": "ד\"ר ג. קאהן",
+   "en": "Dr. G. Kahn",
+   "desc": "person in foreign Jewish news on the Jewish Colonial Trust share clubs (mentioned in Der Fraynd, 1903-02)",
+   "keys": [
+    "דר ג. קאהן"
+   ]
+  },
+  {
+   "id": "ppl:lassar-kahn",
+   "he": "לאסאר קאהן",
+   "en": "Lassar Kahn",
+   "desc": "author of a book received by the editorial office (mentioned in Der Fraynd, 1903-03)",
+   "keys": [
+    "לאסאר קאהן"
+   ]
+  },
+  {
+   "id": "ppl:a-kaufman-advertiser",
+   "he": "א. קאופמן",
+   "en": "A. Kaufman",
+   "desc": "advertiser (mentioned in Der Fraynd, 1904-10)",
+   "keys": [
+    "א. קאופמן"
+   ]
+  },
+  {
+   "id": "ppl:shul-kahsky",
+   "he": "שול קאחסקי",
+   "en": "Shul Kahsky",
+   "desc": "participant at the 6th Zionist Congress (mentioned in Der Fraynd, 1903-08)",
+   "keys": [
+    "שול קאחסקי"
+   ]
+  },
+  {
+   "id": "ppl:ignacy-kachel",
+   "he": "איגנצי קאכל",
+   "en": "Ignacy Kachel",
+   "desc": "Warsaw advertiser (mentioned in Der Fraynd, 1904-08)",
+   "keys": [
+    "איגנצי קאכל"
+   ]
+  },
+  {
+   "id": "ppl:kalien",
+   "he": "קאליען",
+   "en": "Kalien",
+   "desc": "person in foreign Jewish news (mentioned in Der Fraynd, 1903-02)",
+   "keys": [
+    "קאליען"
+   ]
+  },
+  {
+   "id": "ppl:kalicha",
+   "he": "קאליצ'ה",
+   "en": "Kalicha",
+   "desc": "person in Russian telegram news (mentioned in Der Fraynd, 1903-03)",
+   "keys": [
+    "קאליצה"
+   ]
+  },
+  {
+   "id": "ppl:d-kassel",
+   "he": "ד. קאסל",
+   "en": "D. Kassel",
+   "desc": "contributor listed in an Unzer Leben subscription notice (mentioned in Unzer Leben, 1910-12)",
+   "kind": "writer",
+   "keys": [
+    "ד. קאסל"
+   ]
+  },
+  {
+   "id": "ppl:dr-kara",
+   "he": "ד\"ר קארא",
+   "en": "Dr. Kara",
+   "desc": "person in a Vienna letter on Hebrew teaching in Galicia (mentioned in Der Fraynd, 1903-03)",
+   "keys": [
+    "דר קארא"
+   ]
+  },
+  {
+   "id": "ppl:h-korngold",
+   "he": "ה. קארנגאלד",
+   "en": "H. Korngold",
+   "desc": "donor in a contributions list (mentioned in Unzer Leben, 1910-10)",
+   "keys": [
+    ". קארנגאלד"
+   ]
+  },
+  {
+   "id": "ppl:shmuel-yaakov-karp",
+   "he": "שמואל יעקב קארפ",
+   "en": "Shmuel Yaakov Karp",
+   "desc": "sender of New Year greetings (mentioned in Unzer Leben, 1908-09)",
+   "keys": [
+    "שמואל יעקב קארפ"
+   ]
+  },
+  {
+   "id": "ppl:dr-l-kagan",
+   "he": "ד\"ר ל. קגן",
+   "en": "Dr. L. Kagan",
+   "desc": "signatory of the Kishinev appeal after the 1903 pogrom (mentioned in Der Fraynd, 1903-06)",
+   "keys": [
+    "דר ל. קגן"
+   ]
+  },
+  {
+   "id": "ppl:z-l-kadansky",
+   "he": "ז. ל. קדנסקי",
+   "en": "Z. L. Kadansky",
+   "desc": "advertiser (mentioned in Der Fraynd, 1909-02)",
+   "keys": [
+    "ז. ל. קדנסקי"
+   ]
+  },
+  {
+   "id": "ppl:yehuda-leib-kovalsky",
+   "he": "יהודה ליב קובלסקי",
+   "en": "Yehuda Leib Kovalsky",
+   "desc": "participant at the 1903 Mizrachi conference (mentioned in Der Fraynd, 1903-03)",
+   "keys": [
+    "יהודה ליב קובלסקי"
+   ]
+  },
+  {
+   "id": "ppl:l-kokhanovsky",
+   "he": "ל. קוחנובסקי",
+   "en": "L. Kokhanovsky",
+   "desc": "advertiser (mentioned in Der Fraynd, 1905-09)",
+   "keys": [
+    "ל. קוחנובסקי"
+   ]
+  },
+  {
+   "id": "ppl:malka-kutner",
+   "he": "מלכה קוטנר",
+   "en": "Malka Kutner",
+   "desc": "bride of Odessa Zionist Neta Landner (mentioned in Unzer Leben, 1910-03)",
+   "keys": [
+    "מלכה קוטנר"
+   ]
+  },
+  {
+   "id": "ppl:kaufman-1909",
+   "he": "קויפמאן",
+   "en": "Kaufman",
+   "desc": "person in Russian telegram news (mentioned in Haynt, 1909-03)",
+   "keys": [
+    "קויפמאן"
+   ]
+  },
+  {
+   "id": "ppl:binyamin-kaufman",
+   "he": "בנימין קויפמן",
+   "en": "Binyamin Kaufman",
+   "desc": "composer or author in a music catalogue advertisement (mentioned in Der Fraynd, 1908-01)",
+   "keys": [
+    "בנימין קויפמן"
+   ]
+  },
+  {
+   "id": "ppl:issachar-kaufman",
+   "he": "ישכר קויפמן",
+   "en": "Issachar Kaufman",
+   "desc": "speaker at a Herzl memorial (mentioned in Der Fraynd, 1904-07)",
+   "keys": [
+    "ישכר קויפמן"
+   ]
+  },
+  {
+   "id": "ppl:neta-kaufman",
+   "he": "נטע קויפמן",
+   "en": "Neta Kaufman",
+   "desc": "donor in a contributions list (mentioned in Unzer Leben, 1910-10)",
+   "keys": [
+    "נטע קויפמן"
+   ]
+  },
+  {
+   "id": "ppl:meir-kulik",
+   "he": "מאיר קוליק",
+   "en": "Meir Kulik",
+   "desc": "Jewish immigrant appealing in London (mentioned in Unzer Leben, 1910-07)",
+   "keys": [
+    "מאיר קוליק"
+   ]
+  },
+  {
+   "id": "ppl:kolensher",
+   "he": "ה' קולנשר",
+   "en": "Kolensher",
+   "desc": "signatory of a protest at the 7th Zionist Congress (mentioned in Der Fraynd, 1905-08)",
+   "keys": [
+    " קולנשר"
+   ]
+  },
+  {
+   "id": "ppl:kolokolov",
+   "he": "קולקולוב",
+   "en": "Kolokolov",
+   "desc": "Warsaw court president (mentioned in Haynt, 1909-07)",
+   "keys": [
+    "קולקולוב"
+   ]
+  },
+  {
+   "id": "ppl:wladyslaw-komierzhakin",
+   "he": "ולדיסלב קומיז'קין",
+   "en": "Władysław Komierzhakin",
+   "desc": "person in Warsaw local news (mentioned in Haynt, 1908-07)",
+   "keys": [
+    "ולדיסלב קומיזקין"
+   ]
+  },
+  {
+   "id": "ppl:israel-konorsky",
+   "he": "ישראל קונורסקי",
+   "en": "Israel Konorsky",
+   "desc": "Zionist in Russian provincial news (mentioned in Der Fraynd, 1903-03)",
+   "keys": [
+    "ישראל קונורסקי",
+    "ישראל קנורסקי"
+   ]
+  },
+  {
+   "id": "ppl:p-kontorovich",
+   "he": "פ. קונטורוביץ",
+   "en": "P. Kontorovich",
+   "desc": "author of a book received by the editorial office (mentioned in Der Fraynd, 1903-03)",
+   "keys": [
+    "פ. קונטורוביץ"
+   ]
+  },
+  {
+   "id": "ppl:konitsky",
+   "he": "קוניצקי",
+   "en": "Konitsky",
+   "desc": "person in Russian news (mentioned in Unzer Leben, 1908-09)",
+   "keys": [
+    "קוניצקי"
+   ]
+  },
+  {
+   "id": "ppl:a-kossodo",
+   "he": "א' קוסודו",
+   "en": "A. Kossodo",
+   "desc": "calligraphy teacher in Odessa (advertisement) (mentioned in Der Fraynd, 1903-01)",
+   "keys": [
+    "א קוסודו"
+   ]
+  },
+  {
+   "id": "ppl:m-kaufman-music",
+   "he": "מ. קופמאן",
+   "en": "M. Kaufman",
+   "desc": "composer in a Jewish music catalogue (mentioned in Der Fraynd, 1908-01)",
+   "keys": [
+    "מ. קופמאן",
+    "מ. קופמן"
+   ]
+  },
+  {
+   "id": "ppl:dr-kuranda",
+   "he": "ד\"ר קוראנדה",
+   "en": "Dr. Kuranda",
+   "desc": "person in Galician parliamentary election news (mentioned in Der Fraynd, 1907-06)",
+   "keys": [
+    "דר קוראנדה"
+   ]
+  },
+  {
+   "id": "ppl:kurshroit",
+   "he": "קורשרויט",
+   "en": "Kurshroit",
+   "desc": "person in Warsaw local news (mentioned in Unzer Leben, 1909-07)",
+   "keys": [
+    "קורשרויט"
+   ]
+  },
+  {
+   "id": "ppl:hanna-kushmer",
+   "he": "חנה קושמר",
+   "en": "Hanna Kushmer",
+   "desc": "person in a Warsaw obituary list (mentioned in Unzer Leben, 1909-06)",
+   "keys": [
+    "חנה קושמר"
+   ]
+  },
+  {
+   "id": "ppl:kattel",
+   "he": "קטל",
+   "en": "Kattel",
+   "desc": "person in Russian Jewish news (mentioned in Der Fraynd, 1903-02)",
+   "keys": [
+    "קטל"
+   ]
+  },
+  {
+   "id": "ppl:t-keily",
+   "he": "ט. קיילי",
+   "en": "T. Keily",
+   "desc": "advertiser (mentioned in Haynt, 1910-01)",
+   "keys": [
+    "ט. קיילי"
+   ]
+  },
+  {
+   "id": "ppl:m-kajman",
+   "he": "מ' קיימן",
+   "en": "M. Kajman",
+   "desc": "advertiser (mentioned in Unzer Leben, 1909-07)",
+   "keys": [
+    "מ קיימן"
+   ]
+  },
+  {
+   "id": "ppl:babette-kinert",
+   "he": "בבטה קינערט",
+   "en": "Babette Kinert",
+   "desc": "person in foreign short news (mentioned in Haynt, 1908-12)",
+   "keys": [
+    "בבטה קינערט"
+   ]
+  },
+  {
+   "id": "ppl:kiselev-1903",
+   "he": "קיסלב",
+   "en": "Kiselev",
+   "desc": "person in Russian news about a Kishinev blood-libel rumour (mentioned in Der Fraynd, 1903-10)",
+   "keys": [
+    "קיסלב"
+   ]
+  },
+  {
+   "id": "ppl:d-m-kipnis",
+   "he": "ד. מ. קיפניס",
+   "en": "D. M. Kipnis",
+   "desc": "advertiser (mentioned in Unzer Leben, 1908-11)",
+   "keys": [
+    "ד. מ. קיפניס"
+   ]
+  },
+  {
+   "id": "ppl:i-g-klyachko",
+   "he": "י. ג. קליאצ'קו",
+   "en": "I. G. Klyachko",
+   "desc": "advertiser (mentioned in Der Fraynd, 1903-11)",
+   "keys": [
+    "י. ג. קליאצקו"
+   ]
+  },
+  {
+   "id": "ppl:kalievich",
+   "he": "קליביץ'",
+   "en": "Kalievich",
+   "desc": "person in Russian telegram news (mentioned in Der Fraynd, 1903-08)",
+   "keys": [
+    "קליביץ"
+   ]
+  },
+  {
+   "id": "ppl:sh-kleiman",
+   "he": "ש. קלייֶמן",
+   "en": "Sh. Kleiman",
+   "desc": "advertiser (mentioned in Der Fraynd, 1904-12)",
+   "keys": [
+    "ש. קלייֶמן"
+   ]
+  },
+  {
+   "id": "ppl:kleinmichel-1904",
+   "he": "קליינמיכל",
+   "en": "Kleinmichel",
+   "desc": "person in Russian telegram news (mentioned in Der Fraynd, 1904-07)",
+   "keys": [
+    "קליינמיכל"
+   ]
+  },
+  {
+   "id": "ppl:hanokh-kleinman",
+   "he": "חנוך קליינמן",
+   "en": "Hanokh Kleinman",
+   "desc": "person in Russian Jewish news (mentioned in Der Fraynd, 1905-05)",
+   "keys": [
+    "חנוך קליינמן"
+   ]
+  },
+  {
+   "id": "ppl:klimkov",
+   "he": "קלימקוב",
+   "en": "Klimkov",
+   "desc": "person in news about Milyukov (mentioned in Unzer Leben, 1908-05)",
+   "keys": [
+    "קלימקוב"
+   ]
+  },
+  {
+   "id": "ppl:klingerman",
+   "he": "קלינגרמן",
+   "en": "Klingerman",
+   "desc": "person in a provincial-town column (mentioned in Der Fraynd, 1903-11)",
+   "keys": [
+    "קלינגרמן"
+   ]
+  },
+  {
+   "id": "ppl:a-e-kleinman",
+   "he": "א' א' קלינמן",
+   "en": "A. E. Kleinman",
+   "desc": "advertiser (mentioned in Der Fraynd, 1903-08)",
+   "keys": [
+    "א א קלינמן"
+   ]
+  },
+  {
+   "id": "ppl:kalinsky-1907",
+   "he": "קלינסקי",
+   "en": "Kalinsky",
+   "desc": "participant at the Russian Zionist preparatory conference in The Hague (mentioned in Unzer Leben, 1907-08)",
+   "keys": [
+    "קלינסקי"
+   ]
+  },
+  {
+   "id": "ppl:m-kleinerman",
+   "he": "מ. קלינרמן",
+   "en": "M. Kleinerman",
+   "desc": "advertiser (mentioned in Unzer Leben, 1909-02)",
+   "keys": [
+    "מ. קלינרמן"
+   ]
+  },
+  {
+   "id": "ppl:kalmykov-1908",
+   "he": "קלמיקוב",
+   "en": "Kalmykov",
+   "desc": "person in Russian telegram news (mentioned in Unzer Leben, 1908-07)",
+   "keys": [
+    "קלמיקוב"
+   ]
+  },
+  {
+   "id": "ppl:ben-kalman",
+   "he": "בן קלמן",
+   "en": "Ben Kalman",
+   "desc": "writer of reports on reactions to Herzl's death (mentioned in Der Fraynd, 1904-07)",
+   "keys": [
+    "בן קלמן"
+   ]
+  },
+  {
+   "id": "ppl:kalmanovich-1904",
+   "he": "קלמנוביץ'",
+   "en": "Kalmanovich",
+   "desc": "person in Russian Jewish news (mentioned in Der Fraynd, 1904-10)",
+   "keys": [
+    "קלמנוביץ"
+   ]
+  },
+  {
+   "id": "ppl:kelepovsky",
+   "he": "קלפובסקי",
+   "en": "Kelepovsky",
+   "desc": "Duma figure in Der Fraynd headlines (mentioned in Der Fraynd, 1907-05)",
+   "keys": [
+    "קלפובסקי"
+   ]
+  },
+  {
+   "id": "ppl:lota-kleczewska",
+   "he": "לוטה קלצ'בסקה",
+   "en": "Lota Kleczewska",
+   "desc": "advertiser (mentioned in Unzer Leben, 1908-07)",
+   "keys": [
+    "לוטה קלצבסקה"
+   ]
+  },
+  {
+   "id": "ppl:binyamin-kelka",
+   "he": "בנימין קלקא",
+   "en": "Binyamin Kelka",
+   "desc": "advertiser (mentioned in Unzer Leben, 1910-12)",
+   "keys": [
+    "בנימין קלקא"
+   ]
+  },
+  {
+   "id": "ppl:kalker",
+   "he": "קלקר",
+   "en": "Kalker",
+   "desc": "participant at the Odessa Committee general meeting (mentioned in Unzer Leben, 1909-02)",
+   "keys": [
+    "קלקר"
+   ]
+  },
+  {
+   "id": "ppl:lord-kamber",
+   "he": "לורד קמבר",
+   "en": "Lord Kamber",
+   "desc": "person in a report on the Greater Actions Committee meeting (mentioned in Der Fraynd, 1904-04)",
+   "keys": [
+    "לורד קמבר"
+   ]
+  },
+  {
+   "id": "ppl:mark-kaminker",
+   "he": "מרק קמינקר",
+   "en": "Mark Kaminker",
+   "desc": "advertiser (mentioned in Unzer Leben, 1909-02)",
+   "keys": [
+    "מרק קמינקר"
+   ]
+  },
+  {
+   "id": "ppl:shimon-kamlet",
+   "he": "שמעון קמלט",
+   "en": "Shimon Kamlet",
+   "desc": "advertiser (mentioned in Der Fraynd, 1903-02)",
+   "keys": [
+    "שמעון קמלט"
+   ]
+  },
+  {
+   "id": "ppl:kamartov",
+   "he": "קמרטוב",
+   "en": "Kamartov",
+   "desc": "person in telegram news (mentioned in Haynt, 1908-09)",
+   "keys": [
+    "קמרטוב"
+   ]
+  },
+  {
+   "id": "ppl:avram-knabengof",
+   "he": "אברם קנבנגוף",
+   "en": "Avram Knabengof",
+   "desc": "advertiser (mentioned in Der Fraynd, 1904-07)",
+   "keys": [
+    "אברם קנבנגוף"
+   ]
+  },
+  {
+   "id": "ppl:s-koenigstein",
+   "he": "ס. קניגשטיין",
+   "en": "S. Koenigstein",
+   "desc": "advertiser (mentioned in Unzer Leben, 1908-07)",
+   "keys": [
+    "ס. קניגשטיין"
+   ]
+  },
+  {
+   "id": "ppl:kasartov",
+   "he": "קסרטוב",
+   "en": "Kasartov",
+   "desc": "Duma member arrested in 1909 (mentioned in Unzer Leben, 1909-02)",
+   "keys": [
+    "קסרטוב"
+   ]
+  },
+  {
+   "id": "ppl:dr-kek",
+   "he": "ד\"ר קעק",
+   "en": "Dr. Kek",
+   "desc": "person in foreign Jewish news on the Jewish Colonial Trust (mentioned in Der Fraynd, 1903-02)",
+   "keys": [
+    "דר קעק"
+   ]
+  },
+  {
+   "id": "ppl:zeev-kaplan",
+   "he": "זאב קפלן",
+   "en": "Zeev Kaplan",
+   "desc": "person in provincial correspondence (mentioned in Der Fraynd, 1907-09)",
+   "keys": [
+    "זאב קפלן"
+   ]
+  },
+  {
+   "id": "ppl:michal-kaplan",
+   "he": "מיכל קפלן",
+   "en": "Michal Kaplan",
+   "desc": "author of a book received by the editorial office (mentioned in Der Fraynd, 1903-03)",
+   "keys": [
+    "מיכל קפלן"
+   ]
+  },
+  {
+   "id": "ppl:d-kaplanovich",
+   "he": "ד. קפלנוביץ",
+   "en": "D. Kaplanovich",
+   "desc": "contributor listed in an Unzer Leben subscription notice (mentioned in Unzer Leben, 1910-12)",
+   "keys": [
+    "ד. קפלנוביץ"
+   ]
+  },
+  {
+   "id": "ppl:yetka-kapman",
+   "he": "יטקה קפמן",
+   "en": "Yetka Kapman",
+   "desc": "person in a family announcement (mentioned in Unzer Leben, 1910-01)",
+   "keys": [
+    "יטקה קפמן"
+   ]
+  },
+  {
+   "id": "ppl:kaptsan",
+   "he": "קפצן",
+   "en": "Kaptsan",
+   "desc": "person in urgent news (mentioned in Haynt, 1908-08)",
+   "keys": [
+    "קפצן"
+   ]
+  },
+  {
+   "id": "ppl:e-i-kachalsky",
+   "he": "י. י. קצ'לסקי",
+   "en": "E. I. Kachalsky",
+   "desc": "advertiser (mentioned in Der Fraynd, 1903-07)",
+   "keys": [
+    "י. י. קצלסקי"
+   ]
+  },
+  {
+   "id": "ppl:dr-katzenellenbogen",
+   "he": "ד\"ר קצנלנבוגן",
+   "en": "Dr. Katzenellenbogen",
+   "desc": "Zionist official associated with the Jewish Colonial Trust (mentioned in Unzer Leben, 1904-08)",
+   "keys": [
+    "דר קצנלנבוגן",
+    "קצנלנבוגן"
+   ]
+  },
+  {
+   "id": "ppl:a-s-katzenelson",
+   "he": "א. ס. קצנלסון",
+   "en": "A. S. Katzenelson",
+   "desc": "person in Russian Jewish news (mentioned in Unzer Leben, 1908-01)",
+   "keys": [
+    "א. ס. קצנלסון"
+   ]
+  },
+  {
+   "id": "ppl:yosef-katzenelson",
+   "he": "יוסף קצנלסון",
+   "en": "Yosef Katzenelson",
+   "desc": "person named in an advertisement (mentioned in Der Fraynd, 1907-10)",
+   "keys": [
+    "יוסף קצנלסון"
+   ]
+  },
+  {
+   "id": "ppl:rabbi-kragen",
+   "he": "הרב קראגן",
+   "en": "Rabbi Kragen",
+   "desc": "rabbi in Russian Jewish news (mentioned in Der Fraynd, 1904-11)",
+   "keys": [
+    "רב קראגן"
+   ]
+  },
+  {
+   "id": "ppl:kral",
+   "he": "קראל",
+   "en": "Kral",
+   "desc": "person in Russian Jewish news (mentioned in Der Fraynd, 1904-10)",
+   "keys": [
+    "קראל"
+   ]
+  },
+  {
+   "id": "ppl:dr-krangberg",
+   "he": "ד\"ר קראנגברג",
+   "en": "Dr. Krangberg",
+   "desc": "participant at the 1904 Greater Actions Committee meeting (mentioned in Der Fraynd, 1904-08)",
+   "keys": [
+    "דר קראנגברג"
+   ]
+  },
+  {
+   "id": "ppl:shimon-kranenberg",
+   "he": "שמעון קראנענבערג",
+   "en": "Shimon Kranenberg",
+   "desc": "advertiser (mentioned in Der Fraynd, 1904-04)",
+   "keys": [
+    "שמעון קראנענבערג"
+   ]
+  },
+  {
+   "id": "ppl:krasovitsky",
+   "he": "קראסאוויצקי",
+   "en": "Krasovitsky",
+   "desc": "donor in a contributions list (mentioned in Unzer Leben, 1908-09)",
+   "keys": [
+    "קראסאוויצקי"
+   ]
+  },
+  {
+   "id": "ppl:krasotsky",
+   "he": "קראסאצקי",
+   "en": "Krasotsky",
+   "desc": "donor in a contributions list (mentioned in Unzer Leben, 1910-10)",
+   "keys": [
+    "קראסאצקי"
+   ]
+  },
+  {
+   "id": "ppl:haim-natan-kraska",
+   "he": "חיים נתן קראסקא",
+   "en": "Haim Natan Kraska",
+   "desc": "sender of New Year greetings (mentioned in Unzer Leben, 1908-09)",
+   "keys": [
+    "חיים נתן קראסקא"
+   ]
+  },
+  {
+   "id": "ppl:dr-kargiliev",
+   "he": "ד\"ר קרגיליוב",
+   "en": "Dr. Kargiliev",
+   "desc": "person in Russian news (mentioned in Unzer Leben, 1909-01)",
+   "keys": [
+    "דר קרגיליוב"
+   ]
+  },
+  {
+   "id": "ppl:terian-karganova",
+   "he": "טריאן-קרגנובה",
+   "en": "Terian-Karganova",
+   "desc": "person in Russian Jewish news (mentioned in Der Fraynd, 1903-01)",
+   "keys": [
+    "טריאן קרגנובה"
+   ]
+  },
+  {
+   "id": "ppl:karuzin",
+   "he": "קרוזין",
+   "en": "Karuzin",
+   "desc": "person in Russian news (mentioned in Haynt, 1909-05)",
+   "keys": [
+    "קרוזין"
+   ]
+  },
+  {
+   "id": "ppl:kruzner",
+   "he": "קרוזנר",
+   "en": "Kruzner",
+   "desc": "person in provincial letters (mentioned in Der Fraynd, 1903-02)",
+   "keys": [
+    "קרוזנר"
+   ]
+  },
+  {
+   "id": "ppl:mordechai-krol",
+   "he": "מרדכי קרול",
+   "en": "Mordechai Krol",
+   "desc": "advertiser (mentioned in Der Fraynd, 1908-01)",
+   "keys": [
+    "מרדכי קרול"
+   ]
+  },
+  {
+   "id": "ppl:sh-kruk",
+   "he": "ש. קרוק",
+   "en": "Sh. Kruk",
+   "desc": "advertiser (mentioned in Der Fraynd, 1903-02)",
+   "keys": [
+    "ש. קרוק"
+   ]
+  },
+  {
+   "id": "ppl:s-krukovsky",
+   "he": "ס. קרוקובסקי",
+   "en": "S. Krukovsky",
+   "desc": "advertiser (mentioned in Der Fraynd, 1904-08)",
+   "keys": [
+    "ס. קרוקובסקי"
+   ]
+  },
+  {
+   "id": "ppl:kriukovsky",
+   "he": "קריוקובסקי",
+   "en": "Kriukovsky",
+   "desc": "person in Russian news (mentioned in Unzer Leben, 1908-09)",
+   "keys": [
+    "קריוקובסקי"
+   ]
+  },
+  {
+   "id": "ppl:h-kreisler",
+   "he": "ה. קרייזלר",
+   "en": "H. Kreisler",
+   "desc": "author in a book advertisement (mentioned in Der Fraynd, 1904-12)",
+   "keys": [
+    ". קרייזלר"
+   ]
+  },
+  {
+   "id": "ppl:kreinau",
+   "he": "קריינאוו",
+   "en": "Kreinau",
+   "desc": "German writer who lectured on Russian Jewry at the German-Asiatic Society (mentioned in Der Fraynd, 1904-01)",
+   "keys": [
+    "קריינאוו"
+   ]
+  },
+  {
+   "id": "ppl:yosef-kringer",
+   "he": "יוסף קרינגר",
+   "en": "Yosef Kringer",
+   "desc": "person in Nahum Slouschz's report on Cyrenaica (mentioned in Unzer Leben, 1909-04)",
+   "keys": [
+    "יוסף קרינגר"
+   ]
+  },
+  {
+   "id": "ppl:pesach-krinsky",
+   "he": "פסח קרינסקי",
+   "en": "Pesach Krinsky",
+   "desc": "donor to the Herzl Forest (mentioned in Unzer Leben, 1908-07)",
+   "keys": [
+    "פסח קרינסקי"
+   ]
+  },
+  {
+   "id": "ppl:y-m-kritzler",
+   "he": "י. מ. קריצלר",
+   "en": "Y. M. Kritzler",
+   "desc": "person in reports on reactions to Herzl's death (mentioned in Der Fraynd, 1904-07)",
+   "keys": [
+    "י. מ. קריצלר"
+   ]
+  },
+  {
+   "id": "ppl:mendel-kremer",
+   "he": "מנדל קרמר",
+   "en": "Mendel Kremer",
+   "desc": "Jerusalem resident in the 1908 constitution celebrations (mentioned in Unzer Leben, 1908-08)",
+   "keys": [
+    "מנדל קרמר"
+   ]
+  },
+  {
+   "id": "ppl:dr-kornhauser",
+   "he": "ד\"ר קרנהויזר",
+   "en": "Dr. Kornhauser",
+   "desc": "participant at the 6th Zionist Congress (mentioned in Der Fraynd, 1903-08)",
+   "keys": [
+    "דר קרנהויזר"
+   ]
+  },
+  {
+   "id": "ppl:karniel",
+   "he": "קרניאל",
+   "en": "Karniel",
+   "desc": "Jerusalem resident in the 1908 constitution celebrations (mentioned in Unzer Leben, 1908-08)",
+   "keys": [
+    "קרניאל"
+   ]
+  },
+  {
+   "id": "ppl:krasilshchikov",
+   "he": "קרסילשצ'יקוב",
+   "en": "Krasilshchikov",
+   "desc": "person in Russian Jewish news (mentioned in Der Fraynd, 1904-10)",
+   "keys": [
+    "קרסילשציקוב"
+   ]
+  },
+  {
+   "id": "ppl:krasitsky",
+   "he": "קרסיצקי",
+   "en": "Krasitsky",
+   "desc": "person in Russian Jewish news (mentioned in Der Fraynd, 1903-08)",
+   "keys": [
+    "קרסיצקי"
+   ]
+  },
+  {
+   "id": "ppl:dr-kreps",
+   "he": "ד\"ר קרפס",
+   "en": "Dr. Kreps",
+   "desc": "temporary rabbi in the Odessa rabbinical election (mentioned in Der Fraynd, 1903-08)",
+   "keys": [
+    "דר קרפס"
+   ]
+  },
+  {
+   "id": "ppl:alexander-kesh",
+   "he": "אלכסנדר קש",
+   "en": "Alexander Kesh",
+   "desc": "person in a Canadian report on Herzl's death (mentioned in Der Fraynd, 1904-08)",
+   "keys": [
+    "אלכסנדר קש"
+   ]
+  },
+  {
+   "id": "ppl:lizer-kashniavsky",
+   "he": "ליזר קשנייבסקי",
+   "en": "Lizer Kashniavsky",
+   "desc": "person in Warsaw local news (mentioned in Unzer Leben, 1908-09)",
+   "keys": [
+    "ליזר קשנייבסקי"
+   ]
+  },
+  {
+   "id": "ppl:bracha-kashnitsky",
+   "he": "ברכה קשניצקי",
+   "en": "Bracha Kashnitsky",
+   "desc": "person in Russian Jewish news (mentioned in Der Fraynd, 1903-08)",
+   "keys": [
+    "ברכה קשניצקי"
+   ]
+  },
+  {
+   "id": "ppl:yosef-kashnitsky",
+   "he": "יוסף קשניצקי",
+   "en": "Yosef Kashnitsky",
+   "desc": "person in Russian Jewish news (mentioned in Der Fraynd, 1903-08)",
+   "keys": [
+    "יוסף קשניצקי"
+   ]
+  },
+  {
+   "id": "ppl:bezalel-rak",
+   "he": "בצלאל רַק",
+   "en": "Bezalel Rak",
+   "desc": "contributor in a Der Fraynd table of contents (mentioned in Der Fraynd, 1903-07)",
+   "keys": [
+    "בצלאל רַק"
+   ]
+  },
+  {
+   "id": "ppl:dr-rabiner",
+   "he": "ד\"ר ראבינר",
+   "en": "Dr. Rabiner",
+   "desc": "person in reports on Herzl memorials (mentioned in Der Fraynd, 1904-07)",
+   "keys": [
+    "דר ראבינר"
+   ]
+  },
+  {
+   "id": "ppl:y-radin",
+   "he": "י. ראדין",
+   "en": "Y. Radin",
+   "desc": "composer in a Jewish music catalogue (mentioned in Der Fraynd, 1909-08)",
+   "keys": [
+    "י. ראדין"
+   ]
+  },
+  {
+   "id": "ppl:ravikovich",
+   "he": "ראוויקאוויץ",
+   "en": "Ravikovich",
+   "desc": "advertiser (mentioned in Unzer Leben, 1907-07)",
+   "keys": [
+    "ראוויקאוויץ"
+   ]
+  },
+  {
+   "id": "ppl:ed-rauler",
+   "he": "עד. ראולר",
+   "en": "Ed. Rauler",
+   "desc": "person in short news (mentioned in Unzer Leben, 1909-06)",
+   "keys": [
+    "עד. ראולר"
+   ]
+  },
+  {
+   "id": "ppl:rosenberg-1909",
+   "he": "ראזנברג",
+   "en": "Rosenberg",
+   "desc": "person in a letter to the editor (mentioned in Unzer Leben, 1909-04)",
+   "keys": [
+    "ראזנברג"
+   ]
+  },
+  {
+   "id": "ppl:rosenzon-1906",
+   "he": "ראזנזון",
+   "en": "Rosenzon",
+   "desc": "person in an obituary of censor Y. Landau (mentioned in Der Fraynd, 1906-10)",
+   "keys": [
+    "ראזנזון"
+   ]
+  },
+  {
+   "id": "ppl:ratner-rabbi",
+   "he": "ראטנער",
+   "en": "Ratner",
+   "desc": "rabbi in Russian Jewish news (mentioned in Der Fraynd, 1907-10)",
+   "keys": [
+    "ראטנער",
+    "רב רטנר",
+    "רטנר"
+   ]
+  },
+  {
+   "id": "ppl:ram-1907",
+   "he": "מר ראם",
+   "en": "Ram",
+   "desc": "person in provincial correspondence (mentioned in Der Fraynd, 1907-09)",
+   "keys": [
+    "מר ראם"
+   ]
+  },
+  {
+   "id": "ppl:rank-1903",
+   "he": "ראנק",
+   "en": "Rank",
+   "desc": "person in provincial correspondence (mentioned in Der Fraynd, 1903-02)",
+   "keys": [
+    "ראנק"
+   ]
+  },
+  {
+   "id": "ppl:mr-raff",
+   "he": "מר ראף",
+   "en": "Mr. Raff",
+   "desc": "person in Nahum Slouschz's report on Cyrenaica (mentioned in Unzer Leben, 1909-06)",
+   "keys": [
+    "מר ראף"
+   ]
+  },
+  {
+   "id": "ppl:dr-rapoport-zionist",
+   "he": "ד\"ר ראפופורט",
+   "en": "Dr. Rapoport",
+   "desc": "delegate at Zionist congresses and conferences (mentioned in Haynt, 1909-12)",
+   "keys": [
+    "דר ראפופורט",
+    "דר רפפורט"
+   ]
+  },
+  {
+   "id": "ppl:l-rappel",
+   "he": "ל. ראפפעל",
+   "en": "L. Rappel",
+   "desc": "advertiser (mentioned in Unzer Leben, 1908-11)",
+   "keys": [
+    "ל. ראפפעל",
+    "ל. ר. ראפפער"
+   ]
+  },
+  {
+   "id": "ppl:rakey",
+   "he": "ראקיי",
+   "en": "Rakey",
+   "desc": "Johannesburg town councillor who attacked \"undesirable aliens\" (mentioned in Der Fraynd, 1904-12)",
+   "keys": [
+    "ראקיי"
+   ]
+  },
+  {
+   "id": "ppl:d-rabukin",
+   "he": "ד. רבוקין",
+   "en": "D. Rabukin",
+   "desc": "sender of a Herzl memorial telegram (mentioned in Der Fraynd, 1904-07)",
+   "keys": [
+    "ד. רבוקין"
+   ]
+  },
+  {
+   "id": "ppl:y-rabinovich",
+   "he": "י. רבינוביץ",
+   "en": "Y. Rabinovich",
+   "desc": "person in Russian Jewish news (mentioned in Der Fraynd, 1904-07)",
+   "keys": [
+    "י. רבינוביץ"
+   ]
+  },
+  {
+   "id": "ppl:yosef-rabinovich",
+   "he": "יוסף רבינוביץ",
+   "en": "Yosef Rabinovich",
+   "desc": "person in a family announcement (mentioned in Unzer Leben, 1910-01)",
+   "keys": [
+    "יוסף רבינוביץ"
+   ]
+  },
+  {
+   "id": "ppl:yaakov-rabinovich-odessa",
+   "he": "יעקב רבינוביץ'",
+   "en": "Yaakov Rabinovich",
+   "desc": "participant at the Odessa Committee general meeting (mentioned in Unzer Leben, 1909-02)",
+   "keys": [
+    "יעקב רבינוביץ"
+   ]
+  },
+  {
+   "id": "ppl:m-rabinovich",
+   "he": "מ. רבינוביץ",
+   "en": "M. Rabinovich",
+   "desc": "sender of a Herzl memorial telegram (mentioned in Der Fraynd, 1904-07)",
+   "keys": [
+    "מ. רבינוביץ"
+   ]
+  },
+  {
+   "id": "ppl:margaliot-rabinovich",
+   "he": "מרגליות רבינוביץ",
+   "en": "Margaliot Rabinovich",
+   "desc": "name in a Purim parody page (mentioned in Der Fraynd, 1904-02)",
+   "keys": [
+    "מרגליות רבינוביץ"
+   ]
+  },
+  {
+   "id": "ppl:s-rabinowitz-1910",
+   "he": "ש. רבינוביץ",
+   "en": "S. Rabinowitz",
+   "desc": "advertiser (mentioned in Haynt, 1910-09)",
+   "keys": [
+    "ש. רבינוביץ"
+   ]
+  },
+  {
+   "id": "ppl:rabinstein-1903",
+   "he": "רבינשטיין",
+   "en": "Rabinstein",
+   "desc": "participant at the 1903 Mizrachi conference in Lida (mentioned in Der Fraynd, 1903-03)",
+   "keys": [
+    "רבינשטיין"
+   ]
+  },
+  {
+   "id": "ppl:h-rogovoy",
+   "he": "ה. רגובוי",
+   "en": "H. Rogovoy",
+   "desc": "person in Russian Jewish news (mentioned in Der Fraynd, 1903-01)",
+   "keys": [
+    ". רגובוי"
+   ]
+  },
+  {
+   "id": "ppl:radzhiev",
+   "he": "רדז'יביץ'",
+   "en": "Radzhiev",
+   "desc": "person in Petersburg news (mentioned in Der Fraynd, 1909-07)",
+   "keys": [
+    "רדזיביץ"
+   ]
+  },
+  {
+   "id": "ppl:radina",
+   "he": "רדינה",
+   "en": "Radina",
+   "desc": "person in Russian Jewish news (mentioned in Der Fraynd, 1903-01)",
+   "keys": [
+    "רדינה"
+   ]
+  },
+  {
+   "id": "ppl:radishchev-duma",
+   "he": "רדיצ'ב",
+   "en": "Radishchev",
+   "desc": "Duma figure in Russian political news (mentioned in Unzer Leben, 1908-07)",
+   "keys": [
+    "רדיצב"
+   ]
+  },
+  {
+   "id": "ppl:baruch-redel",
+   "he": "ברוך רדל",
+   "en": "Baruch Redel",
+   "desc": "advertiser (mentioned in Der Fraynd, 1904-12)",
+   "keys": [
+    "ברוך רדל"
+   ]
+  },
+  {
+   "id": "ppl:dr-rubin-1903",
+   "he": "ד\"ר רובין",
+   "en": "Dr. Rubin",
+   "desc": "advertiser (mentioned in Der Fraynd, 1903-08)",
+   "keys": [
+    "דר רובין"
+   ]
+  },
+  {
+   "id": "ppl:yosef-rubin",
+   "he": "יוסף רובין",
+   "en": "Yosef Rubin",
+   "desc": "author of an opinion article before the 7th Zionist Congress (mentioned in Der Fraynd, 1905-07)",
+   "kind": "publicist",
+   "keys": [
+    "יוסף רובין"
+   ]
+  },
+  {
+   "id": "ppl:l-rubin",
+   "he": "ל. רובין",
+   "en": "L. Rubin",
+   "desc": "author of an opinion article on the Mizrachi (mentioned in Der Fraynd, 1903-03)",
+   "kind": "publicist",
+   "keys": [
+    "ל. רובין"
+   ]
+  },
+  {
+   "id": "ppl:a-rubinstein-1905",
+   "he": "א. רובינשטיין",
+   "en": "A. Rubinstein",
+   "desc": "person in Russian Jewish news (mentioned in Der Fraynd, 1905-05)",
+   "keys": [
+    "א. רובינשטיין"
+   ]
+  },
+  {
+   "id": "ppl:sofia-ravich",
+   "he": "סופיה רוביץ'",
+   "en": "Sofia Ravich",
+   "desc": "advertiser (mentioned in Der Fraynd, 1904-08)",
+   "keys": [
+    "סופיה רוביץ"
+   ]
+  },
+  {
+   "id": "ppl:karl-rodber",
+   "he": "קרל רודבר",
+   "en": "Karl Rodber",
+   "desc": "person in a report on the Greater Actions Committee meeting (mentioned in Der Fraynd, 1904-04)",
+   "keys": [
+    "קרל רודבר"
+   ]
+  },
+  {
+   "id": "ppl:a-rozhdestvensky",
+   "he": "א. רוז'דסטבנסקי",
+   "en": "A. Rozhdestvensky",
+   "desc": "person in Russian Jewish news (mentioned in Der Fraynd, 1903-02)",
+   "keys": [
+    "א. רוזדסטבנסקי"
+   ]
+  },
+  {
+   "id": "ppl:h-rozet",
+   "he": "ה. רוזט",
+   "en": "H. Rozet",
+   "desc": "advertiser (mentioned in Der Fraynd, 1904-10)",
+   "keys": [
+    ". רוזט"
+   ]
+  },
+  {
+   "id": "ppl:yaakov-eliezer-rozikabs",
+   "he": "יעקב אליעזר רוזיקאבס",
+   "en": "Yaakov Eliezer Rozikabs",
+   "desc": "person in an article on the Rothschild family (mentioned in Haynt, 1910-11)",
+   "keys": [
+    "יעקב אליעזר רוזיקאבס"
+   ]
+  },
+  {
+   "id": "ppl:yaakov-rozen",
+   "he": "יעקב רוזן",
+   "en": "Yaakov Rozen",
+   "desc": "advertiser (mentioned in Der Fraynd, 1907-12)",
+   "keys": [
+    "יעקב רוזן"
+   ]
+  },
+  {
+   "id": "ppl:y-rosenbaum",
+   "he": "י. רוזנבאום",
+   "en": "Y. Rosenbaum",
+   "desc": "person in Russian Jewish news (mentioned in Der Fraynd, 1904-07)",
+   "keys": [
+    "י. רוזנבאום"
+   ]
+  },
+  {
+   "id": "ppl:d-rosenbaum",
+   "he": "ד. רוזנבוים",
+   "en": "D. Rosenbaum",
+   "desc": "advertiser (mentioned in Unzer Leben, 1909-07)",
+   "keys": [
+    "ד. רוזנבוים"
+   ]
+  },
+  {
+   "id": "ppl:p-rosenbaum",
+   "he": "פ. רוזנבוים",
+   "en": "P. Rosenbaum",
+   "desc": "person in a provincial-town column (mentioned in Der Fraynd, 1903-11)",
+   "keys": [
+    "פ. רוזנבוים"
+   ]
+  },
+  {
+   "id": "ppl:rosenbach-1909",
+   "he": "רוזנבך",
+   "en": "Rosenbach",
+   "desc": "person in Russian news (mentioned in Unzer Leben, 1909-05)",
+   "keys": [
+    "רוזנבך"
+   ]
+  },
+  {
+   "id": "ppl:rosenblum-1907",
+   "he": "רוזנבלום",
+   "en": "Rosenblum",
+   "desc": "person in telegram news from the 8th Zionist Congress (mentioned in Unzer Leben, 1907-08)",
+   "keys": [
+    "רוזנבלום"
+   ]
+  },
+  {
+   "id": "ppl:b-rosenberg",
+   "he": "ב. רוזנברג",
+   "en": "B. Rosenberg",
+   "desc": "advertiser (mentioned in Der Fraynd, 1904-08)",
+   "keys": [
+    "ב. רוזנברג"
+   ]
+  },
+  {
+   "id": "ppl:dr-y-rosenberg",
+   "he": "ד\"ר י. רוזנברג",
+   "en": "Dr. Y. Rosenberg",
+   "desc": "advertiser (mentioned in Der Fraynd, 1904-04)",
+   "keys": [
+    "דר י. רוזנברג"
+   ]
+  },
+  {
+   "id": "ppl:dr-rosenhak",
+   "he": "ד\"ר רוזנהק",
+   "en": "Dr. Rosenhak",
+   "desc": "participant at the Frankfurt emigration conference (mentioned in Der Fraynd, 1904-12)",
+   "keys": [
+    "דר רוזנהק"
+   ]
+  },
+  {
+   "id": "ppl:rozanov-duma",
+   "he": "רוזנוב",
+   "en": "Rozanov",
+   "desc": "Duma figure in a report on a Duma session (mentioned in Unzer Leben, 1908-02)",
+   "keys": [
+    "רוזנוב"
+   ]
+  },
+  {
+   "id": "ppl:m-rosenthal",
+   "he": "מ. רוזנטל",
+   "en": "M. Rosenthal",
+   "desc": "advertiser (mentioned in Der Fraynd, 1908-06)",
+   "keys": [
+    "מ. רוזנטל"
+   ]
+  },
+  {
+   "id": "ppl:boris-rosenfeld",
+   "he": "בוריס רוזנפלד",
+   "en": "Boris Rosenfeld",
+   "desc": "advertiser (mentioned in Der Fraynd, 1903-12)",
+   "keys": [
+    "בוריס רוזנפלד"
+   ]
+  },
+  {
+   "id": "ppl:zeev-rosenfeld",
+   "he": "זאב רוזנפלד",
+   "en": "Zeev Rosenfeld",
+   "desc": "sender of New Year greetings (mentioned in Unzer Leben, 1908-09)",
+   "keys": [
+    "זאב רוזנפלד"
+   ]
+  },
+  {
+   "id": "ppl:yuli-rosenfeld",
+   "he": "יולי רוזנפלד",
+   "en": "Yuli Rosenfeld",
+   "desc": "advertiser (mentioned in Der Fraynd, 1908-01)",
+   "keys": [
+    "יולי רוזנפלד"
+   ]
+  },
+  {
+   "id": "ppl:yona-rosenfeld",
+   "he": "יונה רוזנפלד",
+   "en": "Yona Rosenfeld",
+   "desc": "Yiddish writer (1880–1944) (mentioned in Haynt, 1908-03)",
+   "kind": "writer",
+   "keys": [
+    "יונה רוזנפלד"
+   ]
+  },
+  {
+   "id": "ppl:m-rosenfeld",
+   "he": "מ. רוזנפלד",
+   "en": "M. Rosenfeld",
+   "desc": "person in provincial letters (mentioned in Der Fraynd, 1903-02)",
+   "keys": [
+    "מ. רוזנפלד"
+   ]
+  },
+  {
+   "id": "ppl:markus-rosenfeld",
+   "he": "מרקוס רוזנפלד",
+   "en": "Markus Rosenfeld",
+   "desc": "person after whom a street in a Galician town was named (mentioned in Unzer Leben, 1910-07)",
+   "keys": [
+    "מרקוס רוזנפלד"
+   ]
+  },
+  {
+   "id": "ppl:zvi-yehuda-rosenzweig",
+   "he": "צבי יהודה רוזנצווייג",
+   "en": "Zvi Yehuda Rosenzweig",
+   "desc": "rabbi preaching in Petersburg (mentioned in Der Fraynd, 1906-12)",
+   "keys": [
+    "צבי יהודה רוזנצווייג"
+   ]
+  },
+  {
+   "id": "ppl:dr-rosenkranz",
+   "he": "ד\"ר רוזנקרנץ",
+   "en": "Dr. Rosenkranz",
+   "desc": "person in urgent news (mentioned in Haynt, 1908-08)",
+   "keys": [
+    "דר רוזנקרנץ"
+   ]
+  },
+  {
+   "id": "ppl:haim-david-rosenstrom",
+   "he": "חיים דוד רוזנשטרום",
+   "en": "Haim David Rosenstrom",
+   "desc": "person in a Warsaw obituary list (mentioned in Unzer Leben, 1909-06)",
+   "keys": [
+    "חיים דוד רוזנשטרום"
+   ]
+  },
+  {
+   "id": "ppl:rabbi-rotha",
+   "he": "הרב רוטה",
+   "en": "Rabbi Rotha",
+   "desc": "participant at the 1904 Greater Actions Committee meeting (mentioned in Der Fraynd, 1904-08)",
+   "keys": [
+    "רב רוטה"
+   ]
+  },
+  {
+   "id": "ppl:haim-rotman",
+   "he": "חיים רוטמן",
+   "en": "Haim Rotman",
+   "desc": "person in a family announcement (mentioned in Unzer Leben, 1910-01)",
+   "keys": [
+    "חיים רוטמן"
+   ]
+  },
+  {
+   "id": "ppl:m-roizin",
+   "he": "מ. רויזין",
+   "en": "M. Roizin",
+   "desc": "advertiser (mentioned in Unzer Leben, 1909-02)",
+   "keys": [
+    "מ. רויזין"
+   ]
+  },
+  {
+   "id": "ppl:said-ruete",
+   "he": "סאיד רויע",
+   "en": "Said Ruete",
+   "desc": "non-Jewish speaker who praised Herzl at the German-Asiatic Society (mentioned in Der Fraynd, 1904-01)",
+   "keys": [
+    "סאיד רויע"
+   ]
+  },
+  {
+   "id": "ppl:romberg-1909",
+   "he": "רומברג",
+   "en": "Romberg",
+   "desc": "person in latest news (mentioned in Haynt, 1909-04)",
+   "keys": [
+    "רומברג"
+   ]
+  },
+  {
+   "id": "ppl:dr-romanovsky",
+   "he": "ד\"ר רומנובסקי",
+   "en": "Dr. Romanovsky",
+   "desc": "scientist cited in an article on colonization and acclimatization (mentioned in Der Fraynd, 1903-10)",
+   "keys": [
+    "דר רומנובסקי"
+   ]
+  },
+  {
+   "id": "ppl:romankov",
+   "he": "רומנקוב",
+   "en": "Romankov",
+   "desc": "person in news about Milyukov (mentioned in Unzer Leben, 1908-05)",
+   "keys": [
+    "רומנקוב"
+   ]
+  },
+  {
+   "id": "ppl:s-rumshisky",
+   "he": "ס. רומשיסקי",
+   "en": "S. Rumshisky",
+   "desc": "advertiser (mentioned in Der Fraynd, 1909-06)",
+   "keys": [
+    "ס. רומשיסקי"
+   ]
+  },
+  {
+   "id": "ppl:pavel-rerung",
+   "he": "פאבל רונג",
+   "en": "Pavel Rerung",
+   "desc": "person in Warsaw local news (mentioned in Unzer Leben, 1908-07)",
+   "keys": [
+    "פאבל רונג"
+   ]
+  },
+  {
+   "id": "ppl:dr-rauena",
+   "he": "ד\"ר רוענה",
+   "en": "Dr. Rauena",
+   "desc": "participant at the 1904 Greater Actions Committee meeting (mentioned in Der Fraynd, 1904-08)",
+   "keys": [
+    "דר רוענה"
+   ]
+  },
+  {
+   "id": "ppl:rokti",
+   "he": "רוקתי",
+   "en": "Rokti",
+   "desc": "participant at the 1903 Zikhron Ya'akov assembly of Palestinian Jews (mentioned in Der Fraynd, 1903-09)",
+   "keys": [
+    "רוקתי"
+   ]
+  },
+  {
+   "id": "ppl:k-ruszkowski",
+   "he": "ק' רושקובסקי",
+   "en": "K. Ruszkowski",
+   "desc": "advertiser (mentioned in Unzer Leben, 1910-12)",
+   "keys": [
+    "ק רושקובסקי"
+   ]
+  },
+  {
+   "id": "ppl:rothblum",
+   "he": "רותבלום",
+   "en": "Rothblum",
+   "desc": "contributor to the Viennese journal Unsere Hoffnung (mentioned in Der Fraynd, 1904-06)",
+   "keys": [
+    "רותבלום"
+   ]
+  },
+  {
+   "id": "ppl:dr-emil-rothman",
+   "he": "ד\"ר אמיל רותמן",
+   "en": "Dr. Emil Rothman",
+   "desc": "person in foreign Jewish news (mentioned in Der Fraynd, 1904-08)",
+   "keys": [
+    "דר אמיל רותמן"
+   ]
+  },
+  {
+   "id": "ppl:razinsky",
+   "he": "רזינסקי",
+   "en": "Razinsky",
+   "desc": "advertiser (mentioned in Unzer Leben, 1910-12)",
+   "keys": [
+    "רזינסקי"
+   ]
+  },
+  {
+   "id": "ppl:esther-rzepkovich",
+   "he": "אסתר רז'פקוביץ'",
+   "en": "Esther Rzepkovich",
+   "desc": "person in a family announcement (mentioned in Unzer Leben, 1909-07)",
+   "keys": [
+    "אסתר רזפקוביץ"
+   ]
+  },
+  {
+   "id": "ppl:rakhumovsky",
+   "he": "רחומובסקי",
+   "en": "Rakhumovsky",
+   "desc": "person in a report on the Nordau jubilee (mentioned in Haynt, 1909-08)",
+   "keys": [
+    "רחומובסקי"
+   ]
+  },
+  {
+   "id": "ppl:david-ratblum",
+   "he": "דוד רטבלום",
+   "en": "David Ratblum",
+   "desc": "person in foreign news (mentioned in Unzer Leben, 1909-02)",
+   "keys": [
+    "דוד רטבלום"
+   ]
+  },
+  {
+   "id": "ppl:rettel",
+   "he": "רטל",
+   "en": "Rettel",
+   "desc": "person in foreign Jewish news (mentioned in Der Fraynd, 1904-08)",
+   "keys": [
+    "רטל"
+   ]
+  },
+  {
+   "id": "ppl:dr-ratlev",
+   "he": "ד\"ר רטלף",
+   "en": "Dr. Ratlev",
+   "desc": "advertiser (mentioned in Unzer Leben, 1910-05)",
+   "keys": [
+    "דר רטלף"
+   ]
+  },
+  {
+   "id": "ppl:m-ratam",
+   "he": "מ. רטם",
+   "en": "M. Ratam",
+   "desc": "composer in a Jewish music catalogue (mentioned in Der Fraynd, 1907-12)",
+   "keys": [
+    "מ. רטם"
+   ]
+  },
+  {
+   "id": "ppl:m-rivkman",
+   "he": "מ. ריווקמן",
+   "en": "M. Rivkman",
+   "desc": "sender of a Herzl memorial telegram (mentioned in Der Fraynd, 1904-07)",
+   "keys": [
+    "מ. ריווקמן"
+   ]
+  },
+  {
+   "id": "ppl:s-rivkesman",
+   "he": "ס. ריווקסמאן",
+   "en": "S. Rivkesman",
+   "desc": "advertiser (mentioned in Der Fraynd, 1904-05)",
+   "keys": [
+    "ס. ריווקסמאן"
+   ]
+  },
+  {
+   "id": "ppl:a-riven",
+   "he": "א. ריוען",
+   "en": "A. Riven",
+   "desc": "author in a publisher's catalogue (mentioned in Der Moment, 1910-11)",
+   "keys": [
+    "א. ריוען"
+   ]
+  },
+  {
+   "id": "ppl:dr-rittel",
+   "he": "ד\"ר ריטל",
+   "en": "Dr. Rittel",
+   "desc": "person in Galician election news (mentioned in Der Fraynd, 1907-05)",
+   "keys": [
+    "דר ריטל"
+   ]
+  },
+  {
+   "id": "ppl:y-reibstein",
+   "he": "י. רייבשטיין",
+   "en": "Y. Reibstein",
+   "desc": "advertiser (mentioned in Der Fraynd, 1904-08)",
+   "keys": [
+    "י. רייבשטיין"
+   ]
+  },
+  {
+   "id": "ppl:zechariah-reichenstein",
+   "he": "זכריה רייכנשטיין",
+   "en": "Zechariah Reichenstein",
+   "desc": "person in Russian Jewish news (mentioned in Der Fraynd, 1904-10)",
+   "keys": [
+    "זכריה רייכנשטיין"
+   ]
+  },
+  {
+   "id": "ppl:y-reichstein",
+   "he": "י. רייכשטיין",
+   "en": "Y. Reichstein",
+   "desc": "advertiser (mentioned in Der Fraynd, 1904-08)",
+   "keys": [
+    "י. רייכשטיין"
+   ]
+  },
+  {
+   "id": "ppl:y-reines-balta",
+   "he": "י. ריינס",
+   "en": "Y. Reines",
+   "desc": "preacher who lectured on Zionism in Balta (mentioned in Der Fraynd, 1903-01)",
+   "keys": [
+    "י. ריינס"
+   ]
+  },
+  {
+   "id": "ppl:dr-reiss",
+   "he": "ד\"ר רייס",
+   "en": "Dr. Reiss",
+   "desc": "head of a school advertised in Der Fraynd (mentioned in Der Fraynd, 1904-12)",
+   "keys": [
+    "דר רייס"
+   ]
+  },
+  {
+   "id": "ppl:w-s-rice",
+   "he": "וו. ס. רייס",
+   "en": "W. S. Rice",
+   "desc": "advertiser (mentioned in Unzer Leben, 1910-07)",
+   "keys": [
+    "וו. ס. רייס"
+   ]
+  },
+  {
+   "id": "ppl:yitzhak-ram",
+   "he": "יצחק רם",
+   "en": "Yitzhak Ram",
+   "desc": "advertiser (mentioned in Der Fraynd, 1904-10)",
+   "keys": [
+    "יצחק רם"
+   ]
+  },
+  {
+   "id": "ppl:hermis",
+   "he": "הרמיס",
+   "en": "Hermis",
+   "desc": "person in news on Turkey and Zionism (mentioned in Der Fraynd, 1909-06)",
+   "keys": [
+    "רמיס"
+   ]
+  },
+  {
+   "id": "ppl:k-rempen",
+   "he": "ק. רמפן",
+   "en": "K. Rempen",
+   "desc": "advertiser (mentioned in Der Fraynd, 1905-04)",
+   "keys": [
+    "ק. רמפן"
+   ]
+  },
+  {
+   "id": "ppl:hranshtsky",
+   "he": "הרנשצקי",
+   "en": "Hranshtsky",
+   "desc": "member of the Petersburg branch of the League for Equal Rights (mentioned in Der Fraynd, 1907-04)",
+   "keys": [
+    "רנשצקי"
+   ]
+  },
+  {
+   "id": "ppl:sardar-rasar",
+   "he": "סרדאר רסאר",
+   "en": "Sardar Rasar",
+   "desc": "Persian figure in latest news (mentioned in Haynt, 1909-04)",
+   "keys": [
+    "סרדאר רסאר"
+   ]
+  },
+  {
+   "id": "ppl:hearst-1903",
+   "he": "הרסט",
+   "en": "Hearst",
+   "desc": "person in Russian telegram news (mentioned in Der Fraynd, 1903-08)",
+   "keys": [
+    "רסט"
+   ]
+  },
+  {
+   "id": "ppl:mr-raphael-london",
+   "he": "מר רפאל",
+   "en": "Mr. Raphael",
+   "desc": "London donor of a Jewish hospital ward (mentioned in Der Fraynd, 1904-11)",
+   "keys": [
+    "מר רפאל"
+   ]
+  },
+  {
+   "id": "ppl:o-i-rapoport",
+   "he": "או. י. רפופורט",
+   "en": "O. I. Rapoport",
+   "desc": "advertiser (mentioned in Der Fraynd, 1904-08)",
+   "keys": [
+    "או. י. רפופורט"
+   ]
+  },
+  {
+   "id": "ppl:m-j-rafeld",
+   "he": "מ. י. רפלד",
+   "en": "M. J. Rafeld",
+   "desc": "advertiser (mentioned in Unzer Leben, 1910-07)",
+   "keys": [
+    "מ. י. רפלד"
+   ]
+  },
+  {
+   "id": "ppl:l-rapoport",
+   "he": "ל. רפפורט",
+   "en": "L. Rapoport",
+   "desc": "advertiser (mentioned in Haynt, 1908-10)",
+   "keys": [
+    "ל. רפפורט"
+   ]
+  },
+  {
+   "id": "ppl:s-rapoport-1903",
+   "he": "ש. רפפורט",
+   "en": "S. Rapoport",
+   "desc": "person in a Der Fraynd editorial (mentioned in Der Fraynd, 1903-03)",
+   "keys": [
+    "ש. רפפורט"
+   ]
+  },
+  {
+   "id": "ppl:raritschev",
+   "he": "רריטשיוב",
+   "en": "Raritschev",
+   "desc": "person in a satirical column (mentioned in Haynt, 1908-08)",
+   "keys": [
+    "רריטשיוב"
+   ]
+  },
+  {
+   "id": "ppl:rashtein",
+   "he": "המועמד רשטיין",
+   "en": "Rashtein",
+   "desc": "candidate named in Herzl memorial telegrams (mentioned in Der Fraynd, 1904-07)",
+   "keys": [
+    "מועמד רשטיין"
+   ]
+  },
+  {
+   "id": "ppl:p-sh",
+   "he": "פ. ש.",
+   "en": "P. Sh.",
+   "desc": "correspondent signing reports on reactions to Herzl's death (mentioned in Der Fraynd, 1904-07)",
+   "keys": [
+    "פ. ש."
+   ]
+  },
+  {
+   "id": "ppl:sh-shabral",
+   "he": "ש' שאברא\"ל",
+   "en": "Sh. Shabral",
+   "desc": "person in a satirical feuilleton (mentioned in Der Fraynd, 1903-06)",
+   "keys": [
+    "ש שאבראל"
+   ]
+  },
+  {
+   "id": "ppl:israel-shaer",
+   "he": "ישראל שאער",
+   "en": "Israel Shaer",
+   "desc": "Jewish immigrant appealing in London (mentioned in Unzer Leben, 1910-07)",
+   "keys": [
+    "ישראל שאער"
+   ]
+  },
+  {
+   "id": "ppl:haim-schafer",
+   "he": "חיים שאפר",
+   "en": "Haim Schafer",
+   "desc": "Jewish immigrant appealing in London (mentioned in Unzer Leben, 1910-07)",
+   "keys": [
+    "חיים שאפר"
+   ]
+  },
+  {
+   "id": "ppl:max-schafer",
+   "he": "מקס שאפר",
+   "en": "Max Schafer",
+   "desc": "Jewish immigrant appealing in London (mentioned in Unzer Leben, 1910-07)",
+   "keys": [
+    "מקס שאפר"
+   ]
+  },
+  {
+   "id": "ppl:l-shakin",
+   "he": "ל. שאקין",
+   "en": "L. Shakin",
+   "desc": "advertiser (mentioned in Unzer Leben, 1908-10)",
+   "keys": [
+    "ל. שאקין"
+   ]
+  },
+  {
+   "id": "ppl:h-shargorodsky",
+   "he": "ח. שארגורודסקי",
+   "en": "H. Shargorodsky",
+   "desc": "person in Russian Jewish news (mentioned in Der Fraynd, 1903-03)",
+   "keys": [
+    "ח. שארגורודסקי"
+   ]
+  },
+  {
+   "id": "ppl:y-shvedyovich",
+   "he": "י. שבדיוביץ",
+   "en": "Y. Shvedyovich",
+   "desc": "donor in a contributions list (mentioned in Unzer Leben, 1910-10)",
+   "keys": [
+    "י. שבדיוביץ"
+   ]
+  },
+  {
+   "id": "ppl:rivka-rachel-shbaltsman",
+   "he": "רבקה רחל שבלצמן",
+   "en": "Rivka Rachel Shbaltsman",
+   "desc": "donor in a contributions list (mentioned in Unzer Leben, 1910-10)",
+   "keys": [
+    "רבקה רחל שבלצמן"
+   ]
+  },
+  {
+   "id": "ppl:yosef-shebak",
+   "he": "יוסף שבק",
+   "en": "Yosef Shebak",
+   "desc": "person in an interview with Ussishkin (mentioned in Unzer Leben, 1909-07)",
+   "keys": [
+    "יוסף שבק"
+   ]
+  },
+  {
+   "id": "ppl:count-shuvalov-1905",
+   "he": "הגראף שובלוב",
+   "en": "Count Shuvalov",
+   "desc": "person in a Paris report on Uganda (mentioned in Der Fraynd, 1905-03)",
+   "keys": [
+    "גראף שובלוב"
+   ]
+  },
+  {
+   "id": "ppl:emile-schwab",
+   "he": "אמיל שוואב",
+   "en": "Émile Schwab",
+   "desc": "person in a Paris report on the Dreyfus affair (mentioned in Der Fraynd, 1904-01)",
+   "keys": [
+    "אמיל שוואב"
+   ]
+  },
+  {
+   "id": "ppl:shvabsky",
+   "he": "שוואבסקי",
+   "en": "Shvabsky",
+   "desc": "person in a report on the attempt on Nordau's life (mentioned in Der Fraynd, 1903-12)",
+   "keys": [
+    "שוואבסקי"
+   ]
+  },
+  {
+   "id": "ppl:dr-schwartz-harbin",
+   "he": "ד\"ר שווארץ",
+   "en": "Dr. Schwartz",
+   "desc": "signatory of a Harbin doctors' condolence telegram on Herzl's death (mentioned in Der Fraynd, 1904-07)",
+   "keys": [
+    "דר שווארץ"
+   ]
+  },
+  {
+   "id": "ppl:schweitzer-london",
+   "he": "שווייצר",
+   "en": "Schweitzer",
+   "desc": "person in London Jewish news (mentioned in Der Fraynd, 1904-05)",
+   "keys": [
+    "שווייצר"
+   ]
+  },
+  {
+   "id": "ppl:eliyahu-schwartz",
+   "he": "אליהו שוורץ",
+   "en": "Eliyahu Schwartz",
+   "desc": "sender of New Year greetings (mentioned in Unzer Leben, 1908-09)",
+   "keys": [
+    "אליהו שוורץ"
+   ]
+  },
+  {
+   "id": "ppl:schoipe",
+   "he": "שויפ",
+   "en": "Schoipe",
+   "desc": "Warsaw insurance inspector who proposed a Jewish insurance company (mentioned in Der Fraynd, 1907-10)",
+   "keys": [
+    "שויפ"
+   ]
+  },
+  {
+   "id": "ppl:matil-shuldiner",
+   "he": "מטיל שולדינר",
+   "en": "Matil Shuldiner",
+   "desc": "person in Warsaw local news (mentioned in Unzer Leben, 1908-09)",
+   "keys": [
+    "מטיל שולדינר"
+   ]
+  },
+  {
+   "id": "ppl:yitzhak-shuli",
+   "he": "יצחק שולי",
+   "en": "Yitzhak Shuli",
+   "desc": "person in Russian Jewish news (mentioned in Der Fraynd, 1904-10)",
+   "keys": [
+    "יצחק שולי"
+   ]
+  },
+  {
+   "id": "ppl:kalman-shulman-1904",
+   "he": "קלמן שולמן",
+   "en": "Kalman Shulman",
+   "desc": "person in a critique of Jabotinsky (mentioned in Der Fraynd, 1904-11)",
+   "keys": [
+    "קלמן שולמן"
+   ]
+  },
+  {
+   "id": "ppl:shulsky",
+   "he": "שולסקי",
+   "en": "Shulsky",
+   "desc": "person in a Paris report on Uganda (mentioned in Der Fraynd, 1905-03)",
+   "keys": [
+    "שולסקי"
+   ]
+  },
+  {
+   "id": "ppl:shulkovitsky",
+   "he": "שולקוביצקי",
+   "en": "Shulkovitsky",
+   "desc": "person in reports on reactions to Herzl's death (mentioned in Der Fraynd, 1904-07)",
+   "keys": [
+    "שולקוביצקי"
+   ]
+  },
+  {
+   "id": "ppl:israel-schwergemute",
+   "he": "ישראל שוערגעמוטה",
+   "en": "Israel Schwergemute",
+   "desc": "pen name of a Warsaw humorist in Der Fraynd (mentioned in Der Fraynd, 1903-12)",
+   "kind": "writer",
+   "keys": [
+    "ישראל שוערגעמוטה"
+   ]
+  },
+  {
+   "id": "ppl:schurman-1908",
+   "he": "שורמן",
+   "en": "Schurman",
+   "desc": "person in Warsaw local news (mentioned in Haynt, 1908-07)",
+   "keys": [
+    "שורמן"
+   ]
+  },
+  {
+   "id": "ppl:dr-stein-zionist",
+   "he": "ד\"ר שטיין",
+   "en": "Dr. Stein",
+   "desc": "Russian Zionist delegate, leader of the \"independents\" group at the 6th Zionist Congress (mentioned in Der Fraynd, 1903-02)",
+   "keys": [
+    "דר שטיין"
+   ]
+  },
+  {
+   "id": "ppl:mr-stein-petersburg",
+   "he": "מר שטיין",
+   "en": "Mr. Stein",
+   "desc": "person in Petersburg Jewish news on a Zionist bibliography (mentioned in Der Fraynd, 1903-03)",
+   "keys": [
+    "מר שטיין"
+   ]
+  },
+  {
+   "id": "ppl:dr-steinberg-1904",
+   "he": "ד\"ר שטיינברג",
+   "en": "Dr. Steinberg",
+   "desc": "signatory of a Harbin doctors' condolence telegram on Herzl's death (mentioned in Der Fraynd, 1904-07)",
+   "keys": [
+    "דר שטיינברג"
+   ]
+  },
+  {
+   "id": "ppl:m-steinfeld",
+   "he": "מ. שטיינפלד",
+   "en": "M. Steinfeld",
+   "desc": "person in Warsaw local news (mentioned in Unzer Leben, 1909-07)",
+   "keys": [
+    "מ. שטיינפלד"
+   ]
+  },
+  {
+   "id": "ppl:gustav-shtyrmer",
+   "he": "גוסטב שטירמר",
+   "en": "Gustav Shtyrmer",
+   "desc": "advertiser (mentioned in Haynt, 1910-07)",
+   "keys": [
+    "גוסטב שטירמר"
+   ]
+  },
+  {
+   "id": "ppl:miss-stember",
+   "he": "העלמה שטמבר",
+   "en": "Miss Stember",
+   "desc": "singer at a Vilna evening in memory of Antokolsky (mentioned in Der Fraynd, 1903-01)",
+   "keys": [
+    "עלמה שטמבר"
+   ]
+  },
+  {
+   "id": "ppl:dr-stephens",
+   "he": "ד\"ר שטפנס",
+   "en": "Dr. Stephens",
+   "desc": "member of the El-Arish expedition named in Herzl's congress speech (mentioned in Der Fraynd, 1903-08)",
+   "keys": [
+    "דר שטפנס"
+   ]
+  },
+  {
+   "id": "ppl:professor-strauss-1910",
+   "he": "פרופ' שטראוס",
+   "en": "Professor Strauss",
+   "desc": "professor in news on the Herzliya gymnasium (mentioned in Unzer Leben, 1910-06)",
+   "keys": [
+    "פרופ שטראוס"
+   ]
+  },
+  {
+   "id": "ppl:rev-dr-strauss",
+   "he": "הרב ד\"ר שטראוס",
+   "en": "Rev. Dr. Strauss",
+   "desc": "London clergyman at the reception for Ottoman deputies (mentioned in Haynt, 1909-08)",
+   "keys": [
+    "רב דר שטראוס"
+   ]
+  },
+  {
+   "id": "ppl:samuel-strauss-1909",
+   "he": "שמואל שטראוס",
+   "en": "Samuel Strauss",
+   "desc": "participant at the 12th convention of American Zionists (mentioned in Der Fraynd, 1909-07)",
+   "keys": [
+    "שמואל שטראוס"
+   ]
+  },
+  {
+   "id": "ppl:h-strakung",
+   "he": "ה. שטראקונג",
+   "en": "H. Strakung",
+   "desc": "person in Russian Jewish news (mentioned in Der Fraynd, 1903-01)",
+   "keys": [
+    ". שטראקונג"
+   ]
+  },
+  {
+   "id": "ppl:dr-sterling",
+   "he": "ד\"ר שטרלינג",
+   "en": "Dr. Sterling",
+   "desc": "advertiser (mentioned in Der Fraynd, 1903-08)",
+   "keys": [
+    "דר שטרלינג"
+   ]
+  },
+  {
+   "id": "ppl:stern-mizrachi",
+   "he": "ה' שטרן",
+   "en": "Stern",
+   "desc": "participant at the 1903 Mizrachi conference (mentioned in Der Fraynd, 1903-03)",
+   "keys": [
+    " שטרן",
+    "שטרן"
+   ]
+  },
+  {
+   "id": "ppl:shainzuk",
+   "he": "שיינזוק",
+   "en": "Shainzuk",
+   "desc": "participant at the 1903 Mizrachi conference (mentioned in Der Fraynd, 1903-03)",
+   "keys": [
+    "שיינזוק"
+   ]
+  },
+  {
+   "id": "ppl:a-i-sheinin",
+   "he": "א. י. שיינין",
+   "en": "A. I. Sheinin",
+   "desc": "advertiser (mentioned in Der Fraynd, 1903-02)",
+   "keys": [
+    "א. י. שיינין"
+   ]
+  },
+  {
+   "id": "ppl:b-shimin",
+   "he": "ב. שימין",
+   "en": "B. Shimin",
+   "desc": "advertiser (mentioned in Unzer Leben, 1908-11)",
+   "keys": [
+    "ב. שימין"
+   ]
+  },
+  {
+   "id": "ppl:shimansky-1908",
+   "he": "שימנסקי",
+   "en": "Shimansky",
+   "desc": "person in Warsaw local news (mentioned in Haynt, 1908-07)",
+   "keys": [
+    "שימנסקי"
+   ]
+  },
+  {
+   "id": "ppl:shifman-lida",
+   "he": "שיפמן",
+   "en": "Shifman",
+   "desc": "speaker at a Herzl memorial in Lida (mentioned in Haynt, 1910-08)",
+   "keys": [
+    "שיפמן"
+   ]
+  },
+  {
+   "id": "ppl:ber-shekhtman",
+   "he": "בער שכטמן",
+   "en": "Ber Shekhtman",
+   "desc": "person in Russian Jewish news (mentioned in Der Fraynd, 1904-07)",
+   "keys": [
+    "בער שכטמן"
+   ]
+  },
+  {
+   "id": "ppl:yente-shekhtman",
+   "he": "ינטה שכטמן",
+   "en": "Yente Shekhtman",
+   "desc": "person in Russian Jewish news (mentioned in Der Fraynd, 1904-07)",
+   "keys": [
+    "ינטה שכטמן"
+   ]
+  },
+  {
+   "id": "ppl:dr-schlesinger-1904",
+   "he": "ד\"ר שלזינגר",
+   "en": "Dr. Schlesinger",
+   "desc": "signatory of a Harbin doctors' condolence telegram on Herzl's death (mentioned in Der Fraynd, 1904-07)",
+   "keys": [
+    "דר שלזינגר"
+   ]
+  },
+  {
+   "id": "ppl:dr-shlyaposhnikov",
+   "he": "ד\"ר שליאפאשניקאוו",
+   "en": "Dr. Shlyaposhnikov",
+   "desc": "Russian Zionist physician (mentioned in Der Fraynd, 1904-07)",
+   "keys": [
+    "דר שליאפאשניקאוו",
+    "דר שליאפאשניקוב"
+   ]
+  },
+  {
+   "id": "ppl:l-shalit",
+   "he": "ל. שליט",
+   "en": "L. Shalit",
+   "desc": "person named in an advertisement (mentioned in Der Fraynd, 1907-10)",
+   "keys": [
+    "ל. שליט"
+   ]
+  },
+  {
+   "id": "ppl:lawyer-schleifstein",
+   "he": "עורך הדין שלייפשטיין",
+   "en": "Schleifstein",
+   "desc": "Warsaw lawyer in local news (mentioned in Unzer Leben, 1908-06)",
+   "keys": [
+    "עורך הדין שלייפשטיין"
+   ]
+  },
+  {
+   "id": "ppl:reb-shlomele",
+   "he": "ר' שלמה'לע",
+   "en": "Reb Shlomele",
+   "desc": "person in a travel diary by Reuben Brainin (mentioned in Unzer Leben, 1910-05)",
+   "keys": [
+    "ר שלמהלע"
+   ]
+  },
+  {
+   "id": "ppl:e-shlefert",
+   "he": "ע. שלפערט",
+   "en": "E. Shlefert",
+   "desc": "donor to the Herzl Forest (mentioned in Unzer Leben, 1910-08)",
+   "keys": [
+    "ע. שלפערט"
+   ]
+  },
+  {
+   "id": "ppl:g-shem",
+   "he": "ג. ש\"ם",
+   "en": "G. Shem",
+   "desc": "person in reports on Herzl memorials (mentioned in Der Fraynd, 1904-07)",
+   "keys": [
+    "ג. שם"
+   ]
+  },
+  {
+   "id": "ppl:shmat",
+   "he": "שמאט",
+   "en": "Shmat",
+   "desc": "participant at the 1903 Zikhron Ya'akov assembly of Palestinian Jews (mentioned in Der Fraynd, 1903-09)",
+   "keys": [
+    "שמאט"
+   ]
+  },
+  {
+   "id": "ppl:b-l-shmulian",
+   "he": "ב. ל. שמוליאן",
+   "en": "B. L. Shmulian",
+   "desc": "donor for the Kishinev pogrom victims (mentioned in Der Fraynd, 1903-07)",
+   "keys": [
+    "ב. ל. שמוליאן"
+   ]
+  },
+  {
+   "id": "ppl:dr-shmukler",
+   "he": "ד\"ר שמוקלר",
+   "en": "Dr. Shmukler",
+   "desc": "signatory of a Harbin doctors' condolence telegram on Herzl's death (mentioned in Der Fraynd, 1904-07)",
+   "keys": [
+    "דר שמוקלר"
+   ]
+  },
+  {
+   "id": "ppl:karl-shmetver",
+   "he": "קארל שמעטווער",
+   "en": "Karl Shmetver",
+   "desc": "person in London Jewish news (mentioned in Der Fraynd, 1904-12)",
+   "keys": [
+    "קארל שמעטווער"
+   ]
+  },
+  {
+   "id": "ppl:baruch-mordechai-shenwald",
+   "he": "ברוך מרדכי שנוולד",
+   "en": "Baruch Mordechai Shenwald",
+   "desc": "founder of the Linat ha-Tzedek society in Warsaw (mentioned in Unzer Leben, 1909-07)",
+   "keys": [
+    "ברוך מרדכי שנוולד"
+   ]
+  },
+  {
+   "id": "ppl:shneur-vilna-1903",
+   "he": "שניאור",
+   "en": "Shneur",
+   "desc": "signatory of a telegram on Herzl's arrival in Vilna (mentioned in Der Fraynd, 1903-08)",
+   "keys": [
+    "שניאור"
+   ]
+  },
+  {
+   "id": "ppl:hanna-shneiderman",
+   "he": "חנה שניידרמן",
+   "en": "Hanna Shneiderman",
+   "desc": "person in a diary of a Palestinian worker (mentioned in Unzer Leben, 1908-12)",
+   "keys": [
+    "חנה שניידרמן"
+   ]
+  },
+  {
+   "id": "ppl:sh-shneling",
+   "he": "ש. שנלינג",
+   "en": "Sh. Shneling",
+   "desc": "Warsaw seller of Herzl memorial jewellery (advertisement) (mentioned in Der Fraynd, 1904-08)",
+   "keys": [
+    "ש. שנלינג"
+   ]
+  },
+  {
+   "id": "ppl:esther-shansky",
+   "he": "אסתר שנסקי",
+   "en": "Esther Shansky",
+   "desc": "Jewish immigrant appealing in London (mentioned in Unzer Leben, 1910-07)",
+   "keys": [
+    "אסתר שנסקי"
+   ]
+  },
+  {
+   "id": "ppl:yosef-shansky",
+   "he": "יוסף שנסקי",
+   "en": "Yosef Shansky",
+   "desc": "Jewish immigrant appealing in London (mentioned in Unzer Leben, 1910-07)",
+   "keys": [
+    "יוסף שנסקי"
+   ]
+  },
+  {
+   "id": "ppl:sheskin",
+   "he": "שסקין",
+   "en": "Sheskin",
+   "desc": "person in a report on Herzl's visit to Vilna (mentioned in Der Fraynd, 1903-08)",
+   "keys": [
+    "שסקין"
+   ]
+  },
+  {
+   "id": "ppl:shaer-kharkov",
+   "he": "שער",
+   "en": "Shaer",
+   "desc": "Jew murdered in Kharkov whose killers were pardoned (mentioned in Unzer Leben, 1907-10)",
+   "keys": [
+    "שער"
+   ]
+  },
+  {
+   "id": "ppl:m-sherashevsky",
+   "he": "מ. שערשעווסקי",
+   "en": "M. Sherashevsky",
+   "desc": "advertiser (mentioned in Haynt, 1910-01)",
+   "keys": [
+    "מ. שערשעווסקי"
+   ]
+  },
+  {
+   "id": "ppl:y-shef",
+   "he": "י. שף",
+   "en": "Y. Shef",
+   "desc": "author in a publisher's catalogue (mentioned in Der Moment, 1910-11)",
+   "keys": [
+    "י. שף"
+   ]
+  },
+  {
+   "id": "ppl:spoor",
+   "he": "שפור",
+   "en": "Spoor",
+   "desc": "person in an article on the Rothschild family (mentioned in Haynt, 1910-11)",
+   "keys": [
+    "שפור"
+   ]
+  },
+  {
+   "id": "ppl:l-spiegelman",
+   "he": "ל. שפיגעלמאן",
+   "en": "L. Spiegelman",
+   "desc": "advertiser (mentioned in Haynt, 1910-01)",
+   "keys": [
+    "ל. שפיגעלמאן"
+   ]
+  },
+  {
+   "id": "ppl:spielberg-odessa",
+   "he": "שפילברג",
+   "en": "Spielberg (Ben Yehoshua)",
+   "desc": "participant at the Odessa Committee general meeting (mentioned in Unzer Leben, 1909-02)",
+   "keys": [
+    "שפילברג"
+   ]
+  },
+  {
+   "id": "ppl:spielmann-london",
+   "he": "מר שפילמן",
+   "en": "Spielmann",
+   "desc": "Anglo-Jewish communal figure in London (mentioned in Der Fraynd, 1904-07)",
+   "keys": [
+    "מר שפילמן",
+    "שפילמן"
+   ]
+  },
+  {
+   "id": "ppl:markus-spitzer",
+   "he": "מרקוס שפיצר",
+   "en": "Markus Spitzer",
+   "desc": "person at Oskar Marmorek's funeral (mentioned in Haynt, 1909-04)",
+   "keys": [
+    "מרקוס שפיצר"
+   ]
+  },
+  {
+   "id": "ppl:g-shapira",
+   "he": "ג. שפירא",
+   "en": "G. Shapira",
+   "desc": "person at the Sholem Aleichem jubilee in Warsaw (mentioned in Unzer Leben, 1908-10)",
+   "keys": [
+    "ג. שפירא"
+   ]
+  },
+  {
+   "id": "ppl:dr-shapira-1904",
+   "he": "ד\"ר שפירא",
+   "en": "Dr. Shapira",
+   "desc": "signatory of a Harbin doctors' condolence telegram on Herzl's death (mentioned in Der Fraynd, 1904-07)",
+   "keys": [
+    "דר שפירא"
+   ]
+  },
+  {
+   "id": "ppl:l-shapira",
+   "he": "ל. שפירא",
+   "en": "L. Shapira",
+   "desc": "author in book advertisements (mentioned in Haynt, 1909-04)",
+   "keys": [
+    "ל. שפירא"
+   ]
+  },
+  {
+   "id": "ppl:noah-sarah-shapira",
+   "he": "נח שרה שפירא",
+   "en": "Noah Sarah Shapira",
+   "desc": "composer in a Jewish music catalogue (mentioned in Der Fraynd, 1908-01)",
+   "keys": [
+    "נח שרה שפירא"
+   ]
+  },
+  {
+   "id": "ppl:s-m-shapiro",
+   "he": "ש. מ. שפירא",
+   "en": "S. M. Shapiro",
+   "desc": "advertiser (mentioned in Der Fraynd, 1903-01)",
+   "keys": [
+    "ש. מ. שפירא"
+   ]
+  },
+  {
+   "id": "ppl:shapira-paris-1908",
+   "he": "שפירא",
+   "en": "Shapira",
+   "desc": "speaker at the Paris Herzl memorial (mentioned in Unzer Leben, 1908-07)",
+   "keys": [
+    "שפירא"
+   ]
+  },
+  {
+   "id": "ppl:sarah-shapira",
+   "he": "שרה שפירא",
+   "en": "Sarah Shapira",
+   "desc": "composer in a Jewish music catalogue (mentioned in Der Fraynd, 1907-12)",
+   "keys": [
+    "שרה שפירא"
+   ]
+  },
+  {
+   "id": "ppl:helena-mucha-szprynger",
+   "he": "הלנה מוחה-שפרינגר",
+   "en": "Helena Mucha-Szprynger",
+   "desc": "advertiser (mentioned in Haynt, 1910-09)",
+   "keys": [
+    "לנה מוחה שפרינגר"
+   ]
+  },
+  {
+   "id": "ppl:sh-sherbrek",
+   "he": "ש. שרברק",
+   "en": "Sh. Sherbrek",
+   "desc": "person named in an advertisement (mentioned in Der Fraynd, 1907-10)",
+   "keys": [
+    "ש. שרברק"
+   ]
+  },
+  {
+   "id": "ppl:a-shrahm",
+   "he": "א. שרה\"ם",
+   "en": "A. Shrahm",
+   "desc": "person in a report on the Odessa Committee meeting (mentioned in Der Fraynd, 1906-08)",
+   "keys": [
+    "א. שרהם"
+   ]
+  },
+  {
+   "id": "ppl:schretter",
+   "he": "שרטר",
+   "en": "Schretter",
+   "desc": "person in telegram news from the 8th Zionist Congress (mentioned in Unzer Leben, 1907-08)",
+   "keys": [
+    "שרטר"
+   ]
+  },
+  {
+   "id": "ppl:schringer-1905",
+   "he": "שרינגר",
+   "en": "Schringer",
+   "desc": "person in Russian Jewish news (mentioned in Der Fraynd, 1905-05)",
+   "keys": [
+    "שרינגר"
+   ]
+  },
+  {
+   "id": "ppl:sherira-ito",
+   "he": "שרירא",
+   "en": "Sherira",
+   "desc": "participant at the 1909 ITO conference in London (mentioned in Haynt, 1909-07)",
+   "keys": [
+    "שרירא"
+   ]
+  },
+  {
+   "id": "ppl:sherlag",
+   "he": "שרלאג",
+   "en": "Sherlag",
+   "desc": "contributor to the Viennese journal Unsere Hoffnung (mentioned in Der Fraynd, 1904-06)",
+   "keys": [
+    "שרלאג"
+   ]
+  },
+  {
+   "id": "ppl:y-l-sherashevsky",
+   "he": "י. ל. שרשבסקי",
+   "en": "Y. L. Sherashevsky",
+   "desc": "advertiser (mentioned in Der Fraynd, 1904-12)",
+   "keys": [
+    "י. ל. שרשבסקי"
+   ]
+  },
+  {
+   "id": "ppl:isaac-hirsch-teomim",
+   "he": "אייזיק הירש תאומים",
+   "en": "Isaac Hirsch Teomim",
+   "desc": "author of a polemic in Der Fraynd against Voskhod (mentioned in Der Fraynd, 1904-08)",
+   "kind": "publicist",
+   "keys": [
+    "אייזיק הירש תאומים"
+   ]
+  },
+  {
+   "id": "ppl:dr-tazanovich",
+   "he": "ד\"ר תהזנוביץ",
+   "en": "Dr. Tazanovich",
+   "desc": "person in an opinion article on political Zionism (mentioned in Der Fraynd, 1904-03)",
+   "keys": [
+    "דר תהזנוביץ"
+   ]
+  },
+  {
+   "id": "ppl:hermann-unzer-leben-columnist",
+   "he": "הרמן",
+   "en": "Hermann",
+   "desc": "pen name of an Unzer Leben feuilletonist (mentioned in Unzer Leben, 1910-07)",
+   "kind": "journalist",
+   "keys": []
+  },
+  {
+   "id": "ppl:rosenthal-russian-zionist",
+   "he": "רוזנטל",
+   "en": "Rosenthal",
+   "desc": "Russian Zionist of the \"political\" faction at the 1903 conference of Russian Zionists",
+   "keys": []
+  },
+  {
+   "id": "ppl:rosenthal-petersburg-1907",
+   "he": "רוזנטל",
+   "en": "Rosenthal",
+   "desc": "member of the Petersburg branch of the League for Equal Rights (1907)",
+   "keys": []
+  },
+  {
+   "id": "ppl:dr-schwartz-vilna",
+   "he": "ד\"ר שוורץ",
+   "en": "Dr. Schwartz",
+   "desc": "Vilna Zionist at Herzl's 1903 visit",
+   "keys": []
+  },
+  {
+   "id": "ppl:dr-schwartz-vienna",
+   "he": "ד\"ר שוורץ",
+   "en": "Dr. Schwartz",
+   "desc": "chairman of a Viennese Jewish club who eulogized Herzl (1904)",
+   "keys": []
+  }
+ ],
+ "contextual": [
+  {
+   "key": "רצל",
+   "articles": {
+    "dfr19050726-01.2.17": "ppl:theodor-herzl",
+    "unzerleben19100805-01.2.17": "ppl:theodor-herzl",
+    "hyt19110404-01.2.5": "ppl:abraham-harkavy",
+    "unzerleben19110801-01.2.6": "ppl:theodor-herzl",
+    "hyt19120628-01.2.25": "ppl:theodor-herzl",
+    "hyt19090623-01.2.7": "ppl:theodor-herzl",
+    "hyt19080721-01.2.9": "ppl:theodor-herzl",
+    "unzerleben19080721-01.2.7.1": "ppl:theodor-herzl",
+    "unzerleben19080717-01.2.9": "ppl:theodor-herzl",
+    "dmt19101230-01.2.19": "ppl:theodor-herzl",
+    "unzerleben19080807-01.2.5": "ppl:theodor-herzl",
+    "unzerleben19100624-01.2.7": "ppl:theodor-herzl",
+    "unzerleben19080410-01.2.11": "ppl:theodor-herzl",
+    "unzerleben19100914-01.2.6": "ppl:theodor-herzl",
+    "unzerleben19090707-01.2.9": "ppl:theodor-herzl",
+    "hyt19090629-01.2.18": "ppl:theodor-herzl",
+    "unzerleben19090625-01.2.12": "ppl:theodor-herzl",
+    "hyt19080903-01.2.10": "ppl:theodor-herzl",
+    "unzerleben19070527-01.2.6": "ppl:theodor-herzl",
+    "unzerleben19101216-01.2.13": "ppl:theodor-herzl",
+    "hyt19080818-01.2.10": "ppl:theodor-herzl",
+    "unzerleben19100916-01.2.5": "ppl:theodor-herzl",
+    "hyt19080724-01.2.10": "ppl:theodor-herzl",
+    "unzerleben19070707-01.2.14": "ppl:theodor-herzl",
+    "unzerleben19090103-01.2.7": "ppl:theodor-herzl",
+    "hyt19100505-01.2.15": "ppl:theodor-herzl",
+    "unzerleben19100729-01.2.18": "ppl:theodor-herzl",
+    "hyt19100102-01.2.20.1": "ppl:theodor-herzl",
+    "unzerleben19070823-01.2.7": "ppl:theodor-herzl",
+    "unzerleben19090215-01.2.5": "ppl:theodor-herzl",
+    "hyt19091228-01.2.2": "ppl:theodor-herzl",
+    "unzerleben19100629-01.2.5": "ppl:theodor-herzl",
+    "hyt19090131-01.2.5": "ppl:theodor-herzl",
+    "hyt19080721-01.2.2": "ppl:theodor-herzl",
+    "unzerleben19070818-01.2.4": "ppl:theodor-herzl",
+    "hyt19091231-01.2.12": "ppl:theodor-herzl",
+    "hyt19080807-01.2.2": "ppl:theodor-herzl",
+    "unzerleben19070708-01.2.16": "ppl:theodor-herzl",
+    "hyt19100913-01.2.6": "ppl:theodor-herzl",
+    "hyt19100906-01.2.13": "ppl:theodor-herzl",
+    "hyt19100105-01.2.23.1": "ppl:theodor-herzl",
+    "unzerleben19100701-01.2.8": "ppl:theodor-herzl",
+    "dmt19101222-01.2.20": "ppl:theodor-herzl",
+    "unzerleben19100913-01.2.7": "ppl:theodor-herzl",
+    "unzerleben19090709-01.2.12": "ppl:theodor-herzl",
+    "unzerleben19081222-01.2.13": "ppl:theodor-herzl",
+    "unzerleben19100121-01.2.11": "ppl:theodor-herzl",
+    "unzerleben19100629-01.2.2": "ppl:theodor-herzl",
+    "unzerleben19100522-01.2.13": "ppl:theodor-herzl",
+    "hyt19090611-01.2.5": "ppl:theodor-herzl",
+    "unzerleben19090423-01.2.5": "ppl:theodor-herzl",
+    "unzerleben19100816-01.2.13": "ppl:theodor-herzl",
+    "hyt19091231-01.2.14": "ppl:theodor-herzl",
+    "unzerleben19080720-01.2.7": "ppl:theodor-herzl",
+    "hyt19091229-01.2.8": "ppl:theodor-herzl",
+    "unzerleben19080914-01.2.11": "ppl:theodor-herzl",
+    "hyt19081222-01.2.12": "ppl:theodor-herzl",
+    "unzerleben19080515-01.2.20": "ppl:theodor-herzl",
+    "hyt19091105-01.2.21": "ppl:theodor-herzl",
+    "unzerleben19090129-01.2.6": "ppl:theodor-herzl",
+    "hyt19090709-01.2.19": "ppl:theodor-herzl",
+    "unzerleben19090708-01.2.5.1": "ppl:theodor-herzl",
+    "hyt19090722-01.2.2": "ppl:theodor-herzl",
+    "hyt19090804-01.2.7": "ppl:theodor-herzl",
+    "unzerleben19090709-01.2.5": "ppl:theodor-herzl",
+    "hyt19091224-01.2.5": "ppl:theodor-herzl",
+    "unzerleben19100602-01.2.7": "ppl:theodor-herzl",
+    "unzerleben19090201-01.2.13": "ppl:theodor-herzl",
+    "hyt19090729-01.2.7": "ppl:theodor-herzl",
+    "unzerleben19081218-01.2.13": "ppl:theodor-herzl",
+    "unzerleben19100906-01.2.9": "ppl:theodor-herzl",
+    "unzerleben19100307-01.2.11": "ppl:theodor-herzl",
+    "unzerleben19080924-01.2.12": "ppl:theodor-herzl",
+    "dmt19101118-01.2.31.1": "ppl:theodor-herzl",
+    "unzerleben19071115-01.2.12": "ppl:theodor-herzl",
+    "unzerleben19080709-01.2.17": "ppl:theodor-herzl",
+    "unzerleben19081009-01.2.8": "ppl:theodor-herzl",
+    "dfr19031118-01.2.21.1": "ppl:theodor-herzl",
+    "dfr19040713-01.2.20": "ppl:theodor-herzl",
+    "dfr19040418-01.2.3": "ppl:theodor-herzl",
+    "dfr19030826-01.2.6": "ppl:theodor-herzl",
+    "dfr19030622-01.2.9": "ppl:theodor-herzl",
+    "dfr19040713-01.2.1": "ppl:theodor-herzl",
+    "dfr19031228-01.2.6": "ppl:theodor-herzl",
+    "dfr19030423-01.2.10": "ppl:theodor-herzl",
+    "dfr19040714-01.2.7": "ppl:theodor-herzl",
+    "dfr19030203-01.2.8": "ppl:theodor-herzl",
+    "dfr19050730-01.2.19.1": "ppl:theodor-herzl",
+    "dfr19030312-01.2.7": "ppl:theodor-herzl",
+    "dfr19030308-01.2.12": "ppl:theodor-herzl",
+    "dfr19040717-01.2.14": "ppl:theodor-herzl",
+    "dfr19030330-01.2.10": "ppl:theodor-herzl",
+    "dfr19091028-01.2.22": "ppl:theodor-herzl",
+    "dfr19030830-01.2.8": "ppl:theodor-herzl",
+    "dfr19030731-01.2.17": "ppl:theodor-herzl",
+    "dfr19031022-01.2.10": "ppl:theodor-herzl",
+    "dfr19040119-01.2.3": "ppl:theodor-herzl",
+    "dfr19050907-01.2.1": "ppl:theodor-herzl",
+    "dfr19031115-01.2.23": "ppl:theodor-herzl",
+    "dfr19030901-01.2.15": "ppl:theodor-herzl",
+    "dfr19040830-01.2.1": "ppl:theodor-herzl",
+    "dfr19101031-01.2.19": "ppl:theodor-herzl",
+    "dfr19030902-01.2.10": "ppl:theodor-herzl",
+    "dfr19031210-01.2.11": "ppl:theodor-herzl",
+    "dfr19040110-01.2.11": "ppl:theodor-herzl",
+    "dfr19040119-01.2.7": "ppl:theodor-herzl",
+    "dfr19030506-01.2.12": "ppl:theodor-herzl",
+    "dfr19100907-01.2.20": "ppl:theodor-herzl",
+    "dfr19040705-01.2.13": "ppl:theodor-herzl",
+    "dfr19040204-01.2.4": "ppl:theodor-herzl",
+    "dfr19031229-01.2.5": "ppl:theodor-herzl",
+    "dfr19031012-01.2.9": "ppl:theodor-herzl",
+    "dfr19040110-01.2.1": "ppl:theodor-herzl",
+    "dfr19040405-01.2.14": "ppl:theodor-herzl",
+    "dfr19040822-01.2.8": "ppl:theodor-herzl",
+    "dfr19040918-01.2.7": "ppl:theodor-herzl",
+    "dfr19040913-01.2.1": "ppl:theodor-herzl",
+    "dfr19040726-01.2.1": "ppl:theodor-herzl",
+    "dfr19040719-01.2.10": "ppl:theodor-herzl",
+    "dfr19040304-01.2.1": "ppl:theodor-herzl",
+    "dfr19050726-01.2.3": "ppl:theodor-herzl",
+    "dfr19040608-01.2.15.1": "ppl:theodor-herzl",
+    "dfr19031108-01.2.9": "ppl:theodor-herzl",
+    "dfr19040428-01.2.7": "ppl:theodor-herzl",
+    "dfr19040601-01.2.28": "ppl:theodor-herzl",
+    "dfr19030826-01.2.8": "ppl:theodor-herzl",
+    "dfr19040819-01.2.10": "ppl:theodor-herzl",
+    "dfr19040914-01.2.13": "ppl:theodor-herzl",
+    "dfr19040309-01.2.10": "ppl:theodor-herzl",
+    "dfr19030902-01.2.2": "ppl:theodor-herzl",
+    "dfr19040228-01.2.6": "ppl:theodor-herzl",
+    "dfr19071125-01.2.7": "ppl:theodor-herzl",
+    "dfr19040705-01.2.10": "ppl:theodor-herzl",
+    "dfr19040711-01.2.5": "ppl:theodor-herzl",
+    "dfr19040727-01.2.8": "ppl:theodor-herzl",
+    "dfr19030906-01.2.3": "ppl:theodor-herzl",
+    "dfr19040824-01.2.13.2": "ppl:theodor-herzl",
+    "dfr19030901-01.2.5": "ppl:theodor-herzl",
+    "dfr19040729-01.2.11": "ppl:theodor-herzl",
+    "dfr19040727-01.2.9": "ppl:theodor-herzl",
+    "dfr19050813-01.2.17": "ppl:theodor-herzl",
+    "dfr19030827-01.2.12": "ppl:theodor-herzl",
+    "dfr19031012-01.2.14": "ppl:theodor-herzl",
+    "dfr19040705-01.2.3": "ppl:theodor-herzl",
+    "dfr19050905-01.2.13": "ppl:theodor-herzl",
+    "dfr19040318-01.2.1": "ppl:theodor-herzl",
+    "dfr19040803-01.2.12": "ppl:theodor-herzl",
+    "dfr19040819-01.2.12": "ppl:theodor-herzl",
+    "dfr19040915-01.2.9": "ppl:theodor-herzl",
+    "dfr19050120-01.2.12": "ppl:theodor-herzl",
+    "dfr19040714-01.2.1": "ppl:theodor-herzl",
+    "dfr19040421-01.2.1": "ppl:theodor-herzl",
+    "dfr19041103-01.2.6": "ppl:theodor-herzl",
+    "dfr19050525-01.2.14": "ppl:theodor-herzl",
+    "dfr19041216-01.2.16": "ppl:theodor-herzl",
+    "dfr19030508-01.2.13": "ppl:theodor-herzl",
+    "dfr19030702-01.2.11": "ppl:theodor-herzl",
+    "dfr19040726-01.2.10": "ppl:theodor-herzl",
+    "dfr19030916-01.2.3": "ppl:theodor-herzl",
+    "dfr19030831-01.2.10": "ppl:theodor-herzl",
+    "dfr19040824-01.2.1": "ppl:theodor-herzl",
+    "dfr19031022-01.2.6": "ppl:theodor-herzl",
+    "dfr19050816-01.2.5": "ppl:theodor-herzl",
+    "dfr19040710-01.2.13": "ppl:theodor-herzl",
+    "dfr19030828-01.2.5": "ppl:theodor-herzl",
+    "dfr19041207-01.2.2": "ppl:theodor-herzl",
+    "dfr19040101-01.2.12": "ppl:theodor-herzl",
+    "dfr19040725-01.2.7": "ppl:theodor-herzl",
+    "dfr19030828-01.2.8": "ppl:theodor-herzl",
+    "dfr19080826-01.2.8": "ppl:theodor-herzl",
+    "dfr19040103-01.2.2": "ppl:theodor-herzl",
+    "dfr19030914-01.2.4": "ppl:theodor-herzl",
+    "dfr19050113-01.2.2": "ppl:theodor-herzl",
+    "dfr19030819-01.2.5": "ppl:theodor-herzl",
+    "dfr19040111-01.2.13": "ppl:theodor-herzl",
+    "dfr19040202-01.2.7": "ppl:theodor-herzl",
+    "dfr19030708-01.2.9": "ppl:theodor-herzl",
+    "dfr19031223-01.2.5": "ppl:theodor-herzl",
+    "dfr19040226-01.2.3": "ppl:theodor-herzl",
+    "dfr19030909-01.2.9": "ppl:theodor-herzl",
+    "dfr19050102-01.2.11": "ppl:theodor-herzl",
+    "dfr19100523-01.2.18": "ppl:theodor-herzl",
+    "dfr19040718-01.2.11": "ppl:theodor-herzl",
+    "dfr19040522-01.2.23.1": "ppl:theodor-herzl",
+    "dfr19040818-01.2.13.1": "ppl:theodor-herzl",
+    "dfr19030831-01.2.7": "ppl:theodor-herzl",
+    "dfr19030830-01.2.26": "ppl:theodor-herzl",
+    "dfr19040707-01.2.7": "ppl:theodor-herzl",
+    "dfr19030901-01.2.10": "ppl:theodor-herzl",
+    "dfr19041018-01.2.13": "ppl:theodor-herzl",
+    "dfr19040228-01.2.20": "ppl:theodor-herzl",
+    "dfr19040908-01.2.10": "ppl:theodor-herzl"
+   }
+  },
+  {
+   "key": "קיסר",
+   "articles": {
+    "dfr19050501-01.2.11": "ppl:nicholas-ii-of-russia",
+    "dfr19050625-01.2.19": "ppl:nicholas-ii-of-russia",
+    "dfr19050702-01.2.4": "ppl:wilhelm-ii-german-emperor",
+    "dfr19051114-01.2.1": "ppl:nicholas-ii-of-russia",
+    "dfr19070828-01.2.14": "ppl:nicholas-ii-of-russia",
+    "unzerleben19090520-01.2.3": "ppl:nicholas-ii-of-russia",
+    "hyt19100116-01.2.13": "ppl:nicholas-ii-of-russia",
+    "hyt19100301-01.2.12": "ppl:nicholas-ii-of-russia",
+    "hyt19110404-01.2.15": "ppl:nicholas-ii-of-russia",
+    "hyt19110616-01.2.26": "ppl:nicholas-ii-of-russia",
+    "unzerleben19110619-01.2.2": "ppl:nicholas-ii-of-russia",
+    "hyt19110712-01.2.14": "ppl:puyi",
+    "hyt19110712-01.2.5": null,
+    "hyt19110719-01.2.4": "ppl:nicholas-ii-of-russia",
+    "hyt19110905-01.2.14": "ppl:nicholas-ii-of-russia",
+    "hyt19110914-01.2.5": "ppl:nicholas-ii-of-russia",
+    "hyt19110917-01.2.8": "ppl:nicholas-ii-of-russia",
+    "hyt19111026-01.2.5": null,
+    "hyt19111205-01.2.3": "ppl:nicholas-ii-of-russia",
+    "hyt19090304-01.2.13": "ppl:nicholas-ii-of-russia",
+    "unzerleben19080301-01.2.3": "ppl:nicholas-ii-of-russia"
+   }
+  },
+  {
+   "key": "שאה",
+   "articles": {
+    "dfr19061029-01.2.12": "ppl:mozaffar-ad-din-shah-qajar",
+    "unzerleben19080721-01.2.5": "ppl:mohammad-ali-shah-qajar",
+    "unzerleben19080724-01.2.2": "ppl:mohammad-ali-shah-qajar",
+    "unzerleben19090513-01.2.4": "ppl:mohammad-ali-shah-qajar",
+    "unzerleben19090630-01.2.3": "ppl:mohammad-ali-shah-qajar",
+    "unzerleben19090709-01.2.5": "ppl:mohammad-ali-shah-qajar",
+    "unzerleben19080519-01.2.5": "ppl:mohammad-ali-shah-qajar"
+   }
+  },
+  {
+   "key": "רובינשטיין",
+   "articles": {
+    "hyt19110824-01.2.8": "ppl:akiba-rubinstein",
+    "hyt19120311-01.2.15": "ppl:akiba-rubinstein",
+    "hyt19120628-01.2.25": null,
+    "dfr19030505-01.2.14": null,
+    "dfr19030914-01.2.4": null
+   }
+  },
+  {
+   "key": "שטיין",
+   "articles": {
+    "dfr19050922-01.2.6": null,
+    "unzerleben19081030-01.2.13": null,
+    "unzerleben19070707-01.2.14": null,
+    "dfr19030323-01.2.15": null
+   }
+  },
+  {
+   "key": "שמידט",
+   "articles": {
+    "dfr19060228-01.2.15": "ppl:pyotr-schmidt",
+    "dfr19060322-01.2.7": "ppl:pyotr-schmidt",
+    "hyt19111016-01.2.13": null,
+    "hyt19090722-01.2.2": null
+   }
+  },
+  {
+   "key": "רוזנטל",
+   "articles": {
+    "dfr19070409-01.2.8": "ppl:rosenthal-petersburg-1907",
+    "dfr19030826-01.2.27": "ppl:rosenthal-russian-zionist",
+    "dfr19030906-01.2.3": "ppl:rosenthal-russian-zionist"
+   }
+  },
+  {
+   "key": "רחל",
+   "articles": {
+    "unzerleben19101130-01.2.11": null,
+    "dfr19050321-01.2.2": null,
+    "dfr19030615-01.2.17": "ppl:rachel"
+   }
+  },
+  {
+   "key": "רמן",
+   "articles": {
+    "unzerleben19100701-01.2.13": "ppl:hermann-unzer-leben-columnist",
+    "dfr19091014-01.2.18": null
+   }
+  },
+  {
+   "key": "דר שוורץ",
+   "articles": {
+    "dfr19030820-01.2.10": "ppl:dr-schwartz-vilna",
+    "dfr19041130-01.2.13": "ppl:dr-schwartz-vienna"
+   }
+  },
+  {
+   "key": "שוורץ",
+   "articles": {
+    "unzerleben19100906-01.2.9": null,
+    "dfr19050525-01.2.14": null,
+    "unzerleben19100323-01.2.7": null
+   }
+  },
+  {
+   "key": "שיפוב",
+   "articles": {
+    "unzerleben19080205-01.2.4": null,
+    "dfr19080117-01.2.19.3": "ppl:ivan-shipov",
+    "dfr19051114-01.2.15": "ppl:dmitry-shipov"
+   }
+  }
+ ],
+ "drop": [
+  {
+   "key": "בת קול",
+   "why": "Hebrew idiom \"bat kol\" (heavenly voice) / unclear pen name, not an identifiable person"
+  },
+  {
+   "key": "קלמן",
+   "why": "first name of a grandfather mentioned inside a short story, no referent"
+  },
+  {
+   "key": "רודולף",
+   "why": "minor character in a serialized novel"
+  },
+  {
+   "key": "סופיה רוזנשטיין",
+   "why": "minor character in a humorous story"
+  },
+  {
+   "key": "רייזל",
+   "why": "minor character in a serialized novel"
+  },
+  {
+   "key": "שיינדל",
+   "why": "minor character in a humorous story"
+  },
+  {
+   "key": "שמעון",
+   "why": "placeholder name in a satirical piece"
+  },
+  {
+   "key": "שאול",
+   "why": "unspecified figure in a fictional dialogue feuilleton"
+  },
+  {
+   "key": "קזיוני רבינר",
+   "why": "title \"kazyonny ravvin\" (crown rabbi), not a name"
+  },
+  {
+   "key": "רשלען (העוזר של רפאל)",
+   "why": "minor character in a satirical piece (\"Raphael's assistant\")"
+  }
+ ]
+}

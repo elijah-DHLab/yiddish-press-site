@@ -1,0 +1,3003 @@
+{
+ "entities": [
+  {
+   "id": "grp:orthodox-jews",
+   "he": "יהודים אורתודוקסים",
+   "en": "Orthodox Judaism",
+   "keys": [
+    "אדוקים",
+    "יהודים אדוקים",
+    "דתיים",
+    "שומרי שבת",
+    "מחזיקי הדת",
+    "אורתודוקסים"
+   ]
+  },
+  {
+   "id": "grp:haredi-jews",
+   "he": "יהודים חרדים",
+   "en": "Haredi Judaism",
+   "keys": [
+    "חרדים"
+   ]
+  },
+  {
+   "id": "grp:ukrainians",
+   "he": "אוקראינים",
+   "en": "Ukrainians",
+   "keys": [
+    "אוקראינים"
+   ]
+  },
+  {
+   "id": "grp:ruthenians",
+   "he": "רותנים",
+   "en": "Ruthenians",
+   "keys": [
+    "רותנים",
+    "רוטנים"
+   ]
+  },
+  {
+   "id": "grp:intelligentsia",
+   "he": "אינטליגנציה",
+   "en": "Intelligentsia",
+   "keys": [
+    "אינטליגנציה לא יהודית"
+   ]
+  },
+  {
+   "id": "grp:assimilated-jews",
+   "he": "מתבוללים",
+   "en": "Jewish assimilation",
+   "keys": [
+    "אינטליגנציה היהודית המתבוללת",
+    "אינטליגנציה מתבוללת",
+    "אסימילטורים",
+    "אסימילנטים",
+    "אסימילציונים",
+    "יהודים דוברי גרמנית ליברלים"
+   ]
+  },
+  {
+   "id": "grp:anti-zionists",
+   "he": "אנטי ציונים",
+   "en": "Anti-Zionism",
+   "keys": [
+    "אנטי ציונים בטורקיה",
+    "אויבי הציונות",
+    "מתנגדי הציונות",
+    "יריבי הציונות",
+    "שונאי ציון"
+   ]
+  },
+  {
+   "id": "grp:antisemites",
+   "he": "אנטישמים",
+   "en": "Antisemitism",
+   "keys": [
+    "אויבי היהודים",
+    "אנטישמים בריטים"
+   ]
+  },
+  {
+   "id": "grp:pogromists",
+   "he": "פוגרומצ'יקים",
+   "en": "Pogrom",
+   "keys": [
+    "פורעים"
+   ]
+  },
+  {
+   "id": "grp:christians",
+   "he": "נוצרים",
+   "en": "Christians",
+   "keys": [
+    "נוצרים פרוגרסיבים"
+   ]
+  },
+  {
+   "id": "grp:priests",
+   "he": "כמרים",
+   "en": "Priest",
+   "keys": [
+    "כמרים נוצרים"
+   ]
+  },
+  {
+   "id": "grp:orthodox-priests",
+   "he": "כמרים אורתודוקסים",
+   "en": "Priesthood (Orthodox Church)",
+   "keys": [
+    "אנשי כמורה אורתודוקסית"
+   ]
+  },
+  {
+   "id": "grp:eastern-orthodox-christians",
+   "he": "נוצרים אורתודוקסים",
+   "en": "Eastern Orthodox Church",
+   "keys": [
+    "רוסים אורתודוקסים"
+   ]
+  },
+  {
+   "id": "grp:protestants",
+   "he": "פרוטסטנטים",
+   "en": "Protestantism",
+   "keys": [
+    "אוונגליסטים"
+   ]
+  },
+  {
+   "id": "grp:missionaries",
+   "he": "מיסיונרים",
+   "en": "Missionary",
+   "keys": [
+    "מיסיונרים אנגליים"
+   ]
+  },
+  {
+   "id": "grp:apostates",
+   "he": "משומדים",
+   "en": "Conversion from Judaism",
+   "keys": [
+    "מתנצרים",
+    "יהודים מומרים",
+    "יהודים מוטבלים"
+   ]
+  },
+  {
+   "id": "grp:jewish-free-thinkers",
+   "he": "יהודים חופשיים",
+   "en": "Jewish secularism",
+   "keys": [
+    "אפיקורסים",
+    "חילונים"
+   ]
+  },
+  {
+   "id": "grp:sephardi-jews",
+   "he": "יהודים ספרדים",
+   "en": "Sephardic Jews",
+   "keys": [
+    "יהודי ספרד",
+    "יהודים ספרדים פורטוגזים",
+    "יהודים פורטוגזים"
+   ]
+  },
+  {
+   "id": "grp:ashkenazi-jews",
+   "he": "אשכנזים",
+   "en": "Ashkenazi Jews",
+   "keys": [
+    "יהודים אשכנזים"
+   ]
+  },
+  {
+   "id": "grp:rabbis",
+   "he": "רבנים",
+   "en": "Rabbi",
+   "keys": [
+    "רבני וינה",
+    "רבני צרפת",
+    "רבנים איטלקים",
+    "רבנים גרמנים",
+    "רבנים גרמנים אורתודוקסים",
+    "רבנים הונגריים",
+    "רבנים ליטאים",
+    "רבנים רוסיים"
+   ]
+  },
+  {
+   "id": "grp:reform-rabbis",
+   "he": "רבנים רפורמיים",
+   "en": "Reform Judaism",
+   "keys": [
+    "רבנים רפורמים",
+    "רבנים רפורמים אמריקאים"
+   ]
+  },
+  {
+   "id": "grp:kohanim",
+   "he": "כוהנים",
+   "en": "Kohen",
+   "keys": [
+    "כהנים"
+   ]
+  },
+  {
+   "id": "grp:jewish-merchants",
+   "he": "סוחרים יהודים",
+   "en": "Jewish merchants",
+   "keys": [
+    "סוחרים וחנוונים",
+    "סוחרים יהודים קטנים",
+    "סוחרים קטנים",
+    "סוחרים ורוכלים עניים",
+    "סוחרים ואנשי אוויר"
+   ]
+  },
+  {
+   "id": "grp:butchers",
+   "he": "קצבים",
+   "en": "Butcher",
+   "keys": [
+    "קצבים יהודים"
+   ]
+  },
+  {
+   "id": "grp:jewish-bourgeoisie",
+   "he": "בורגנים יהודים",
+   "en": "Jewish bourgeoisie",
+   "keys": [
+    "בעלי בתים",
+    "בורגנות יהודית",
+    "בעלי בתים ציונים",
+    "בעלי בתים ובעלי מלאכה",
+    "מפלגות בורגניות יהודיות"
+   ]
+  },
+  {
+   "id": "grp:bourgeoisie",
+   "he": "בורגנות",
+   "en": "Bourgeoisie",
+   "keys": [
+    "בורגנים",
+    "מעמד הבינוני"
+   ]
+  },
+  {
+   "id": "grp:industrialists",
+   "he": "תעשיינים",
+   "en": "Industrialist",
+   "keys": [
+    "בעלי מפעלים יהודים",
+    "פבריקנטים"
+   ]
+  },
+  {
+   "id": "grp:jewish-capitalists",
+   "he": "קפיטליסטים יהודים",
+   "en": "Jewish capitalists",
+   "keys": [
+    "קפיטליסטים/עשירים יהודים"
+   ]
+  },
+  {
+   "id": "grp:american-jews",
+   "he": "יהודי אמריקה",
+   "en": "American Jews",
+   "keys": [
+    "יהודי ארצות הברית"
+   ]
+  },
+  {
+   "id": "grp:dutch-jews",
+   "he": "יהודי הולנד",
+   "en": "History of the Jews in the Netherlands",
+   "keys": [
+    "יהודים הולנדים"
+   ]
+  },
+  {
+   "id": "grp:mizrahi-jews",
+   "he": "יהודי המזרח",
+   "en": "Mizrahi Jews",
+   "keys": [
+    "יהודי בבל ומצרים"
+   ]
+  },
+  {
+   "id": "grp:bukharan-jews",
+   "he": "יהודים בוכרים",
+   "en": "Bukharan Jews",
+   "keys": [
+    "יהודי בוכרה"
+   ]
+  },
+  {
+   "id": "grp:bessarabian-jews",
+   "he": "יהודי בסרביה",
+   "en": "History of the Jews in Bessarabia",
+   "keys": [
+    "יהודי בסרביה והגוברנים הסמוכים"
+   ]
+  },
+  {
+   "id": "grp:jews-of-ottoman-palestine",
+   "he": "יהודי ארץ ישראל",
+   "en": "Old Yishuv",
+   "keys": [
+    "יהודי הארץ",
+    "יהודי פלשתינה",
+    "יישוב הישן",
+    "חלוקה יהודים",
+    "צירים פלשתינאים",
+    "יהודים דתיים בארץ ישראל"
+   ]
+  },
+  {
+   "id": "grp:jewish-settlers-in-palestine",
+   "he": "מתיישבים יהודים בארץ ישראל",
+   "en": "First Aliyah",
+   "keys": [
+    "יישוב החדש",
+    "מושבאים",
+    "מושבאים (קולוניסטים) מראשון לציון",
+    "מתיישבים צעירים",
+    "תושבי המושבות היהודיות בארץ ישראל",
+    "ראשונים"
+   ]
+  },
+  {
+   "id": "grp:jewish-agricultural-colonists",
+   "he": "מתיישבים חקלאיים יהודים",
+   "en": "Jewish agricultural colonies",
+   "keys": [
+    "איכרים יהודים",
+    "מתיישבים יהודים",
+    "קולוניסטים יהודים",
+    "מושבאים יהודים"
+   ]
+  },
+  {
+   "id": "grp:jewish-colonists-in-argentina",
+   "he": "מתיישבים יהודים בארגנטינה",
+   "en": "Jewish gauchos",
+   "keys": [
+    "מתיישבי קולוניות הברון הירש"
+   ]
+  },
+  {
+   "id": "grp:western-european-jews",
+   "he": "יהודי מערב אירופה",
+   "en": "Western European Jews",
+   "keys": [
+    "יהודי המערב",
+    "יהודי אירופה המערבית"
+   ]
+  },
+  {
+   "id": "grp:eastern-european-jews",
+   "he": "יהודי מזרח אירופה",
+   "en": "Eastern European Jews",
+   "keys": [
+    "יהודי מזרח",
+    "יהודים רוסים ופולנים",
+    "יהודים רוסים פולנים",
+    "יהודים רוסים, פולנים ורומנים בצרפת"
+   ]
+  },
+  {
+   "id": "grp:litvaks",
+   "he": "ליטוואקים",
+   "en": "Litvaks",
+   "keys": [
+    "יהודי ליטא",
+    "יהודים ליטאים",
+    "ליטבקים"
+   ]
+  },
+  {
+   "id": "grp:french-jews",
+   "he": "יהודי צרפת",
+   "en": "History of the Jews in France",
+   "keys": [
+    "יהודי צרפת ואיטליה"
+   ]
+  },
+  {
+   "id": "grp:russian-jews",
+   "he": "יהודי רוסיה",
+   "en": "History of the Jews in Russia",
+   "keys": [
+    "יהודי רוסיה ורומניה",
+    "יהודי תחום המושב"
+   ]
+  },
+  {
+   "id": "grp:turkish-jews",
+   "he": "יהודי טורקיה",
+   "en": "History of the Jews in Turkey",
+   "keys": [
+    "יהודי תורכיה",
+    "יהודים טורקיים",
+    "יהודים תושבי טורקיה"
+   ]
+  },
+  {
+   "id": "grp:jews",
+   "he": "יהודים",
+   "en": "Jews",
+   "keys": [
+    "יהודים זרים",
+    "יהודים כעם",
+    "עם היהודי",
+    "אוכלוסייה היהודית",
+    "עם ישראל",
+    "כלל ישראל",
+    "קהילות יהודיות"
+   ]
+  },
+  {
+   "id": "grp:jewish-nationalists",
+   "he": "לאומנים יהודים",
+   "en": "Jewish nationalism",
+   "keys": [
+    "יהודים הלאומיים",
+    "לאומיים",
+    "לאומיים יהודים",
+    "נציונליסטים יהודים"
+   ]
+  },
+  {
+   "id": "grp:liberals",
+   "he": "ליברלים",
+   "en": "Liberalism",
+   "keys": [
+    "יהודים ליברלים רדיקליים",
+    "ליברלים והשמרנים הגרמנים"
+   ]
+  },
+  {
+   "id": "grp:jewish-emigrants",
+   "he": "מהגרים יהודים",
+   "en": "Jewish emigration",
+   "keys": [
+    "יהודים מהגרים",
+    "יהודים מהגרים באנגליה",
+    "מהגרים יהודים בלונדון",
+    "מהגרים יהודים בצרפת"
+   ]
+  },
+  {
+   "id": "grp:jewish-emigrants-from-russia",
+   "he": "מהגרים יהודים מרוסיה",
+   "en": "Jewish emigration from the Russian Empire",
+   "keys": [
+    "מהגרים יהודים רוסים",
+    "מהגרים יהודים רוסים ופולנים",
+    "מהגרים וסטודנטים יהודים רוסים"
+   ]
+  },
+  {
+   "id": "grp:emigrants",
+   "he": "מהגרים",
+   "en": "Emigration",
+   "keys": [
+    "מהגרים זרים",
+    "מהגרים אנגלים",
+    "נשים ונערות מהגרות"
+   ]
+  },
+  {
+   "id": "grp:kishinev-orphans",
+   "he": "יתומי פוגרום קישינב",
+   "en": "Kishinev pogrom orphans",
+   "keys": [
+    "יתומי קישינב"
+   ]
+  },
+  {
+   "id": "grp:jewish-refugees",
+   "he": "פליטים יהודים",
+   "en": "Jewish refugees",
+   "keys": [
+    "פליטי הפוגרום"
+   ]
+  },
+  {
+   "id": "grp:women-and-children",
+   "he": "נשים וילדים",
+   "en": "Women and children",
+   "keys": [
+    "אלמנות ויתומים"
+   ]
+  },
+  {
+   "id": "grp:orphans",
+   "he": "יתומים",
+   "en": "Orphan",
+   "keys": [
+    "יתומים",
+    "יתומים יהודים"
+   ]
+  },
+  {
+   "id": "grp:jewish-youth",
+   "he": "נוער יהודי",
+   "en": "Jewish youth",
+   "keys": [
+    "ילדי חדר",
+    "נוער היהודי",
+    "נוער יהודי ברוסיה",
+    "נוער לומד",
+    "צעירים",
+    "צעירים יהודים",
+    "צעירים יהודים ממערב אירופה"
+   ]
+  },
+  {
+   "id": "grp:maskilim",
+   "he": "משכילים",
+   "en": "Haskalah",
+   "keys": [
+    "צעירים משכילים"
+   ]
+  },
+  {
+   "id": "grp:jewish-students",
+   "he": "סטודנטים יהודים",
+   "en": "Jewish students",
+   "keys": [
+    "נוער אקדמאי יהודי",
+    "נוער סטודנטיאלי יהודי",
+    "סטודענטים יהודים",
+    "סטודנטים יהודים בברלין",
+    "סטודנטים יהודים רוסים",
+    "סטודנטים יהודים רוסים לא ציונים"
+   ]
+  },
+  {
+   "id": "grp:students",
+   "he": "סטודנטים",
+   "en": "Student",
+   "keys": [
+    "גימנזיסטים",
+    "תלמידים",
+    "סטודנטים חופשיים"
+   ]
+  },
+  {
+   "id": "grp:jewish-reservists",
+   "he": "יהודים במילואים",
+   "en": "Jewish reservists",
+   "keys": [
+    "חיילי מילואים יהודים"
+   ]
+  },
+  {
+   "id": "grp:jewish-women",
+   "he": "נשים יהודיות",
+   "en": "Jewish women",
+   "keys": [
+    "עקרות בית יהודיות",
+    "בנות ישראל"
+   ]
+  },
+  {
+   "id": "grp:jewish-workers",
+   "he": "פועלים יהודים",
+   "en": "Jewish workers",
+   "keys": [
+    "פועלות יהודיות",
+    "פרולטריון יהודי",
+    "פרולטריון נודד יהודי"
+   ]
+  },
+  {
+   "id": "grp:workers",
+   "he": "פועלים",
+   "en": "Working class",
+   "keys": [
+    "פרולטרים",
+    "מעמד הפועלים",
+    "עובדים",
+    "פועלים לבנים"
+   ]
+  },
+  {
+   "id": "grp:peasants",
+   "he": "איכרים",
+   "en": "Peasant",
+   "keys": [
+    "איכרים ליטאים"
+   ]
+  },
+  {
+   "id": "grp:africans",
+   "he": "אפריקנים",
+   "en": "Black people",
+   "keys": [
+    "שחורים באפריקה",
+    "עמים שחורים",
+    "שבטי אפריקה",
+    "בני הילידים באפריקה",
+    "תושבים שחורים אפריקאים",
+    "שבטים אפריקאיים",
+    "קאפרים",
+    "קפרים"
+   ]
+  },
+  {
+   "id": "grp:english",
+   "he": "אנגלים",
+   "en": "English people",
+   "keys": [
+    "תושבים אנגלים",
+    "דירקטורים אנגלים"
+   ]
+  },
+  {
+   "id": "grp:latvians",
+   "he": "לטבים",
+   "en": "Latvians",
+   "keys": [
+    "לטישים"
+   ]
+  },
+  {
+   "id": "grp:ancient-romans",
+   "he": "רומאים",
+   "en": "Ancient Rome",
+   "keys": [
+    "רומיים"
+   ]
+  },
+  {
+   "id": "grp:inorodtsy",
+   "he": "אינורודצי",
+   "en": "Inorodtsy",
+   "keys": [
+    "עמים לא רוסיים",
+    "אוכלוסייה לא רוסית"
+   ]
+  },
+  {
+   "id": "grp:national-minorities",
+   "he": "מיעוטים לאומיים",
+   "en": "National minority",
+   "keys": [
+    "עמים מדוכאים"
+   ]
+  },
+  {
+   "id": "grp:peoples-of-turkey",
+   "he": "עמי טורקיה",
+   "en": "Ethnic groups in the Ottoman Empire",
+   "keys": [
+    "לאומים באימפריה העותמאנית",
+    "עמים עותמאניים"
+   ]
+  },
+  {
+   "id": "grp:europeans",
+   "he": "אירופאים",
+   "en": "Europeans",
+   "keys": [
+    "עמי אירופה",
+    "עמים אירופיים"
+   ]
+  },
+  {
+   "id": "grp:foreigners",
+   "he": "זרים",
+   "en": "Foreigners",
+   "keys": [
+    "עמים זרים"
+   ]
+  },
+  {
+   "id": "grp:nationalists",
+   "he": "לאומנים",
+   "en": "Nationalism",
+   "keys": [
+    "לאומנים גליצאים"
+   ]
+  },
+  {
+   "id": "grp:revolutionaries",
+   "he": "מהפכנים",
+   "en": "Revolutionary",
+   "keys": [
+    "מהפכנים ורֵאקציונרים"
+   ]
+  },
+  {
+   "id": "grp:nobility",
+   "he": "אצולה",
+   "en": "Nobility",
+   "keys": [
+    "אצולה אירופית"
+   ]
+  },
+  {
+   "id": "grp:russian-nobility",
+   "he": "דבוריאנים",
+   "en": "Russian nobility",
+   "keys": [
+    "אצילים מוסקבאים"
+   ]
+  },
+  {
+   "id": "grp:german-nobility",
+   "he": "אצולה גרמנית",
+   "en": "German nobility",
+   "keys": [
+    "אריסטוקרטיה גרמנית"
+   ]
+  },
+  {
+   "id": "grp:polish-nobility",
+   "he": "שלאכטה",
+   "en": "Szlachta",
+   "keys": [
+    "פריצים",
+    "פריצים פולנים"
+   ]
+  },
+  {
+   "id": "grp:ottomans",
+   "he": "עות'מאנים",
+   "en": "Ottoman Turks",
+   "keys": [
+    "טורקים עותמאנים"
+   ]
+  },
+  {
+   "id": "grp:turkish-subjects",
+   "he": "נתינים טורקים",
+   "en": "Ottoman nationality",
+   "keys": [
+    "נתינים טורקיים"
+   ]
+  },
+  {
+   "id": "grp:young-turks",
+   "he": "טורקים צעירים",
+   "en": "Young Turks",
+   "keys": [
+    "צעירי טורקיה",
+    "צעירים הטורקים"
+   ]
+  },
+  {
+   "id": "grp:russians",
+   "he": "רוסים",
+   "en": "Russians",
+   "keys": [
+    "נוסעים רוסים",
+    "עם הרוסי"
+   ]
+  },
+  {
+   "id": "grp:russian-nationalists",
+   "he": "לאומנים רוסים",
+   "en": "Russian nationalism",
+   "keys": [
+    "אנשי הימין הרוסי"
+   ]
+  },
+  {
+   "id": "grp:political-right",
+   "he": "הימין",
+   "en": "Right-wing politics",
+   "keys": [
+    "ימין הקיצוני"
+   ]
+  },
+  {
+   "id": "grp:persian-cossacks",
+   "he": "קוזקים פרסיים",
+   "en": "Persian Cossack Brigade",
+   "keys": [
+    "קוזקים פרסיים"
+   ]
+  },
+  {
+   "id": "grp:german-colonists",
+   "he": "מתיישבים גרמנים",
+   "en": "German colonists",
+   "keys": [
+    "קולוניסטים גרמנים"
+   ]
+  },
+  {
+   "id": "grp:rothschild-family",
+   "he": "משפחת רוטשילד",
+   "en": "Rothschild family",
+   "keys": [
+    "משפחת רוטשילד",
+    "רוטשילדים"
+   ]
+  },
+  {
+   "id": "grp:jewish-public-figures",
+   "he": "פעילי ציבור יהודים",
+   "en": "Jewish communal leaders",
+   "keys": [
+    "נציגי הקהילות",
+    "עסקנים יהודיים",
+    "פרנסים ורבנות"
+   ]
+  },
+  {
+   "id": "grp:journalists",
+   "he": "עיתונאים",
+   "en": "Journalist",
+   "keys": [
+    "עיתונאים אנגליים",
+    "עיתונות פולנית"
+   ]
+  },
+  {
+   "id": "grp:zionists",
+   "he": "ציונים",
+   "en": "Zionism",
+   "keys": [
+    "ציונים באודסה ובווינה",
+    "ציונים ניטרליים",
+    "ציונים כשרים"
+   ]
+  },
+  {
+   "id": "grp:german-zionists",
+   "he": "ציונים גרמנים",
+   "en": "Zionism in Germany",
+   "keys": [
+    "ציונים גרמניים",
+    "ציונים ברלינאים",
+    "צירים גרמנים"
+   ]
+  },
+  {
+   "id": "grp:territorialists",
+   "he": "טריטוריאליסטים",
+   "en": "Jewish Territorialism",
+   "keys": [
+    "טריטוריאליסטים פרולטריים"
+   ]
+  },
+  {
+   "id": "org:general-jewish-labour-bund",
+   "he": "הבונד",
+   "en": "General Jewish Labour Bund",
+   "keys": [
+    "בונדאים",
+    "בונדיסטים",
+    "בונדאים מהפכנים"
+   ]
+  },
+  {
+   "id": "org:union-of-the-russian-people",
+   "he": "איגוד העם הרוסי",
+   "en": "Union of the Russian People",
+   "keys": [
+    "אנשי האיחוד",
+    "חברי ברית העם הרוסי"
+   ]
+  },
+  {
+   "id": "org:black-hundreds",
+   "he": "המאות השחורות",
+   "en": "Black Hundreds",
+   "keys": [
+    "שחורי מאות",
+    "רוסים אמיתיים",
+    "רוסים האמיתיים"
+   ]
+  },
+  {
+   "id": "org:bnai-brith",
+   "he": "בני ברית",
+   "en": "B'nai B'rith",
+   "keys": [
+    "חברי בני ברית"
+   ]
+  },
+  {
+   "id": "org:socialist-revolutionary-party",
+   "he": "מפלגת הסוציאליסטים-המהפכנים",
+   "en": "Socialist Revolutionary Party",
+   "keys": [
+    "סוציאל רבולוציונרים"
+   ]
+  },
+  {
+   "id": "org:polish-socialist-party",
+   "he": "המפלגה הסוציאליסטית הפולנית",
+   "en": "Polish Socialist Party",
+   "keys": [
+    "סוציאליסטים פולנים"
+   ]
+  },
+  {
+   "id": "grp:ugandists",
+   "he": "אוגנדיסטים",
+   "en": "Ugandists",
+   "desc": "supporters of the British East Africa (Uganda) settlement scheme at the 6th Zionist Congress, 1903 (the 'Ja-Sager')",
+   "kind": "political faction",
+   "parent": "grp:zionists",
+   "keys": [
+    "אוגנדיסטים",
+    "אומרי הן",
+    "יא זאגער",
+    "תומכי ההצעה",
+    "תומכי אפריקה",
+    "תומכי תוכנית אוגנדה",
+    "תומכי תכנית אפריקה",
+    "מגינים"
+   ]
+  },
+  {
+   "id": "grp:tziyonei-tziyon",
+   "he": "ציוני ציון",
+   "en": "Tziyonei Tziyon",
+   "desc": "Zion Zionists: opponents of the Uganda scheme (the 'Nein-Sager' of the 6th Zionist Congress, 1903), insisting on Palestine only",
+   "kind": "political faction",
+   "parent": "grp:zionists",
+   "keys": [
+    "ציוני ציון",
+    "ציונים ציון",
+    "ציוניסטים ציוניים",
+    "אומרי הלא",
+    "אומרי הלאו",
+    "אומרי לא",
+    "מתנגדי אוגנדה",
+    "מתנגדי ההצעה",
+    "מתנגדי תוכנית אוגנדה",
+    "מתנגדי תוכנית אפריקה",
+    "מתנגדי תכנית אפריקה",
+    "ניין זאגער",
+    "נין זאגער",
+    "אנטי אוגנדיסטים",
+    "מוחי אוגנדה",
+    "פלשתינאים",
+    "ציוני ארץ ישראל",
+    "אידיאליסטים",
+    "ציונים האידיאליסטים",
+    "ציונים טהורים"
+   ]
+  },
+  {
+   "id": "grp:political-zionists",
+   "he": "ציונים מדיניים",
+   "en": "Political Zionism",
+   "desc": "political Zionists (Herzlian diplomatic Zionism; 'realists', 'charterists')",
+   "kind": "political current",
+   "parent": "grp:zionists",
+   "keys": [
+    "ציונים מדיניים",
+    "ציונים פוליטיים",
+    "ציונים הפוליטיים",
+    "ציונים הפוליטיים הצרופים",
+    "ריאליסטים",
+    "רצליסטים",
+    "צרטריסטים",
+    "ימין והפוליטיקאים בציונות"
+   ]
+  },
+  {
+   "id": "grp:practical-zionists",
+   "he": "ציונים מעשיים",
+   "en": "Practical Zionism",
+   "desc": "practical Zionists, favouring settlement work in Palestine",
+   "kind": "political current",
+   "parent": "grp:zionists",
+   "keys": [
+    "ציונים מעשיים"
+   ]
+  },
+  {
+   "id": "grp:cultural-zionists",
+   "he": "ציונים תרבותיים",
+   "en": "Cultural Zionism",
+   "desc": "cultural (spiritual) Zionists, followers of Ahad Ha'am",
+   "kind": "political current",
+   "parent": "grp:zionists",
+   "keys": [
+    "ציונים תרבותיים",
+    "אחד העמיסטים"
+   ]
+  },
+  {
+   "id": "grp:secular-zionists",
+   "he": "ציונים חופשיים",
+   "en": "Secular Zionists",
+   "desc": "non-religious ('free') Zionists, as opposed to Mizrachi",
+   "kind": "political current",
+   "parent": "grp:zionists",
+   "keys": [
+    "ציונים חופשיים",
+    "ציונים חילוניים"
+   ]
+  },
+  {
+   "id": "grp:russian-zionists",
+   "he": "ציונים רוסים",
+   "en": "Zionism in the Russian Empire",
+   "desc": "Zionists of the Russian Empire and their delegates at the Zionist congresses",
+   "kind": "national group",
+   "parent": "grp:zionists",
+   "keys": [
+    "ציונים רוסים",
+    "ציונים רוסיים",
+    "ציונים בפטרבורג",
+    "ציונים פטרבורגיים",
+    "ציונים ברוסיה",
+    "מורשים (צירים) רוסים",
+    "צירים רוסים",
+    "צירים רוסים בקונגרס",
+    "נציגים רוסים",
+    "נציגים ציוניים רוסים",
+    "חברים רוסיים",
+    "חברים רוסיים בהנהגה הציונית"
+   ]
+  },
+  {
+   "id": "grp:murshim",
+   "he": "מורשים",
+   "en": "Murshim",
+   "desc": "the regional plenipotentiaries (murshim) of Russian Zionism, who led the 1903-04 opposition to the Uganda scheme (Kharkov conference)",
+   "kind": "political body",
+   "parent": "grp:russian-zionists",
+   "keys": [
+    "מורשים",
+    "נאמנים רוסים",
+    "מורשים (נציגים) רוסים",
+    "נציגים"
+   ]
+  },
+  {
+   "id": "grp:zionist-congress-delegates",
+   "he": "צירי הקונגרס הציוני",
+   "en": "Zionist Congress delegates",
+   "desc": "delegates to the Zionist Congresses",
+   "kind": "delegates",
+   "parent": "grp:zionists",
+   "keys": [
+    "צירי הקונגרס",
+    "צירי הקונגרס הציוני",
+    "צירים",
+    "נציגי הקונגרס",
+    "נציגים בקונגרס",
+    "דלגטים ואורחים",
+    "משלחים",
+    "נציגים ומורשים ציוניים",
+    "צירים ציוניים"
+   ]
+  },
+  {
+   "id": "grp:western-european-zionists",
+   "he": "ציוני מערב אירופה",
+   "en": "Western European Zionists",
+   "desc": "Zionists from Western and Central Europe",
+   "kind": "regional group",
+   "parent": "grp:zionists",
+   "keys": [
+    "ציוני המערב",
+    "ציוני מערב אירופה",
+    "ציונים ממערב אירופה",
+    "ציונים מערב אירופאים",
+    "נציגי מערב אירופה",
+    "ציונים מחוץ לרוסיה",
+    "ציונים זרים",
+    "צירים גרמנים, אוסטרים, אנגלים, איטלקים וצרפתים"
+   ]
+  },
+  {
+   "id": "grp:austrian-zionists",
+   "he": "ציונים אוסטרים",
+   "en": "Zionism in Austria",
+   "desc": "Austrian Zionists",
+   "kind": "national group",
+   "parent": "grp:western-european-zionists",
+   "keys": [
+    "ציונים אוסטריים",
+    "ציונים אוסטרים",
+    "ציונים ווינאים",
+    "ציונים וינאים",
+    "צירים אוסטריים",
+    "צירים אוסטרים"
+   ]
+  },
+  {
+   "id": "grp:american-zionists",
+   "he": "ציונים אמריקאים",
+   "en": "Zionism in the United States",
+   "desc": "American Zionists",
+   "kind": "national group",
+   "parent": "grp:zionists",
+   "keys": [
+    "ציונים אמריקאים",
+    "ציונים אמריקאנים",
+    "ציונים אמריקנים",
+    "צירים אמריקאים"
+   ]
+  },
+  {
+   "id": "grp:british-zionists",
+   "he": "ציונים אנגלים",
+   "en": "Zionism in the United Kingdom",
+   "desc": "British (English) Zionists",
+   "kind": "national group",
+   "parent": "grp:western-european-zionists",
+   "keys": [
+    "ציונים אנגליים",
+    "ציונים אנגלים",
+    "צירים אנגלים",
+    "צירים אנגלים ואמריקאים"
+   ]
+  },
+  {
+   "id": "grp:italian-zionists",
+   "he": "ציונים איטלקים",
+   "en": "Italian Zionists",
+   "desc": "Zionists of Italy",
+   "kind": "national group",
+   "parent": "grp:western-european-zionists",
+   "keys": [
+    "ציונים איטלקים"
+   ]
+  },
+  {
+   "id": "grp:belgian-zionists",
+   "he": "ציונים בלגים",
+   "en": "Belgian Zionists",
+   "desc": "Zionists of Belgium",
+   "kind": "national group",
+   "parent": "grp:western-european-zionists",
+   "keys": [
+    "ציונים בלגים"
+   ]
+  },
+  {
+   "id": "grp:danish-zionists",
+   "he": "ציונים דנים",
+   "en": "Danish Zionists",
+   "desc": "Zionists of Denmark",
+   "kind": "national group",
+   "parent": "grp:western-european-zionists",
+   "keys": [
+    "ציונים דנים"
+   ]
+  },
+  {
+   "id": "grp:french-zionists",
+   "he": "ציונים צרפתים",
+   "en": "French Zionists",
+   "desc": "Zionists of France",
+   "kind": "national group",
+   "parent": "grp:western-european-zionists",
+   "keys": [
+    "ציונים צרפתים"
+   ]
+  },
+  {
+   "id": "grp:swiss-zionists",
+   "he": "ציונים שווייצרים",
+   "en": "Swiss Zionists",
+   "desc": "Zionists of Switzerland",
+   "kind": "national group",
+   "parent": "grp:western-european-zionists",
+   "keys": [
+    "ציונים שוויצרים"
+   ]
+  },
+  {
+   "id": "grp:romanian-zionists",
+   "he": "ציונים רומנים",
+   "en": "Zionism in Romania",
+   "desc": "Zionists of Romania",
+   "kind": "national group",
+   "parent": "grp:zionists",
+   "keys": [
+    "ציונים רומנים"
+   ]
+  },
+  {
+   "id": "grp:polish-zionists",
+   "he": "ציונים פולנים",
+   "en": "Polish Zionists",
+   "desc": "Zionists of Congress Poland",
+   "kind": "national group",
+   "parent": "grp:zionists",
+   "keys": [
+    "ציונים פולנים"
+   ]
+  },
+  {
+   "id": "grp:galician-zionists",
+   "he": "ציונים גליציאנים",
+   "en": "Galician Zionists",
+   "desc": "Zionists of Galicia (Austria)",
+   "kind": "national group",
+   "parent": "grp:austrian-zionists",
+   "keys": [
+    "ציונים גליציאנים"
+   ]
+  },
+  {
+   "id": "grp:south-african-zionists",
+   "he": "ציונים בדרום אפריקה",
+   "en": "Zionism in South Africa",
+   "desc": "Zionists of South Africa",
+   "kind": "national group",
+   "parent": "grp:zionists",
+   "keys": [
+    "ציונים אפריקנים"
+   ]
+  },
+  {
+   "id": "grp:zionist-students",
+   "he": "סטודנטים ציונים",
+   "en": "Zionist students",
+   "desc": "Zionist university students",
+   "kind": "students",
+   "parent": "grp:zionists",
+   "keys": [
+    "סטודנטים ציונים"
+   ]
+  },
+  {
+   "id": "grp:zionist-youth",
+   "he": "נוער ציוני",
+   "en": "Zionist youth",
+   "desc": "young Zionists",
+   "kind": "youth",
+   "parent": "grp:zionists",
+   "keys": [
+    "נוער ציוני",
+    "צעירים ציונים",
+    "ציונים צעירים"
+   ]
+  },
+  {
+   "id": "grp:zionist-women",
+   "he": "נשים ציוניות",
+   "en": "Zionist women",
+   "desc": "women active in the Zionist movement",
+   "kind": "women",
+   "parent": "grp:zionists",
+   "keys": [
+    "נשים ציוניות",
+    "נשים צירות"
+   ]
+  },
+  {
+   "id": "grp:shekel-payers",
+   "he": "משלמי השקל",
+   "en": "Shekel payers",
+   "desc": "members of the Zionist Organization who paid the shekel (voters for the Congress)",
+   "kind": "members",
+   "parent": "grp:zionists",
+   "keys": [
+    "משלמי שקל",
+    "שקל ציונים"
+   ]
+  },
+  {
+   "id": "grp:non-zionists",
+   "he": "לא ציונים",
+   "en": "Non-Zionists",
+   "desc": "Jews who did not join the Zionist movement",
+   "kind": "political current",
+   "parent": "grp:jews",
+   "keys": [
+    "לא ציונים",
+    "לא ציונים בעלי הלך רוח לאומי",
+    "סקפטיקנים יהודים"
+   ]
+  },
+  {
+   "id": "org:mizrachi-religious-zionism",
+   "he": "המזרחי",
+   "en": "Mizrachi (religious Zionism)",
+   "desc": "religious Zionist movement founded 1902 in Vilna by Rabbi Isaac Jacob Reines",
+   "kind": "movement",
+   "country": "pl:russian-empire",
+   "keys": [
+    "מזרחי",
+    "מזרחיים",
+    "מזרחים",
+    "מזרחיסטים",
+    "מזרחיסטים רוסיים",
+    "אנשי המזרחי",
+    "ציונים דתיים",
+    "ציונים אורתודוקסים"
+   ]
+  },
+  {
+   "id": "org:hovevei-zion",
+   "he": "חובבי ציון",
+   "en": "Hovevei Zion",
+   "desc": "proto-Zionist movement founded 1881-84 (Odessa Committee)",
+   "kind": "movement",
+   "country": "pl:russian-empire",
+   "keys": [
+    "חובבי ציון",
+    "חובבים"
+   ]
+  },
+  {
+   "id": "org:poale-zion",
+   "he": "פועלי ציון",
+   "en": "Poale Zion",
+   "desc": "Marxist-Zionist Jewish workers' movement",
+   "kind": "party",
+   "country": "pl:russian-empire",
+   "keys": [
+    "פועלי ציון",
+    "פועלים ציוניים",
+    "פועלים ציונים",
+    "ציונים שמאליים"
+   ]
+  },
+  {
+   "id": "org:zionist-socialist-workers-party",
+   "he": "ציונים סוציאליסטים",
+   "en": "Zionist Socialist Workers Party",
+   "desc": "territorialist socialist Jewish party in Russia (SS), founded 1905",
+   "kind": "party",
+   "country": "pl:russian-empire",
+   "keys": [
+    "ציונים סוציאליסטים",
+    "סוציאליסטים ציוניים"
+   ]
+  },
+  {
+   "id": "org:democratic-fraction",
+   "he": "הפרקציה הדמוקרטית",
+   "en": "Democratic Fraction",
+   "desc": "opposition faction within the Zionist movement led by Leo Motzkin and Chaim Weizmann (1901-1904)",
+   "kind": "political faction",
+   "country": "pl:russian-empire",
+   "keys": []
+  },
+  {
+   "id": "org:union-of-socialists-revolutionaries-maximalists",
+   "he": "הסוציאליסטים-המהפכנים המקסימליסטים",
+   "en": "Union of Socialists-Revolutionaries Maximalists",
+   "desc": "Russian radical revolutionary group split from the SR party (1906)",
+   "kind": "party",
+   "country": "pl:russian-empire",
+   "keys": [
+    "מקסימליסטים"
+   ]
+  },
+  {
+   "id": "grp:hasidic-rebbes",
+   "he": "אדמו\"רים",
+   "en": "Rebbe",
+   "desc": "Hasidic rebbes (admorim)",
+   "kind": "religious leaders",
+   "parent": "grp:hasidim",
+   "keys": [
+    "אדמורים"
+   ]
+  },
+  {
+   "id": "grp:chabad",
+   "he": "חסידות חב\"ד",
+   "en": "Chabad",
+   "desc": "Chabad-Lubavitch Hasidim",
+   "kind": "hasidic group",
+   "parent": "grp:hasidim",
+   "keys": [
+    "חסידי חבד"
+   ]
+  },
+  {
+   "id": "grp:rotmistrivka-hasidim",
+   "he": "חסידי רוטמיסטרובקה",
+   "en": "Rotmistrivka Hasidim",
+   "desc": "Hasidim of the Rotmistrivka (Twersky) dynasty",
+   "kind": "hasidic group",
+   "parent": "grp:hasidim",
+   "keys": [
+    "חסידי רחמיסטרובקה"
+   ]
+  },
+  {
+   "id": "grp:getzelists",
+   "he": "חסידי הרב גצל",
+   "en": "Getzelists",
+   "desc": "followers of Rabbi Getzel in Bialystok, opponents of Zionism (1903)",
+   "kind": "religious faction",
+   "parent": "grp:orthodox-jews",
+   "keys": [
+    "גצליסטים"
+   ]
+  },
+  {
+   "id": "grp:misnagdim",
+   "he": "מתנגדים",
+   "en": "Misnagdim",
+   "desc": "Lithuanian-style opponents of Hasidism",
+   "kind": "religious group",
+   "parent": "grp:jews",
+   "keys": []
+  },
+  {
+   "id": "grp:protestrabbiner",
+   "he": "רבני המחאה",
+   "en": "Protestrabbiner",
+   "desc": "German rabbis who publicly protested against holding the First Zionist Congress in Munich (1897)",
+   "kind": "rabbis",
+   "parent": "grp:rabbis",
+   "keys": [
+    "רבני המחאה בגרמניה"
+   ]
+  },
+  {
+   "id": "grp:crown-rabbis",
+   "he": "רבנים מטעם",
+   "en": "Crown rabbi",
+   "desc": "government-appointed rabbis in the Russian Empire",
+   "kind": "rabbis",
+   "parent": "grp:rabbis",
+   "keys": [
+    "רבנים מטעם הממשלה"
+   ]
+  },
+  {
+   "id": "grp:torah-scholars",
+   "he": "תלמידי חכמים",
+   "en": "Talmid chacham",
+   "desc": "Torah scholars",
+   "kind": "scholars",
+   "parent": "grp:jews",
+   "keys": [
+    "תלמידי חכמים"
+   ]
+  },
+  {
+   "id": "grp:yeshiva-students",
+   "he": "בחורי ישיבה",
+   "en": "Yeshiva students",
+   "desc": "students of yeshivas",
+   "kind": "students",
+   "parent": "grp:jews",
+   "keys": [
+    "בחורי ישיבה",
+    "תלמידי ישיבה",
+    "תלמידי ישיבות"
+   ]
+  },
+  {
+   "id": "grp:melamdim",
+   "he": "מלמדים",
+   "en": "Melamed",
+   "desc": "teachers in traditional heders",
+   "kind": "teachers",
+   "parent": "grp:jews",
+   "keys": [
+    "מלמדים",
+    "מלמדים ומורים יהודים"
+   ]
+  },
+  {
+   "id": "grp:hazzanim",
+   "he": "חזנים",
+   "en": "Hazzan",
+   "desc": "Jewish cantors",
+   "kind": "cantors",
+   "parent": "grp:jews",
+   "keys": [
+    "חזנים"
+   ]
+  },
+  {
+   "id": "grp:shochtim",
+   "he": "שוחטים",
+   "en": "Shochet",
+   "desc": "Jewish ritual slaughterers",
+   "kind": "occupation",
+   "parent": "grp:jews",
+   "keys": [
+    "שוחטים"
+   ]
+  },
+  {
+   "id": "grp:maggidim",
+   "he": "מגידים",
+   "en": "Maggid",
+   "desc": "itinerant Jewish preachers",
+   "kind": "preachers",
+   "parent": "grp:jews",
+   "keys": [
+    "מגידים",
+    "מגידים ומשכילים"
+   ]
+  },
+  {
+   "id": "grp:gabbaim",
+   "he": "גבאים",
+   "en": "Gabbai",
+   "desc": "synagogue and communal wardens",
+   "kind": "communal officials",
+   "parent": "grp:jews",
+   "keys": [
+    "גבאים",
+    "גבאים ובעלי בתים"
+   ]
+  },
+  {
+   "id": "grp:jewish-teachers",
+   "he": "מורים יהודים",
+   "en": "Jewish teachers",
+   "desc": "Jewish schoolteachers",
+   "kind": "teachers",
+   "parent": "grp:jews",
+   "keys": [
+    "מורים יהודים",
+    "מורים ומורות",
+    "מורים ופרופסורים יהודים",
+    "מורים לאומיים",
+    "מורים עממיים"
+   ]
+  },
+  {
+   "id": "grp:hebrew-teachers",
+   "he": "מורים עבריים",
+   "en": "Hebrew teachers",
+   "desc": "teachers of Hebrew (Ivrit be-Ivrit)",
+   "kind": "teachers",
+   "parent": "grp:jewish-teachers",
+   "keys": [
+    "מורים העבריים",
+    "מורים לעברית",
+    "מורים עבריים"
+   ]
+  },
+  {
+   "id": "grp:jewish-writers",
+   "he": "סופרים יהודים",
+   "en": "Jewish writers",
+   "desc": "Jewish (Yiddish and Hebrew) writers",
+   "kind": "writers",
+   "parent": "grp:jews",
+   "keys": [
+    "סופרים יהודים",
+    "סופרים יהודיים",
+    "סופרים יהודים באודסה",
+    "סופרים ואמנים יהודים",
+    "סופרים וספרות"
+   ]
+  },
+  {
+   "id": "grp:hebrew-writers",
+   "he": "סופרים עבריים",
+   "en": "Hebrew writers",
+   "desc": "writers in Hebrew",
+   "kind": "writers",
+   "parent": "grp:jewish-writers",
+   "keys": [
+    "סופרים עבריים"
+   ]
+  },
+  {
+   "id": "grp:russian-writers",
+   "he": "סופרים רוסים",
+   "en": "Russian writers",
+   "desc": "Russian men of letters",
+   "kind": "writers",
+   "parent": "grp:russians",
+   "keys": [
+    "סופרים רוסים"
+   ]
+  },
+  {
+   "id": "grp:jewish-artists",
+   "he": "אמנים יהודים",
+   "en": "Jewish artists",
+   "desc": "Jewish artists",
+   "kind": "artists",
+   "parent": "grp:jews",
+   "keys": [
+    "אמנים יהודים"
+   ]
+  },
+  {
+   "id": "grp:jewish-journalists",
+   "he": "עיתונאים יהודים",
+   "en": "Jewish journalists",
+   "desc": "Jewish journalists and the Jewish press",
+   "kind": "journalists",
+   "parent": "grp:journalists",
+   "keys": [
+    "עיתונאים יהודים",
+    "נציגי עיתונות יהודית"
+   ]
+  },
+  {
+   "id": "grp:jewish-physicians",
+   "he": "רופאים יהודים",
+   "en": "Jewish physicians",
+   "desc": "Jewish doctors",
+   "kind": "physicians",
+   "parent": "grp:jews",
+   "keys": [
+    "רופאים יהודים"
+   ]
+  },
+  {
+   "id": "grp:jewish-bankers",
+   "he": "בנקאים יהודים",
+   "en": "Jewish bankers",
+   "desc": "Jewish bankers and financiers",
+   "kind": "bankers",
+   "parent": "grp:bankers",
+   "keys": [
+    "בנקאים יהודים",
+    "פיננסיסטים יהודים"
+   ]
+  },
+  {
+   "id": "grp:wealthy-jews",
+   "he": "גבירים",
+   "en": "Wealthy Jews",
+   "desc": "rich Jews, Jewish magnates (gvirim)",
+   "kind": "social class",
+   "parent": "grp:jews",
+   "keys": [
+    "גבירים",
+    "גבירים ונגידים",
+    "עשירים",
+    "עשירים ונגידים",
+    "עשירים יהודים",
+    "יהודים עשירים",
+    "יהודים עשירים אריסטוקרטים",
+    "יהודים גרמנים עשירים",
+    "יהודים עשירים מאומצי אמריקניות",
+    "בעלי בתים וגבירים",
+    "גבירים ובעלי בתים"
+   ]
+  },
+  {
+   "id": "grp:jewish-philanthropists",
+   "he": "פילנתרופים יהודים",
+   "en": "Jewish philanthropists",
+   "desc": "Jewish philanthropists",
+   "kind": "philanthropists",
+   "parent": "grp:jews",
+   "keys": [
+    "פילנתרופים",
+    "פילנתרופים יהודים"
+   ]
+  },
+  {
+   "id": "grp:jewish-artisans",
+   "he": "בעלי מלאכה יהודים",
+   "en": "Jewish artisans",
+   "desc": "Jewish craftsmen",
+   "kind": "occupation",
+   "parent": "grp:artisans",
+   "keys": [
+    "בעלי מלאכה יהודים",
+    "בעלי מלאכה ועניים יהודים",
+    "בעלי מלאכה ופועלים",
+    "סוחרים ובעלי מלאכה יהודים"
+   ]
+  },
+  {
+   "id": "grp:shareholders",
+   "he": "בעלי מניות",
+   "en": "Shareholders",
+   "desc": "shareholders (esp. of the Jewish Colonial Trust)",
+   "kind": "investors",
+   "keys": [
+    "בעלי מניות",
+    "בעלי מניות יהודים"
+   ]
+  },
+  {
+   "id": "grp:booksellers",
+   "he": "מוכרי ספרים",
+   "en": "Bookseller",
+   "desc": "book dealers",
+   "kind": "occupation",
+   "parent": "grp:merchants",
+   "keys": [
+    "סוחרי ספרים"
+   ]
+  },
+  {
+   "id": "grp:russian-merchants",
+   "he": "סוחרים רוסים",
+   "en": "Russian merchants",
+   "desc": "Russian merchant class",
+   "kind": "merchants",
+   "parent": "grp:merchants",
+   "keys": [
+    "סוחרים רוסים"
+   ]
+  },
+  {
+   "id": "grp:commercial-clerks",
+   "he": "פקידי מסחר",
+   "en": "Prikazchik",
+   "desc": "shop assistants and commercial clerks (prikazchiki)",
+   "kind": "occupation",
+   "parent": "grp:workers",
+   "keys": [
+    "פקידי מכירות",
+    "פקידי מסחר",
+    "פריקאשציקים"
+   ]
+  },
+  {
+   "id": "grp:jewish-poor",
+   "he": "עניים יהודים",
+   "en": "Jewish poor",
+   "desc": "poor Jews",
+   "kind": "social class",
+   "parent": "grp:jews",
+   "keys": [
+    "עניים",
+    "עניים יהודים",
+    "עניים ומקבצי נדבות",
+    "עמך העני",
+    "יהודים עניים"
+   ]
+  },
+  {
+   "id": "grp:jewish-masses",
+   "he": "המון העם היהודי",
+   "en": "Jewish masses",
+   "desc": "the Jewish common people (folksmasn)",
+   "kind": "social class",
+   "parent": "grp:jews",
+   "keys": [
+    "המון היהודי",
+    "מון יהודי",
+    "מוני העם היהודי",
+    "עם פשוט",
+    "קוראי יידיש"
+   ]
+  },
+  {
+   "id": "grp:hebraists",
+   "he": "חובבי העברית",
+   "en": "Hebraists",
+   "desc": "lovers and readers of Hebrew",
+   "kind": "cultural group",
+   "parent": "grp:jews",
+   "keys": [
+    "חובבי שפת עבר",
+    "קוראי עברית"
+   ]
+  },
+  {
+   "id": "grp:jewish-parents",
+   "he": "הורים יהודים",
+   "en": "Jewish parents",
+   "desc": "Jewish parents (addressees of H. Zeitlin's letters)",
+   "kind": "social group",
+   "parent": "grp:jews",
+   "keys": [
+    "ורים יהודים"
+   ]
+  },
+  {
+   "id": "grp:jewish-gymnasts",
+   "he": "מתעמלים יהודים",
+   "en": "Jewish gymnasts",
+   "desc": "members of Jewish gymnastics (Turner) clubs",
+   "kind": "sportsmen",
+   "parent": "grp:jews",
+   "keys": [
+    "מתעמלים יהודים"
+   ]
+  },
+  {
+   "id": "grp:jewish-soldiers",
+   "he": "חיילים יהודים",
+   "en": "Jewish soldiers",
+   "desc": "Jewish soldiers (Russian army)",
+   "kind": "soldiers",
+   "parent": "grp:soldiers",
+   "keys": [
+    "חיילים יהודים",
+    "חיילים יהודים משוחררים"
+   ]
+  },
+  {
+   "id": "grp:cantonists",
+   "he": "קנטוניסטים",
+   "en": "Cantonist",
+   "desc": "Jewish boys conscripted under Nicholas I",
+   "kind": "soldiers",
+   "parent": "grp:jewish-soldiers",
+   "keys": [
+    "חיילים ניקולאיים"
+   ]
+  },
+  {
+   "id": "grp:jewish-intelligentsia",
+   "he": "אינטליגנציה יהודית",
+   "en": "Jewish intelligentsia",
+   "desc": "the Jewish educated class",
+   "kind": "social class",
+   "parent": "grp:intelligentsia",
+   "keys": [
+    "אינטליגנציה היהודית",
+    "אינטליגנציה יהודית",
+    "אינטליגנציה יהודית בוורשה",
+    "אינטליגנטים",
+    "אינטליגנציה של וילנה",
+    "אינטליגנציה הלא ציונית"
+   ]
+  },
+  {
+   "id": "grp:russian-intelligentsia",
+   "he": "אינטליגנציה רוסית",
+   "en": "Russian intelligentsia",
+   "desc": "the Russian educated class",
+   "kind": "social class",
+   "parent": "grp:intelligentsia",
+   "keys": [
+    "אינטליגנציה הרוסית"
+   ]
+  },
+  {
+   "id": "grp:jewish-anarchists",
+   "he": "אנרכיסטים יהודים",
+   "en": "Jewish anarchism",
+   "desc": "Jewish anarchists",
+   "kind": "political group",
+   "parent": "grp:anarchists",
+   "keys": [
+    "יהודים אנרכיסטים"
+   ]
+  },
+  {
+   "id": "grp:jewish-socialists",
+   "he": "סוציאליסטים יהודים",
+   "en": "Jewish socialists",
+   "desc": "Jewish socialists",
+   "kind": "political group",
+   "parent": "grp:socialists",
+   "keys": [
+    "סוציאליסטים יהודים",
+    "יהודים דמוקרטים"
+   ]
+  },
+  {
+   "id": "grp:jewish-autonomists",
+   "he": "אוטונומיסטים",
+   "en": "Jewish Autonomism",
+   "desc": "Jewish autonomists (Dubnow's diaspora nationalism)",
+   "kind": "political current",
+   "parent": "grp:jews",
+   "keys": [
+    "אוטונומיסטים"
+   ]
+  },
+  {
+   "id": "grp:marxists",
+   "he": "מרקסיסטים",
+   "en": "Marxism",
+   "desc": "Marxists",
+   "kind": "political group",
+   "parent": "grp:socialists",
+   "keys": [
+    "מרקסיסטים"
+   ]
+  },
+  {
+   "id": "grp:trade-unionists",
+   "he": "טרייד יוניוניסטים",
+   "en": "Trade unionism",
+   "desc": "trade unionists",
+   "kind": "political group",
+   "parent": "grp:workers",
+   "keys": [
+    "טרייד יוניסטים"
+   ]
+  },
+  {
+   "id": "grp:russian-revolutionaries",
+   "he": "מהפכנים רוסים",
+   "en": "Russian revolutionaries",
+   "desc": "revolutionaries in the Russian Empire",
+   "kind": "political group",
+   "parent": "grp:revolutionaries",
+   "keys": [
+    "מהפכנים רוסים"
+   ]
+  },
+  {
+   "id": "grp:turkish-nationalists",
+   "he": "לאומנים טורקים",
+   "en": "Turkish nationalism",
+   "desc": "Turkish nationalists",
+   "kind": "political group",
+   "parent": "grp:nationalists",
+   "keys": [
+    "לאומנים טורקים"
+   ]
+  },
+  {
+   "id": "grp:french-nationalists",
+   "he": "לאומנים צרפתים",
+   "en": "French nationalism",
+   "desc": "French nationalists",
+   "kind": "political group",
+   "parent": "grp:nationalists",
+   "keys": [
+    "לאומנים צרפתים"
+   ]
+  },
+  {
+   "id": "grp:dreyfusards",
+   "he": "דרייפוסרים",
+   "en": "Dreyfusards",
+   "desc": "supporters of Alfred Dreyfus",
+   "kind": "political group",
+   "keys": [
+    "דרייפוסארים"
+   ]
+  },
+  {
+   "id": "grp:philosemites",
+   "he": "פילושמים",
+   "en": "Philosemitism",
+   "desc": "philosemites",
+   "kind": "group",
+   "keys": [
+    "פילושמים"
+   ]
+  },
+  {
+   "id": "grp:censors",
+   "he": "צנזורים",
+   "en": "Censorship in the Russian Empire",
+   "desc": "Russian censors",
+   "kind": "officials",
+   "keys": [
+    "צנזורים"
+   ]
+  },
+  {
+   "id": "grp:ottoman-officials",
+   "he": "פקידים עות'מאניים",
+   "en": "Ottoman officials",
+   "desc": "Ottoman civil servants",
+   "kind": "officials",
+   "parent": "grp:ottomans",
+   "keys": [
+    "בעלי תפקידים טורקים",
+    "פקידים עותמאנים"
+   ]
+  },
+  {
+   "id": "grp:british-aristocracy",
+   "he": "אריסטוקרטיה בריטית",
+   "en": "British nobility",
+   "desc": "English aristocrats",
+   "kind": "nobility",
+   "parent": "grp:nobility",
+   "keys": [
+    "אריסטוקרטים אנגלים"
+   ]
+  },
+  {
+   "id": "grp:russian-peasants",
+   "he": "איכרים רוסים",
+   "en": "Russian peasants",
+   "desc": "Russian peasantry",
+   "kind": "peasants",
+   "parent": "grp:peasants",
+   "keys": [
+    "איכרים רוסים"
+   ]
+  },
+  {
+   "id": "grp:russian-workers",
+   "he": "פועלים רוסים",
+   "en": "Russian workers",
+   "desc": "factory workers in Russia",
+   "kind": "workers",
+   "parent": "grp:workers",
+   "keys": [
+    "פועלי פבריקות בפטרבורג",
+    "פועלים מוסקבאים"
+   ]
+  },
+  {
+   "id": "grp:polish-workers",
+   "he": "פועלים פולנים",
+   "en": "Polish workers",
+   "desc": "Polish workers",
+   "kind": "workers",
+   "parent": "grp:workers",
+   "keys": [
+    "פועלים פולנים"
+   ]
+  },
+  {
+   "id": "grp:jewish-workers-in-palestine",
+   "he": "פועלים יהודים בארץ ישראל",
+   "en": "Second Aliyah",
+   "desc": "Jewish agricultural workers and pioneers in Ottoman Palestine",
+   "kind": "workers",
+   "parent": "grp:jewish-workers",
+   "keys": [
+    "פועלי ארץ ישראל",
+    "חלוצים/פועלים בארץ ישראל",
+    "פועלים ומתיישבים בארץ ישראל",
+    "פועלים אידיאליסטים",
+    "פועלים חקלאיים"
+   ]
+  },
+  {
+   "id": "grp:romanian-students",
+   "he": "סטודנטים רומנים",
+   "en": "Romanian students",
+   "desc": "Romanian university students",
+   "kind": "students",
+   "parent": "grp:students",
+   "keys": [
+    "סטודנטים רומנים"
+   ]
+  },
+  {
+   "id": "grp:russian-pilgrims",
+   "he": "עולי רגל רוסים",
+   "en": "Russian pilgrims",
+   "desc": "Russian Orthodox pilgrims to the Holy Land (palomniki)",
+   "kind": "pilgrims",
+   "parent": "grp:pilgrims",
+   "keys": [
+    "עולי רגל רוסים"
+   ]
+  },
+  {
+   "id": "grp:bosyaks",
+   "he": "בוסיאקים",
+   "en": "Bosyak",
+   "desc": "Russian urban vagrants (bosyaki), active in the 1903 Kishinev pogrom",
+   "kind": "social group",
+   "keys": [
+    "בסיאקים",
+    "בסרבים"
+   ]
+  },
+  {
+   "id": "grp:kishinev-pogrom-victims",
+   "he": "נפגעי פוגרום קישינב",
+   "en": "Kishinev pogrom victims",
+   "desc": "victims of the 1903 Kishinev pogrom",
+   "kind": "victims",
+   "parent": "grp:jews-of-chisinau",
+   "keys": [
+    "קורבנות פרעות קישינב"
+   ]
+  },
+  {
+   "id": "grp:gentiles",
+   "he": "גויים",
+   "en": "Gentile",
+   "desc": "non-Jews, the nations of the world",
+   "kind": "religious category",
+   "keys": [
+    "גויים",
+    "אומות העולם",
+    "לא יהודים"
+   ]
+  },
+  {
+   "id": "grp:pagans",
+   "he": "עובדי אלילים",
+   "en": "Paganism",
+   "desc": "idolaters, pagans",
+   "kind": "religious category",
+   "keys": [
+    "עובדי אלילים"
+   ]
+  },
+  {
+   "id": "grp:lutherans",
+   "he": "לותרנים",
+   "en": "Lutheranism",
+   "desc": "Lutherans",
+   "kind": "religious group",
+   "parent": "grp:protestants",
+   "keys": [
+    "לותרנים"
+   ]
+  },
+  {
+   "id": "grp:converts-to-judaism",
+   "he": "גרים",
+   "en": "Conversion to Judaism",
+   "desc": "proselytes to Judaism",
+   "kind": "religious group",
+   "parent": "grp:jews",
+   "keys": [
+    "גרים"
+   ]
+  },
+  {
+   "id": "grp:diaspora-jews",
+   "he": "יהודי הגולה",
+   "en": "Jewish diaspora",
+   "desc": "Jews of the Diaspora",
+   "kind": "diaspora",
+   "parent": "grp:jews",
+   "keys": [
+    "יהודי הגולה",
+    "יהודי הגלות",
+    "יהודי חוץ לארץ"
+   ]
+  },
+  {
+   "id": "grp:shtetl-jews",
+   "he": "יהודי העיירות",
+   "en": "Shtetl",
+   "desc": "Jews of the small towns and provinces of the Pale",
+   "kind": "social group",
+   "parent": "grp:russian-jews",
+   "keys": [
+    "יהודי העיירות",
+    "יהודי הפרובינציה"
+   ]
+  },
+  {
+   "id": "grp:austrian-jews",
+   "he": "יהודי אוסטריה",
+   "en": "History of the Jews in Austria",
+   "desc": "Jews of Austria / Austria-Hungary",
+   "kind": "Jewish community",
+   "parent": "grp:ashkenazi-jews",
+   "keys": [
+    "יהודי אוסטריה",
+    "יהודי אוסטריה הונגריה"
+   ]
+  },
+  {
+   "id": "grp:hungarian-jews",
+   "he": "יהודי הונגריה",
+   "en": "History of the Jews in Hungary",
+   "desc": "Jews of Hungary",
+   "kind": "Jewish community",
+   "parent": "grp:ashkenazi-jews",
+   "keys": [
+    "יהודי הונגריה",
+    "יהודים הונגרים",
+    "יהודים הונגרים בניו יורק"
+   ]
+  },
+  {
+   "id": "grp:polish-jews",
+   "he": "יהודי פולין",
+   "en": "History of the Jews in Poland",
+   "desc": "Jews of Congress Poland",
+   "kind": "Jewish community",
+   "parent": "grp:eastern-european-jews",
+   "keys": [
+    "יהודי פולין",
+    "יהודים פולנים"
+   ]
+  },
+  {
+   "id": "grp:australian-jews",
+   "he": "יהודי אוסטרליה",
+   "en": "History of the Jews in Australia",
+   "desc": "Jews of Australia",
+   "kind": "Jewish community",
+   "parent": "grp:jews",
+   "keys": [
+    "יהודי אוסטרליה"
+   ]
+  },
+  {
+   "id": "grp:swiss-jews",
+   "he": "יהודי שווייץ",
+   "en": "History of the Jews in Switzerland",
+   "desc": "Jews of Switzerland",
+   "kind": "Jewish community",
+   "parent": "grp:western-european-jews",
+   "keys": [
+    "יהודי שווייץ",
+    "יהודים שווייצריים"
+   ]
+  },
+  {
+   "id": "grp:bosnian-jews",
+   "he": "יהודי בוסניה",
+   "en": "History of the Jews in Bosnia and Herzegovina",
+   "desc": "Jews of Bosnia",
+   "kind": "Jewish community",
+   "parent": "grp:sephardi-jews",
+   "keys": [
+    "יהודי בוסניה"
+   ]
+  },
+  {
+   "id": "grp:bukovinian-jews",
+   "he": "יהודי בוקובינה",
+   "en": "History of the Jews in Bukovina",
+   "desc": "Jews of Bukovina (Austria)",
+   "kind": "Jewish community",
+   "parent": "grp:austrian-jews",
+   "keys": [
+    "יהודי בוקובינה"
+   ]
+  },
+  {
+   "id": "grp:bavarian-jews",
+   "he": "יהודי בוואריה",
+   "en": "History of the Jews in Bavaria",
+   "desc": "Jews of Bavaria",
+   "kind": "Jewish community",
+   "parent": "grp:german-jews",
+   "keys": [
+    "יהודי בווריה"
+   ]
+  },
+  {
+   "id": "grp:mountain-jews",
+   "he": "יהודי ההרים",
+   "en": "Mountain Jews",
+   "desc": "Jews of the Caucasus",
+   "kind": "Jewish community",
+   "parent": "grp:mizrahi-jews",
+   "keys": [
+    "יהודי ההרים",
+    "יהודי ההרים בקווקז",
+    "יהודי הקווקז",
+    "יהודי קווקז"
+   ]
+  },
+  {
+   "id": "grp:beta-israel",
+   "he": "ביתא ישראל",
+   "en": "Beta Israel",
+   "desc": "Ethiopian Jews (Falashas)",
+   "kind": "Jewish community",
+   "parent": "grp:jews",
+   "keys": [
+    "פלאשים",
+    "פלשים"
+   ]
+  },
+  {
+   "id": "grp:courland-jews",
+   "he": "יהודי קורלנד",
+   "en": "History of the Jews in Courland",
+   "desc": "Jews of Courland",
+   "kind": "Jewish community",
+   "parent": "grp:russian-jews",
+   "keys": [
+    "יהודי קורלנד"
+   ]
+  },
+  {
+   "id": "grp:samogitian-jews",
+   "he": "יהודי ז'מוט",
+   "en": "Samogitian Jews",
+   "desc": "Jews of Samogitia (Zhmud)",
+   "kind": "Jewish community",
+   "parent": "grp:litvaks",
+   "keys": [
+    "יהודי זמוט"
+   ]
+  },
+  {
+   "id": "grp:podolian-jews",
+   "he": "יהודי פודוליה",
+   "en": "Jews of Podolia",
+   "desc": "Jews of Podolia Governorate",
+   "kind": "Jewish community",
+   "parent": "grp:russian-jews",
+   "keys": [
+    "יהודי פודוליה"
+   ]
+  },
+  {
+   "id": "grp:volhynian-jews",
+   "he": "יהודי ווהלין",
+   "en": "Jews of Volhynia",
+   "desc": "Jews of Volhynia Governorate",
+   "kind": "Jewish community",
+   "parent": "grp:russian-jews",
+   "keys": [
+    "יהודי וולין"
+   ]
+  },
+  {
+   "id": "grp:jews-of-vienna",
+   "he": "יהודי וינה",
+   "en": "History of the Jews in Vienna",
+   "desc": "Jewish community of Vienna",
+   "kind": "Jewish community",
+   "parent": "grp:austrian-jews",
+   "keys": [
+    "יהודי וינה"
+   ]
+  },
+  {
+   "id": "grp:jews-of-lviv",
+   "he": "יהודי לבוב",
+   "en": "History of the Jews in Lviv",
+   "desc": "Jews of Lemberg",
+   "kind": "Jewish community",
+   "parent": "grp:galician-jews",
+   "keys": [
+    "יהודי למברג"
+   ]
+  },
+  {
+   "id": "grp:jews-of-berlin",
+   "he": "יהודי ברלין",
+   "en": "History of the Jews in Berlin",
+   "desc": "Jews of Berlin",
+   "kind": "Jewish community",
+   "parent": "grp:german-jews",
+   "keys": [
+    "יהודי ברלין"
+   ]
+  },
+  {
+   "id": "grp:jews-of-amsterdam",
+   "he": "יהודי אמסטרדם",
+   "en": "History of the Jews in Amsterdam",
+   "desc": "Jews of Amsterdam",
+   "kind": "Jewish community",
+   "parent": "grp:dutch-jews",
+   "keys": [
+    "יהודי אמסטרדם"
+   ]
+  },
+  {
+   "id": "grp:jews-of-paris",
+   "he": "יהודי פריז",
+   "en": "History of the Jews in Paris",
+   "desc": "Jews of Paris",
+   "kind": "Jewish community",
+   "parent": "grp:french-jews",
+   "keys": [
+    "יהודי פריז"
+   ]
+  },
+  {
+   "id": "grp:jews-of-london",
+   "he": "יהודי לונדון",
+   "en": "History of the Jews in London",
+   "desc": "Jews of London incl. the East End",
+   "kind": "Jewish community",
+   "parent": "grp:british-jews",
+   "keys": [
+    "יהודי לונדון",
+    "יהודי מזרח לונדון"
+   ]
+  },
+  {
+   "id": "grp:jews-of-new-york",
+   "he": "יהודי ניו יורק",
+   "en": "History of the Jews in New York City",
+   "desc": "Jews of New York",
+   "kind": "Jewish community",
+   "parent": "grp:american-jews",
+   "keys": [
+    "יהודי ניו יורק"
+   ]
+  },
+  {
+   "id": "grp:jews-of-new-britain",
+   "he": "יהודי ניו בריטן",
+   "en": "Jews of New Britain, Connecticut",
+   "desc": "Jewish community of New Britain, Connecticut",
+   "kind": "Jewish community",
+   "parent": "grp:american-jews",
+   "keys": [
+    "יהודי ניו בריטן"
+   ]
+  },
+  {
+   "id": "grp:jews-of-tripoli",
+   "he": "יהודי טריפולי",
+   "en": "History of the Jews in Libya",
+   "desc": "Jews of Tripoli (Libya)",
+   "kind": "Jewish community",
+   "parent": "grp:maghrebi-jews",
+   "keys": [
+    "יהודי טריפולי"
+   ]
+  },
+  {
+   "id": "grp:jews-of-warsaw",
+   "he": "יהודי ורשה",
+   "en": "History of the Jews in Warsaw",
+   "desc": "Jews of Warsaw",
+   "kind": "Jewish community",
+   "parent": "grp:polish-jews",
+   "keys": [
+    "יהודי ווארשה",
+    "יהודי ורשה"
+   ]
+  },
+  {
+   "id": "grp:jews-of-vilnius",
+   "he": "יהודי וילנה",
+   "en": "History of the Jews in Vilnius",
+   "desc": "Jews of Vilna",
+   "kind": "Jewish community",
+   "parent": "grp:litvaks",
+   "keys": [
+    "יהודי ווילנה",
+    "יהודי וילנא",
+    "יהודי וילנה"
+   ]
+  },
+  {
+   "id": "grp:jews-of-kaunas",
+   "he": "יהודי קובנה",
+   "en": "History of the Jews in Kaunas",
+   "desc": "Jews of Kovno",
+   "kind": "Jewish community",
+   "parent": "grp:litvaks",
+   "keys": [
+    "יהודי קובנה"
+   ]
+  },
+  {
+   "id": "grp:jews-of-brest",
+   "he": "יהודי בריסק",
+   "en": "History of the Jews in Brest",
+   "desc": "Jews of Brest-Litovsk",
+   "kind": "Jewish community",
+   "parent": "grp:russian-jews",
+   "keys": [
+    "יהודי בריסק"
+   ]
+  },
+  {
+   "id": "grp:jews-of-gomel",
+   "he": "יהודי הומל",
+   "en": "History of the Jews in Gomel",
+   "desc": "Jews of Gomel",
+   "kind": "Jewish community",
+   "parent": "grp:russian-jews",
+   "keys": [
+    "יהודי הומל"
+   ]
+  },
+  {
+   "id": "grp:jews-of-chisinau",
+   "he": "יהודי קישינב",
+   "en": "History of the Jews in Chisinau",
+   "desc": "Jews of Kishinev",
+   "kind": "Jewish community",
+   "parent": "grp:bessarabian-jews",
+   "keys": [
+    "יהודי קישינב",
+    "יהודי פלך קישינב"
+   ]
+  },
+  {
+   "id": "grp:jews-of-rivne",
+   "he": "יהודי רובנה",
+   "en": "Jews of Rivne",
+   "desc": "Jews of Rovno",
+   "kind": "Jewish community",
+   "parent": "grp:volhynian-jews",
+   "keys": [
+    "יהודי רובנו"
+   ]
+  },
+  {
+   "id": "grp:jews-of-zgierz",
+   "he": "יהודי זגייז'",
+   "en": "Jews of Zgierz",
+   "desc": "Jews of Zgierz (Piotrkow Governorate)",
+   "kind": "Jewish community",
+   "parent": "grp:polish-jews",
+   "keys": [
+    "יהודי זגרז"
+   ]
+  },
+  {
+   "id": "grp:jews-of-dunaivtsi",
+   "he": "יהודי דונאייבצי",
+   "en": "Jews of Dunaivtsi",
+   "desc": "Jews of Dunaivtsi (Podolia)",
+   "kind": "Jewish community",
+   "parent": "grp:podolian-jews",
+   "keys": [
+    "יהודי דונאייעוצי"
+   ]
+  },
+  {
+   "id": "grp:jews-of-zlavkritz",
+   "he": "יהודי זלבקריץ'",
+   "en": "Jews of Zlavkritz",
+   "desc": "Jews of the shtetl 'Zlavkritz' in a satirical column (possibly fictional)",
+   "kind": "Jewish community",
+   "parent": "grp:shtetl-jews",
+   "keys": [
+    "יהודי זלבקריץ"
+   ]
+  },
+  {
+   "id": "grp:maccabees",
+   "he": "מכבים",
+   "en": "Maccabees",
+   "desc": "the Maccabees / Hasmoneans",
+   "kind": "ancient group",
+   "parent": "grp:jews",
+   "keys": [
+    "מכבים",
+    "חשמונאים"
+   ]
+  },
+  {
+   "id": "grp:hebrews",
+   "he": "עברים",
+   "en": "Hebrews",
+   "desc": "the ancient Hebrews",
+   "kind": "ancient people",
+   "parent": "grp:jews",
+   "keys": [
+    "עברים"
+   ]
+  },
+  {
+   "id": "grp:amorites",
+   "he": "אמורים",
+   "en": "Amorites",
+   "desc": "ancient people of Canaan",
+   "kind": "ancient people",
+   "keys": [
+    "אמורים"
+   ]
+  },
+  {
+   "id": "grp:tribes-of-israel",
+   "he": "שבטי ישראל",
+   "en": "Tribes of Israel",
+   "desc": "the twelve tribes of Israel",
+   "kind": "ancient group",
+   "parent": "grp:jews",
+   "keys": [
+    "שבטי ישראל"
+   ]
+  },
+  {
+   "id": "grp:ten-lost-tribes",
+   "he": "עשרת השבטים",
+   "en": "Ten Lost Tribes",
+   "desc": "the Ten Lost Tribes of Israel",
+   "kind": "legendary group",
+   "parent": "grp:tribes-of-israel",
+   "keys": [
+    "עשרת השבטים"
+   ]
+  },
+  {
+   "id": "grp:reubenites-and-gadites",
+   "he": "בני ראובן ובני גד",
+   "en": "Tribe of Reuben",
+   "desc": "the tribes of Reuben and Gad (who settled east of the Jordan); used metaphorically",
+   "kind": "ancient group",
+   "parent": "grp:tribes-of-israel",
+   "keys": [
+    "בני גד ובני ראובן",
+    "בני ראובן ובני גד"
+   ]
+  },
+  {
+   "id": "grp:bnei-moshe-legend",
+   "he": "בני משה",
+   "en": "Sons of Moses (legend)",
+   "desc": "legendary Jewish tribe living beyond the Sambation river",
+   "kind": "legendary group",
+   "parent": "grp:ten-lost-tribes",
+   "keys": [
+    "בני משה"
+   ]
+  },
+  {
+   "id": "grp:ishmaelites",
+   "he": "ישמעאלים",
+   "en": "Ishmaelites",
+   "desc": "descendants of Ishmael (Arabs, in traditional idiom)",
+   "kind": "ancient people",
+   "keys": [
+    "ישמעאלים"
+   ]
+  },
+  {
+   "id": "grp:samaritans",
+   "he": "שומרונים",
+   "en": "Samaritans",
+   "desc": "the Samaritans of Nablus",
+   "kind": "religious group",
+   "keys": [
+    "שומרונים"
+   ]
+  },
+  {
+   "id": "grp:medes",
+   "he": "מדים",
+   "en": "Medes",
+   "desc": "ancient Medes (with the Persians, in the Book of Esther)",
+   "kind": "ancient people",
+   "keys": [
+    "מדים ופרסים"
+   ]
+  },
+  {
+   "id": "grp:spartans",
+   "he": "ספרטנים",
+   "en": "Sparta",
+   "desc": "citizens of ancient Sparta",
+   "kind": "ancient people",
+   "keys": [
+    "ספרטנים"
+   ]
+  },
+  {
+   "id": "grp:helots",
+   "he": "הילוטים",
+   "en": "Helots",
+   "desc": "state serfs of ancient Sparta",
+   "kind": "ancient group",
+   "keys": [
+    "ילוטים"
+   ]
+  },
+  {
+   "id": "grp:east-african-natives",
+   "he": "ילידי מזרח אפריקה",
+   "en": "Indigenous peoples of Kenya",
+   "desc": "native peoples of British East Africa (the 'Uganda' territory offered to the Zionists)",
+   "kind": "ethnic group",
+   "parent": "grp:africans",
+   "keys": [
+    "ילידי אוגנדה",
+    "תושבי אוגנדה",
+    "תושבים אפריקאים באוגנדה",
+    "אוכלוסייה הילידית",
+    "תושבים ילידים",
+    "ילידים אפריקאים",
+    "שבטים אפריקאים"
+   ]
+  },
+  {
+   "id": "grp:maasai-people",
+   "he": "מסאי",
+   "en": "Maasai people",
+   "desc": "Nilotic people of Kenya and Tanzania",
+   "kind": "ethnic group",
+   "parent": "grp:east-african-natives",
+   "keys": [
+    "מסאי",
+    "שבט וואקואפי",
+    "שבט נייואשא"
+   ]
+  },
+  {
+   "id": "grp:nandi-people",
+   "he": "נאנדי",
+   "en": "Nandi people",
+   "desc": "Kalenjin people of western Kenya",
+   "kind": "ethnic group",
+   "parent": "grp:east-african-natives",
+   "keys": [
+    "שבט הנאנדי"
+   ]
+  },
+  {
+   "id": "grp:ogiek-people",
+   "he": "דורובו",
+   "en": "Ogiek people",
+   "desc": "hunter-gatherers of Kenya (Wandorobo)",
+   "kind": "ethnic group",
+   "parent": "grp:east-african-natives",
+   "keys": [
+    "וואנדרובו"
+   ]
+  },
+  {
+   "id": "grp:kamba-people",
+   "he": "קמבה",
+   "en": "Kamba people",
+   "desc": "Bantu people of Kenya (Wakamba)",
+   "kind": "ethnic group",
+   "parent": "grp:east-african-natives",
+   "keys": [
+    "וואקמבה"
+   ]
+  },
+  {
+   "id": "grp:baganda",
+   "he": "באגנדה",
+   "en": "Baganda",
+   "desc": "Bantu people of Buganda (Uganda)",
+   "kind": "ethnic group",
+   "parent": "grp:east-african-natives",
+   "keys": [
+    "וואגנדי"
+   ]
+  },
+  {
+   "id": "grp:keiyo-people",
+   "he": "קייו",
+   "en": "Keiyo people",
+   "desc": "Kalenjin people of the Elgeyo escarpment, Kenya",
+   "kind": "ethnic group",
+   "parent": "grp:east-african-natives",
+   "keys": [
+    "שבט עלגייאא"
+   ]
+  },
+  {
+   "id": "grp:marakwet-people",
+   "he": "מרקווט",
+   "en": "Marakwet people",
+   "desc": "Kalenjin people of Kenya",
+   "kind": "ethnic group",
+   "parent": "grp:east-african-natives",
+   "keys": [
+    "שבט מארנוועטי"
+   ]
+  },
+  {
+   "id": "grp:ashanti-people",
+   "he": "אשנטי",
+   "en": "Ashanti people",
+   "desc": "Akan people of Ghana",
+   "kind": "ethnic group",
+   "parent": "grp:africans",
+   "keys": [
+    "אשנטי"
+   ]
+  },
+  {
+   "id": "grp:british-settlers-in-east-africa",
+   "he": "מתיישבים בריטים במזרח אפריקה",
+   "en": "White settlers in Kenya",
+   "desc": "European (British) planters and settlers in British East Africa",
+   "kind": "settlers",
+   "parent": "grp:colonists",
+   "keys": [
+    "מתיישבים (פלנטרים) באפריקה",
+    "מתיישבים אירופאים",
+    "מתיישבים אנגליים"
+   ]
+  },
+  {
+   "id": "grp:asians",
+   "he": "אסייתים",
+   "en": "Asian people",
+   "desc": "Asians (Chinese and Indian immigrants in South Africa)",
+   "kind": "ethnic group",
+   "keys": [
+    "אסייתים"
+   ]
+  },
+  {
+   "id": "grp:white-people",
+   "he": "לבנים",
+   "en": "White people",
+   "desc": "whites",
+   "kind": "racial category",
+   "keys": [
+    "לבנים",
+    "גזע הלבן"
+   ]
+  },
+  {
+   "id": "grp:east-asians",
+   "he": "הגזע הצהוב",
+   "en": "East Asian people",
+   "desc": "'the yellow race' (East Asians, cf. Yellow Peril)",
+   "kind": "racial category",
+   "keys": [
+    "גזע הצהוב"
+   ]
+  },
+  {
+   "id": "grp:afghans",
+   "he": "אפגנים",
+   "en": "Afghans",
+   "desc": "people of Afghanistan",
+   "kind": "ethnic group",
+   "keys": [
+    "אפגאנים"
+   ]
+  },
+  {
+   "id": "grp:doukhobors",
+   "he": "דוכובורים",
+   "en": "Doukhobors",
+   "desc": "Russian Spiritual Christian sect, many emigrated to Canada in 1899",
+   "kind": "religious group",
+   "parent": "grp:christians",
+   "keys": [
+    "דוכוברים"
+   ]
+  },
+  {
+   "id": "grp:moldavians",
+   "he": "מולדבים",
+   "en": "Moldovans",
+   "desc": "Moldavians (Romanian speakers of Bessarabia)",
+   "kind": "ethnic group",
+   "parent": "grp:romanians",
+   "keys": [
+    "מולדבנים"
+   ]
+  },
+  {
+   "id": "grp:south-slavs",
+   "he": "סלאבים דרומיים",
+   "en": "South Slavs",
+   "desc": "Serbs and Croats",
+   "kind": "ethnic group",
+   "parent": "grp:slavs",
+   "keys": [
+    "סרבו קרואטים"
+   ]
+  },
+  {
+   "id": "grp:scots",
+   "he": "סקוטים",
+   "en": "Scottish people",
+   "desc": "Scots",
+   "kind": "ethnic group",
+   "parent": "grp:british",
+   "keys": [
+    "סקוטים"
+   ]
+  },
+  {
+   "id": "grp:romani-people",
+   "he": "צוענים",
+   "en": "Romani people",
+   "desc": "Gypsies",
+   "kind": "ethnic group",
+   "keys": [
+    "צוענים"
+   ]
+  },
+  {
+   "id": "grp:balkan-peoples",
+   "he": "עמי הבלקן",
+   "en": "Balkan peoples",
+   "desc": "peoples of the Balkans",
+   "kind": "ethnic group",
+   "keys": [
+    "עמי הבלקן"
+   ]
+  },
+  {
+   "id": "grp:people-of-basel",
+   "he": "תושבי באזל",
+   "en": "Basel",
+   "desc": "inhabitants of Basel, host city of the Zionist Congresses",
+   "kind": "city population",
+   "parent": "grp:swiss",
+   "keys": [
+    "תושבי בזל"
+   ]
+  },
+  {
+   "id": "grp:senussi",
+   "he": "סנוסים",
+   "en": "Senussi",
+   "desc": "Sufi order and tribal confederation of Cyrenaica (Libya)",
+   "kind": "religious order",
+   "parent": "grp:muslims",
+   "keys": [
+    "סנוסים"
+   ]
+  }
+ ],
+ "contextual": [
+  {
+   "key": "ספרדים",
+   "articles": {
+    "dfr19051004-01.2.15": "grp:spaniards",
+    "dfr19060223-01.2.9": "grp:spaniards",
+    "dfr19060320-01.2.4": "grp:spaniards",
+    "dfr19061101-01.2.4": "grp:spaniards",
+    "dfr19061204-01.2.6": "grp:spaniards",
+    "dfr19070802-01.2.10": "grp:spaniards",
+    "dfr19070807-01.2.13": "grp:spaniards",
+    "dfr19070808-01.2.5": "grp:spaniards",
+    "dfr19070809-01.2.14": "grp:spaniards",
+    "dfr19070811-01.2.17": "grp:spaniards",
+    "dfr19070811-01.2.2": "grp:spaniards",
+    "dfr19070813-01.2.15": "grp:spaniards",
+    "dfr19070815-01.2.2": "grp:spaniards",
+    "dfr19070816-01.2.2": "grp:spaniards",
+    "dfr19070916-01.2.2": "grp:spaniards",
+    "dfr19071007-01.2.20": "grp:spaniards",
+    "dfr19071016-01.2.4": "grp:spaniards",
+    "dfr19071020-01.2.15": "grp:spaniards",
+    "dfr19071022-01.2.2": "grp:spaniards",
+    "unzerleben19080802-01.2.7": "grp:sephardi-jews",
+    "unzerleben19090531-01.2.10": "grp:sephardi-jews",
+    "unzerleben19100318-01.2.8": "grp:sephardi-jews",
+    "unzerleben19100706-01.2.10": "grp:sephardi-jews",
+    "unzerleben19100714-01.2.16": "grp:sephardi-jews",
+    "hyt19100718-01.2.7": "grp:spaniards",
+    "unzerleben19100807-01.2.15": "grp:sephardi-jews",
+    "hyt19100810-01.2.8": "grp:spaniards",
+    "unzerleben19100913-01.2.8": "grp:sephardi-jews",
+    "hyt19101101-01.2.6": "grp:sephardi-jews",
+    "hyt19101118-01.2.21": "grp:spaniards",
+    "hyt19101211-01.2.15": "grp:spaniards",
+    "hyt19110206-01.2.9": "grp:spaniards",
+    "hyt19110516-01.2.25": "grp:spaniards",
+    "hyt19110522-01.2.1": "grp:spaniards",
+    "hyt19110525-01.2.14": "grp:spaniards",
+    "hyt19110612-01.2.15": "grp:spaniards",
+    "unzerleben19110613-01.2.3": "grp:spaniards",
+    "unzerleben19110614-01.2.3": "grp:spaniards",
+    "hyt19110615-01.2.16": "grp:spaniards",
+    "hyt19110623-01.2.10": "grp:spaniards",
+    "hyt19110630-01.2.27": "grp:spaniards",
+    "hyt19110702-01.2.14": "grp:spaniards",
+    "hyt19110703-01.2.16": "grp:spaniards",
+    "hyt19110705-01.2.14": "grp:spaniards",
+    "hyt19110706-01.2.17": "grp:spaniards",
+    "hyt19110712-01.2.14": "grp:spaniards",
+    "hyt19110714-01.2.9": "grp:spaniards",
+    "hyt19110720-01.2.13": "grp:spaniards",
+    "hyt19110724-01.2.9": "grp:spaniards",
+    "hyt19110810-01.2.13": "grp:spaniards",
+    "hyt19110828-01.2.13": "grp:spaniards",
+    "unzerleben19110831-01.2.13": "grp:sephardi-jews",
+    "hyt19110908-01.2.5": "grp:spaniards",
+    "hyt19110910-01.2.11": "grp:spaniards",
+    "hyt19110915-01.2.24": "grp:spaniards",
+    "hyt19111016-01.2.13": "grp:spaniards",
+    "hyt19111017-01.2.13": "grp:spaniards",
+    "hyt19111228-01.2.15": "grp:spaniards",
+    "unzerleben19120126-01.2.11": "grp:sephardi-jews",
+    "hyt19120502-01.2.18": "grp:spaniards",
+    "hyt19120516-01.2.11": "grp:spaniards",
+    "hyt19120524-01.2.11": "grp:sephardi-jews",
+    "hyt19120802-01.2.12": "grp:sephardi-jews",
+    "hyt19120916-01.2.14": "grp:spaniards",
+    "unzerleben19130430-01.2.6": "grp:sephardi-jews",
+    "unzerleben19130521-01.2.3": "grp:sephardi-jews",
+    "unzerleben19130526-01.2.3": "grp:spaniards",
+    "unzerleben19130626-01.2.2": "grp:spaniards",
+    "unzerleben19170108-01.2.13": "grp:spaniards",
+    "dfr19030203-01.2.8": "grp:sephardi-jews",
+    "dfr19030505-01.2.13": "grp:sephardi-jews",
+    "dfr19030930-01.2.15": "grp:sephardi-jews",
+    "dfr19040511-01.2.2": "grp:sephardi-jews",
+    "dfr19040725-01.2.1": "grp:sephardi-jews",
+    "hyt19080723-01.2.8": "grp:sephardi-jews",
+    "hyt19090127-01.2.2": "grp:sephardi-jews",
+    "unzerleben19080830-01.2.10": "grp:sephardi-jews",
+    "unzerleben19101122-01.2.10": "grp:sephardi-jews"
+   }
+  },
+  {
+   "key": "מתנגדים",
+   "articles": {
+    "dfr19030211-01.2.16": null,
+    "dfr19030423-01.2.10": "grp:misnagdim",
+    "dfr19030805-01.2.14": null
+   }
+  },
+  {
+   "key": "דמוקרטים",
+   "articles": {
+    "dfr19030708-01.2.9": "org:democratic-fraction",
+    "dfr19070912-01.2.15": null
+   }
+  },
+  {
+   "key": "אפריקאים",
+   "articles": {
+    "dfr19030902-01.2.10": "grp:ugandists",
+    "unzerleben19080519-01.2.5": "grp:east-african-natives"
+   }
+  }
+ ],
+ "drop": [
+  {
+   "key": "מנויים",
+   "why": "generic noun: subscribers of the newspaper (advertisement)"
+  }
+ ]
+}

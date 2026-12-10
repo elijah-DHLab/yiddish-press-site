@@ -1,0 +1,1982 @@
+{
+ "map": {
+  "פוליטיקה פנימית וגבאות בתנועה הציונית": [
+   "top:zionist-leadership-disputes"
+  ],
+  "פוליטיקה ציונית מול קולוניזציה מעשית": [
+   "top:zionist-ideology"
+  ],
+  "פוליטיקת הגלות מול עבודה מעשית בארץ ישראל": [
+   "top:zionist-ideology"
+  ],
+  "פולמוס אוגנדה": [
+   "top:uganda-controversy"
+  ],
+  "פולמוס אורתודוקסי נגד הציונות": [
+   "top:anti-zionism",
+   "top:mizrachi-religious-zionism"
+  ],
+  "פולמוס בבל ובבל": [
+   "top:jewish-religious-life",
+   "top:science-archaeology"
+  ],
+  "פולמוס בין הרצל לאוסישקין": [
+   "top:uganda-controversy"
+  ],
+  "פולמוס בין טריטש להרצל": [
+   "top:zionist-leadership-disputes",
+   "ev:sixth-zionist-congress"
+  ],
+  "פולמוס בעיתון הטיימס על ציונות וטריטוריאליזם": [
+   "top:territorialism",
+   "top:press-opinion-polemics"
+  ],
+  "פולמוס בעיתונות הרוסית יהודית באודסה": [
+   "top:jewish-press"
+  ],
+  "פולמוס דרומון–נאקה": [
+   "top:antisemitism-politics-press"
+  ],
+  "פולמוס העיתונות הפולנית נגד הציונות": [
+   "top:anti-zionism"
+  ],
+  "פולמוס הצפירה והטריטוריאליסטים": [
+   "top:territorialism",
+   "top:jewish-press"
+  ],
+  "פולמוס לילינבלום–אחד העם": [
+   "top:zionist-ideology"
+  ],
+  "פולמוס נגד ביקורת רבנית על הציונות": [
+   "top:mizrachi-religious-zionism",
+   "top:anti-zionism"
+  ],
+  "פולמוס נורדאו–אחד העם": [
+   "top:zionist-ideology"
+  ],
+  "פולמוס סביב מכתבי קורספונדנטים": [
+   "top:satire-humour",
+   "top:russian-polish-jewry"
+  ],
+  "פולמוס ספרותי": [
+   "top:hebrew-yiddish-literature",
+   "top:herzl-commemoration"
+  ],
+  "פולמוס עיתונאי בין אונזער לעבען להײַנט": [
+   "top:jewish-press"
+  ],
+  "פולמוס עיתונאי בין אונזער לעבען לפריינד": [
+   "top:jewish-press"
+  ],
+  "פולמוס עיתונאים": [
+   "top:jewish-press"
+  ],
+  "פולמוס על אחדות העם והמעמדות": [
+   "top:zionist-ideology"
+  ],
+  "פולמוס עם העיתון הזמן": [
+   "top:jewish-press"
+  ],
+  "פולמוס עם זבוטינסקי": [
+   "top:press-opinion-polemics",
+   "top:zionist-ideology"
+  ],
+  "פולמוס עם יריבי הציונות": [
+   "top:anti-zionism"
+  ],
+  "פולמוס עם ליליינבלום": [
+   "top:zionist-ideology"
+  ],
+  "פולמוס עם לילינבלום": [
+   "top:zionist-ideology"
+  ],
+  "פולמוס עם לפידות": [
+   "top:uganda-controversy"
+  ],
+  "פולמוס עם מחזיקי הדת": [
+   "top:mizrachi-religious-zionism"
+  ],
+  "פולמוס עם מתנגדי הפרויקט": [
+   "top:yishuv-settlement",
+   "top:jewish-education"
+  ],
+  "פולמוס עם מתנגדי הציונות": [
+   "top:anti-zionism"
+  ],
+  "פולמוס עם עיתון הזמן": [
+   "top:jewish-press"
+  ],
+  "פולמוס פנים יהודי בלונדון": [
+   "top:uganda-controversy"
+  ],
+  "פולמוס ציוני סביב הרומן של הרצל": [
+   "top:herzl-life-legacy"
+  ],
+  "פולמוס שיף והציונים": [
+   "top:anti-zionism"
+  ],
+  "פועלי ציון": [
+   "top:zionist-ideology"
+  ],
+  "פועלי ציון והארגון הנפרד של פועלים ציונים": [
+   "top:zionist-ideology"
+  ],
+  "פועלי ציון והציונות בווילנה": [
+   "top:zionist-ideology",
+   "top:zionist-local-activity"
+  ],
+  "פועלים יהודים בפלשתינה": [
+   "top:yishuv-settlement"
+  ],
+  "פועלים יהודים וציונות": [
+   "top:zionist-ideology"
+  ],
+  "פורטרט של הרצל": [
+   "top:herzl-commemoration"
+  ],
+  "פורים ומגילת אסתר": [
+   "top:jewish-religious-life",
+   "top:satire-humour"
+  ],
+  "פחד מהשלטון והמשטרה": [
+   "top:satire-humour",
+   "top:state-duma"
+  ],
+  "פטירת הרצל והספדו בעיתונות הרוסית": [
+   "ev:death-of-herzl",
+   "top:herzl-commemoration"
+  ],
+  "פטריוטיזם אנגלי מול לאומיות יהודית": [
+   "top:jewish-politics-advocacy"
+  ],
+  "פיוס בין הפלגים בתנועה הציונית": [
+   "top:uganda-controversy"
+  ],
+  "פיוס בין ציונים טהורים לאוגנדיסטים": [
+   "top:uganda-controversy"
+  ],
+  "פיזור המהגרים ברחבי ארצות הברית": [
+   "top:jewish-emigration-americas"
+  ],
+  "פיטורי פועלים יהודים": [
+   "top:jewish-economic-life"
+  ],
+  "פילוג אוגנדה": [
+   "top:uganda-controversy"
+  ],
+  "פילוג בין הרצל לציוני רוסיה": [
+   "top:uganda-controversy"
+  ],
+  "פילוג במחנה הציוני": [
+   "top:uganda-controversy"
+  ],
+  "פילוג בפראקציה הסוציאל דמוקרטית": [
+   "top:state-duma"
+  ],
+  "פילוג בתנועה הציונית": [
+   "top:uganda-controversy"
+  ],
+  "פילוג הטריטוריאליסטים מהתנועה הציונית": [
+   "top:uganda-controversy",
+   "ev:seventh-zionist-congress"
+  ],
+  "פילוג ואחדות בתנועה הציונית": [
+   "top:uganda-controversy"
+  ],
+  "פילוג והתארגנות מחדש בתנועה הציונית האמריקאנית": [
+   "top:zionist-local-activity"
+  ],
+  "פילוג פוליטי בקרב היהודים": [
+   "top:jewish-politics-advocacy"
+  ],
+  "פילוג פראקציות בתנועה הציונית": [
+   "top:uganda-controversy"
+  ],
+  "פילוסופיה והיסטוריוגרפיה יהודית": [
+   "top:zionist-ideology",
+   "top:jewish-press"
+  ],
+  "פיליטון על חול המועד והחברה היהודית": [
+   "top:satire-humour",
+   "top:russian-polish-jewry"
+  ],
+  "פילנתרופיה יהודית": [
+   "top:jewish-philanthropy-relief"
+  ],
+  "פילנתרופיה מול פתרון לאומי": [
+   "top:zionist-ideology",
+   "top:jewish-agricultural-colonization"
+  ],
+  "פילנתרופיה ציונית": [
+   "top:jewish-national-fund"
+  ],
+  "פינלנד והממשלה הרוסית": [
+   "top:russian-nationalities"
+  ],
+  "פיתוח התעשייה בארץ ישראל": [
+   "top:yishuv-settlement"
+  ],
+  "פלגים וסיעות בתנועה הציונית": [
+   "top:zionist-leadership-disputes"
+  ],
+  "פלטפורמת הלסינגפורס ועבודת ההווה": [
+   "top:zionist-ideology",
+   "ev:helsingfors-conference-1906"
+  ],
+  "פלשתינה וסוריה לעומת ארצות אחרות": [
+   "top:territorialism"
+  ],
+  "פלשתינה כאידיאל ציוני": [
+   "top:zionist-ideology"
+  ],
+  "פלשתינה כיסוד הציונות": [
+   "top:zionist-ideology"
+  ],
+  "פלשתינה לעומת טריטוריה אחרת": [
+   "top:territorialism"
+  ],
+  "פלשתינה מול טריטוריות אחרות": [
+   "top:territorialism"
+  ],
+  "פנאטיות וסובלנות במפלגה": [
+   "ev:nordau-assassination-attempt-1903",
+   "top:uganda-controversy"
+  ],
+  "פנייה אל חיי העם כמקור לחומר": [
+   "top:satire-humour"
+  ],
+  "פסימיזם ציוני לגבי עתיד הגולה": [
+   "top:zionist-ideology"
+  ],
+  "פספורטים אמריקניים ברוסיה": [
+   "top:anti-jewish-restrictions-russia"
+  ],
+  "פעולה מעשית בארץ ישראל": [
+   "top:yishuv-settlement"
+  ],
+  "פעולות משטרה ודיכוי פוליטי ברוסיה": [
+   "top:russian-reaction-repression"
+  ],
+  "פעילות דיפלומטית ציונית ומוסדות התנועה": [
+   "top:zionist-diplomacy"
+  ],
+  "פעילות דיפלומטית של הרצל": [
+   "top:zionist-diplomacy"
+  ],
+  "פעילות דיפלומטית של זנגוויל": [
+   "top:territorialism"
+  ],
+  "פעילות האגודה הציונית המקומית": [
+   "top:zionist-local-activity"
+  ],
+  "פעילות האגודות הציוניות המקומיות": [
+   "top:zionist-local-activity"
+  ],
+  "פעילות הילפסוורין ואליאנס": [
+   "top:jewish-education",
+   "top:yishuv-settlement"
+  ],
+  "פעילות הימין הקיצוני הרוסי": [
+   "top:russian-reaction-repression"
+  ],
+  "פעילות הפדרציה הציונית בדרום אפריקה": [
+   "top:zionist-local-activity"
+  ],
+  "פעילות הציונים בווינה": [
+   "top:zionist-local-activity"
+  ],
+  "פעילות הציונית ביישוב": [
+   "top:yishuv-settlement"
+  ],
+  "פעילות הרצל והמשא ומתן עם בריטניה": [
+   "top:zionist-diplomacy",
+   "top:uganda-scheme"
+  ],
+  "פעילות חברי פרלמנט יהודים באוסטריה": [
+   "top:austro-hungarian-domestic-politics",
+   "top:jewish-politics-advocacy"
+  ],
+  "פעילות חינוכית וצדקה בקהילות": [
+   "top:jewish-philanthropy-relief",
+   "top:jewish-education"
+  ],
+  "פעילות חסד וצדקה": [
+   "top:jewish-philanthropy-relief"
+  ],
+  "פעילות יטא הטריטוריאליסטית": [
+   "top:territorialism"
+  ],
+  "פעילות יקא והגירה יהודית לטורקיה": [
+   "top:jewish-agricultural-colonization",
+   "top:jewish-emigration-movement"
+  ],
+  "פעילות כלכלית יהודית בפלשתינה": [
+   "top:yishuv-settlement"
+  ],
+  "פעילות לאומית יהודית": [
+   "top:jewish-politics-advocacy"
+  ],
+  "פעילות לאומית יהודית בקרב סטודנטים": [
+   "top:jewish-politics-advocacy",
+   "top:students-universities"
+  ],
+  "פעילות מהפכנית ברוסיה": [
+   "top:russian-reaction-repression"
+  ],
+  "פעילות מיסיונרית": [
+   "top:jewish-emigration-americas",
+   "top:assimilation-conversion"
+  ],
+  "פעילות מעשית בארץ ישראל": [
+   "top:yishuv-settlement"
+  ],
+  "פעילות מעשית בפלשתינה": [
+   "top:yishuv-settlement"
+  ],
+  "פעילות מעשית ומוסדות כספיים בארץ ישראל": [
+   "top:yishuv-settlement",
+   "top:jewish-colonial-trust"
+  ],
+  "פעילות נוער ציוני": [
+   "top:zionist-local-activity"
+  ],
+  "פעילות סיוע יהודית": [
+   "top:jewish-philanthropy-relief"
+  ],
+  "פעילות פילנתרופית וסיוע ליהודים": [
+   "top:jewish-philanthropy-relief"
+  ],
+  "פעילות צדקה ותרבות": [
+   "top:ads-notices",
+   "top:jewish-philanthropy-relief"
+  ],
+  "פעילות צדקה קהילתית": [
+   "top:jewish-philanthropy-relief"
+  ],
+  "פעילות ציבורית לאומית יהודית": [
+   "top:jewish-politics-advocacy"
+  ],
+  "פעילות ציונית בארץ ישראל וכספי התנועה": [
+   "top:yishuv-settlement",
+   "top:jewish-national-fund"
+  ],
+  "פעילות ציונית בדרום אפריקה": [
+   "top:zionist-local-activity"
+  ],
+  "פעילות ציונית בירושלים": [
+   "top:yishuv-settlement"
+  ],
+  "פעילות ציונית במושבות": [
+   "top:yishuv-settlement"
+  ],
+  "פעילות ציונית במערב אירופה": [
+   "top:zionist-local-activity"
+  ],
+  "פעילות ציונית בעיירה": [
+   "top:zionist-local-activity"
+  ],
+  "פעילות ציונית בפלשתינה": [
+   "top:yishuv-settlement"
+  ],
+  "פעילות ציונית בפריז": [
+   "top:zionist-local-activity"
+  ],
+  "פעילות ציונית ברומניה": [
+   "top:zionist-local-activity"
+  ],
+  "פעילות ציונית ברוסיה": [
+   "top:zionist-local-activity"
+  ],
+  "פעילות ציונית בתורכיה לאחר המהפכה החוקתית": [
+   "top:zionist-diplomacy",
+   "ev:young-turk-revolution"
+  ],
+  "פעילות ציונית והתיישבות בארץ ישראל": [
+   "top:yishuv-settlement"
+  ],
+  "פעילות ציונית ומעצר עורך עיתון עברי": [
+   "top:news-digests",
+   "top:press-censorship"
+  ],
+  "פעילות ציונית ופועלי ציון": [
+   "top:zionist-ideology",
+   "top:zionist-local-activity"
+  ],
+  "פעילות ציונית מקומית": [
+   "top:zionist-local-activity"
+  ],
+  "פעילות ציונית של נשים": [
+   "top:zionist-local-activity",
+   "top:women-family"
+  ],
+  "פעילות ציונית: יער הרצל והקרן הלאומית": [
+   "top:jewish-national-fund",
+   "top:herzl-commemoration"
+  ],
+  "פעילות תרבותית": [
+   "top:ads-notices",
+   "top:yishuv-settlement"
+  ],
+  "פעילות תרבותית ותעמולה ציונית": [
+   "top:zionist-propaganda-press"
+  ],
+  "פעילות תרבותית ציונית בבית הכנסת": [
+   "top:zionist-local-activity"
+  ],
+  "פעילותו הדיפלומטית של הרצל": [
+   "top:zionist-diplomacy"
+  ],
+  "פעילותו של סטד ברוסיה ובחירות לדומא": [
+   "top:state-duma"
+  ],
+  "פער בין דורות": [
+   "top:women-family"
+  ],
+  "פער בין הערכת הזרים להערכת העם היהודי": [
+   "ev:death-of-herzl",
+   "top:herzl-commemoration"
+  ],
+  "פער הדורות בין אב מסורתי לבן משכיל": [
+   "top:hebrew-yiddish-literature"
+  ],
+  "פער מעמדי בין עני לעשיר": [
+   "top:hebrew-yiddish-literature"
+  ],
+  "פצת הדמויות הציוניות": [
+   "top:ads-notices",
+   "top:zionist-propaganda-press"
+  ],
+  "פצת תמונות הרצל": [
+   "top:herzl-commemoration"
+  ],
+  "פקחי הגירה בנמלים גרמניים": [
+   "top:jewish-emigration-movement"
+  ],
+  "פרובוקציה ומשטרה חשאית רוסית": [
+   "top:russian-reaction-repression"
+  ],
+  "פרוגרום בגסטומליה": [
+   "top:pogroms"
+  ],
+  "פרוטוקול חרקוב": [
+   "ev:kharkov-conference-1903"
+  ],
+  "פרוטסטים ובויקוט בתנועה הציונית": [
+   "top:uganda-controversy"
+  ],
+  "פרויקט אוגנדה והאוטונומיה הלאומית": [
+   "top:uganda-scheme"
+  ],
+  "פרויקט אוגנדה והפילוג בתנועה הציונית": [
+   "top:uganda-controversy"
+  ],
+  "פרויקט אל עריש": [
+   "ev:el-arish-scheme"
+  ],
+  "פרויקט אפריקה": [
+   "top:uganda-scheme"
+  ],
+  "פרויקט ההתיישבות בברזיל": [
+   "top:jewish-agricultural-colonization"
+  ],
+  "פרויקט מסופוטמיה": [
+   "top:territorialism"
+  ],
+  "פרויקט קירנאיקה של האיטא": [
+   "top:territorialism"
+  ],
+  "פרויקטי התיישבות והגירה": [
+   "top:territorialism",
+   "top:jewish-emigration-movement"
+  ],
+  "פרטי הוצאת העיתון": [
+   "top:jewish-press"
+  ],
+  "פרידה והעלייה על האונייה": [
+   "top:hebrew-yiddish-literature",
+   "top:satire-humour"
+  ],
+  "פרידה חגיגית ממושל פינלנד לשעבר": [
+   "top:russian-nationalities"
+  ],
+  "פרידת ההמון מהרצל": [
+   "ev:herzl-visit-to-russia-1903",
+   "top:herzl-life-legacy"
+  ],
+  "פרישה הטריטוריאליסטית": [
+   "top:territorialism"
+  ],
+  "פרלמנט העותמאני לאחר המהפכה": [
+   "top:ottoman-politics"
+  ],
+  "פרלמנט הצרפתי והעברת עצמות זולה": [
+   "top:french-domestic-politics",
+   "top:news-digests"
+  ],
+  "פרלמנט והממשלה ביפן": [
+   "top:japan-korea"
+  ],
+  "פרמיה למנויים: היסטוריה של פיליפסון": [
+   "top:ads-notices",
+   "top:hebrew-yiddish-literature"
+  ],
+  "פרמיות למנויים": [
+   "top:ads-notices"
+  ],
+  "פרנסת נשים בשוק": [
+   "top:jewish-economic-life",
+   "top:women-family"
+  ],
+  "פרסום ומודעות בעיתונות היהודית": [
+   "top:ads-notices"
+  ],
+  "פרסום ומכירת תווים": [
+   "top:ads-notices",
+   "top:arts-entertainment"
+  ],
+  "פרסום ומסחר": [
+   "top:ads-notices"
+  ],
+  "פרסום כתבי הרצל": [
+   "top:herzl-life-legacy"
+  ],
+  "פרסום מסחרי": [
+   "top:ads-notices"
+  ],
+  "פרסום ספר ציוני": [
+   "top:ads-notices",
+   "top:zionist-propaganda-press"
+  ],
+  "פרסום ספרות ציונית": [
+   "top:ads-notices",
+   "top:zionist-propaganda-press"
+  ],
+  "פרסום ספרים": [
+   "top:hebrew-yiddish-literature"
+  ],
+  "פרסום ספרים וכתבי סופרים יידיים": [
+   "top:hebrew-yiddish-literature"
+  ],
+  "פרסום ספרים ותווים": [
+   "top:hebrew-yiddish-literature",
+   "top:arts-entertainment"
+  ],
+  "פרסום עיתון": [
+   "top:jewish-press"
+  ],
+  "פרסום עיתונות ומנויים": [
+   "top:jewish-press",
+   "top:ads-notices"
+  ],
+  "פרסומות ומודעות": [
+   "top:ads-notices"
+  ],
+  "פרסומות ומודעות מסחריות": [
+   "top:ads-notices"
+  ],
+  "פרסומות ומכירת ספרים": [
+   "top:ads-notices",
+   "top:hebrew-yiddish-literature"
+  ],
+  "פרסומות ומסחר": [
+   "top:ads-notices"
+  ],
+  "פרסומות וספרות ציונית פופולרית": [
+   "top:ads-notices",
+   "top:zionist-propaganda-press"
+  ],
+  "פרסומות לספרי קודש ותלמוד": [
+   "top:ads-notices",
+   "top:hebrew-yiddish-literature"
+  ],
+  "פרסומות לספרים": [
+   "top:ads-notices",
+   "top:hebrew-yiddish-literature"
+  ],
+  "פרסומות לספרים וגלויות": [
+   "top:ads-notices",
+   "top:hebrew-yiddish-literature"
+  ],
+  "פרסומות לספרים ולשירותים רפואיים": [
+   "top:ads-notices",
+   "top:hebrew-yiddish-literature"
+  ],
+  "פרסומות לספרים ותווים": [
+   "top:ads-notices",
+   "top:hebrew-yiddish-literature"
+  ],
+  "פרסומות מסחריות": [
+   "top:ads-notices"
+  ],
+  "פרסומת": [
+   "top:ads-notices"
+  ],
+  "פרסומת ומודעות": [
+   "top:ads-notices"
+  ],
+  "פרסומת לביטוח חיים": [
+   "top:ads-notices"
+  ],
+  "פרסומת לחומרי כתיבה": [
+   "top:ads-notices"
+  ],
+  "פרסומת לחנות ספרים": [
+   "top:ads-notices",
+   "top:hebrew-yiddish-literature"
+  ],
+  "פרסומת לחנות ספרים יהודית": [
+   "top:ads-notices",
+   "top:hebrew-yiddish-literature"
+  ],
+  "פרסומת לטבק": [
+   "top:ads-notices"
+  ],
+  "פרסומת למכשירי סיפון": [
+   "top:ads-notices"
+  ],
+  "פרסומת לסיגריות": [
+   "top:ads-notices"
+  ],
+  "פרסומת לספר היסטוריה יהודית": [
+   "top:ads-notices",
+   "top:hebrew-yiddish-literature"
+  ],
+  "פרסומת לספר חינוכי להורים ומורים": [
+   "top:ads-notices",
+   "top:hebrew-yiddish-literature"
+  ],
+  "פרסומת לספר על חיי הרצל": [
+   "top:ads-notices",
+   "top:herzl-life-legacy"
+  ],
+  "פרסומת לספר תחינות": [
+   "top:ads-notices",
+   "top:hebrew-yiddish-literature"
+  ],
+  "פרסומת לספרות הרצל": [
+   "top:ads-notices",
+   "top:herzl-life-legacy"
+  ],
+  "פרסומת לספרים": [
+   "top:ads-notices",
+   "top:hebrew-yiddish-literature"
+  ],
+  "פרסומת לעיתון יהודי": [
+   "top:ads-notices",
+   "top:jewish-press"
+  ],
+  "פרסומת לשבועון ציוני חדש": [
+   "top:ads-notices",
+   "top:zionist-propaganda-press"
+  ],
+  "פרסומת לתחליף קפה": [
+   "top:ads-notices"
+  ],
+  "פרסומת מסחרית": [
+   "top:ads-notices"
+  ],
+  "פרעות אוקטובר 1905 והמצב היהודי": [
+   "top:pogroms"
+  ],
+  "פרעות באדנה": [
+   "ev:adana-massacre"
+  ],
+  "פרעות ברומניה והגירה": [
+   "top:pogroms",
+   "top:jewish-emigration-movement"
+  ],
+  "פרעות ואנטישמיות": [
+   "top:pogroms"
+  ],
+  "פרעות ותגובת הנוער": [
+   "top:pogroms"
+  ],
+  "פרעות קישינב": [
+   "ev:kishinev-pogrom"
+  ],
+  "פרעות קישינב והומל": [
+   "ev:kishinev-pogrom",
+   "ev:gomel-pogrom-1903"
+  ],
+  "פרשנות המטרות המדיניות של הציונות": [
+   "top:zionist-ideology",
+   "top:zionist-local-activity"
+  ],
+  "פרשת אוגנדה": [
+   "top:uganda-scheme"
+  ],
+  "פרשת אוגנדה והמחלוקות בציונות": [
+   "top:uganda-controversy"
+  ],
+  "פרשת אל עריש": [
+   "ev:el-arish-scheme"
+  ],
+  "פרשת דרייפוס": [
+   "ev:dreyfus-affair"
+  ],
+  "פרשת הארטינג בצרפת": [
+   "top:russian-reaction-repression",
+   "top:espionage"
+  ],
+  "פרשת וואשלאפסקי": [
+   "top:antisemitism-politics-press",
+   "top:satire-humour"
+  ],
+  "פרשת מולטקה–הארדן": [
+   "top:trials",
+   "top:german-domestic-politics"
+  ],
+  "פרשת מרמורק בציונות הווינאית": [
+   "top:zionist-leadership-disputes"
+  ],
+  "פרשת קישינב": [
+   "ev:kishinev-pogrom"
+  ],
+  "פרשת קצין אוסטרי ומשלוחים מזויפים": [
+   "top:crime-robbery",
+   "top:news-digests"
+  ],
+  "פרשת רצח חרושצנובסקי": [
+   "top:crime-robbery"
+  ],
+  "פשיעה והתקפות מזוינות": [
+   "top:crime-robbery"
+  ],
+  "פשיעה ורציחות": [
+   "top:crime-robbery"
+  ],
+  "פשיעה ושוד": [
+   "top:crime-robbery"
+  ],
+  "פשע וגניבה": [
+   "top:crime-robbery"
+  ],
+  "פשע והונאות": [
+   "top:crime-robbery"
+  ],
+  "פשע ומעצרים": [
+   "top:crime-robbery"
+  ],
+  "פשע ומעצרים בוורשה": [
+   "top:crime-robbery"
+  ],
+  "פשע ומשטרה": [
+   "top:crime-robbery"
+  ],
+  "פשע ורצח": [
+   "top:crime-robbery"
+  ],
+  "פשע ותאונות": [
+   "top:crime-robbery",
+   "top:accidents"
+  ],
+  "פתיחת הפרלמנט העותמאני": [
+   "top:ottoman-politics"
+  ],
+  "פתיחת הקונגרס בהאג": [
+   "ev:eighth-zionist-congress"
+  ],
+  "צבעה בקונגרס": [
+   "ev:sixth-zionist-congress",
+   "top:uganda-scheme"
+  ],
+  "צבעת אמון בהרצל": [
+   "ev:sixth-zionist-congress",
+   "top:zionist-leadership-disputes"
+  ],
+  "צבעת אמון בוולפסון": [
+   "ev:ninth-zionist-congress",
+   "top:zionist-leadership-disputes"
+  ],
+  "צבעת אמון בוועד הפועל": [
+   "ev:sixth-zionist-congress",
+   "top:zionist-leadership-disputes"
+  ],
+  "צבעת הקונגרס": [
+   "top:zionist-leadership-disputes",
+   "top:uganda-controversy"
+  ],
+  "צגת מחזה של הרצל בוורשה לאחר מותו": [
+   "top:herzl-commemoration",
+   "top:arts-entertainment"
+  ],
+  "צגת מחזהו של הרצל בוורשה": [
+   "top:herzl-commemoration",
+   "top:arts-entertainment"
+  ],
+  "צד התרבותי של העבודה הציונית": [
+   "top:zionist-ideology"
+  ],
+  "צדקה ובית מחסה לזקנים": [
+   "top:jewish-philanthropy-relief"
+  ],
+  "צדקה ובנקאים בקהילה": [
+   "top:jewish-philanthropy-relief"
+  ],
+  "צדקה וגמילות חסדים": [
+   "top:jewish-philanthropy-relief"
+  ],
+  "צדקה והגירה יהודית": [
+   "top:jewish-philanthropy-relief",
+   "top:jewish-emigration-movement"
+  ],
+  "צדקה והתנהגות הקהילה והרבנים": [
+   "top:jewish-philanthropy-relief",
+   "top:russian-polish-jewry"
+  ],
+  "צדקה וחברות ביקור חולים": [
+   "top:jewish-philanthropy-relief"
+  ],
+  "צדקה וחברות יהודיות בוורשה": [
+   "top:jewish-philanthropy-relief",
+   "top:russian-polish-jewry"
+  ],
+  "צדקה וחברות סיוע יהודיות": [
+   "top:jewish-philanthropy-relief"
+  ],
+  "צדקה וחיי הקהילה": [
+   "top:jewish-philanthropy-relief",
+   "top:russian-polish-jewry"
+  ],
+  "צדקה וחינוך": [
+   "top:jewish-philanthropy-relief",
+   "top:jewish-education"
+  ],
+  "צדקה וחלוקת כספי סיוע": [
+   "top:jewish-philanthropy-relief"
+  ],
+  "צדקה וישיבות": [
+   "top:jewish-philanthropy-relief",
+   "top:jewish-education"
+  ],
+  "צדקה ומוסדות יהודיים": [
+   "top:jewish-philanthropy-relief"
+  ],
+  "צדקה ומוסדות יהודיים בלונדון": [
+   "top:jewish-philanthropy-relief",
+   "top:western-jewry"
+  ],
+  "צדקה ונדבנות": [
+   "top:jewish-philanthropy-relief"
+  ],
+  "צדקה וסיוע בקהילה היהודית בקיעב": [
+   "top:jewish-philanthropy-relief"
+  ],
+  "צדקה וסיוע לעניים": [
+   "top:jewish-philanthropy-relief"
+  ],
+  "צדקה ועזרה לעניים": [
+   "top:jewish-philanthropy-relief"
+  ],
+  "צדקה יהודית באמריקה": [
+   "top:jewish-philanthropy-relief",
+   "top:jewish-emigration-americas"
+  ],
+  "צדקה יהודית בהולנד": [
+   "top:jewish-philanthropy-relief",
+   "top:western-jewry"
+  ],
+  "צדקה קהילתית": [
+   "top:jewish-philanthropy-relief"
+  ],
+  "צדקת ההצעה הבריטית כהכרה מדינית": [
+   "top:uganda-scheme"
+  ],
+  "צהרת המורשים הציונים הרוסיים": [
+   "top:uganda-controversy"
+  ],
+  "צו סגירת חנויות בחגי ישראל בהונגריה": [
+   "top:western-jewry",
+   "top:jewish-religious-life"
+  ],
+  "צוואת ברנשטיין ובניין ספרייה בוורשה": [
+   "top:russian-polish-jewry"
+  ],
+  "צוואת הרצל": [
+   "ev:death-of-herzl",
+   "top:herzl-commemoration"
+  ],
+  "צוואת הרצל והעברתו לארץ ישראל": [
+   "ev:death-of-herzl",
+   "top:herzl-commemoration"
+  ],
+  "צוואת הרצל ולוויתו": [
+   "ev:death-of-herzl",
+   "top:herzl-commemoration"
+  ],
+  "צורך בטריטוריה לעם היהודי": [
+   "top:territorialism"
+  ],
+  "צורך במולדת יהודית": [
+   "top:zionist-ideology"
+  ],
+  "צורך במנהיגות פוליטית יהודית": [
+   "top:herzl-life-legacy"
+  ],
+  "צורך בעיתון תרבות רציני": [
+   "top:jewish-press"
+  ],
+  "צורכי כתיבה": [
+   "top:ads-notices"
+  ],
+  "צטרפות נורדוי להרצל ולתנועה הציונית": [
+   "top:herzl-life-legacy"
+  ],
+  "ציון או אוגנדה": [
+   "top:uganda-controversy"
+  ],
+  "ציון מול טריטוריה": [
+   "top:territorialism"
+  ],
+  "ציונות באמריקה": [
+   "top:zionist-local-activity"
+  ],
+  "ציונות באמריקה ובמערב אירופה": [
+   "top:zionist-local-activity"
+  ],
+  "ציונות באנגליה": [
+   "top:zionist-local-activity"
+  ],
+  "ציונות בארץ ישראל העותמאנית": [
+   "top:ottoman-palestine"
+  ],
+  "ציונות בארצות הברית": [
+   "top:zionist-local-activity"
+  ],
+  "ציונות בבית המדרש במינסק": [
+   "top:zionist-local-activity"
+  ],
+  "ציונות בגליציה ובבוקובינה": [
+   "top:zionist-local-activity"
+  ],
+  "ציונות בגרמניה": [
+   "top:zionist-local-activity"
+  ],
+  "ציונות בגרמניה וביקורת על שטחיותה": [
+   "top:zionist-local-activity"
+  ],
+  "ציונות בדרום אפריקה": [
+   "top:zionist-local-activity"
+  ],
+  "ציונות בוורשה": [
+   "top:zionist-local-activity"
+  ],
+  "ציונות בורגנית מול פועלי ציון": [
+   "top:zionist-ideology"
+  ],
+  "ציונות בחרבין": [
+   "top:zionist-local-activity"
+  ],
+  "ציונות בעיני הפולנים": [
+   "top:anti-zionism"
+  ],
+  "ציונות בפטרבורג": [
+   "top:zionist-local-activity"
+  ],
+  "ציונות בפינלנד": [
+   "top:zionist-local-activity"
+  ],
+  "ציונות בפרסיה והגבלות על ארגונים ציוניים": [
+   "top:zionist-local-activity"
+  ],
+  "ציונות ברוסיה": [
+   "top:zionist-local-activity"
+  ],
+  "ציונות דתית": [
+   "top:mizrachi-religious-zionism"
+  ],
+  "ציונות דתית מול ציונות חופשית": [
+   "top:mizrachi-religious-zionism",
+   "top:zionist-ideology"
+  ],
+  "ציונות המדינית": [
+   "top:zionist-ideology"
+  ],
+  "ציונות המדינית והדיפלומטיה": [
+   "top:zionist-ideology",
+   "top:zionist-diplomacy"
+  ],
+  "ציונות המדינית והדיפלומטיה של הרצל": [
+   "top:zionist-ideology",
+   "top:zionist-diplomacy"
+  ],
+  "ציונות המדינית והסולטאן העותמאני": [
+   "top:zionist-diplomacy"
+  ],
+  "ציונות המדינית ושאלת אוגנדה": [
+   "top:zionist-ideology",
+   "top:uganda-scheme"
+  ],
+  "ציונות המדינית מול פילנתרופיה": [
+   "top:zionist-ideology"
+  ],
+  "ציונות המעשית בארץ ישראל": [
+   "top:yishuv-settlement",
+   "top:zionist-ideology"
+  ],
+  "ציונות המעשית והיישוב": [
+   "top:yishuv-settlement",
+   "top:zionist-ideology"
+  ],
+  "ציונות המעשית והישוב הקטן": [
+   "top:yishuv-settlement",
+   "top:zionist-ideology"
+  ],
+  "ציונות הפוליטית ודרכו הדיפלומטית של הרצל": [
+   "top:zionist-ideology",
+   "top:zionist-diplomacy"
+  ],
+  "ציונות הפוליטית ותוכנית אוגנדה": [
+   "top:zionist-ideology",
+   "top:uganda-scheme"
+  ],
+  "ציונות הרוסית והציונות הטהורה": [
+   "top:uganda-controversy"
+  ],
+  "ציונות ואהבת העם": [
+   "top:zionist-ideology"
+  ],
+  "ציונות ואוסקר שטראוס": [
+   "top:zionist-movement",
+   "top:news-digests"
+  ],
+  "ציונות וארץ ישראל": [
+   "top:zionist-movement"
+  ],
+  "ציונות וביקורת פנימית על התנהלותה": [
+   "top:zionist-leadership-disputes"
+  ],
+  "ציונות והאשמות על קשריה לאנגליה": [
+   "top:anti-zionism"
+  ],
+  "ציונות והכרה בינלאומית": [
+   "top:zionist-diplomacy",
+   "ev:herzl-visit-to-rome-1904"
+  ],
+  "ציונות והמדינה היהודית": [
+   "top:zionist-ideology"
+  ],
+  "ציונות והמושבות בפלשתינה": [
+   "top:yishuv-settlement"
+  ],
+  "ציונות והספרות העברית יידית": [
+   "top:hebrew-yiddish-literature",
+   "top:zionist-propaganda-press"
+  ],
+  "ציונות והעבודה הציונית": [
+   "top:zionist-movement"
+  ],
+  "ציונות והעם היהודי": [
+   "top:zionist-movement"
+  ],
+  "ציונות והעם הפשוט": [
+   "top:zionist-ideology"
+  ],
+  "ציונות והפילנתרופיה": [
+   "top:zionist-ideology"
+  ],
+  "ציונות והקונגרס הציוני השישי": [
+   "ev:sixth-zionist-congress"
+  ],
+  "ציונות והקונגרסים הציוניים": [
+   "top:zionist-congresses"
+  ],
+  "ציונות והקרן הלאומית": [
+   "top:jewish-national-fund"
+  ],
+  "ציונות והרצל": [
+   "top:herzl-life-legacy"
+  ],
+  "ציונות והתיישבות יהודית": [
+   "top:zionist-ideology",
+   "top:yishuv-settlement"
+  ],
+  "ציונות והתרבות העממית": [
+   "top:zionist-ideology"
+  ],
+  "ציונות וטריטוריאליזם ב 1908": [
+   "top:territorialism"
+  ],
+  "ציונות וטריטוריאליזם ואמיגרציה": [
+   "top:territorialism",
+   "top:jewish-emigration-movement"
+  ],
+  "ציונות ומורשתה": [
+   "top:herzl-commemoration"
+  ],
+  "ציונות ונאמנות אמריקנית": [
+   "top:anti-zionism"
+  ],
+  "ציונות ועבודה בפלשתינה": [
+   "top:yishuv-settlement"
+  ],
+  "ציונות ועברית": [
+   "top:jewish-languages",
+   "top:zionist-ideology"
+  ],
+  "ציונות ועתידה לאחר הקונגרס השמיני": [
+   "ev:eighth-zionist-congress",
+   "top:zionist-ideology"
+  ],
+  "ציונות ופועלים יהודים": [
+   "top:zionist-ideology"
+  ],
+  "ציונות כאידיאל": [
+   "top:zionist-ideology"
+  ],
+  "ציונות כמוסד פיננסי": [
+   "top:satire-humour",
+   "top:zionist-leadership-disputes"
+  ],
+  "ציונות כנשמה חדשה ושיבה ליהדות": [
+   "top:zionist-ideology"
+  ],
+  "ציונות כפתרון לגלות": [
+   "top:zionist-ideology"
+  ],
+  "ציונות כפתרון לשאלה היהודית": [
+   "top:zionist-ideology"
+  ],
+  "ציונות כתנועה לאומית": [
+   "top:zionist-ideology"
+  ],
+  "ציונות כתנועה לאומית ולא רק תגובה לאנטישמיות": [
+   "top:zionist-ideology"
+  ],
+  "ציונות כתקופת תחייה": [
+   "top:zionist-ideology"
+  ],
+  "ציונות לאומית בתפוצה": [
+   "top:zionist-ideology"
+  ],
+  "ציונות לאחר המהפכה החוקתית בטורקיה": [
+   "top:zionist-diplomacy",
+   "ev:young-turk-revolution"
+  ],
+  "ציונות לאחר המהפכה התורכית הצעירה": [
+   "top:zionist-diplomacy",
+   "ev:young-turk-revolution"
+  ],
+  "ציונות לאחר מות הרצל": [
+   "top:zionist-leadership-disputes"
+  ],
+  "ציונות ללא ציון": [
+   "top:uganda-controversy"
+  ],
+  "ציונות מדינית": [
+   "top:zionist-ideology"
+  ],
+  "ציונות מדינית ודיפלומטיה": [
+   "top:zionist-ideology",
+   "top:zionist-diplomacy"
+  ],
+  "ציונות מדינית וחבת ציון": [
+   "top:zionist-ideology"
+  ],
+  "ציונות מדינית וחיבת ציון": [
+   "top:zionist-ideology"
+  ],
+  "ציונות מדינית ויחסים עם ממשלת רוסיה": [
+   "top:zionist-diplomacy"
+  ],
+  "ציונות מדינית מול התיישבות מעשית": [
+   "top:zionist-ideology"
+  ],
+  "ציונות מדינית מול התיישבות קטנה": [
+   "top:zionist-ideology"
+  ],
+  "ציונות מדינית מול חיבת ציון": [
+   "top:zionist-ideology"
+  ],
+  "ציונות מדינית מול טריטוריאליזם": [
+   "top:territorialism"
+  ],
+  "ציונות מדינית מול פעילות צדקה": [
+   "top:zionist-ideology"
+  ],
+  "ציונות מדינית מול ציונות מעשית": [
+   "top:zionist-ideology"
+  ],
+  "ציונות מדינית מול ציונות מעשית ותרבותית": [
+   "top:zionist-ideology"
+  ],
+  "ציונות מדינית מול ציונות רגשית": [
+   "top:zionist-ideology"
+  ],
+  "ציונות מדינית מול ציונות רוחנית": [
+   "top:zionist-ideology"
+  ],
+  "ציונות מדינית מול ציונות רוחנית/היסטורית": [
+   "top:zionist-ideology"
+  ],
+  "ציונות מדינית מול ציונות תרבותית": [
+   "top:zionist-ideology"
+  ],
+  "ציונות מול הדרשנות המסורתית": [
+   "top:zionist-ideology"
+  ],
+  "ציונות מול טריטוריאליזם": [
+   "top:territorialism"
+  ],
+  "ציונות מול נציונליזם לא ציוני": [
+   "top:zionist-ideology",
+   "top:jewish-politics-advocacy"
+  ],
+  "ציונות מעשית ומדינית": [
+   "top:zionist-ideology"
+  ],
+  "ציונות מעשית ותרבותית מול דיפלומטיה": [
+   "top:zionist-ideology"
+  ],
+  "ציונות מעשית מול ציונות מדינית": [
+   "top:zionist-ideology"
+  ],
+  "ציונות סוציאליסטית": [
+   "top:zionist-ideology"
+  ],
+  "ציונות פוליטית וטריטוריאליזם": [
+   "top:territorialism"
+  ],
+  "ציונות פוליטית ומפלגות בתנועה": [
+   "top:zionist-leadership-disputes"
+  ],
+  "ציונות פוליטית מול ציונות פלשתינאית": [
+   "top:zionist-ideology"
+  ],
+  "ציונים בברדיצוב": [
+   "top:zionist-local-activity"
+  ],
+  "ציונים ברוסיה": [
+   "top:zionist-local-activity"
+  ],
+  "ציונים הרוסים והתנגדותם להרצל": [
+   "top:uganda-controversy"
+  ],
+  "ציונים והבחירות": [
+   "top:state-duma",
+   "top:jewish-politics-advocacy"
+  ],
+  "ציונים והבחירות בפטרבורג": [
+   "top:state-duma",
+   "ev:russian-election-1907-sep"
+  ],
+  "ציונים וההגירה": [
+   "top:jewish-emigration-movement",
+   "top:zionist-ideology"
+  ],
+  "ציונים והממסד הדתי": [
+   "top:mizrachi-religious-zionism"
+  ],
+  "ציונים וחובבי ציון בפולמוס הרבנות": [
+   "top:mizrachi-religious-zionism"
+  ],
+  "ציונים וטריטוריאליסטים: איחוד אפשרי ומסופוטמיה": [
+   "top:territorialism"
+  ],
+  "ציונים ויחסי לאומים באוסטריה": [
+   "top:zionist-local-activity",
+   "top:austro-hungarian-domestic-politics"
+  ],
+  "ציונים ולא ציונים": [
+   "top:jewish-politics-advocacy"
+  ],
+  "ציונים ומתנגדיהם בעיירות": [
+   "top:zionist-local-activity",
+   "top:anti-zionism"
+  ],
+  "ציונים וציונים סוציאליסטים": [
+   "top:zionist-ideology"
+  ],
+  "ציונים מדיניים מול ציונים מעשיים וצדקה": [
+   "top:zionist-ideology"
+  ],
+  "ציונים מול אסימילציונים": [
+   "top:anti-zionism",
+   "top:assimilation-conversion"
+  ],
+  "ציונים מול מפלגות אחרות בקהילה": [
+   "top:jewish-politics-advocacy"
+  ],
+  "צילומי אישים ציוניים": [
+   "top:zionist-propaganda-press",
+   "top:ads-notices"
+  ],
+  "ציפיות היהודיות מאנגליה": [
+   "top:hebrew-yiddish-literature",
+   "top:uganda-scheme"
+  ],
+  "צירים התורכים בלונדון": [
+   "top:ottoman-foreign-relations"
+  ],
+  "צירים ערבים בפרלמנט הטורקי": [
+   "top:ottoman-politics"
+  ],
+  "צלה בים באמצעות טלגרף אלחוטי": [
+   "top:accidents",
+   "top:science-archaeology"
+  ],
+  "צלה וסיוע לקורבנות": [
+   "top:pogroms",
+   "top:jewish-philanthropy-relief"
+  ],
+  "צנזורה ודיכוי העיתונות": [
+   "top:press-censorship"
+  ],
+  "צנזורה והגבלות על העיתונות היהודית": [
+   "top:press-censorship",
+   "top:jewish-press"
+  ],
+  "צנזורה ורדיפת עיתונות ברוסיה": [
+   "top:press-censorship"
+  ],
+  "צנזורה על העיתונות העברית והיהודית ברוסיה": [
+   "top:press-censorship",
+   "top:jewish-press"
+  ],
+  "צנזורה על חומר ציוני": [
+   "top:press-censorship",
+   "top:zionist-propaganda-press"
+  ],
+  "צעה טורקית ליישוב יהודים בטורקיה": [
+   "top:zionist-diplomacy"
+  ],
+  "צעה להעביר את ארון הרצל לירושלים": [
+   "top:herzl-commemoration",
+   "ev:death-of-herzl"
+  ],
+  "צעה להקמת ועד מרכזי יהודי מוסלמי": [
+   "top:jewish-arab-relations",
+   "top:ottoman-palestine"
+  ],
+  "צעה להקמת מושבה על שם הרצל": [
+   "top:herzl-commemoration"
+  ],
+  "צעה למדינה יהודית בארץ ישראל בחסות האומות": [
+   "top:zionist-ideology"
+  ],
+  "צעת אוגנדה": [
+   "top:uganda-scheme"
+  ],
+  "צעת אוגנדה והקונגרס הציוני הששי": [
+   "top:uganda-scheme",
+   "ev:sixth-zionist-congress"
+  ],
+  "צעת אוגנדה ופולמוס הטריטוריאליזם": [
+   "top:uganda-controversy"
+  ],
+  "צעת אוגנדה/מזרח אפריקה והמחלוקת עליה": [
+   "top:uganda-controversy"
+  ],
+  "צעת אנגליה להתיישבות יהודית במזרח אפריקה": [
+   "top:uganda-scheme"
+  ],
+  "צעת אפריקה/אוגנדה": [
+   "top:uganda-scheme"
+  ],
+  "צעת ההתיישבות באפריקה": [
+   "top:uganda-scheme"
+  ],
+  "צעת חוק אמריקנית לציוד ספינות באלחוט": [
+   "top:accidents",
+   "top:science-archaeology"
+  ],
+  "צעת מזרח אפריקה": [
+   "top:uganda-scheme"
+  ],
+  "צעת ממשלת בריטניה": [
+   "top:uganda-scheme"
+  ],
+  "צעת תקנות חדשות של מרמורק": [
+   "top:zionist-leadership-disputes"
+  ],
+  "צפיפות והסדרי כרטיסים בקונגרס": [
+   "ev:sixth-zionist-congress"
+  ],
+  "צרות היהודים בפרס": [
+   "top:sephardi-mizrahi-jewry"
+  ],
+  "צרטר והקולוניזציה בארץ ישראל": [
+   "top:zionist-ideology"
+  ],
+  "צרטר והתיישבות בפלשתינה": [
+   "top:zionist-ideology"
+  ],
+  "קבלת הפנים להרצל": [
+   "ev:herzl-visit-to-russia-1903",
+   "top:herzl-life-legacy"
+  ],
+  "קבלת הציונות בקרב משכילים": [
+   "top:zionist-ideology"
+  ],
+  "קבלת פנים אצל מלך איטליה והאפיפיור": [
+   "ev:herzl-visit-to-rome-1904"
+  ],
+  "קבלת פנים המונית": [
+   "ev:herzl-visit-to-russia-1903",
+   "top:herzl-life-legacy"
+  ],
+  "קבלת פנים המונית להרצל": [
+   "ev:herzl-visit-to-russia-1903"
+  ],
+  "קבלת פנים והערצת המנהיג": [
+   "ev:herzl-palestine-journey-1898",
+   "top:herzl-life-legacy"
+  ],
+  "קבלת פנים וסעודה חגיגית": [
+   "top:jewish-emigration-americas"
+  ],
+  "קבלת פנים להרצל בווארשה ובווילנה": [
+   "ev:herzl-visit-to-russia-1903"
+  ],
+  "קבלת פנים נלהבת להרצל": [
+   "ev:herzl-visit-to-russia-1903"
+  ],
+  "קבר הרצל": [
+   "top:jewish-national-fund",
+   "top:herzl-commemoration"
+  ],
+  "קהילה היהודית במונטריאול": [
+   "top:jewish-emigration-americas"
+  ],
+  "קהילה היהודית בפטרבורג": [
+   "top:russian-polish-jewry"
+  ],
+  "קהילה הספרדית ובית יתומים": [
+   "top:sephardi-mizrahi-jewry",
+   "top:jewish-philanthropy-relief"
+  ],
+  "קהילה יהודית בלונדון": [
+   "top:western-jewry"
+  ],
+  "קהילה ציונית באמריקה": [
+   "top:zionist-local-activity"
+  ],
+  "קהילת ברלין ואיגוד היהודים הגרמנים": [
+   "top:western-jewry"
+  ],
+  "קהילת וילנה ומס הקורובקה": [
+   "top:russian-polish-jewry"
+  ],
+  "קהילת וינה": [
+   "top:western-jewry"
+  ],
+  "קהילת יהודי גרמניה בקושטא": [
+   "top:ottoman-jewry"
+  ],
+  "קהל הרצל אצל מלך איטליה": [
+   "ev:herzl-visit-to-rome-1904"
+  ],
+  "קולוניאל בנק": [
+   "top:jewish-colonial-trust"
+  ],
+  "קולוניאל בנק היהודי": [
+   "top:jewish-colonial-trust"
+  ],
+  "קולוניאליזם בריטי באפריקה": [
+   "top:british-empire"
+  ],
+  "קולוניזציה": [
+   "top:uganda-scheme",
+   "top:jewish-agricultural-colonization"
+  ],
+  "קולוניזציה באל עריש": [
+   "ev:el-arish-scheme"
+  ],
+  "קולוניזציה וחינוך עברי": [
+   "top:yishuv-settlement",
+   "top:jewish-education"
+  ],
+  "קולוניזציה חקלאית יהודית ברוסיה": [
+   "top:jewish-agricultural-colonization"
+  ],
+  "קולוניזציה יהודית": [
+   "top:jewish-agricultural-colonization",
+   "top:uganda-scheme"
+  ],
+  "קולוניזציה יהודית בארץ ישראל ובתורכיה": [
+   "top:yishuv-settlement",
+   "top:jewish-agricultural-colonization"
+  ],
+  "קולוניזציה יהודית בטורקיה": [
+   "top:jewish-agricultural-colonization"
+  ],
+  "קולוניזציה יהודית וארץ ישראל": [
+   "top:yishuv-settlement"
+  ],
+  "קולוניזציה עסקית מול פילנתרופית": [
+   "top:jewish-agricultural-colonization"
+  ],
+  "קולוניזציה קטנה והגירה המונית": [
+   "top:zionist-ideology",
+   "top:jewish-emigration-movement"
+  ],
+  "קולוניזציה של פלשתינה": [
+   "top:yishuv-settlement"
+  ],
+  "קולונל גולדסמיד": [
+   "top:zionist-local-activity"
+  ],
+  "קולנוע": [
+   "top:arts-entertainment"
+  ],
+  "קונגרס היהודי הראשון בארץ ישראל": [
+   "top:yishuv-settlement"
+  ],
+  "קונגרס הסוציאליסטים בשטוטגרט": [
+   "ev:stuttgart-congress-1907"
+  ],
+  "קונגרס הציוני": [
+   "top:zionist-congresses"
+  ],
+  "קונגרס הציוני בבאזל": [
+   "ev:sixth-zionist-congress"
+  ],
+  "קונגרס הציוני בהמבורג": [
+   "ev:ninth-zionist-congress"
+  ],
+  "קונגרס הציוני בתרבות הפופולרית": [
+   "top:satire-humour"
+  ],
+  "קונגרס הציוני החמישי": [
+   "ev:fifth-zionist-congress"
+  ],
+  "קונגרס הציוני העשירי": [
+   "ev:tenth-zionist-congress"
+  ],
+  "קונגרס הציוני הקטן": [
+   "top:zionist-leadership-disputes"
+  ],
+  "קונגרס הציוני הקרוב": [
+   "top:zionist-congresses"
+  ],
+  "קונגרס הציוני הראשון": [
+   "ev:first-zionist-congress"
+  ],
+  "קונגרס הציוני הראשון בבזל": [
+   "ev:first-zionist-congress"
+  ],
+  "קונגרס הציוני השביעי": [
+   "ev:seventh-zionist-congress"
+  ],
+  "קונגרס הציוני השביעי בהאג": [
+   "ev:eighth-zionist-congress"
+  ],
+  "קונגרס הציוני השביעי והשמיני": [
+   "ev:seventh-zionist-congress",
+   "ev:eighth-zionist-congress"
+  ],
+  "קונגרס הציוני השישי": [
+   "ev:sixth-zionist-congress"
+  ],
+  "קונגרס הציוני השישי בבאזל": [
+   "ev:sixth-zionist-congress"
+  ],
+  "קונגרס הציוני השישי ושאלת אוגנדה/אפריקה": [
+   "ev:sixth-zionist-congress",
+   "top:uganda-scheme"
+  ],
+  "קונגרס הציוני השישי ושקל": [
+   "ev:sixth-zionist-congress",
+   "top:jewish-national-fund"
+  ],
+  "קונגרס הציוני השמיני": [
+   "ev:eighth-zionist-congress"
+  ],
+  "קונגרס הציוני השמיני בהאג": [
+   "ev:eighth-zionist-congress"
+  ],
+  "קונגרס הציוני הששי": [
+   "ev:sixth-zionist-congress"
+  ],
+  "קונגרס הציוני התשיעי": [
+   "ev:ninth-zionist-congress"
+  ],
+  "קונגרס הציוני התשיעי בהמבורג": [
+   "ev:ninth-zionist-congress"
+  ],
+  "קונגרס הציוני התשיעי ומצב התנועה לאחר מות הרצל": [
+   "ev:ninth-zionist-congress",
+   "top:zionist-leadership-disputes"
+  ],
+  "קונגרס הציוני והחלטותיו": [
+   "top:zionist-congresses"
+  ],
+  "קונגרס הציוני והמהפכה הטורקית": [
+   "top:zionist-congresses",
+   "ev:young-turk-revolution"
+  ],
+  "קונגרס הציוני וועד הפעולה": [
+   "top:zionist-congresses",
+   "top:zionist-leadership-disputes"
+  ],
+  "קונגרס הציוני כנציגות העם": [
+   "top:zionist-congresses"
+  ],
+  "קונגרס הציוני, בנק הקולוניאל והקרן הלאומית": [
+   "top:zionist-congresses",
+   "top:jewish-colonial-trust",
+   "top:jewish-national-fund"
+  ],
+  "קונגרס הקטן הציוני": [
+   "top:zionist-leadership-disputes"
+  ],
+  "קונגרס השלישי של הציונים האוסטרים": [
+   "top:zionist-local-activity"
+  ],
+  "קונגרס טריטוריאליסטי בלונדון": [
+   "ev:ito-conference-london-1909"
+  ],
+  "קונגרס כפרלמנט העם היהודי": [
+   "top:zionist-congresses"
+  ],
+  "קונגרס עולמי בשאלת ההגירה היהודית": [
+   "top:jewish-emigration-americas"
+  ],
+  "קונגרס רפואי בפטרבורג": [
+   "top:medicine-public-health"
+  ],
+  "קונגרסים הציוניים": [
+   "top:zionist-congresses"
+  ],
+  "קונגרסים הציוניים ואסיפת ועד הפעולה": [
+   "top:zionist-congresses",
+   "top:zionist-leadership-disputes"
+  ],
+  "קונגרסים הציוניים והאופוזיציה להרצל": [
+   "top:zionist-congresses",
+   "top:zionist-leadership-disputes"
+  ],
+  "קונגרסים הציוניים ולשון הקונגרס": [
+   "top:zionist-congresses",
+   "top:jewish-languages"
+  ],
+  "קונגרסים הציוניים וצעירי מערב אירופה": [
+   "top:zionist-congresses"
+  ],
+  "קונצרט והצגות תיאטרון": [
+   "top:arts-entertainment"
+  ],
+  "קונצרט צדקה": [
+   "top:arts-entertainment",
+   "top:jewish-philanthropy-relief"
+  ],
+  "קופון מנויים ופרמיה לקוראים": [
+   "top:ads-notices"
+  ],
+  "קופות גמילות חסדים": [
+   "top:jewish-philanthropy-relief"
+  ],
+  "קורובקה": [
+   "top:russian-polish-jewry"
+  ],
+  "קוריות בחירה": [
+   "top:state-duma",
+   "ev:russian-election-1907-sep"
+  ],
+  "קורס קליגרפיה": [
+   "top:ads-notices"
+  ],
+  "קורסים פדגוגיים למורים": [
+   "top:jewish-education"
+  ],
+  "קטלוג ספרים": [
+   "top:ads-notices",
+   "top:hebrew-yiddish-literature"
+  ],
+  "קטלוג תווים": [
+   "top:ads-notices",
+   "top:arts-entertainment"
+  ],
+  "קיבוץ גלויות": [
+   "top:territorialism"
+  ],
+  "קידוש השם ורדיפות": [
+   "top:jewish-history-memory"
+  ],
+  "קמפיין השקל הציוני": [
+   "top:jewish-national-fund"
+  ],
+  "קמת אגודות ציוניות מקומיות": [
+   "top:zionist-local-activity"
+  ],
+  "קמת אגודת מזרחי בריגא": [
+   "top:mizrachi-religious-zionism"
+  ],
+  "קמת הבנק האנגלו פלשתינאי": [
+   "top:jewish-colonial-trust"
+  ],
+  "קמת ועדה לחקר ארץ ישראל": [
+   "top:ottoman-palestine"
+  ],
+  "קמת ועדת שלום": [
+   "top:zionist-local-activity",
+   "top:zionist-leadership-disputes"
+  ],
+  "קמת חברה להסדרת ההגירה": [
+   "top:jewish-emigration-americas"
+  ],
+  "קמת מכללה יהודית": [
+   "top:jewish-education"
+  ],
+  "קמת סניף יטא בלודז": [
+   "top:territorialism"
+  ],
+  "קמת סניף של הבנק הקולוניאלי היהודי בדרום אפריקה": [
+   "top:jewish-colonial-trust"
+  ],
+  "קמת סניפים של הוועד הפלשתינאי": [
+   "top:yishuv-settlement"
+  ],
+  "קמת קרן הנצחה להרצל": [
+   "top:herzl-commemoration"
+  ],
+  "קמת תל אביב": [
+   "top:yishuv-settlement"
+  ],
+  "קנאה והתנגדות למדען": [
+   "top:science-archaeology"
+  ],
+  "קניית אדמה בארץ ישראל": [
+   "top:yishuv-settlement"
+  ],
+  "קניית קרקעות בארץ ישראל וגירעון כספי": [
+   "top:yishuv-settlement"
+  ],
+  "קנסות על השתמטות מגיוס והגירה": [
+   "top:jews-in-military",
+   "top:jewish-emigration-movement"
+  ],
+  "קראת היסטוריה יהודית בבתי מדרש": [
+   "top:jewish-history-memory"
+  ],
+  "קראת שלום עליכם": [
+   "top:hebrew-yiddish-literature"
+  ],
+  "קריאה בספרות יהודית ברוסית": [
+   "top:hebrew-yiddish-literature"
+  ],
+  "קריאה ועיתונות יידית בקרב פועלים": [
+   "top:jewish-press"
+  ],
+  "קריאה לאחדות בתנועה הלאומית לקראת הקונגרס": [
+   "top:zionist-leadership-disputes"
+  ],
+  "קריאה לאחדות ולשלום לפני הוועידה בברלין": [
+   "top:zionist-leadership-disputes",
+   "top:zionist-local-activity"
+  ],
+  "קריאה לאחדות לקראת הקונגרס השביעי": [
+   "top:zionist-leadership-disputes",
+   "ev:seventh-zionist-congress"
+  ],
+  "קריאה לטוהר מידות ואחדות בעם": [
+   "top:herzl-commemoration",
+   "ev:death-of-herzl"
+  ],
+  "קריאה לציונים להגיע לטריטוריאליזם": [
+   "top:territorialism"
+  ],
+  "קריאה לשלום ולאחדות במחנה הציוני": [
+   "top:zionist-leadership-disputes"
+  ],
+  "קריאת הרצל לאחדות": [
+   "top:uganda-controversy"
+  ],
+  "קרן הלאום": [
+   "top:jewish-national-fund"
+  ],
+  "קרן הלאומית": [
+   "top:jewish-national-fund"
+  ],
+  "קרן הלאומית היהודית": [
+   "top:jewish-national-fund"
+  ],
+  "קרן הלאומית היהודית ותקציבה": [
+   "top:jewish-national-fund"
+  ],
+  "קרן הלאומית וגיוס כספים": [
+   "top:jewish-national-fund"
+  ],
+  "קרן הלאומית ודוח כספי": [
+   "top:jewish-national-fund"
+  ],
+  "קרן הלאומית והבנק הקולוניאלי": [
+   "top:jewish-national-fund",
+   "top:jewish-colonial-trust"
+  ],
+  "קרן הלאומית והבנק הקולוניאלי היהודי": [
+   "top:jewish-national-fund",
+   "top:jewish-colonial-trust"
+  ],
+  "קרן הלאומית והכספים הציוניים": [
+   "top:jewish-national-fund"
+  ],
+  "קרן הלאומית והמהפכה התורכית": [
+   "top:jewish-national-fund",
+   "ev:young-turk-revolution"
+  ],
+  "קרן הלאומית והספר הזהב": [
+   "top:jewish-national-fund"
+  ],
+  "קרן הלאומית ומעמדה המשפטי": [
+   "top:jewish-national-fund"
+  ],
+  "קרן הלאומית ורכישת קרקעות": [
+   "top:jewish-national-fund"
+  ],
+  "קרן הרצל": [
+   "top:herzl-commemoration"
+  ],
+  "קרן יד הרצל": [
+   "top:herzl-commemoration"
+  ],
+  "קרן יער הרצל": [
+   "top:jewish-national-fund",
+   "top:herzl-commemoration"
+  ],
+  "קרן לאומית": [
+   "top:jewish-national-fund"
+  ],
+  "קרן לאומית וחינוך לאומי": [
+   "top:jewish-national-fund",
+   "top:jewish-education"
+  ],
+  "קרן לילדי הרצל": [
+   "top:herzl-commemoration"
+  ],
+  "קרן קימת לישראל": [
+   "top:jewish-national-fund"
+  ],
+  "קרן תרבות לפלשתינה": [
+   "top:yishuv-settlement"
+  ],
+  "קשיי פרנסה": [
+   "top:jewish-economic-life"
+  ],
+  "קשר בין חיבת ציון לציונות המדינית": [
+   "top:zionist-ideology"
+  ],
+  "קשרי הקדטים עם הפרלמנט הטורקי": [
+   "top:ottoman-foreign-relations"
+  ],
+  "קשרים אישיים עם הרצל": [
+   "top:commemorations",
+   "top:zionist-movement"
+  ],
+  "ראשון לציון והיישוב החדש": [
+   "top:yishuv-settlement"
+  ],
+  "ראשי קהילות ודרכונים": [
+   "top:russian-polish-jewry"
+  ],
+  "ראשית ההתיישבות": [
+   "top:yishuv-settlement"
+  ],
+  "רב עמיל הירש והציונות": [
+   "top:zionist-local-activity",
+   "top:anti-zionism"
+  ],
+  "רבנות מטעם בקולוניות": [
+   "top:russian-polish-jewry"
+  ],
+  "רבנות מטעם הממשלה": [
+   "top:russian-polish-jewry"
+  ],
+  "רבנים ובעלי בתים": [
+   "top:satire-humour",
+   "top:russian-polish-jewry"
+  ],
+  "רבנים וציונות": [
+   "top:mizrachi-religious-zionism"
+  ],
+  "רבנים מטעם הממשלה וספרי מטריקה": [
+   "top:russian-polish-jewry"
+  ],
+  "רגש לאומי יהודי": [
+   "top:jewish-politics-advocacy"
+  ],
+  "רדיפת בוחרים יהודים על ידי הפקידות": [
+   "top:state-duma",
+   "top:anti-jewish-restrictions-russia"
+  ],
+  "רדיפת הציונים בקהילה": [
+   "top:zionist-local-activity",
+   "top:anti-zionism"
+  ],
+  "רדיפת ציונים": [
+   "top:news-digests",
+   "top:zionist-local-activity"
+  ],
+  "רדיפת צירי הדומא": [
+   "top:russian-reaction-repression"
+  ],
+  "רדיפת תלמידי ישיבה ציונים": [
+   "top:anti-zionism",
+   "top:mizrachi-religious-zionism"
+  ],
+  "רהיטים ושטיחים": [
+   "top:ads-notices"
+  ],
+  "רוב הערבי בארץ ישראל": [
+   "top:jewish-arab-relations"
+  ],
+  "רוח המכבים ותקוות שיבה לארץ": [
+   "top:hebrew-yiddish-literature"
+  ],
+  "רוטשילד והזהות היהודית": [
+   "top:anti-zionism"
+  ],
+  "רוטשילד ויחסו לעם היהודי": [
+   "top:anti-zionism"
+  ],
+  "רומן אלטנוילנד": [
+   "top:herzl-life-legacy"
+  ],
+  "רופאים יהודים וקונגרס רפואי": [
+   "top:medicine-public-health"
+  ],
+  "ריאקציה ואנטישמיות": [
+   "top:antisemitism-politics-press"
+  ],
+  "ריבית וגזענות באיכרים ברומניה": [
+   "top:antisemitism-politics-press"
+  ],
+  "ריהוט וכספות": [
+   "top:ads-notices"
+  ],
+  "ריחוק ההמון מן הציונות והפוליטיקה הלאומית": [
+   "top:herzl-commemoration",
+   "ev:death-of-herzl"
+  ],
+  "ריכוז היהודים בארץ אחת מול פיזורם": [
+   "top:zionist-ideology"
+  ],
+  "ריכוזיות מול פיצול ארגוני": [
+   "top:zionist-local-activity"
+  ],
+  "רכב ומקום מושבה של הנהלת הפעולה הציונית": [
+   "top:zionist-leadership-disputes",
+   "ev:ninth-zionist-congress"
+  ],
+  "רכישת קרקע": [
+   "top:yishuv-settlement"
+  ],
+  "רכישת קרקע על ידי חברת גאולה": [
+   "top:yishuv-settlement"
+  ],
+  "רכישת קרקעות בארץ ישראל": [
+   "top:yishuv-settlement"
+  ],
+  "רכישת קרקעות בכספי הקרן הלאומית": [
+   "top:yishuv-settlement",
+   "top:jewish-national-fund"
+  ],
+  "רכישת קרקעות וחברת גאולה": [
+   "top:yishuv-settlement"
+  ],
+  "רעב באוגנדה": [
+   "top:british-empire",
+   "top:natural-disasters"
+  ]
+ }
+}

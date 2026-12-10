@@ -5,5 +5,17 @@
  "ppl:father-thomas-damascus-affair": "ppl:father-thomas-damascus",
  "ppl:malek-mansur-mirza-shoa-os-saltaneh": "ppl:shoa-es-saltaneh",
  "ppl:nikolai-markov-politician": "ppl:nikolai-markov",
- "pl:kiev": "pl:kyiv"
+ "pl:kiev": "pl:kyiv",
+ "ev:kharkov-conference": "ev:kharkov-conference-1903",
+ "ev:czernowitz-conference": "ev:czernowitz-conference-1908",
+ "ev:ito-conference-1909": "ev:ito-conference-london-1909",
+ "ev:zionist-congress": "top:zionist-congresses",
+ "top:korobka-tax": "top:russian-polish-jewry",
+ "org:mizrachi": "org:mizrachi-religious-zionism",
+ "org:national-democracy-poland": "org:national-democracy",
+ "org:austrian-zionist-organization": "org:zionist-organization-of-austria",
+ "ppl:s-ansky": "ppl:s-an-sky",
+ "ppl:vladimir-tyomkin": "ppl:vladimir-tiomkin",
+ "ppl:joseph-cowen-zionist": "ppl:joseph-cowen",
+ "ppl:leopold-kahn-vienna": "ppl:leopold-kahn"
 }

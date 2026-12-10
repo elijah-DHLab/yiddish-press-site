@@ -1,0 +1,1398 @@
+{
+ "entities": [
+  {
+   "id": "org:german-consulate",
+   "he": "הקונסוליה הגרמנית",
+   "en": "German consulate",
+   "keys": [
+    "קונסול הגרמני"
+   ]
+  },
+  {
+   "id": "org:french-consulate",
+   "he": "הקונסוליה הצרפתית",
+   "en": "French consulate",
+   "keys": [
+    "קונסולייה הצרפתית"
+   ]
+  },
+  {
+   "id": "org:saint-petersburg-conservatory",
+   "he": "הקונסרבטוריון של פטרבורג",
+   "en": "Saint Petersburg Conservatory",
+   "keys": [
+    "קונסרבטוריון",
+    "קונסרבטוריון בפטרבורג"
+   ]
+  },
+  {
+   "id": "org:hilfsverein-der-deutschen-juden",
+   "he": "עזרה (הילפספריין)",
+   "en": "Hilfsverein der deutschen Juden",
+   "keys": [
+    "קופת העזרה של יהודי גרמניה"
+   ]
+  },
+  {
+   "id": "org:neue-preussische-zeitung",
+   "he": "קרויצצייטונג",
+   "en": "Neue Preußische Zeitung",
+   "keys": [
+    "קרויץ צייטונג"
+   ]
+  },
+  {
+   "id": "org:jewish-national-fund",
+   "he": "הקרן הקיימת לישראל",
+   "en": "Jewish National Fund",
+   "keys": [
+    "קרן",
+    "קרן הלאום",
+    "קרן הלאומית (ספר הזהב)",
+    "קרן הלאומית (קרן קיימת)",
+    "קרן הלאומית היהודית",
+    "קרן הקיימת לישראל",
+    "קרן הקיימת לישראל (הקרן הלאומית היהודית)",
+    "קרן היהודית"
+   ]
+  },
+  {
+   "id": "org:jewish-colonial-trust",
+   "he": "אוצר התיישבות היהודים",
+   "en": "Jewish Colonial Trust",
+   "keys": [
+    "קרן הקולוניאלית (בנק קולוניאלי)"
+   ]
+  },
+  {
+   "id": "org:rossiya-newspaper",
+   "he": "רוסיה (עיתון)",
+   "en": "Rossiya (newspaper)",
+   "keys": [
+    "ראסיה (עיתון)",
+    "רוסיה (עיתון ממשלתי)"
+   ]
+  },
+  {
+   "id": "org:rus-newspaper",
+   "he": "רוס (עיתון)",
+   "en": "Rus' (newspaper)",
+   "keys": [
+    "רוס (עיתון)"
+   ]
+  },
+  {
+   "id": "org:russkoye-slovo",
+   "he": "רוסקויה סלובו",
+   "en": "Russkoye Slovo",
+   "keys": [
+    "רוסקoe סלובו",
+    "רוסקאיה סלובו"
+   ]
+  },
+  {
+   "id": "org:russkoye-bogatstvo",
+   "he": "רוסקויה בוגטסטבו",
+   "en": "Russkoye Bogatstvo",
+   "keys": [
+    "רוסקאיה בוגטסטבו",
+    "רוסקויה בוגאטסטבו"
+   ]
+  },
+  {
+   "id": "org:russkiye-vedomosti",
+   "he": "רוסקיה וידומוסטי",
+   "en": "Russkiye Vedomosti",
+   "keys": [
+    "רוסקי וידומוסטי",
+    "רוסקיה ודומוסטי"
+   ]
+  },
+  {
+   "id": "org:rech-newspaper",
+   "he": "רֶץ'",
+   "en": "Rech (newspaper)",
+   "keys": [
+    "רעץ"
+   ]
+  },
+  {
+   "id": "org:reichstag-german-empire",
+   "he": "הרייכסטאג",
+   "en": "Reichstag (German Empire)",
+   "keys": [
+    "רייכסטאג הגרמני"
+   ]
+  },
+  {
+   "id": "org:warsaw-vienna-railway",
+   "he": "מסילת הרכבת ורשה–וינה",
+   "en": "Warsaw–Vienna railway",
+   "keys": [
+    "רכבת ורשה וינה"
+   ]
+  },
+  {
+   "id": "org:british-embassy",
+   "he": "השגרירות הבריטית",
+   "en": "Embassy of the United Kingdom",
+   "keys": [
+    "שגרירות הבריטית בפטרבורג"
+   ]
+  },
+  {
+   "id": "org:ottoman-embassy",
+   "he": "השגרירות העות'מאנית",
+   "en": "Embassy of the Ottoman Empire",
+   "keys": [
+    "שגרירות העותמאנית"
+   ]
+  },
+  {
+   "id": "org:elysium-theatre",
+   "he": "תיאטרון עליזיום",
+   "en": "Elysium theatre",
+   "keys": [
+    "תיאטרון אליאום",
+    "תיאטרון אליזיאום",
+    "תיאטרון אליזיום",
+    "תיאטרון היהודי „אליזאום",
+    "תיאטרון עליאום"
+   ]
+  },
+  {
+   "id": "org:hermitage-theatre-warsaw",
+   "he": "תיאטרון ארמיטאז'",
+   "en": "Ermitazh theatre",
+   "keys": [
+    "תיאטרון העם ארמיטאז",
+    "תיאטרון הרמיטאז",
+    "תיאטרון העממי ארמטוביץ"
+   ]
+  },
+  {
+   "id": "org:mariinsky-theatre",
+   "he": "תיאטרון מרינסקי",
+   "en": "Mariinsky Theatre",
+   "keys": [
+    "תיאטרון מארינסקי"
+   ]
+  },
+  {
+   "id": "org:haynt",
+   "he": "היינט",
+   "en": "Haynt",
+   "keys": [
+    "ײַנט"
+   ]
+  },
+  {
+   "id": "ev:zionist-congress",
+   "he": "הקונגרס הציוני",
+   "en": "Zionist Congress",
+   "desc": "the congresses of the Zionist Organization (from 1897)",
+   "kind": "congress series",
+   "parent": "org:world-zionist-organization",
+   "keys": [
+    "קונגרסים הציוניים"
+   ]
+  },
+  {
+   "id": "org:palestine-fund-russian-zionists",
+   "he": "קופת ארץ ישראל",
+   "en": "Palestine Fund (Russian Zionists)",
+   "desc": "fund of the Russian Zionist organization for work in Palestine, receiving 25% of shekel income (1908)",
+   "kind": "fund",
+   "country": "pl:russian-empire",
+   "keys": [
+    "קופת ארץ ישראל"
+   ]
+  },
+  {
+   "id": "org:herzl-memorial-fund",
+   "he": "קרן הרצל",
+   "en": "Herzl Fund",
+   "desc": "memorial fund in Herzl's name founded after his death (1904)",
+   "kind": "fund",
+   "keys": [
+    "קרן הרצל"
+   ]
+  },
+  {
+   "id": "org:palestine-culture-fund",
+   "he": "קרן התרבות לארץ ישראל",
+   "en": "Palestine Culture Fund",
+   "desc": "Zionist cultural fund for Palestine created at the 1908 Cologne annual conference",
+   "kind": "fund",
+   "parent": "org:world-zionist-organization",
+   "keys": [
+    "קרן התרבות לפלשתינה"
+   ]
+  },
+  {
+   "id": "org:baron-hirsch-foundation",
+   "he": "קרן הברון הירש",
+   "en": "Baron Hirsch Foundation",
+   "en_alt": [
+    "Baron-Hirsch-Stiftung"
+   ],
+   "desc": "foundation of Baron Maurice de Hirsch for Jewish schools in Galicia/Austria-Hungary",
+   "kind": "foundation",
+   "country": "pl:austria-hungary",
+   "keys": [
+    "קרן הברון הירש"
+   ]
+  },
+  {
+   "id": "org:fund-for-jewish-artisans-and-farmers",
+   "he": "קרן לתמיכה בבעלי מלאכה וחקלאים יהודים",
+   "en": "Fund for the support of Jewish artisans and farmers",
+   "desc": "Jewish support fund mentioned in Der Fraynd (1906)",
+   "kind": "fund",
+   "country": "pl:russian-empire",
+   "keys": [
+    "קרן לתמיכה בבעלי מלאכה וחקלאים יהודים"
+   ]
+  },
+  {
+   "id": "org:rabbi-meir-baal-haness-charity",
+   "he": "קופת רבי מאיר בעל הנס",
+   "en": "Rabbi Meir Baal HaNes charity",
+   "desc": "charity fund collecting for the Jews of the Land of Israel",
+   "kind": "charity",
+   "keys": [
+    "קופת רבי מאיר בעל הנס (קופת רמבהן)"
+   ]
+  },
+  {
+   "id": "org:jewish-student-support-fund-kothen",
+   "he": "קופת התמיכה היהודית בקטן",
+   "en": "Jewish support fund (Köthen)",
+   "desc": "support fund of Russian-Jewish students in Köthen, Germany (1903)",
+   "kind": "fund",
+   "country": "pl:germany",
+   "keys": [
+    "קופת תמיכה יהודית"
+   ]
+  },
+  {
+   "id": "org:brest-litovsk-savings-and-loan-association",
+   "he": "קופת ההלוואה והחיסכון בבריסק",
+   "en": "Brest-Litovsk savings and loan association",
+   "desc": "Jewish credit cooperative in Brest-Litovsk (1910)",
+   "kind": "credit cooperative",
+   "country": "pl:russian-empire",
+   "parent": "pl:brest-belarus",
+   "keys": [
+    "קופת הלוואה וחיסכון בבריסק"
+   ]
+  },
+  {
+   "id": "org:teachers-pension-fund-russia",
+   "he": "קופת הפנסיה של המורים",
+   "en": "Teachers' pension fund (Russia)",
+   "desc": "teachers' pension fund reported in Haynt telegrams (1908)",
+   "kind": "fund",
+   "country": "pl:russian-empire",
+   "keys": [
+    "קופת הפנסיה של המורים"
+   ]
+  },
+  {
+   "id": "org:peddlers-fund-1905",
+   "he": "קופת הרוכלים",
+   "en": "Peddlers' fund",
+   "desc": "peddlers' fund named on a Der Fraynd advertisement page (1905)",
+   "kind": "fund",
+   "keys": [
+    "קופת הרוכלים"
+   ]
+  },
+  {
+   "id": "org:zionist-evening-courses-for-girls-virbalis",
+   "he": "קורסי הערב הציוניים לבנות (וירבליס)",
+   "en": "Zionist evening courses for girls (Virbalis)",
+   "desc": "evening courses for girls run by the Zionists of Virbalis/Verzhbolovo (1903)",
+   "kind": "courses",
+   "country": "pl:russian-empire",
+   "keys": [
+    "קורסי הערב הציוניים לבנות"
+   ]
+  },
+  {
+   "id": "org:hatehiya-zionist-youth",
+   "he": "התחייה",
+   "en": "Hatehiya (Zionist youth organization)",
+   "desc": "central bureau of Zionist youth in Russia, Vilna (1908)",
+   "kind": "youth organization",
+   "country": "pl:russian-empire",
+   "keys": [
+    "תחייה"
+   ]
+  },
+  {
+   "id": "org:shocharei-zion-libau",
+   "he": "שוחרי ציון (ליבאו)",
+   "en": "Shocharei Zion (Libau)",
+   "desc": "Zionist society in Libau/Liepāja (1903)",
+   "kind": "Zionist society",
+   "country": "pl:russian-empire",
+   "parent": "pl:liepaja",
+   "keys": [
+    "שוחרי ציון"
+   ]
+  },
+  {
+   "id": "org:tiferet-zion-pittsburgh",
+   "he": "תפארת ציון (פיטסבורג)",
+   "en": "Tiferet Zion (Pittsburgh)",
+   "desc": "Zionist society in Pittsburgh (1903)",
+   "kind": "Zionist society",
+   "country": "pl:united-states",
+   "parent": "pl:pittsburgh",
+   "keys": [
+    "תפארת ציון"
+   ]
+  },
+  {
+   "id": "org:tiferet-israel-1910",
+   "he": "תפארת ישראל",
+   "en": "Tiferet Israel",
+   "desc": "body named \"Tiferet Israel\" in M. Lickerman's memoir of Tolstoy (1910); identity unclear",
+   "kind": "society",
+   "keys": [
+    "תפארת ישראל"
+   ]
+  },
+  {
+   "id": "org:shomrei-shabbat-chelm",
+   "he": "שומרי שבת (חלם)",
+   "en": "Shomrei Shabbat (Chełm)",
+   "desc": "Orthodox Sabbath-observance society in Chełm, opposing Zionists (1903)",
+   "kind": "religious society",
+   "country": "pl:russian-empire",
+   "keys": []
+  },
+  {
+   "id": "org:shomrei-shabbat-london",
+   "he": "שומרי שבת (לונדון)",
+   "en": "Shomrei Shabbat (London)",
+   "desc": "Jewish Sabbath-observance society in London (1910)",
+   "kind": "religious society",
+   "country": "pl:united-kingdom",
+   "parent": "pl:london",
+   "keys": []
+  },
+  {
+   "id": "org:shaar-hashamayim-1910",
+   "he": "שער השמים",
+   "en": "Sha'ar Hashamayim congregation",
+   "desc": "Sephardi congregation \"Sha'ar Hashamayim\" named in 1910 news (London Spanish & Portuguese or Gibraltar)",
+   "kind": "congregation",
+   "keys": [
+    "שער השמים"
+   ]
+  },
+  {
+   "id": "org:tomchei-aniyim-warsaw",
+   "he": "תומכי עניים (ורשה)",
+   "en": "Tomchei Aniyim (Warsaw)",
+   "desc": "Jewish poor-relief society in Warsaw (1908)",
+   "kind": "charity",
+   "country": "pl:russian-empire",
+   "parent": "pl:warsaw",
+   "keys": [
+    "תומכי עניים"
+   ]
+  },
+  {
+   "id": "org:kiryat-sefer-1909",
+   "he": "קרית ספר",
+   "en": "Kiryat Sefer",
+   "desc": "library/book institution in Palestine discussed at the Zionist Greater Actions Committee, Cologne 1909",
+   "kind": "library",
+   "country": "pl:ottoman-palestine",
+   "keys": [
+    "קרית ספר"
+   ]
+  },
+  {
+   "id": "org:warsaw-rabbinate",
+   "he": "רבנות ורשה",
+   "en": "Rabbinate of Warsaw",
+   "desc": "rabbinate of the Warsaw Jewish community",
+   "kind": "rabbinate",
+   "country": "pl:russian-empire",
+   "parent": "pl:warsaw",
+   "keys": [
+    "רבנות של ורשה"
+   ]
+  },
+  {
+   "id": "org:jewish-community-of-constantinople",
+   "he": "הקהילה היהודית בקושטא",
+   "en": "Jewish community of Constantinople",
+   "desc": "Jewish communal body (\"consistory\") of Constantinople",
+   "kind": "Jewish community",
+   "country": "pl:ottoman-empire",
+   "parent": "pl:istanbul",
+   "keys": [
+    "קונסיסטוריה היהודית של קונסטנטינופול"
+   ]
+  },
+  {
+   "id": "org:consistoire-israelite-de-paris",
+   "he": "הקונסיסטוריה היהודית של פריז",
+   "en": "Consistoire israélite de Paris",
+   "desc": "Jewish consistory of Paris",
+   "kind": "consistory",
+   "country": "pl:france",
+   "parent": "pl:paris",
+   "keys": [
+    "קונסיסטוריון של פריז"
+   ]
+  },
+  {
+   "id": "org:minsk-spiritual-consistory",
+   "he": "הקונסיסטוריה של מינסק",
+   "en": "Minsk Spiritual Consistory",
+   "desc": "Russian Orthodox diocesan consistory in Minsk",
+   "kind": "consistory",
+   "country": "pl:russian-empire",
+   "parent": "pl:minsk",
+   "keys": [
+    "קונסיסטוריה במינסק"
+   ]
+  },
+  {
+   "id": "org:kishinev-spiritual-consistory",
+   "he": "הקונסיסטוריה של קישינב",
+   "en": "Kishinev Spiritual Consistory",
+   "desc": "Russian Orthodox diocesan consistory in Kishinev",
+   "kind": "consistory",
+   "country": "pl:russian-empire",
+   "parent": "pl:chisinau",
+   "keys": [
+    "קונסיסטוריה בקישינב"
+   ]
+  },
+  {
+   "id": "org:talmud-torah-orgeyev",
+   "he": "תלמוד תורה באורגייב",
+   "en": "Talmud Torah (Orgeyev)",
+   "desc": "Jewish community Talmud Torah school in Orgeyev",
+   "kind": "school",
+   "country": "pl:russian-empire",
+   "keys": [
+    "תלמוד תורה בארגייב"
+   ]
+  },
+  {
+   "id": "org:talmud-torah-griva",
+   "he": "תלמוד תורה בגריווה",
+   "en": "Talmud Torah (Griva)",
+   "desc": "Jewish community Talmud Torah school in Griva",
+   "kind": "school",
+   "country": "pl:russian-empire",
+   "keys": [
+    "תלמוד תורה בגריווה"
+   ]
+  },
+  {
+   "id": "org:talmud-torah-gomel",
+   "he": "תלמוד תורה בהומל",
+   "en": "Talmud Torah (Gomel)",
+   "desc": "Jewish community Talmud Torah school in Gomel",
+   "kind": "school",
+   "country": "pl:russian-empire",
+   "parent": "pl:gomel",
+   "keys": [
+    "תלמוד תורה בהומל"
+   ]
+  },
+  {
+   "id": "org:talmud-torah-vilna",
+   "he": "תלמוד תורה בוילנה",
+   "en": "Talmud Torah (Vilna)",
+   "desc": "Jewish community Talmud Torah school in Vilna",
+   "kind": "school",
+   "country": "pl:russian-empire",
+   "parent": "pl:vilnius",
+   "keys": [
+    "תלמוד תורה בווילנה"
+   ]
+  },
+  {
+   "id": "org:talmud-torah-vitebsk",
+   "he": "תלמוד תורה בויטבסק",
+   "en": "Talmud Torah (Vitebsk)",
+   "desc": "Jewish community Talmud Torah school in Vitebsk",
+   "kind": "school",
+   "country": "pl:russian-empire",
+   "parent": "pl:vitebsk",
+   "keys": [
+    "תלמוד תורה בויטבסק"
+   ]
+  },
+  {
+   "id": "org:talmud-torah-zvenigorodka",
+   "he": "תלמוד תורה בזווניגורודקה",
+   "en": "Talmud Torah (Zvenigorodka)",
+   "desc": "Jewish community Talmud Torah school in Zvenigorodka",
+   "kind": "school",
+   "country": "pl:russian-empire",
+   "keys": [
+    "תלמוד תורה בזווניגורודקה"
+   ]
+  },
+  {
+   "id": "org:talmud-torah-st-petersburg",
+   "he": "תלמוד תורה בפטרבורג",
+   "en": "Talmud Torah (St. Petersburg)",
+   "desc": "Jewish community Talmud Torah school in St. Petersburg",
+   "kind": "school",
+   "country": "pl:russian-empire",
+   "parent": "pl:saint-petersburg",
+   "keys": [
+    "תלמוד תורה בפטרבורג"
+   ]
+  },
+  {
+   "id": "org:talmud-torah-proskurov",
+   "he": "תלמוד תורה בפרוסקורוב",
+   "en": "Talmud Torah (Proskurov)",
+   "desc": "Jewish community Talmud Torah school in Proskurov",
+   "kind": "school",
+   "country": "pl:russian-empire",
+   "keys": [
+    "תלמוד תורה בפרוסקורוב"
+   ]
+  },
+  {
+   "id": "org:talmud-torah-rokitno",
+   "he": "תלמוד תורה בראקיטנה",
+   "en": "Talmud Torah (Rokitno)",
+   "desc": "Jewish community Talmud Torah school in Rokitno",
+   "kind": "school",
+   "country": "pl:russian-empire",
+   "keys": [
+    "תלמוד תורה בראקיטנה"
+   ]
+  },
+  {
+   "id": "org:talmud-torah-radomyshl",
+   "he": "תלמוד תורה בראדומישל",
+   "en": "Talmud Torah (Radomyshl)",
+   "desc": "Jewish community Talmud Torah school in Radomyshl",
+   "kind": "school",
+   "country": "pl:russian-empire",
+   "keys": [
+    "תלמוד תורה ראדומישל"
+   ]
+  },
+  {
+   "id": "org:talmud-torah-lodz",
+   "he": "תלמוד תורה בלודז'",
+   "en": "Talmud Torah (Łódź)",
+   "desc": "Jewish community Talmud Torah school in Łódź",
+   "kind": "school",
+   "country": "pl:russian-empire",
+   "parent": "pl:lodz",
+   "keys": [
+    "תלמוד תורה של לודז"
+   ]
+  },
+  {
+   "id": "org:hashiloach",
+   "he": "השילוח",
+   "en": "HaShiloach",
+   "en_alt": [
+    "Hashiloah"
+   ],
+   "desc": "Hebrew monthly founded by Ahad Ha'am (1896–1926)",
+   "kind": "periodical",
+   "keys": [
+    "שלח"
+   ]
+  },
+  {
+   "id": "org:hashkafa",
+   "he": "השקפה",
+   "en": "Hashkafa",
+   "desc": "Hebrew newspaper of Eliezer Ben-Yehuda in Jerusalem (1896–1908)",
+   "kind": "newspaper",
+   "country": "pl:ottoman-palestine",
+   "keys": [
+    "שקפה",
+    "שקפה (עיתון)"
+   ]
+  },
+  {
+   "id": "org:hashahar",
+   "he": "השחר",
+   "en": "HaShahar",
+   "en_alt": [
+    "Hashachar"
+   ],
+   "desc": "Hebrew monthly edited by Peretz Smolenskin in Vienna (1868–1884)",
+   "kind": "periodical",
+   "keys": []
+  },
+  {
+   "id": "org:hashahar-bookstore-warsaw",
+   "he": "חנות הספרים השחר (ורשה)",
+   "en": "HaShahar bookstore (Warsaw)",
+   "desc": "bookstore/ticket outlet \"HaShahar\" in Warsaw named in advertisements (1907–1909)",
+   "kind": "bookstore",
+   "country": "pl:russian-empire",
+   "parent": "pl:warsaw",
+   "keys": []
+  },
+  {
+   "id": "org:tushiya",
+   "he": "תושיה",
+   "en": "Tushiya",
+   "desc": "Hebrew-Yiddish publishing house and bookstore in Warsaw founded by Ben-Avigdor (1896)",
+   "kind": "publisher",
+   "country": "pl:russian-empire",
+   "parent": "pl:warsaw",
+   "keys": [
+    "תושיה"
+   ]
+  },
+  {
+   "id": "org:rassvet",
+   "he": "ראזסווט",
+   "en": "Rassvet",
+   "desc": "Russian-language Zionist weekly in St. Petersburg (1907–1915)",
+   "kind": "newspaper",
+   "country": "pl:russian-empire",
+   "keys": [
+    "רassvet (עיתון)",
+    "ראזסווט",
+    "ראסוויט",
+    "רזסבט",
+    "רזסביט",
+    "רזסוויט"
+   ]
+  },
+  {
+   "id": "org:hazman",
+   "he": "הזמן",
+   "en": "HaZman",
+   "desc": "Hebrew daily newspaper (St. Petersburg, later Vilna, 1903–1915)",
+   "kind": "newspaper",
+   "country": "pl:russian-empire",
+   "keys": [
+    "ר הזמן"
+   ]
+  },
+  {
+   "id": "org:hashavua-1903",
+   "he": "השבוע",
+   "en": "HaShavua",
+   "desc": "periodical \"HaShavua\" cited in Jewish news (1903)",
+   "kind": "periodical",
+   "keys": [
+    "שבוע"
+   ]
+  },
+  {
+   "id": "org:tarshish-1908",
+   "he": "תרשיש",
+   "en": "Tarshish",
+   "desc": "name (\"Tarshish\") in a Warsaw advertisement page, probably a publisher or bookshop (1908)",
+   "kind": "publisher",
+   "country": "pl:russian-empire",
+   "keys": [
+    "תרשיש"
+   ]
+  },
+  {
+   "id": "org:kurier-warszawski",
+   "he": "קוריר ורשבסקי",
+   "en": "Kurier Warszawski",
+   "desc": "Warsaw Polish daily (1821–1939)",
+   "kind": "newspaper",
+   "country": "pl:russian-empire",
+   "parent": "pl:warsaw",
+   "keys": [
+    "קורייר ורשבסקי",
+    "קוריר ורשבסקי"
+   ]
+  },
+  {
+   "id": "org:kurier-poranny",
+   "he": "קוריר פורני",
+   "en": "Kurier Poranny",
+   "desc": "Warsaw Polish daily (1877–1939)",
+   "kind": "newspaper",
+   "country": "pl:russian-empire",
+   "parent": "pl:warsaw",
+   "keys": [
+    "קוריר פראני"
+   ]
+  },
+  {
+   "id": "org:courrier-republicain-1908",
+   "he": "קורייר רפובליק",
+   "en": "Courrier républicain",
+   "desc": "newspaper cited in Haynt (1908), title uncertain",
+   "kind": "newspaper",
+   "keys": [
+    "קורייר רפובליק"
+   ]
+  },
+  {
+   "id": "org:kievskie-otkliki",
+   "he": "קייבסקיה אוטקליקי",
+   "en": "Kievskie Otkliki",
+   "desc": "Kiev daily newspaper (1903–1906)",
+   "kind": "newspaper",
+   "country": "pl:russian-empire",
+   "parent": "pl:kyiv",
+   "keys": [
+    "קייבסקיה אוטקליקי"
+   ]
+  },
+  {
+   "id": "org:kievskaya-gazeta",
+   "he": "קייבסקאיה גזטה",
+   "en": "Kievskaya Gazeta",
+   "desc": "Kiev daily newspaper",
+   "kind": "newspaper",
+   "country": "pl:russian-empire",
+   "parent": "pl:kyiv",
+   "keys": [
+    "קייבסקיה גזטה",
+    "קיעווסקאיא גאזעטא"
+   ]
+  },
+  {
+   "id": "org:kraj-weekly",
+   "he": "קראי",
+   "en": "Kraj (St. Petersburg weekly)",
+   "desc": "Polish-language weekly published in St. Petersburg (1882–1909)",
+   "kind": "newspaper",
+   "country": "pl:russian-empire",
+   "parent": "pl:saint-petersburg",
+   "keys": [
+    "קראי"
+   ]
+  },
+  {
+   "id": "org:krymsky-vestnik",
+   "he": "קרימסקי וסטניק",
+   "en": "Krymsky Vestnik",
+   "desc": "Sevastopol/Crimean daily newspaper",
+   "kind": "newspaper",
+   "country": "pl:russian-empire",
+   "keys": [
+    "קרימסקי וסטניק"
+   ]
+  },
+  {
+   "id": "org:konigsberger-hartungsche-zeitung",
+   "he": "קניגסברגר הרטונגשה צייטונג",
+   "en": "Königsberger Hartungsche Zeitung",
+   "desc": "liberal daily newspaper of Königsberg",
+   "kind": "newspaper",
+   "country": "pl:germany",
+   "parent": "pl:konigsberg",
+   "keys": [
+    "קניגסברגר הארטונגשע צייטונג"
+   ]
+  },
+  {
+   "id": "org:russkaya-zemlya",
+   "he": "רוסקאיה זמליה",
+   "en": "Russkaya Zemlya",
+   "desc": "Russian nationalist newspaper (1908)",
+   "kind": "newspaper",
+   "country": "pl:russian-empire",
+   "keys": [
+    "רוסקאיה זמליה"
+   ]
+  },
+  {
+   "id": "org:russky-invalid",
+   "he": "רוסקי אינוואליד",
+   "en": "Russky Invalid",
+   "desc": "official newspaper of the Russian War Ministry",
+   "kind": "newspaper",
+   "country": "pl:russian-empire",
+   "keys": [
+    "רוסקי אינוואליד",
+    "רוסקי ינוולוד"
+   ]
+  },
+  {
+   "id": "org:russky-vrach",
+   "he": "רוסקי ורץ'",
+   "en": "Russky Vrach",
+   "desc": "Russian medical weekly, St. Petersburg (1902–1918)",
+   "kind": "periodical",
+   "country": "pl:russian-empire",
+   "keys": [
+    "רוסקי ורץ"
+   ]
+  },
+  {
+   "id": "org:jewish-morning-journal",
+   "he": "מארגן ז'ורנל",
+   "en": "Jewish Morning Journal",
+   "en_alt": [
+    "Morgen Zhurnal"
+   ],
+   "desc": "New York Yiddish daily (Morgen Zhurnal, 1901–1971); identification uncertain",
+   "kind": "newspaper",
+   "country": "pl:united-states",
+   "parent": "pl:new-york-city",
+   "keys": [
+    "רוסקי זורנל"
+   ]
+  },
+  {
+   "id": "org:russky-listok",
+   "he": "רוסקי ליסטוק",
+   "en": "Russky Listok",
+   "desc": "Moscow daily newspaper (1890–1918)",
+   "kind": "newspaper",
+   "country": "pl:russian-empire",
+   "parent": "pl:moscow",
+   "keys": [
+    "רוסקי ליסטוק"
+   ]
+  },
+  {
+   "id": "org:russkaya-rech-odessa",
+   "he": "רוסקאיה רץ'",
+   "en": "Russkaya Rech (Odessa)",
+   "desc": "Odessa Russian newspaper (1908)",
+   "kind": "newspaper",
+   "country": "pl:russian-empire",
+   "keys": [
+    "רוסקיה רץ"
+   ]
+  },
+  {
+   "id": "org:robotnik",
+   "he": "רובוטניק",
+   "en": "Robotnik",
+   "desc": "organ of the Polish Socialist Party (PPS)",
+   "kind": "newspaper",
+   "country": "pl:russian-empire",
+   "keys": [
+    "רבוטניק"
+   ]
+  },
+  {
+   "id": "org:der-shrekn-1908",
+   "he": "דער שרעקן",
+   "en": "Der Shrekn",
+   "desc": "Yiddish weekly cited in Unzer Leben (1908)",
+   "kind": "periodical",
+   "country": "pl:russian-empire",
+   "keys": [
+    "שבועון דער שרכן"
+   ]
+  },
+  {
+   "id": "org:osterreichische-wochenschrift",
+   "he": "אסטרייכישה וכנשריפט",
+   "en": "Österreichische Wochenschrift",
+   "desc": "Viennese Jewish weekly of Joseph Samuel Bloch (1884–1920)",
+   "kind": "periodical",
+   "country": "pl:austria-hungary",
+   "parent": "pl:vienna",
+   "keys": [
+    "שבועון האוסטרי",
+    "שבועון האוסטרי (עסטרייכישע ווכנשריפט)"
+   ]
+  },
+  {
+   "id": "org:new-yorker-staats-zeitung",
+   "he": "ניו יורקר שטאטס-צייטונג",
+   "en": "New Yorker Staats-Zeitung",
+   "desc": "German-language daily in New York",
+   "kind": "newspaper",
+   "country": "pl:united-states",
+   "parent": "pl:new-york-city",
+   "keys": [
+    "שטאטס צייטונג (New Yorker Staats Zeitung)"
+   ]
+  },
+  {
+   "id": "org:staatsburger-zeitung",
+   "he": "שטאטסבירגר צייטונג",
+   "en": "Staatsbürger-Zeitung",
+   "desc": "Berlin antisemitic daily newspaper",
+   "kind": "newspaper",
+   "country": "pl:germany",
+   "parent": "pl:berlin",
+   "keys": [
+    "שטאטסבירגער צייטונג"
+   ]
+  },
+  {
+   "id": "org:ethische-kultur",
+   "he": "אתישה קולטור",
+   "en": "Ethische Kultur",
+   "desc": "periodical of the German Society for Ethical Culture, Berlin",
+   "kind": "periodical",
+   "country": "pl:germany",
+   "keys": [
+    "תרבות האתית (Ethische Kultur)"
+   ]
+  },
+  {
+   "id": "org:odeon-theatre-warsaw",
+   "he": "תיאטרון אודיאון (ורשה)",
+   "en": "Odeon theatre (Warsaw)",
+   "desc": "theatre \"Odeon\" in Warsaw (1908)",
+   "kind": "theatre",
+   "country": "pl:russian-empire",
+   "parent": "pl:warsaw",
+   "keys": [
+    "תיאטרון אודיאון"
+   ]
+  },
+  {
+   "id": "org:muranow-theatre",
+   "he": "תיאטרון מורנוב",
+   "en": "Muranów Theatre",
+   "en_alt": [
+    "Teatr Muranowski"
+   ],
+   "desc": "Teatr Muranowski in Warsaw, home of Yiddish theatre troupes",
+   "kind": "theatre",
+   "country": "pl:russian-empire",
+   "parent": "pl:warsaw",
+   "keys": [
+    "תיאטרון היהודי במורנוב",
+    "תיאטרון היהודי במורנובסקי",
+    "תיאטרון מוראנוב",
+    "תיאטרון מורנובר"
+   ]
+  },
+  {
+   "id": "org:yiddish-theatre",
+   "he": "התיאטרון היידי",
+   "en": "Yiddish theatre",
+   "desc": "Yiddish theatre (as institution/stage), Warsaw and New York",
+   "kind": "theatre",
+   "keys": [
+    "תיאטרון היהודי"
+   ]
+  },
+  {
+   "id": "org:aleksandrinsky-yiddish-theatre-warsaw",
+   "he": "התיאטרון היהודי אלכסנדרינסקי",
+   "en": "\"Aleksandrinsky\" Yiddish theatre (Warsaw)",
+   "desc": "Yiddish theatre \"Aleksandrinsky\" in Warsaw (1908)",
+   "kind": "theatre",
+   "country": "pl:russian-empire",
+   "parent": "pl:warsaw",
+   "keys": [
+    "תיאטרון היהודי אלכסנדרינסקי"
+   ]
+  },
+  {
+   "id": "org:warsaw-dramatic-theatre",
+   "he": "התיאטרון הדרמטי בוורשה",
+   "en": "Dramatic Theatre (Warsaw)",
+   "desc": "Warsaw dramatic theatre where Herzl's comedy was staged (1904)",
+   "kind": "theatre",
+   "country": "pl:russian-empire",
+   "parent": "pl:warsaw",
+   "keys": [
+    "תיאטרון הדרמטי (ורשה)"
+   ]
+  },
+  {
+   "id": "org:teatr-maly-warsaw",
+   "he": "התיאטרון הקטן (ורשה)",
+   "en": "Teatr Mały (Warsaw)",
+   "desc": "\"Small Theatre\" in Warsaw (1904)",
+   "kind": "theatre",
+   "country": "pl:russian-empire",
+   "parent": "pl:warsaw",
+   "keys": [
+    "תיאטרון הקטן"
+   ]
+  },
+  {
+   "id": "org:russian-theatre-warsaw",
+   "he": "התיאטרון הרוסי בוורשה",
+   "en": "Russian theatre (Warsaw)",
+   "desc": "Russian-language theatre in Warsaw (1909–1910)",
+   "kind": "theatre",
+   "country": "pl:russian-empire",
+   "parent": "pl:warsaw",
+   "keys": [
+    "תיאטרון הרוסי"
+   ]
+  },
+  {
+   "id": "org:wasser-theatre-warsaw",
+   "he": "תיאטרון וסר (ורשה)",
+   "en": "Wasser theatre (Warsaw)",
+   "desc": "theatre in Warsaw (1908)",
+   "kind": "theatre",
+   "country": "pl:russian-empire",
+   "parent": "pl:warsaw",
+   "keys": [
+    "תיאטרון וסר"
+   ]
+  },
+  {
+   "id": "org:vilna-city-theatre",
+   "he": "התיאטרון בווילנה",
+   "en": "Vilna theatre",
+   "desc": "city theatre in Vilna (1903)",
+   "kind": "theatre",
+   "country": "pl:russian-empire",
+   "parent": "pl:vilnius",
+   "keys": [
+    "תיאטרון בווילנה"
+   ]
+  },
+  {
+   "id": "org:komediya-theatre-st-petersburg",
+   "he": "תיאטרון קומדיה (פטרבורג)",
+   "en": "Komediya theatre (St. Petersburg)",
+   "desc": "theatre in St. Petersburg where Herzl's \"The New Ghetto\" was staged by amateurs (1904)",
+   "kind": "theatre",
+   "country": "pl:russian-empire",
+   "parent": "pl:saint-petersburg",
+   "keys": [
+    "תיאטרון קומדיה"
+   ]
+  },
+  {
+   "id": "org:bijou-theatre-pittsburgh",
+   "he": "תיאטרון ביז'ו (פיטסבורג)",
+   "en": "Bijou Theatre (Pittsburgh)",
+   "desc": "theatre in Pittsburgh, venue of the 1903 American Zionist convention",
+   "kind": "theatre",
+   "country": "pl:united-states",
+   "parent": "pl:pittsburgh",
+   "keys": [
+    "תיאטרון בידזו"
+   ]
+  },
+  {
+   "id": "org:grand-theatre-new-york",
+   "he": "תיאטרון גרנד (ניו יורק)",
+   "en": "Grand Theatre (New York)",
+   "desc": "Yiddish theatre on the Bowery, New York (1904)",
+   "kind": "theatre",
+   "country": "pl:united-states",
+   "parent": "pl:new-york-city",
+   "keys": [
+    "תיאטרון גרנד"
+   ]
+  },
+  {
+   "id": "org:stadtcasino-basel",
+   "he": "הקזינו העירוני של בזל",
+   "en": "Stadtcasino Basel",
+   "desc": "concert hall in Basel, venue of Zionist congresses",
+   "kind": "hall",
+   "country": "pl:switzerland",
+   "parent": "pl:basel",
+   "keys": [
+    "קזינו (בזל)",
+    "קזינו של בזל"
+   ]
+  },
+  {
+   "id": "org:casino-hall-leipzig",
+   "he": "אולם הקזינו בלייפציג",
+   "en": "Casino hall (Leipzig)",
+   "desc": "hall in Leipzig where a Herzl memorial was held (1904)",
+   "kind": "hall",
+   "country": "pl:germany",
+   "parent": "pl:leipzig",
+   "keys": [
+    "קזינו זאל"
+   ]
+  },
+  {
+   "id": "org:keller-und-reiner",
+   "he": "קלר ורײנר",
+   "en": "Keller & Reiner",
+   "desc": "Berlin art salon (Keller & Reiner), venue of a Zionist garden party (1910)",
+   "kind": "art gallery",
+   "country": "pl:germany",
+   "parent": "pl:berlin",
+   "keys": [
+    "קלר ורייכר (אולם)",
+    "קלר ורײנר (בית אמנות)"
+   ]
+  },
+  {
+   "id": "org:cooper-union",
+   "he": "קופר יוניון",
+   "en": "Cooper Union",
+   "desc": "college and meeting hall in New York",
+   "kind": "college",
+   "country": "pl:united-states",
+   "parent": "pl:new-york-city",
+   "keys": [
+    "קופר יוניון"
+   ]
+  },
+  {
+   "id": "ev:bezalel-exhibition-1910",
+   "he": "תערוכת בצלאל (1910)",
+   "en": "Bezalel exhibition (1910)",
+   "desc": "exhibition of the Bezalel school's works (1910)",
+   "kind": "exhibition",
+   "keys": [
+    "תערוכת בצלאל"
+   ],
+   "broader": "top:arts-entertainment"
+  },
+  {
+   "id": "org:bristol-confectionery-warsaw",
+   "he": "קונדיטוריית בריסטול (ורשה)",
+   "en": "Bristol confectionery (Warsaw)",
+   "desc": "café/confectionery at the Hotel Bristol, Warsaw (1903)",
+   "kind": "café",
+   "country": "pl:russian-empire",
+   "parent": "pl:warsaw",
+   "keys": [
+    "קונדיטוריית בריסטול"
+   ]
+  },
+  {
+   "id": "org:koffonelli",
+   "he": "קופונלי",
+   "en": "Koffonelli",
+   "desc": "Warsaw maker of the \"Koffonelli\" coffee substitute (1910 ads)",
+   "kind": "company",
+   "country": "pl:russian-empire",
+   "parent": "pl:warsaw",
+   "keys": [
+    "קופונלי"
+   ]
+  },
+  {
+   "id": "org:korngold-and-solnicki",
+   "he": "קורנגולד וסולניצקי",
+   "en": "J. S. Korngold & H. Solnicki",
+   "desc": "business firm in a Der Fraynd advertisement (1904)",
+   "kind": "company",
+   "country": "pl:russian-empire",
+   "keys": [
+    "קורנגולד וסולניצקי"
+   ]
+  },
+  {
+   "id": "org:krongold-and-glikson",
+   "he": "קרונגולד וגליקסון",
+   "en": "Krongold & Glikson",
+   "desc": "business firm in a Der Fraynd advertisement (1904)",
+   "kind": "company",
+   "country": "pl:russian-empire",
+   "keys": [
+    "קרונגולד וגליקסון"
+   ]
+  },
+  {
+   "id": "org:volchenok-accounting-courses",
+   "he": "קורסי הנהלת החשבונות של ס. וולצ'נוק",
+   "en": "S. Volchenok accounting courses",
+   "desc": "bookkeeping courses advertised in Der Fraynd (1904)",
+   "kind": "courses",
+   "country": "pl:russian-empire",
+   "keys": [
+    "קורסי הנהלת חשבונות של וולצנקו"
+   ]
+  },
+  {
+   "id": "org:wagnerova-feldsher-courses",
+   "he": "קורסי הפלדשרים של ז. י. וגנרובה",
+   "en": "Z. I. Wagnerova feldsher courses",
+   "desc": "private feldsher (paramedic) courses in St. Petersburg (1908 ad)",
+   "kind": "courses",
+   "country": "pl:russian-empire",
+   "parent": "pl:saint-petersburg",
+   "keys": [
+    "קורסי הפלדשרים של ז. י. וגנרובה"
+   ]
+  },
+  {
+   "id": "org:livanon-company",
+   "he": "שותפות ליבנון",
+   "en": "Livanon company",
+   "desc": "\"Tovarishchestvo Livanon\", firm selling a portrait of Herzl (1904 ad)",
+   "kind": "company",
+   "country": "pl:russian-empire",
+   "keys": [
+    "שותפות ליבנון"
+   ]
+  },
+  {
+   "id": "org:rabotnik-company",
+   "he": "שותפות רבוטניק",
+   "en": "Rabotnik company",
+   "desc": "\"Tovarishchestvo Rabotnik\", mail-order firm (1904 ad)",
+   "kind": "company",
+   "country": "pl:russian-empire",
+   "keys": [
+    "שותפות רבוטניק"
+   ]
+  },
+  {
+   "id": "org:warsaw-university-clinic",
+   "he": "קליניקת האוניברסיטה (ורשה)",
+   "en": "University clinic (Warsaw)",
+   "desc": "university clinic named in a Warsaw advertisement page (1904)",
+   "kind": "clinic",
+   "country": "pl:russian-empire",
+   "parent": "pl:warsaw",
+   "keys": [
+    "קליניקת האוניברסיטה"
+   ]
+  },
+  {
+   "id": "org:n-m-rothschild-sons",
+   "he": "נ. מ. רוטשילד ובניו",
+   "en": "N M Rothschild & Sons",
+   "desc": "Rothschild bank in London",
+   "kind": "bank",
+   "country": "pl:united-kingdom",
+   "parent": "pl:london",
+   "keys": [
+    "רוטשילד ובניו"
+   ]
+  },
+  {
+   "id": "org:south-african-constabulary",
+   "he": "המשטרה הדרום-אפריקנית",
+   "en": "South African Constabulary",
+   "desc": "British paramilitary police in the Transvaal and Orange River Colony (1900–1908)",
+   "kind": "police",
+   "country": "pl:south-africa",
+   "keys": [
+    "קונסטבולריה"
+   ]
+  },
+  {
+   "id": "org:polish-club-austria",
+   "he": "המועדון הפולני (אוסטריה)",
+   "en": "Polish Club (Austria)",
+   "en_alt": [
+    "Polenklub",
+    "Koło Polskie"
+   ],
+   "desc": "Polish parliamentary club in the Austrian Reichsrat",
+   "kind": "parliamentary club",
+   "country": "pl:austria-hungary",
+   "keys": [
+    "קלוב הפולני",
+    "קלוב הפולני (קולו)"
+   ]
+  },
+  {
+   "id": "top:korobka-tax",
+   "he": "מס הקורובקה",
+   "en": "Korobka tax",
+   "desc": "Russian-Jewish communal tax on kosher meat",
+   "kind": "tax",
+   "country": "pl:russian-empire",
+   "keys": [
+    "קראבקה (מס הבשר הכשר)"
+   ]
+  },
+  {
+   "id": "org:south-western-railways",
+   "he": "מסילות הברזל הדרום-מערביות",
+   "en": "South-Western Railways",
+   "desc": "Russian railway company (Kiev–Odessa–Brest)",
+   "kind": "railway",
+   "country": "pl:russian-empire",
+   "keys": [
+    "רכבת דרום מערב"
+   ]
+  },
+  {
+   "id": "org:vistula-railway",
+   "he": "מסילת הברזל של הוויסלה",
+   "en": "Vistula Railway",
+   "desc": "Privislinskaya railway in Russian Poland",
+   "kind": "railway",
+   "country": "pl:russian-empire",
+   "keys": [
+    "רכבת הוויסלה",
+    "רכבת ויסלה"
+   ]
+  },
+  {
+   "id": "org:warsaw-terespol-railway",
+   "he": "מסילת הברזל ורשה–טרספול",
+   "en": "Warsaw–Terespol Railway",
+   "desc": "railway from Warsaw to Terespol",
+   "kind": "railway",
+   "country": "pl:russian-empire",
+   "keys": [
+    "רכבת טרספול"
+   ]
+  },
+  {
+   "id": "org:saint-petersburg-warsaw-railway",
+   "he": "מסילת הברזל פטרבורג–ורשה",
+   "en": "Saint Petersburg–Warsaw Railway",
+   "desc": "railway linking St. Petersburg and Warsaw",
+   "kind": "railway",
+   "country": "pl:russian-empire",
+   "keys": [
+    "רכבת פטרבורג"
+   ]
+  },
+  {
+   "id": "org:warsaw-kalisz-railway",
+   "he": "מסילת הברזל ורשה–קאליש",
+   "en": "Warsaw–Kalisz Railway",
+   "desc": "railway from Warsaw to Kalisz (1902)",
+   "kind": "railway",
+   "country": "pl:russian-empire",
+   "keys": [
+    "רכבת קאליש"
+   ]
+  }
+ ],
+ "contextual": [
+  {
+   "key": "שחר",
+   "articles": {
+    "dfr19030215-01.2.3": "org:hashahar",
+    "unzerleben19070702-01.2.6.1": "org:hashahar-bookstore-warsaw",
+    "unzerleben19090707-01.2.16.2": "org:hashahar-bookstore-warsaw"
+   }
+  },
+  {
+   "key": "שומרי שבת",
+   "articles": {
+    "dfr19030320-01.2.7": "org:shomrei-shabbat-chelm",
+    "unzerleben19100927-01.2.11": "org:shomrei-shabbat-london"
+   }
+  }
+ ],
+ "drop": [
+  {
+   "key": "תעלם",
+   "why": "fictitious parody newspaper name on a Purim satire page"
+  },
+  {
+   "key": "שער",
+   "why": "fictitious parody newspaper name on a Purim satire page"
+  },
+  {
+   "key": "תיאטרון הרצל",
+   "why": "garbled fragment (\"...theater Herzl\") on an ad page, no identifiable institution"
+  }
+ ]
+}

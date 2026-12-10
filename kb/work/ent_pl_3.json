@@ -1,0 +1,5285 @@
+{
+ "entities": [
+  {
+   "id": "pl:turku",
+   "he": "טורקו",
+   "en": "Turku",
+   "keys": [
+    "אבו (פינלנד)"
+   ]
+  },
+  {
+   "id": "pl:lake-victoria",
+   "he": "אגם ויקטוריה",
+   "en": "Lake Victoria",
+   "desc": "lake in East Africa (Victoria Nyanza)",
+   "kind": "lake",
+   "parent": "pl:east-africa",
+   "keys": [
+    "אגם ויקטוריה",
+    "ויקטוריה",
+    "אגם ויקטוריה ניאנזה",
+    "אגם ניאנזה"
+   ]
+  },
+  {
+   "id": "pl:lake-turkana",
+   "he": "אגם טורקנה",
+   "en": "Lake Turkana",
+   "desc": "Lake Rudolf, lake in Kenya/Ethiopia",
+   "kind": "lake",
+   "parent": "pl:east-africa",
+   "keys": [
+    "אגם רודולף"
+   ]
+  },
+  {
+   "id": "pl:edlach",
+   "he": "אדלאך",
+   "en": "Edlach an der Rax",
+   "desc": "village in Lower Austria (Reichenau an der Rax) where Herzl died in 1904",
+   "kind": "village",
+   "parent": "pl:austria-hungary",
+   "keys": [
+    "אדלאך"
+   ]
+  },
+  {
+   "id": "pl:bohumin",
+   "he": "בוהומין (אודרברג)",
+   "en": "Bohumín",
+   "desc": "Oderberg, border railway town in Austrian Silesia",
+   "kind": "town",
+   "parent": "pl:austria-hungary",
+   "keys": [
+    "אדרברג"
+   ]
+  },
+  {
+   "id": "pl:odesa",
+   "he": "אודסה",
+   "en": "Odesa",
+   "keys": [
+    "אודיסה"
+   ]
+  },
+  {
+   "id": "pl:ohio",
+   "he": "אוהיו",
+   "en": "Ohio",
+   "desc": "U.S. state",
+   "kind": "state",
+   "parent": "pl:united-states",
+   "keys": [
+    "אוהיו"
+   ]
+  },
+  {
+   "id": "pl:ozorkow",
+   "he": "אוזורקוב",
+   "en": "Ozorków",
+   "desc": "town near Łódź, Congress Poland",
+   "kind": "town",
+   "parent": "pl:poland",
+   "keys": [
+    "אוזקוב"
+   ]
+  },
+  {
+   "id": "pl:otwock",
+   "he": "אוטווצק",
+   "en": "Otwock",
+   "desc": "resort town near Warsaw",
+   "kind": "town",
+   "parent": "pl:poland",
+   "keys": [
+    "אוטבוצק",
+    "אוטוואצק",
+    "אוטווצק"
+   ]
+  },
+  {
+   "id": "pl:harmonia-hall-warsaw",
+   "he": "אולם הרמוניה (ורשה)",
+   "en": "Harmonia Hall, Warsaw",
+   "desc": "assembly hall in Warsaw",
+   "kind": "hall",
+   "parent": "pl:warsaw",
+   "keys": [
+    "אולם הרמוניה"
+   ]
+  },
+  {
+   "id": "pl:uman",
+   "he": "אומן",
+   "en": "Uman",
+   "keys": [
+    "אומן"
+   ]
+  },
+  {
+   "id": "pl:uhersky-brod",
+   "he": "אוהרסקי ברוד",
+   "en": "Uherský Brod",
+   "desc": "Ungarisch Brod, town in Moravia",
+   "kind": "town",
+   "parent": "pl:austria-hungary",
+   "keys": [
+    "אונגוואר"
+   ]
+  },
+  {
+   "id": "org:humboldt-university-of-berlin",
+   "he": "אוניברסיטת ברלין",
+   "en": "Humboldt University of Berlin",
+   "keys": [
+    "אוניברסיטת ברלין"
+   ]
+  },
+  {
+   "id": "pl:ostroleka",
+   "he": "אוסטרולנקה",
+   "en": "Ostrołęka",
+   "desc": "town in Łomża Governorate, Congress Poland",
+   "kind": "town",
+   "parent": "pl:poland",
+   "keys": [
+    "אוסטרולנקה"
+   ]
+  },
+  {
+   "id": "pl:lower-austria",
+   "he": "אוסטריה התחתית",
+   "en": "Lower Austria",
+   "desc": "crown land of Austria",
+   "kind": "province",
+   "parent": "pl:austria-hungary",
+   "keys": [
+    "אוסטריה התחתית"
+   ]
+  },
+  {
+   "id": "pl:offenburg",
+   "he": "אופנבורג",
+   "en": "Offenburg",
+   "desc": "town in Baden",
+   "kind": "town",
+   "parent": "pl:germany",
+   "keys": [
+    "אופנבורג"
+   ]
+  },
+  {
+   "id": "pl:opatsk",
+   "he": "אופצק",
+   "en": "Opatsk",
+   "desc": "unidentified (possibly fictional) shtetl in a satirical feuilleton, 1903",
+   "kind": "town",
+   "parent": "pl:russian-empire",
+   "keys": [
+    "אופצק"
+   ]
+  },
+  {
+   "id": "pl:indian-ocean",
+   "he": "האוקיינוס ההודי",
+   "en": "Indian Ocean",
+   "desc": "ocean",
+   "kind": "ocean",
+   "keys": [
+    "אוקיינוס ההודי"
+   ]
+  },
+  {
+   "id": "pl:oxbow-saskatchewan",
+   "he": "אוקסבו",
+   "en": "Oxbow, Saskatchewan",
+   "desc": "town in Saskatchewan, site of an early ICA Jewish colony",
+   "kind": "town",
+   "parent": "pl:canada",
+   "keys": [
+    "אוקסבו"
+   ]
+  },
+  {
+   "id": "pl:armavir-russia",
+   "he": "ארמוויר",
+   "en": "Armavir, Russia",
+   "desc": "town in Kuban Oblast (identification uncertain)",
+   "kind": "town",
+   "parent": "pl:russian-empire",
+   "keys": [
+    "אורטוביר"
+   ]
+  },
+  {
+   "id": "pl:oryol",
+   "he": "אוריול",
+   "en": "Oryol",
+   "desc": "city in central Russia",
+   "kind": "city",
+   "parent": "pl:russian-empire",
+   "keys": [
+    "אוריול"
+   ]
+  },
+  {
+   "id": "pl:ural-region",
+   "he": "אורל",
+   "en": "Ural (region)",
+   "desc": "Urals region of Russia",
+   "kind": "region",
+   "parent": "pl:russian-empire",
+   "keys": [
+    "אורל"
+   ]
+  },
+  {
+   "id": "pl:orleans",
+   "he": "אורליאן",
+   "en": "Orléans",
+   "desc": "city in France",
+   "kind": "city",
+   "parent": "pl:france",
+   "keys": [
+    "אורלאן"
+   ]
+  },
+  {
+   "id": "pl:orange-free-state",
+   "he": "מדינת אורנג' החופשית",
+   "en": "Orange Free State",
+   "keys": [
+    "אורנג"
+   ]
+  },
+  {
+   "id": "pl:orsova",
+   "he": "אורשובה",
+   "en": "Orșova",
+   "desc": "town on the Danube (Hungary, now Romania)",
+   "kind": "town",
+   "parent": "pl:austria-hungary",
+   "keys": [
+    "אורשובה"
+   ]
+  },
+  {
+   "id": "pl:azar-russia",
+   "he": "אזאר",
+   "en": "Azar",
+   "desc": "unidentified town in the Russian Empire (pogrom attempt 1904)",
+   "kind": "town",
+   "parent": "pl:russian-empire",
+   "keys": [
+    "אזאר"
+   ]
+  },
+  {
+   "id": "pl:barysaw",
+   "he": "בוריסוב",
+   "en": "Barysaw",
+   "keys": [
+    "אזור בוריסוב"
+   ]
+  },
+  {
+   "id": "pl:tana-river-kenya",
+   "he": "נהר טאנה (אזור)",
+   "en": "Tana River",
+   "desc": "Tana River region in British East Africa (Kenya)",
+   "kind": "region",
+   "parent": "pl:east-africa",
+   "keys": [
+    "אזור טאנה"
+   ]
+  },
+  {
+   "id": "pl:terek-oblast",
+   "he": "מחוז טרק",
+   "en": "Terek Oblast",
+   "keys": [
+    "אזור טרסק"
+   ]
+  },
+  {
+   "id": "pl:lodz",
+   "he": "לודז'",
+   "en": "Łódź",
+   "keys": [
+    "אזור לודז"
+   ]
+  },
+  {
+   "id": "pl:sapotskin",
+   "he": "סופוצקין",
+   "en": "Sapotskin",
+   "desc": "Sopoćkinie, town in Grodno/Suwałki area",
+   "kind": "town",
+   "parent": "pl:belarus",
+   "keys": [
+    "אזור סוסנוביץ (סוספוצקין)",
+    "אזור סופציק",
+    "מחוז סאפאטקין",
+    "סוואלק",
+    "סופוצקין"
+   ]
+  },
+  {
+   "id": "pl:attica",
+   "he": "אטיקה",
+   "en": "Attica",
+   "desc": "region of Greece",
+   "kind": "region",
+   "parent": "pl:greece",
+   "keys": [
+    "אטיקה"
+   ]
+  },
+  {
+   "id": "pl:atkarsk",
+   "he": "אטקרסק",
+   "en": "Atkarsk",
+   "desc": "town in Saratov Governorate",
+   "kind": "town",
+   "parent": "pl:russian-empire",
+   "keys": [
+    "אטקארסק"
+   ]
+  },
+  {
+   "id": "pl:devils-island",
+   "he": "אי השדים",
+   "en": "Devil's Island",
+   "desc": "French penal colony in Guiana where Dreyfus was held",
+   "kind": "island",
+   "parent": "pl:france",
+   "keys": [
+    "אי השדים"
+   ]
+  },
+  {
+   "id": "pl:vasilyevsky-island",
+   "he": "האי וסילייבסקי",
+   "en": "Vasilyevsky Island",
+   "desc": "island quarter of St. Petersburg",
+   "kind": "quarter",
+   "parent": "pl:saint-petersburg",
+   "keys": [
+    "אי ואסילייבסקי",
+    "אי וסילייבסקי"
+   ]
+  },
+  {
+   "id": "pl:samos",
+   "he": "סאמוס",
+   "en": "Samos",
+   "keys": [
+    "אי סאמוס"
+   ]
+  },
+  {
+   "id": "pl:ilukste",
+   "he": "אילוקסט",
+   "en": "Ilūkste",
+   "desc": "town in Courland",
+   "kind": "town",
+   "parent": "pl:latvia",
+   "keys": [
+    "אילוקסט"
+   ]
+  },
+  {
+   "id": "pl:inhulets",
+   "he": "אינגולץ",
+   "en": "Inhulets",
+   "desc": "Jewish colony / river in Kherson Governorate",
+   "kind": "village",
+   "parent": "pl:ukraine",
+   "keys": [
+    "אינגולעץ"
+   ]
+  },
+  {
+   "id": "pl:innsbruck",
+   "he": "אינסברוק",
+   "en": "Innsbruck",
+   "desc": "city in Tyrol",
+   "kind": "city",
+   "parent": "pl:austria-hungary",
+   "keys": [
+    "אינסברוק"
+   ]
+  },
+  {
+   "id": "pl:chernyakhovsk",
+   "he": "אינסטרבורג",
+   "en": "Chernyakhovsk",
+   "desc": "Insterburg, town in East Prussia",
+   "kind": "town",
+   "parent": "pl:east-prussia",
+   "keys": [
+    "אינסטרבורג"
+   ]
+  },
+  {
+   "id": "pl:east-end-of-london",
+   "he": "איסט אנד",
+   "en": "East End of London",
+   "keys": [
+    "איסט אנד (לונדון)",
+    "מזרח לונדון"
+   ]
+  },
+  {
+   "id": "pl:ispas",
+   "he": "איספאס",
+   "en": "Ispas",
+   "desc": "unidentified place in a 1904 Galician feuilleton",
+   "kind": "town",
+   "keys": [
+    "איספאס"
+   ]
+  },
+  {
+   "id": "pl:ariogala",
+   "he": "אריוגלה",
+   "en": "Ariogala",
+   "desc": "Eiragola, town in Kovno Governorate",
+   "kind": "town",
+   "parent": "pl:lithuania",
+   "keys": [
+    "אירגלה (פלך קובנה)"
+   ]
+  },
+  {
+   "id": "pl:eisiskes",
+   "he": "אישישוק",
+   "en": "Eišiškės",
+   "desc": "Eishishok, town in Vilna Governorate",
+   "kind": "town",
+   "parent": "pl:lithuania",
+   "keys": [
+    "אישישאק",
+    "אישישוק"
+   ]
+  },
+  {
+   "id": "pl:aqaba",
+   "he": "עקבה",
+   "en": "Aqaba",
+   "desc": "port town on the Gulf of Aqaba",
+   "kind": "town",
+   "parent": "pl:hejaz",
+   "keys": [
+    "אל עקבה"
+   ]
+  },
+  {
+   "id": "pl:arish",
+   "he": "אל-עריש",
+   "en": "Arish",
+   "desc": "town in northern Sinai, target of the 1902–03 El-Arish scheme",
+   "kind": "town",
+   "parent": "pl:sinai-peninsula",
+   "keys": [
+    "אל עריש"
+   ]
+  },
+  {
+   "id": "pl:algarini",
+   "he": "אלגריני",
+   "en": "Algarini",
+   "desc": "unidentified place on the 1905 Zionist Uganda expedition route",
+   "kind": "place",
+   "parent": "pl:east-africa",
+   "keys": [
+    "אלגריני"
+   ]
+  },
+  {
+   "id": "pl:alushta",
+   "he": "אלושטה",
+   "en": "Alushta",
+   "desc": "resort town in Crimea",
+   "kind": "town",
+   "parent": "pl:crimea",
+   "keys": [
+    "אלושטה"
+   ]
+  },
+  {
+   "id": "pl:starokostiantyniv",
+   "he": "סטרוקונסטנטינוב",
+   "en": "Starokostiantyniv",
+   "desc": "Alt-Konstantin, town in Volhynia",
+   "kind": "town",
+   "parent": "pl:ukraine",
+   "keys": [
+    "אלט קונסטנטין",
+    "סטארו קונסטנטינוב"
+   ]
+  },
+  {
+   "id": "pl:altona-hamburg",
+   "he": "אלטונה",
+   "en": "Altona, Hamburg",
+   "desc": "town next to Hamburg",
+   "kind": "town",
+   "parent": "pl:germany",
+   "keys": [
+    "אלטונה"
+   ]
+  },
+  {
+   "id": "pl:ottoman-palestine",
+   "he": "ארץ ישראל",
+   "en": "Ottoman Palestine",
+   "keys": [
+    "אלטנוילנד",
+    "ארץ הקדושה",
+    "ארץ הקודש"
+   ]
+  },
+  {
+   "id": "pl:kropyvnytskyi",
+   "he": "יליסבטגרד",
+   "en": "Kropyvnytskyi",
+   "desc": "Elisavetgrad, city in Kherson Governorate",
+   "kind": "city",
+   "parent": "pl:ukraine",
+   "keys": [
+    "אליזבטגרד",
+    "אליסבטגרד",
+    "ייליסבטגרד",
+    "יליזבטגרד",
+    "יליסבטגרד"
+   ]
+  },
+  {
+   "id": "pl:ellis-island",
+   "he": "אליס איילנד",
+   "en": "Ellis Island",
+   "desc": "immigration station in New York harbor",
+   "kind": "island",
+   "parent": "pl:new-york-city",
+   "keys": [
+    "אליס איילנד"
+   ]
+  },
+  {
+   "id": "pl:olyka",
+   "he": "אוליקה",
+   "en": "Olyka",
+   "desc": "town in Volhynia",
+   "kind": "town",
+   "parent": "pl:ukraine",
+   "keys": [
+    "אליקה"
+   ]
+  },
+  {
+   "id": "pl:amende",
+   "he": "אמנדה",
+   "en": "Amende",
+   "desc": "unidentified place in a 1904 article on Herzl's play",
+   "kind": "place",
+   "keys": [
+    "אמנדה"
+   ]
+  },
+  {
+   "id": "pl:ananiv",
+   "he": "אנאנייב",
+   "en": "Ananiv",
+   "desc": "town in Kherson Governorate",
+   "kind": "town",
+   "parent": "pl:ukraine",
+   "keys": [
+    "אנאניייב (גוברנית חרסון)"
+   ]
+  },
+  {
+   "id": "pl:andruszow",
+   "he": "אנדרוזיוב",
+   "en": "Andrusov",
+   "desc": "unidentified town in a 1910 donation list",
+   "kind": "town",
+   "parent": "pl:russian-empire",
+   "keys": [
+    "אנדרוזיוב"
+   ]
+  },
+  {
+   "id": "pl:andreaowitz",
+   "he": "אנדריאוביץ",
+   "en": "Andreaowitz",
+   "desc": "station on the Warsaw railways (1909 timetable), unidentified",
+   "kind": "place",
+   "parent": "pl:poland",
+   "keys": [
+    "אנדריאוביץ"
+   ]
+  },
+  {
+   "id": "pl:jedrzejow",
+   "he": "יינדז'יוב (אנדרייבו)",
+   "en": "Jędrzejów",
+   "desc": "Andreyev, town in Kielce Governorate",
+   "kind": "town",
+   "parent": "pl:poland",
+   "keys": [
+    "אנדרייבו"
+   ]
+  },
+  {
+   "id": "pl:entre-rios-province",
+   "he": "אנטרה ריוס",
+   "en": "Entre Ríos Province",
+   "desc": "Argentine province with ICA Jewish colonies",
+   "kind": "province",
+   "parent": "pl:argentina",
+   "keys": [
+    "אנטרה ריוס"
+   ]
+  },
+  {
+   "id": "pl:governorate-of-estonia",
+   "he": "פלך אסטלנד",
+   "en": "Governorate of Estonia",
+   "keys": [
+    "אסטלנד (גוברניה)"
+   ]
+  },
+  {
+   "id": "pl:great-assembly-hall",
+   "he": "אולם האספה הגדול (לונדון)",
+   "en": "Great Assembly Hall",
+   "desc": "hall in Mile End Road, East London",
+   "kind": "hall",
+   "parent": "pl:london",
+   "keys": [
+    "אסמבלי הול",
+    "גרייט אסמבלי הול"
+   ]
+  },
+  {
+   "id": "pl:afghanistan",
+   "he": "אפגניסטן",
+   "en": "Afghanistan",
+   "keys": [
+    "אפגניסטאן"
+   ]
+  },
+  {
+   "id": "pl:east-africa",
+   "he": "מזרח אפריקה",
+   "en": "East Africa",
+   "keys": [
+    "אפריקה המזרחית"
+   ]
+  },
+  {
+   "id": "pl:dnipro",
+   "he": "דניפרו (יקטרינוסלב)",
+   "en": "Dnipro",
+   "keys": [
+    "אקטרינוסלב"
+   ]
+  },
+  {
+   "id": "pl:orhei",
+   "he": "אורגייב",
+   "en": "Orhei",
+   "desc": "Orgeyev, town in Bessarabia",
+   "kind": "town",
+   "parent": "pl:bessarabia",
+   "keys": [
+    "ארגייב",
+    "אריגייב"
+   ]
+  },
+  {
+   "id": "pl:ariel-jerusalem",
+   "he": "אריאל",
+   "en": "Ariel",
+   "desc": "poetic name of Jerusalem / unidentified place (1903)",
+   "kind": "place",
+   "parent": "pl:ottoman-palestine",
+   "keys": [
+    "אריאל"
+   ]
+  },
+  {
+   "id": "pl:aram-naharaim",
+   "he": "ארם נהריים",
+   "en": "Aram-Naharaim",
+   "desc": "biblical region in upper Mesopotamia",
+   "kind": "region",
+   "parent": "pl:mesopotamia",
+   "keys": [
+    "ארם נהריים",
+    "ארם נהרים"
+   ]
+  },
+  {
+   "id": "pl:choszczno",
+   "he": "אַרנסוואלדה",
+   "en": "Choszczno",
+   "desc": "Arnswalde, town in Brandenburg",
+   "kind": "town",
+   "parent": "pl:germany",
+   "keys": [
+    "ארנסוולדה"
+   ]
+  },
+  {
+   "id": "pl:cape-colony",
+   "he": "מושבת הכף",
+   "en": "Cape Colony",
+   "desc": "British colony in southern Africa",
+   "kind": "colony",
+   "parent": "pl:south-africa",
+   "keys": [
+    "ארץ הכף",
+    "כף",
+    "מושבת הכף"
+   ]
+  },
+  {
+   "id": "pl:philistia",
+   "he": "ארץ פלשתים",
+   "en": "Philistia",
+   "desc": "biblical land of the Philistines",
+   "kind": "region",
+   "parent": "pl:ottoman-palestine",
+   "keys": [
+    "ארץ פלשתים"
+   ]
+  },
+  {
+   "id": "pl:balkans",
+   "he": "הבלקן",
+   "en": "Balkans",
+   "keys": [
+    "ארצות הבלקן"
+   ]
+  },
+  {
+   "id": "pl:erzincan",
+   "he": "ארזינג'אן",
+   "en": "Erzincan",
+   "keys": [
+    "ארצינגן"
+   ]
+  },
+  {
+   "id": "pl:harki",
+   "he": "הארקי",
+   "en": "Harki",
+   "desc": "unidentified town (1904 Herzl mourning reports)",
+   "kind": "town",
+   "parent": "pl:russian-empire",
+   "keys": [
+    "ארקי"
+   ]
+  },
+  {
+   "id": "pl:ashmyany",
+   "he": "אושמיאני",
+   "en": "Ashmyany",
+   "desc": "Oshmiany, town in Vilna Governorate",
+   "kind": "town",
+   "parent": "pl:belarus",
+   "keys": [
+    "אשמיאנה"
+   ]
+  },
+  {
+   "id": "pl:brody",
+   "he": "ברודי",
+   "en": "Brody",
+   "keys": [
+    "בְּרֹודי"
+   ]
+  },
+  {
+   "id": "pl:bibrka",
+   "he": "בוברקה",
+   "en": "Bibrka",
+   "desc": "Bóbrka, town in Galicia",
+   "kind": "town",
+   "parent": "pl:galicia-eastern-europe",
+   "keys": [
+    "באברקה",
+    "בוברקה"
+   ]
+  },
+  {
+   "id": "pl:decin",
+   "he": "דצ'ין (בודנבך)",
+   "en": "Děčín",
+   "desc": "Bodenbach, border town in Bohemia",
+   "kind": "town",
+   "parent": "pl:austria-hungary",
+   "keys": [
+    "באדנבאך"
+   ]
+  },
+  {
+   "id": "pl:beer-yaakov",
+   "he": "באר יעקב",
+   "en": "Be'er Ya'akov",
+   "desc": "Jewish settlement founded 1907",
+   "kind": "village",
+   "parent": "pl:ottoman-palestine",
+   "keys": [
+    "באר יעקב"
+   ]
+  },
+  {
+   "id": "pl:baranavichy",
+   "he": "ברנוביץ'",
+   "en": "Baranavichy",
+   "keys": [
+    "בארנוביץ",
+    "ברנוביץ"
+   ]
+  },
+  {
+   "id": "pl:babylon",
+   "he": "בבל",
+   "en": "Babylon",
+   "desc": "ancient city / Babylonia",
+   "kind": "city",
+   "parent": "pl:mesopotamia",
+   "keys": [
+    "בבל"
+   ]
+  },
+  {
+   "id": "pl:babruysk",
+   "he": "בוברויסק",
+   "en": "Babruysk",
+   "desc": "Bobruisk, town in Minsk Governorate",
+   "kind": "city",
+   "parent": "pl:belarus",
+   "keys": [
+    "בברויסק",
+    "בוברויסק",
+    "בובריסק",
+    "ברויסק",
+    "ובריסוק"
+   ]
+  },
+  {
+   "id": "pl:baden-bei-wien",
+   "he": "באדן ליד וינה",
+   "en": "Baden bei Wien",
+   "desc": "spa town near Vienna",
+   "kind": "town",
+   "parent": "pl:austria-hungary",
+   "keys": [
+    "בדן ליד וינה"
+   ]
+  },
+  {
+   "id": "pl:badenweiler",
+   "he": "באדנווילר",
+   "en": "Badenweiler",
+   "desc": "spa town in Baden",
+   "kind": "town",
+   "parent": "pl:germany",
+   "keys": [
+    "בדנווילר"
+   ]
+  },
+  {
+   "id": "pl:bohuslav",
+   "he": "בוגוסלב",
+   "en": "Bohuslav",
+   "desc": "town in Kiev Governorate",
+   "kind": "town",
+   "parent": "pl:ukraine",
+   "keys": [
+    "בהוסלב"
+   ]
+  },
+  {
+   "id": "pl:buganda",
+   "he": "בוגנדה",
+   "en": "Buganda",
+   "desc": "kingdom in the Uganda Protectorate",
+   "kind": "kingdom",
+   "parent": "pl:uganda",
+   "keys": [
+    "בוגנדה"
+   ]
+  },
+  {
+   "id": "pl:boiany",
+   "he": "בויאן",
+   "en": "Boiany",
+   "desc": "village in Bukovina, seat of the Boyan Hasidic dynasty",
+   "kind": "village",
+   "parent": "pl:bukovina",
+   "keys": [
+    "בויאן"
+   ]
+  },
+  {
+   "id": "pl:bonn",
+   "he": "בון",
+   "en": "Bonn",
+   "desc": "city in the Rhineland",
+   "kind": "city",
+   "parent": "pl:germany",
+   "keys": [
+    "בון"
+   ]
+  },
+  {
+   "id": "pl:bosnia-and-herzegovina",
+   "he": "בוסניה והרצגובינה",
+   "en": "Bosnia and Herzegovina",
+   "keys": [
+    "בוסניה הרצגובינה"
+   ]
+  },
+  {
+   "id": "pl:buchach",
+   "he": "בוצ'אץ'",
+   "en": "Buchach",
+   "desc": "town in Galicia",
+   "kind": "town",
+   "parent": "pl:galicia-eastern-europe",
+   "keys": [
+    "בוצאץ"
+   ]
+  },
+  {
+   "id": "pl:barden",
+   "he": "בורדיאן",
+   "en": "Barden",
+   "desc": "unidentified place in a 1904 polemical article",
+   "kind": "place",
+   "keys": [
+    "בורדיאן"
+   ]
+  },
+  {
+   "id": "pl:bakhmach",
+   "he": "בחמץ'",
+   "en": "Bakhmach",
+   "desc": "railway town in Chernigov Governorate",
+   "kind": "town",
+   "parent": "pl:ukraine",
+   "keys": [
+    "בחמוט"
+   ]
+  },
+  {
+   "id": "pl:bialobrzegi",
+   "he": "ביאלוברז'גי",
+   "en": "Białobrzegi",
+   "desc": "town in Radom Governorate",
+   "kind": "town",
+   "parent": "pl:poland",
+   "keys": [
+    "ביאלוברזגי"
+   ]
+  },
+  {
+   "id": "pl:balti",
+   "he": "בלץ",
+   "en": "Bălți",
+   "desc": "Beltsy, town in Bessarabia",
+   "kind": "town",
+   "parent": "pl:bessarabia",
+   "keys": [
+    "ביילץ",
+    "בלץ"
+   ]
+  },
+  {
+   "id": "pl:bila-tserkva",
+   "he": "ביאלה צרקיב",
+   "en": "Bila Tserkva",
+   "desc": "town in Kiev Governorate",
+   "kind": "city",
+   "parent": "pl:ukraine",
+   "keys": [
+    "בילה צרקוב",
+    "בלאיא צרקוב"
+   ]
+  },
+  {
+   "id": "pl:bialystok",
+   "he": "ביאליסטוק",
+   "en": "Białystok",
+   "keys": [
+    "בילוסטוק",
+    "בלוסטוק",
+    "בלסטוק"
+   ]
+  },
+  {
+   "id": "pl:bielsk-podlaski",
+   "he": "בילסק פודלסקי",
+   "en": "Bielsk Podlaski",
+   "desc": "town in Grodno Governorate (identification uncertain)",
+   "kind": "town",
+   "parent": "pl:belarus",
+   "keys": [
+    "בילסק"
+   ]
+  },
+  {
+   "id": "pl:bielsko-biala",
+   "he": "בילסקו",
+   "en": "Bielsko-Biała",
+   "keys": [
+    "בילסקו ביאלה"
+   ]
+  },
+  {
+   "id": "pl:bershad",
+   "he": "בירשד",
+   "en": "Bershad",
+   "desc": "town in Podolia Governorate",
+   "kind": "town",
+   "parent": "pl:ukraine",
+   "keys": [
+    "בירשד"
+   ]
+  },
+  {
+   "id": "pl:bethel",
+   "he": "בית אל",
+   "en": "Bethel",
+   "desc": "biblical town",
+   "kind": "place",
+   "parent": "pl:ottoman-palestine",
+   "keys": [
+    "בית אל"
+   ]
+  },
+  {
+   "id": "pl:basel-synagogue",
+   "he": "בית הכנסת הגדול של באזל",
+   "en": "Basel Synagogue",
+   "desc": "main synagogue of Basel",
+   "kind": "synagogue",
+   "parent": "pl:basel",
+   "keys": [
+    "בית הכנסת הגדול של באזל"
+   ]
+  },
+  {
+   "id": "pl:temple-in-jerusalem",
+   "he": "בית המקדש",
+   "en": "Temple in Jerusalem",
+   "desc": "the ancient Jewish Temple",
+   "kind": "temple",
+   "parent": "pl:jerusalem",
+   "keys": [
+    "בית המקדש"
+   ]
+  },
+  {
+   "id": "pl:beit-yisrael-jerusalem",
+   "he": "בית ישראל",
+   "en": "Beit Yisrael",
+   "desc": "neighborhood of Jerusalem",
+   "kind": "quarter",
+   "parent": "pl:jerusalem",
+   "keys": [
+    "בית ישראל"
+   ]
+  },
+  {
+   "id": "pl:betar-fortress",
+   "he": "ביתר",
+   "en": "Betar (fortress)",
+   "desc": "ancient fortress, last stronghold of Bar Kokhba",
+   "kind": "site",
+   "parent": "pl:judea",
+   "keys": [
+    "ביתר"
+   ]
+  },
+  {
+   "id": "pl:blagoveshchensk",
+   "he": "בלגובשצ'נסק",
+   "en": "Blagoveshchensk",
+   "keys": [
+    "בלגוובשצנסק"
+   ]
+  },
+  {
+   "id": "pl:bloemfontein",
+   "he": "בלומפונטיין",
+   "en": "Bloemfontein",
+   "desc": "capital of the Orange River Colony",
+   "kind": "city",
+   "parent": "pl:south-africa",
+   "keys": [
+    "בלומפונטיין"
+   ]
+  },
+  {
+   "id": "pl:belz",
+   "he": "בלז",
+   "en": "Belz",
+   "desc": "town in Galicia, seat of the Belz Hasidic dynasty",
+   "kind": "town",
+   "parent": "pl:galicia-eastern-europe",
+   "keys": [
+    "בלז"
+   ]
+  },
+  {
+   "id": "ppl:zvi-belkowsky",
+   "he": "צבי בלקובסקי",
+   "en": "Zvi Belkowsky",
+   "desc": "Russian Zionist leader and jurist (1865–1948)",
+   "country": "pl:russian-empire",
+   "role": "מנהיג ציוני ומשפטן",
+   "keys": [
+    "בלקובסקי"
+   ]
+  },
+  {
+   "id": "pl:balaklava",
+   "he": "בלקלבה",
+   "en": "Balaklava",
+   "desc": "town in Crimea",
+   "kind": "town",
+   "parent": "pl:crimea",
+   "keys": [
+    "בלקלבה"
+   ]
+  },
+  {
+   "id": "pl:bender-moldova",
+   "he": "בנדרי",
+   "en": "Bender, Moldova",
+   "desc": "Bendery, town in Bessarabia",
+   "kind": "town",
+   "parent": "pl:bessarabia",
+   "keys": [
+    "בנדר",
+    "בנדרי"
+   ]
+  },
+  {
+   "id": "pl:sosnowiec",
+   "he": "סוסנוביץ",
+   "en": "Sosnowiec",
+   "keys": [
+    "בסנוביץ"
+   ]
+  },
+  {
+   "id": "pl:novaya-bessarabia",
+   "he": "בסרביה החדשה",
+   "en": "New Bessarabia",
+   "desc": "unidentified locality ('Nei-Bessarabia') in a 1903 news column",
+   "kind": "place",
+   "parent": "pl:russian-empire",
+   "keys": [
+    "בסרביה החדשה"
+   ]
+  },
+  {
+   "id": "pl:berlin",
+   "he": "ברלין",
+   "en": "Berlin",
+   "keys": [
+    "בערלין"
+   ]
+  },
+  {
+   "id": "pl:bradford",
+   "he": "בראדפורד",
+   "en": "Bradford",
+   "desc": "city in Yorkshire",
+   "kind": "city",
+   "parent": "pl:united-kingdom",
+   "keys": [
+    "בראדפורד",
+    "ברדפורד"
+   ]
+  },
+  {
+   "id": "pl:brovary",
+   "he": "ברוברי",
+   "en": "Brovary",
+   "desc": "town near Kiev",
+   "kind": "town",
+   "parent": "pl:ukraine",
+   "keys": [
+    "בראווארוב"
+   ]
+  },
+  {
+   "id": "pl:braila",
+   "he": "בראילה",
+   "en": "Brăila",
+   "keys": [
+    "בראילה"
+   ]
+  },
+  {
+   "id": "pl:berdyansk",
+   "he": "ברדיאנסק",
+   "en": "Berdyansk",
+   "desc": "port town in Taurida Governorate",
+   "kind": "city",
+   "parent": "pl:ukraine",
+   "keys": [
+    "ברדיאנסק"
+   ]
+  },
+  {
+   "id": "pl:berdychiv",
+   "he": "ברדיצ'ב",
+   "en": "Berdychiv",
+   "keys": [
+    "ברדיצוב"
+   ]
+  },
+  {
+   "id": "pl:brazil",
+   "he": "ברזיל",
+   "en": "Brazil",
+   "keys": [
+    "ברזיל"
+   ]
+  },
+  {
+   "id": "pl:brighton",
+   "he": "ברייטון",
+   "en": "Brighton",
+   "desc": "seaside town in England (identification uncertain)",
+   "kind": "city",
+   "parent": "pl:united-kingdom",
+   "keys": [
+    "בריטון"
+   ]
+  },
+  {
+   "id": "pl:wroclaw",
+   "he": "ורוצלב (ברסלאו)",
+   "en": "Wrocław",
+   "desc": "Breslau, city in Prussian Silesia",
+   "kind": "city",
+   "parent": "pl:germany",
+   "keys": [
+    "ברסלאו"
+   ]
+  },
+  {
+   "id": "pl:beshankovichy",
+   "he": "בשנקוביץ'",
+   "en": "Beshankovichy",
+   "desc": "town in Vitebsk Governorate",
+   "kind": "town",
+   "parent": "pl:belarus",
+   "keys": [
+    "בשנקוביץ"
+   ]
+  },
+  {
+   "id": "pl:bat-shlomo",
+   "he": "בת שלמה",
+   "en": "Bat Shlomo",
+   "desc": "Jewish colony near Zikhron Ya'akov",
+   "kind": "village",
+   "parent": "pl:ottoman-palestine",
+   "keys": [
+    "בת שלמה"
+   ]
+  },
+  {
+   "id": "pl:galati",
+   "he": "גלאץ",
+   "en": "Galați",
+   "keys": [
+    "גאלאץ"
+   ]
+  },
+  {
+   "id": "pl:gatchina",
+   "he": "גצ'ינה",
+   "en": "Gatchina",
+   "desc": "town near St. Petersburg",
+   "kind": "town",
+   "parent": "pl:russian-empire",
+   "keys": [
+    "גאצינה"
+   ]
+  },
+  {
+   "id": "pl:austria-russia-border",
+   "he": "גבול רוסיה-אוסטריה",
+   "en": "Austro-Russian border",
+   "desc": "border between the Russian Empire and Austria-Hungary",
+   "kind": "border",
+   "keys": [
+    "גבול רוסיה אוסטריה"
+   ]
+  },
+  {
+   "id": "pl:gedera",
+   "he": "גדרה",
+   "en": "Gedera",
+   "desc": "Jewish colony founded 1884",
+   "kind": "village",
+   "parent": "pl:ottoman-palestine",
+   "keys": [
+    "גדרה"
+   ]
+  },
+  {
+   "id": "pl:taurida-governorate",
+   "he": "פלך טאורידה",
+   "en": "Taurida Governorate",
+   "desc": "governorate of the Russian Empire",
+   "kind": "governorate",
+   "parent": "pl:russian-empire",
+   "keys": [
+    "גובאורניית טאבריה",
+    "גוברניית טאורידה",
+    "טאורידה"
+   ]
+  },
+  {
+   "id": "pl:minsk-governorate",
+   "he": "פלך מינסק",
+   "en": "Minsk Governorate",
+   "keys": [
+    "גובאורניית מינסק",
+    "גוברניית מינסק",
+    "גפלן מינסק"
+   ]
+  },
+  {
+   "id": "pl:vyatka-governorate",
+   "he": "פלך ויאטקה",
+   "en": "Vyatka Governorate",
+   "desc": "governorate of the Russian Empire",
+   "kind": "governorate",
+   "parent": "pl:russian-empire",
+   "keys": [
+    "גובמיה ויאטקה"
+   ]
+  },
+  {
+   "id": "pl:suwalki-governorate",
+   "he": "פלך סובאלק",
+   "en": "Suwałki Governorate",
+   "desc": "governorate of Congress Poland",
+   "kind": "governorate",
+   "parent": "pl:poland",
+   "keys": [
+    "גובמיה סובלקי"
+   ]
+  },
+  {
+   "id": "pl:kiev-governorate",
+   "he": "פלך קייב",
+   "en": "Kiev Governorate",
+   "keys": [
+    "גובמיית קייב",
+    "גובמרניה קייב",
+    "גובמרניית קייב",
+    "גובערניית קייב",
+    "גליל קייב",
+    "גפיברניית קייב",
+    "נפת קייב"
+   ]
+  },
+  {
+   "id": "pl:voronezh-governorate",
+   "he": "פלך וורונז'",
+   "en": "Voronezh Governorate",
+   "desc": "governorate of the Russian Empire",
+   "kind": "governorate",
+   "parent": "pl:russian-empire",
+   "keys": [
+    "גובמניית וורונז"
+   ]
+  },
+  {
+   "id": "pl:volhynia",
+   "he": "וולין",
+   "en": "Volhynia",
+   "keys": [
+    "גובמרניית וולהין",
+    "גפרניית וולין",
+    "וולהין",
+    "מחוז וולהין"
+   ]
+  },
+  {
+   "id": "pl:vilna-governorate",
+   "he": "פלך וילנה",
+   "en": "Vilna Governorate",
+   "keys": [
+    "גובמרניית וילנה",
+    "גוברניית וילנה",
+    "גפניה וילנה"
+   ]
+  },
+  {
+   "id": "pl:chernigov-governorate",
+   "he": "פלך צ'רניגוב",
+   "en": "Chernigov Governorate",
+   "desc": "governorate of the Russian Empire",
+   "kind": "governorate",
+   "parent": "pl:ukraine",
+   "keys": [
+    "גובמרניית צרניגוב",
+    "גפיברניית צרניגוב",
+    "נפת צרניגוב"
+   ]
+  },
+  {
+   "id": "pl:kielce-governorate",
+   "he": "פלך קילצה",
+   "en": "Kielce Governorate",
+   "desc": "governorate of Congress Poland",
+   "kind": "governorate",
+   "parent": "pl:poland",
+   "keys": [
+    "גובערניית קלץ"
+   ]
+  },
+  {
+   "id": "pl:oryol-governorate",
+   "he": "פלך אוריול",
+   "en": "Oryol Governorate",
+   "desc": "governorate of the Russian Empire",
+   "kind": "governorate",
+   "parent": "pl:russian-empire",
+   "keys": [
+    "גוברניית אוריול"
+   ]
+  },
+  {
+   "id": "pl:bessarabia",
+   "he": "בסרביה",
+   "en": "Bessarabia",
+   "keys": [
+    "גוברניית בסרביה"
+   ]
+  },
+  {
+   "id": "pl:grodno-governorate",
+   "he": "פלך גרודנו",
+   "en": "Grodno Governorate",
+   "keys": [
+    "גוברניית גרודנו",
+    "גפיברניית גרודנו"
+   ]
+  },
+  {
+   "id": "pl:vologda-governorate",
+   "he": "פלך וולוגדה",
+   "en": "Vologda Governorate",
+   "desc": "governorate of the Russian Empire",
+   "kind": "governorate",
+   "parent": "pl:russian-empire",
+   "keys": [
+    "גוברניית וולוגדה"
+   ]
+  },
+  {
+   "id": "pl:vitebsk-governorate",
+   "he": "פלך ויטבסק",
+   "en": "Vitebsk Governorate",
+   "desc": "governorate of the Russian Empire",
+   "kind": "governorate",
+   "parent": "pl:belarus",
+   "keys": [
+    "גוברניית ויטבסק",
+    "גפרניית ויטבסק"
+   ]
+  },
+  {
+   "id": "pl:elisabethpol-governorate",
+   "he": "פלך יליזבטפול",
+   "en": "Elisabethpol Governorate",
+   "desc": "governorate in Transcaucasia",
+   "kind": "governorate",
+   "parent": "pl:caucasus",
+   "keys": [
+    "גוברניית ילִיסבטגרד"
+   ]
+  },
+  {
+   "id": "pl:radom-governorate",
+   "he": "פלך ראדום",
+   "en": "Radom Governorate",
+   "desc": "governorate of Congress Poland",
+   "kind": "governorate",
+   "parent": "pl:poland",
+   "keys": [
+    "גוברניית רדום"
+   ]
+  },
+  {
+   "id": "pl:uasin-gishu-plateau",
+   "he": "רמת אואסין גישו",
+   "en": "Uasin Gishu Plateau",
+   "desc": "plateau in British East Africa offered for Jewish settlement (Uganda scheme)",
+   "kind": "plateau",
+   "parent": "pl:east-africa",
+   "keys": [
+    "גוואס נגישו"
+   ]
+  },
+  {
+   "id": "pl:land-of-goshen",
+   "he": "ארץ גושן",
+   "en": "Land of Goshen",
+   "desc": "biblical region in Egypt",
+   "kind": "region",
+   "parent": "pl:egypt",
+   "keys": [
+    "גושן"
+   ]
+  },
+  {
+   "id": "pl:grzybowska-street",
+   "he": "רחוב גז'יבובסקה",
+   "en": "Grzybowska Street",
+   "desc": "street in Warsaw",
+   "kind": "street",
+   "parent": "pl:warsaw",
+   "keys": [
+    "גזיבובסקה 26"
+   ]
+  },
+  {
+   "id": "pl:vienna",
+   "he": "וינה",
+   "en": "Vienna",
+   "keys": [
+    "גיבען (מקום כינוס ועדת הפעולה)",
+    "ווינה"
+   ]
+  },
+  {
+   "id": "pl:gilan-province",
+   "he": "גילאן",
+   "en": "Gilan province",
+   "desc": "province of Persia",
+   "kind": "province",
+   "parent": "pl:persia",
+   "keys": [
+    "גילאן"
+   ]
+  },
+  {
+   "id": "pl:new-guinea",
+   "he": "גינאה החדשה",
+   "en": "New Guinea",
+   "desc": "island in the Pacific",
+   "kind": "island",
+   "keys": [
+    "גינאה החדשה"
+   ]
+  },
+  {
+   "id": "pl:glanim",
+   "he": "גלאנים",
+   "en": "Glanim",
+   "desc": "unidentified place in a 1903 Russian-Jewish news column",
+   "kind": "place",
+   "parent": "pl:russian-empire",
+   "keys": [
+    "גלאנים"
+   ]
+  },
+  {
+   "id": "pl:hlukhiv",
+   "he": "גלוכוב",
+   "en": "Hlukhiv",
+   "keys": [
+    "גלוחוב"
+   ]
+  },
+  {
+   "id": "pl:galveston",
+   "he": "גלווסטון",
+   "en": "Galveston, Texas",
+   "keys": [
+    "גלוינסטון"
+   ]
+  },
+  {
+   "id": "pl:hlusk",
+   "he": "גלוסק",
+   "en": "Hlusk",
+   "desc": "Glusk, town in Minsk Governorate",
+   "kind": "town",
+   "parent": "pl:belarus",
+   "keys": [
+    "גלוסק"
+   ]
+  },
+  {
+   "id": "pl:glupsk",
+   "he": "גלופסק",
+   "en": "Glupsk",
+   "desc": "Mendele Mocher Sforim's fictional town (satirical name for Berdychiv)",
+   "kind": "fictional town",
+   "keys": [
+    "גלופסק"
+   ]
+  },
+  {
+   "id": "pl:kherson-governorate",
+   "he": "פלך חרסון",
+   "en": "Kherson Governorate",
+   "keys": [
+    "גליל חרסון",
+    "גפירניה של חרסון",
+    "מחוז חרסון"
+   ]
+  },
+  {
+   "id": "pl:mogilev-governorate",
+   "he": "פלך מוהילב",
+   "en": "Mogilev Governorate",
+   "desc": "governorate of the Russian Empire",
+   "kind": "governorate",
+   "parent": "pl:belarus",
+   "keys": [
+    "גליל מוהילב",
+    "גפלט",
+    "מוהילב (מחוז)"
+   ]
+  },
+  {
+   "id": "pl:siedlce-governorate",
+   "he": "פלך שדלצה",
+   "en": "Siedlce Governorate",
+   "keys": [
+    "גליל סידלצה"
+   ]
+  },
+  {
+   "id": "pl:galernaya-gavan",
+   "he": "גלרנאיה גאוון",
+   "en": "Galernaya Gavan",
+   "desc": "harbor quarter on Vasilyevsky Island, St. Petersburg",
+   "kind": "quarter",
+   "parent": "pl:saint-petersburg",
+   "keys": [
+    "גלרנאיה גבן"
+   ]
+  },
+  {
+   "id": "pl:saxon-garden",
+   "he": "הגן הסקסוני",
+   "en": "Saxon Garden",
+   "desc": "public park in Warsaw",
+   "kind": "park",
+   "parent": "pl:warsaw",
+   "keys": [
+    "גן הסקסוני"
+   ]
+  },
+  {
+   "id": "pl:tsarsky-garden",
+   "he": "גן הצאר",
+   "en": "Tsarsky Garden",
+   "desc": "public garden in a Russian city (1908)",
+   "kind": "park",
+   "parent": "pl:russian-empire",
+   "keys": [
+    "גן צאר (צארסקי גארטען)"
+   ]
+  },
+  {
+   "id": "pl:krasinski-garden",
+   "he": "גן קרשינסקי",
+   "en": "Krasiński Garden",
+   "desc": "public park in Warsaw",
+   "kind": "park",
+   "parent": "pl:warsaw",
+   "keys": [
+    "גן קרשינסקי"
+   ]
+  },
+  {
+   "id": "pl:hostomel",
+   "he": "הוסטומל",
+   "en": "Hostomel",
+   "desc": "town near Kiev",
+   "kind": "town",
+   "parent": "pl:ukraine",
+   "keys": [
+    "גסטומליה"
+   ]
+  },
+  {
+   "id": "pl:podolia-governorate",
+   "he": "פודוליה",
+   "en": "Podolia Governorate",
+   "keys": [
+    "גפיברניית פודוליה",
+    "מחוז פודוליה"
+   ]
+  },
+  {
+   "id": "pl:smolensk-governorate",
+   "he": "פלך סמולנסק",
+   "en": "Smolensk Governorate",
+   "desc": "governorate of the Russian Empire",
+   "kind": "governorate",
+   "parent": "pl:russian-empire",
+   "keys": [
+    "גפרניית סמולנסק"
+   ]
+  },
+  {
+   "id": "pl:kovno-governorate",
+   "he": "פלך קובנה",
+   "en": "Kovno Governorate",
+   "desc": "governorate of the Russian Empire",
+   "kind": "governorate",
+   "parent": "pl:lithuania",
+   "keys": [
+    "גפרניית קובנה"
+   ]
+  },
+  {
+   "id": "pl:grodzisk-mazowiecki",
+   "he": "גרודזיסק מזובייצקי",
+   "en": "Grodzisk Mazowiecki",
+   "desc": "town near Warsaw",
+   "kind": "town",
+   "parent": "pl:poland",
+   "keys": [
+    "גראדזיסק",
+    "גרודזיסק"
+   ]
+  },
+  {
+   "id": "pl:maczki",
+   "he": "גראניצה (מאצ'קי)",
+   "en": "Maczki",
+   "desc": "Granica, border railway station of the Warsaw–Vienna railway",
+   "kind": "town",
+   "parent": "pl:poland",
+   "keys": [
+    "גראניצה"
+   ]
+  },
+  {
+   "id": "pl:grodno",
+   "he": "גרודנו",
+   "en": "Grodno",
+   "keys": [
+    "גרודנה",
+    "ורודנה"
+   ]
+  },
+  {
+   "id": "pl:garvolin",
+   "he": "גרוולין",
+   "en": "Garwolin",
+   "desc": "town in Siedlce Governorate (identification uncertain)",
+   "kind": "town",
+   "parent": "pl:poland",
+   "keys": [
+    "גרוולין"
+   ]
+  },
+  {
+   "id": "pl:griva",
+   "he": "גריווה",
+   "en": "Griva",
+   "desc": "suburb of Daugavpils (Dvinsk)",
+   "kind": "town",
+   "parent": "pl:latvia",
+   "keys": [
+    "גריווה (גפרניה דווינסק)"
+   ]
+  },
+  {
+   "id": "pl:grajewo",
+   "he": "גראייבו",
+   "en": "Grajewo",
+   "desc": "border town in Łomża Governorate",
+   "kind": "town",
+   "parent": "pl:poland",
+   "keys": [
+    "גרייבו"
+   ]
+  },
+  {
+   "id": "pl:essex-hall",
+   "he": "אסקס הול",
+   "en": "Essex Hall",
+   "desc": "hall in London, venue of the 1909 ITO conference",
+   "kind": "hall",
+   "parent": "pl:london",
+   "keys": [
+    "גרייט אסקס הול"
+   ]
+  },
+  {
+   "id": "pl:germiston",
+   "he": "גרמיסטון",
+   "en": "Germiston",
+   "desc": "town in the Transvaal",
+   "kind": "town",
+   "parent": "pl:transvaal",
+   "keys": [
+    "גרמיסטון"
+   ]
+  },
+  {
+   "id": "pl:cisleithania",
+   "he": "אוסטריה הגרמנית (ציסלייתניה)",
+   "en": "Cisleithania",
+   "desc": "German-speaking/Austrian half of Austria-Hungary",
+   "kind": "region",
+   "parent": "pl:austria-hungary",
+   "keys": [
+    "גרמניה אוסטריה"
+   ]
+  },
+  {
+   "id": "pl:granada",
+   "he": "גרנדה",
+   "en": "Granada",
+   "desc": "city in Spain",
+   "kind": "city",
+   "parent": "pl:spain",
+   "keys": [
+    "גרנדה"
+   ]
+  },
+  {
+   "id": "pl:dobling",
+   "he": "דבלינג",
+   "en": "Döbling",
+   "desc": "district of Vienna where Herzl is buried",
+   "kind": "quarter",
+   "parent": "pl:vienna",
+   "keys": [
+    "דבלינג"
+   ]
+  },
+  {
+   "id": "pl:hirsch-saskatchewan",
+   "he": "הירש (סססקצ'ואן)",
+   "en": "Hirsch, Saskatchewan",
+   "desc": "ICA Jewish colony in Saskatchewan",
+   "kind": "village",
+   "parent": "pl:canada",
+   "keys": [
+    "דה הירש"
+   ]
+  },
+  {
+   "id": "pl:dobele",
+   "he": "דובלה",
+   "en": "Dobele",
+   "desc": "Doblen, town in Courland",
+   "kind": "town",
+   "parent": "pl:latvia",
+   "keys": [
+    "דובלן"
+   ]
+  },
+  {
+   "id": "pl:dubno",
+   "he": "דובנו",
+   "en": "Dubno",
+   "desc": "town in Volhynia",
+   "kind": "town",
+   "parent": "pl:ukraine",
+   "keys": [
+    "דובנא"
+   ]
+  },
+  {
+   "id": "ppl:alexander-dubrovin",
+   "he": "אלכסנדר דוברובין",
+   "en": "Alexander Dubrovin",
+   "keys": [
+    "דוברובין"
+   ]
+  },
+  {
+   "id": "pl:dabrowa-gornicza",
+   "he": "דומברובה גורניצ'ה",
+   "en": "Dąbrowa Górnicza",
+   "desc": "industrial town in Piotrków Governorate",
+   "kind": "town",
+   "parent": "pl:poland",
+   "keys": [
+    "דומברובה"
+   ]
+  },
+  {
+   "id": "pl:damachava",
+   "he": "דומצ'בה",
+   "en": "Damachava",
+   "desc": "Domachevo, town in Grodno Governorate",
+   "kind": "village",
+   "parent": "pl:belarus",
+   "keys": [
+    "דומצבה"
+   ]
+  },
+  {
+   "id": "pl:don-river",
+   "he": "נהר הדון",
+   "en": "Don (river)",
+   "desc": "river in southern Russia",
+   "kind": "river",
+   "parent": "pl:russian-empire",
+   "keys": [
+    "דון"
+   ]
+  },
+  {
+   "id": "pl:dunaivtsi",
+   "he": "דונאייבצי",
+   "en": "Dunaivtsi",
+   "desc": "town in Podolia Governorate",
+   "kind": "town",
+   "parent": "pl:ukraine",
+   "keys": [
+    "דונאייבצי",
+    "דונאייעוצי"
+   ]
+  },
+  {
+   "id": "pl:diyarbakir",
+   "he": "דיארבקיר",
+   "en": "Diyarbakır",
+   "keys": [
+    "דיארבקיר"
+   ]
+  },
+  {
+   "id": "pl:dmitriyev",
+   "he": "דמיטרייב",
+   "en": "Dmitriyev",
+   "desc": "town in Kursk Governorate",
+   "kind": "town",
+   "parent": "pl:russian-empire",
+   "keys": [
+    "דמיטריאב (פלך קורסק)"
+   ]
+  },
+  {
+   "id": "pl:demitz",
+   "he": "דמיץ",
+   "en": "Demitz",
+   "desc": "unidentified place in a 1907 telegram column",
+   "kind": "place",
+   "keys": [
+    "דמיץ"
+   ]
+  },
+  {
+   "id": "pl:denver",
+   "he": "דנוור",
+   "en": "Denver",
+   "keys": [
+    "דנוור"
+   ]
+  },
+  {
+   "id": "pl:derbent",
+   "he": "דרבנט",
+   "en": "Derbent",
+   "desc": "city in Dagestan",
+   "kind": "city",
+   "parent": "pl:caucasus",
+   "keys": [
+    "דרבנט"
+   ]
+  },
+  {
+   "id": "pl:drazhna",
+   "he": "דרז'נה",
+   "en": "Drazhna",
+   "desc": "village in Podolia Governorate (identification uncertain)",
+   "kind": "village",
+   "parent": "pl:ukraine",
+   "keys": [
+    "דרוזנה",
+    "דרוזנה (גוברניה פודולית)"
+   ]
+  },
+  {
+   "id": "pl:south-australia",
+   "he": "דרום אוסטרליה",
+   "en": "South Australia",
+   "desc": "Australian state",
+   "kind": "state",
+   "parent": "pl:australia",
+   "keys": [
+    "דרום אוסטרליה"
+   ]
+  },
+  {
+   "id": "pl:judea",
+   "he": "יהודה",
+   "en": "Judea",
+   "keys": [
+    "דרום יהודה"
+   ]
+  },
+  {
+   "id": "pl:southwestern-krai",
+   "he": "הגליל הדרום-מערבי",
+   "en": "Southwestern Krai",
+   "desc": "Kiev, Podolia and Volhynia governorates",
+   "kind": "region",
+   "parent": "pl:ukraine",
+   "keys": [
+    "דרום מערב"
+   ]
+  },
+  {
+   "id": "pl:southern-syria",
+   "he": "דרום סוריה",
+   "en": "Southern Syria",
+   "desc": "southern part of Ottoman Syria",
+   "kind": "region",
+   "parent": "pl:syria",
+   "keys": [
+    "דרום סוריה"
+   ]
+  },
+  {
+   "id": "pl:south-arabia",
+   "he": "דרום ערב",
+   "en": "South Arabia",
+   "desc": "southern Arabian Peninsula",
+   "kind": "region",
+   "parent": "pl:arabian-peninsula",
+   "keys": [
+    "דרום ערב"
+   ]
+  },
+  {
+   "id": "pl:druskininkai",
+   "he": "דרוסקניניקאי",
+   "en": "Druskininkai",
+   "desc": "spa town in Grodno Governorate",
+   "kind": "town",
+   "parent": "pl:lithuania",
+   "keys": [
+    "דרוסקניק"
+   ]
+  },
+  {
+   "id": "pl:druya",
+   "he": "דרויה",
+   "en": "Druya",
+   "desc": "town in Vilna Governorate",
+   "kind": "town",
+   "parent": "pl:belarus",
+   "keys": [
+    "דריאן"
+   ]
+  },
+  {
+   "id": "pl:dryzhkal",
+   "he": "דריזקל",
+   "en": "Dryzhkal",
+   "desc": "unidentified place in 1908 provincial correspondence",
+   "kind": "place",
+   "parent": "pl:russian-empire",
+   "keys": [
+    "דריזקל"
+   ]
+  },
+  {
+   "id": "pl:vyborg",
+   "he": "ויבורג",
+   "en": "Vyborg",
+   "keys": [
+    "וִיבורג",
+    "וייבארג (ויבורג)"
+   ]
+  },
+  {
+   "id": "pl:vathy-samos",
+   "he": "ואתי",
+   "en": "Vathy",
+   "desc": "capital of Samos",
+   "kind": "town",
+   "parent": "pl:samos",
+   "keys": [
+    "וַתי (ואטי)"
+   ]
+  },
+  {
+   "id": "pl:wadi-al-arish",
+   "he": "ואדי אל-עריש",
+   "en": "Wadi al-Arish",
+   "desc": "wadi in Sinai, the biblical Brook of Egypt",
+   "kind": "river",
+   "parent": "pl:sinai-peninsula",
+   "keys": [
+    "ואדי אל עריש",
+    "וואדי אל עריש",
+    "ועד אל עריש (אל עריש)",
+    "נחל מצרים (ואדי אל עריש)"
+   ]
+  },
+  {
+   "id": "pl:vac",
+   "he": "ואץ'",
+   "en": "Vác",
+   "desc": "Waitzen, town in Hungary",
+   "kind": "town",
+   "parent": "pl:austria-hungary",
+   "keys": [
+    "וויטצן"
+   ]
+  },
+  {
+   "id": "pl:whitechapel",
+   "he": "וייטצ'פל",
+   "en": "Whitechapel",
+   "desc": "Jewish immigrant district of East London",
+   "kind": "quarter",
+   "parent": "pl:london",
+   "keys": [
+    "וויטשאפל",
+    "ווייטצאפל",
+    "ווייטשאפל",
+    "וייטצאפל",
+    "וייטשאפל"
+   ]
+  },
+  {
+   "id": "pl:wales",
+   "he": "ויילס",
+   "en": "Wales",
+   "desc": "part of the United Kingdom",
+   "kind": "country",
+   "parent": "pl:united-kingdom",
+   "keys": [
+    "וויילס"
+   ]
+  },
+  {
+   "id": "pl:wylie-avenue",
+   "he": "וויילי אבניו",
+   "en": "Wylie Avenue",
+   "desc": "street in Pittsburgh",
+   "kind": "street",
+   "parent": "pl:pittsburgh",
+   "keys": [
+    "ווילי אבניו"
+   ]
+  },
+  {
+   "id": "pl:vilnius",
+   "he": "וילנה",
+   "en": "Vilnius",
+   "keys": [
+    "ווילנא",
+    "ירושלים דליטא"
+   ]
+  },
+  {
+   "id": "pl:winnipeg",
+   "he": "וויניפג",
+   "en": "Winnipeg",
+   "desc": "city in Manitoba",
+   "kind": "city",
+   "parent": "pl:canada",
+   "keys": [
+    "וויניפג"
+   ]
+  },
+  {
+   "id": "pl:wolomin",
+   "he": "וולומין",
+   "en": "Wołomin",
+   "desc": "town near Warsaw",
+   "kind": "town",
+   "parent": "pl:poland",
+   "keys": [
+    "וולומין"
+   ]
+  },
+  {
+   "id": "pl:wloclawek",
+   "he": "ולוצלבק",
+   "en": "Włocławek",
+   "desc": "town in Warsaw Governorate",
+   "kind": "city",
+   "parent": "pl:poland",
+   "keys": [
+    "וולוצלבסק",
+    "ולוצלבק"
+   ]
+  },
+  {
+   "id": "pl:valmiera",
+   "he": "ולמיירה",
+   "en": "Valmiera",
+   "desc": "Wolmar, town in Livonia",
+   "kind": "town",
+   "parent": "pl:latvia",
+   "keys": [
+    "וולמר"
+   ]
+  },
+  {
+   "id": "pl:valka",
+   "he": "ואלקה",
+   "en": "Valka",
+   "desc": "Walk, town in Livonia",
+   "kind": "town",
+   "parent": "pl:latvia",
+   "keys": [
+    "וולק"
+   ]
+  },
+  {
+   "id": "pl:vawkavysk",
+   "he": "וולקוביסק",
+   "en": "Vawkavysk",
+   "desc": "Volkovysk, town in Grodno Governorate",
+   "kind": "town",
+   "parent": "pl:belarus",
+   "keys": [
+    "וולקוביסק"
+   ]
+  },
+  {
+   "id": "pl:westphalia",
+   "he": "וסטפאליה",
+   "en": "Westphalia",
+   "keys": [
+    "ווסטפאליה"
+   ]
+  },
+  {
+   "id": "pl:waterloo-belgium",
+   "he": "ווטרלו",
+   "en": "Waterloo, Belgium",
+   "desc": "site of the Battle of Waterloo",
+   "kind": "town",
+   "parent": "pl:belgium",
+   "keys": [
+    "וורטרלו"
+   ]
+  },
+  {
+   "id": "pl:voznesensk",
+   "he": "וזנסנסק",
+   "en": "Voznesensk",
+   "desc": "town in Kherson Governorate",
+   "kind": "town",
+   "parent": "pl:ukraine",
+   "keys": [
+    "וזנסנסק"
+   ]
+  },
+  {
+   "id": "pl:vyazovok",
+   "he": "ויאזובק",
+   "en": "Vyazovok",
+   "desc": "unidentified shtetl (1903 correspondence)",
+   "kind": "village",
+   "parent": "pl:russian-empire",
+   "keys": [
+    "ויאזובק"
+   ]
+  },
+  {
+   "id": "pl:wilhelmstrasse",
+   "he": "וילהלמשטראסה",
+   "en": "Wilhelmstraße",
+   "desc": "street in Berlin, seat of the German government",
+   "kind": "street",
+   "parent": "pl:berlin",
+   "keys": [
+    "וילהלמשטראסה"
+   ]
+  },
+  {
+   "id": "pl:vileyka",
+   "he": "וילייקה",
+   "en": "Vileyka",
+   "desc": "town in Vilna Governorate",
+   "kind": "town",
+   "parent": "pl:belarus",
+   "keys": [
+    "וילייקה"
+   ]
+  },
+  {
+   "id": "pl:wilczynski-lodz",
+   "he": "וילצ'ינסקי (לודז')",
+   "en": "Wilczyński (Łódź)",
+   "desc": "business address in Łódź (1909 advertisement)",
+   "kind": "building",
+   "parent": "pl:lodz",
+   "keys": [
+    "וילצינסקי (לודז)"
+   ]
+  },
+  {
+   "id": "pl:windhoek",
+   "he": "וינדהוק",
+   "en": "Windhoek",
+   "desc": "capital of German South West Africa",
+   "kind": "town",
+   "parent": "pl:german-south-west-africa",
+   "keys": [
+    "וינדהוק"
+   ]
+  },
+  {
+   "id": "pl:vinnytsia",
+   "he": "ויניצה",
+   "en": "Vinnytsia",
+   "keys": [
+    "וינניץ"
+   ]
+  },
+  {
+   "id": "pl:wislowitz",
+   "he": "ויסלוביץ",
+   "en": "Wislowitz",
+   "desc": "unidentified place in a 1910 Russian-Jewish news column",
+   "kind": "place",
+   "parent": "pl:russian-empire",
+   "keys": [
+    "ויסלוביץ"
+   ]
+  },
+  {
+   "id": "pl:virbalis",
+   "he": "וירבליס",
+   "en": "Virbalis",
+   "desc": "Verzhbolovo/Wirballen, border town in Suwałki Governorate",
+   "kind": "town",
+   "parent": "pl:lithuania",
+   "keys": [
+    "וירבאלן"
+   ]
+  },
+  {
+   "id": "pl:wyszogrod",
+   "he": "וישוגרוד",
+   "en": "Wyszogród",
+   "desc": "town in Płock Governorate",
+   "kind": "town",
+   "parent": "pl:poland",
+   "keys": [
+    "וישגרוד"
+   ]
+  },
+  {
+   "id": "pl:vishnyeva",
+   "he": "וישנבה",
+   "en": "Vishnyeva",
+   "desc": "Vishnevo, shtetl in Vilna Governorate",
+   "kind": "village",
+   "parent": "pl:belarus",
+   "keys": [
+    "וישנבה"
+   ]
+  },
+  {
+   "id": "pl:vladivostok",
+   "he": "ולדיווסטוק",
+   "en": "Vladivostok",
+   "keys": [
+    "ולדיבוסטוק"
+   ]
+  },
+  {
+   "id": "pl:veliky-ustyug",
+   "he": "וליקי אוסטיוג",
+   "en": "Veliky Ustyug",
+   "desc": "town in Vologda Governorate",
+   "kind": "town",
+   "parent": "pl:russian-empire",
+   "keys": [
+    "וליקי אוסטיוג"
+   ]
+  },
+  {
+   "id": "pl:russian-empire",
+   "he": "רוסיה",
+   "en": "Russian Empire",
+   "keys": [
+    "ולנד (כנראה רוסיה לפי הקשר)"
+   ]
+  },
+  {
+   "id": "pl:vasylkiv",
+   "he": "וסילקוב",
+   "en": "Vasylkiv",
+   "desc": "Vasilkov, town in Kiev Governorate",
+   "kind": "town",
+   "parent": "pl:ukraine",
+   "keys": [
+    "וסילקוב",
+    "נפת וסילקוב"
+   ]
+  },
+  {
+   "id": "pl:verblyushka",
+   "he": "ורבליושקה",
+   "en": "Verblyushka",
+   "desc": "village in Kherson Governorate",
+   "kind": "village",
+   "parent": "pl:ukraine",
+   "keys": [
+    "ורבליושקה"
+   ]
+  },
+  {
+   "id": "pl:grodek-podlaskie",
+   "he": "גרודק",
+   "en": "Gródek, Białystok County",
+   "desc": "Horodok, town in Białystok district",
+   "kind": "town",
+   "parent": "pl:poland",
+   "keys": [
+    "ורודוק"
+   ]
+  },
+  {
+   "id": "pl:hadiach",
+   "he": "הדיאץ'",
+   "en": "Hadiach",
+   "desc": "Gadyach, town in Poltava Governorate",
+   "kind": "town",
+   "parent": "pl:ukraine",
+   "keys": [
+    "ורודיישה (גורודישצה)"
+   ]
+  },
+  {
+   "id": "pl:horodenka",
+   "he": "הורודנקה",
+   "en": "Horodenka",
+   "desc": "town in Galicia",
+   "kind": "town",
+   "parent": "pl:galicia-eastern-europe",
+   "keys": [
+    "ורודנקה"
+   ]
+  },
+  {
+   "id": "pl:verkhneuralsk",
+   "he": "ורחנאורלסק",
+   "en": "Verkhneuralsk",
+   "desc": "town in Orenburg Governorate",
+   "kind": "town",
+   "parent": "pl:russian-empire",
+   "keys": [
+    "ורחנאורלסק"
+   ]
+  },
+  {
+   "id": "pl:zawiercie",
+   "he": "זאווירצה",
+   "en": "Zawiercie",
+   "desc": "industrial town in Piotrków Governorate",
+   "kind": "town",
+   "parent": "pl:poland",
+   "keys": [
+    "זאווירצה"
+   ]
+  },
+  {
+   "id": "pl:zaslawye",
+   "he": "זסלאב",
+   "en": "Zaslawye",
+   "desc": "town in Minsk Governorate (identification uncertain)",
+   "kind": "town",
+   "parent": "pl:belarus",
+   "keys": [
+    "זאסלי"
+   ]
+  },
+  {
+   "id": "pl:zabolotiv",
+   "he": "זבולוטוב",
+   "en": "Zabolotiv",
+   "desc": "Zabłotów, town in Galicia",
+   "kind": "town",
+   "parent": "pl:galicia-eastern-europe",
+   "keys": [
+    "זבלוטוב"
+   ]
+  },
+  {
+   "id": "pl:zakroczym",
+   "he": "זקרוצ'ים",
+   "en": "Zakroczym",
+   "desc": "town in Płock Governorate",
+   "kind": "town",
+   "parent": "pl:poland",
+   "keys": [
+    "זגרוזים",
+    "זקרוצים"
+   ]
+  },
+  {
+   "id": "pl:zgierz",
+   "he": "זגייז'",
+   "en": "Zgierz",
+   "keys": [
+    "זגרז"
+   ]
+  },
+  {
+   "id": "pl:zhvanets",
+   "he": "ז'וונץ",
+   "en": "Zhvanets",
+   "desc": "town in Podolia Governorate",
+   "kind": "village",
+   "parent": "pl:ukraine",
+   "keys": [
+    "זובנץ"
+   ]
+  },
+  {
+   "id": "pl:zvanitsa",
+   "he": "זוואניצה",
+   "en": "Zvanitsa",
+   "desc": "unidentified place in 1903 Vilna correspondence",
+   "kind": "place",
+   "parent": "pl:russian-empire",
+   "keys": [
+    "זוואניצה"
+   ]
+  },
+  {
+   "id": "pl:zvenyhorodka",
+   "he": "זווניגורודקה",
+   "en": "Zvenyhorodka",
+   "desc": "town in Kiev Governorate",
+   "kind": "town",
+   "parent": "pl:ukraine",
+   "keys": [
+    "זווניגורודקה",
+    "זוינגורודקה"
+   ]
+  },
+  {
+   "id": "pl:zezmer",
+   "he": "ז'ז'מר",
+   "en": "Žiežmariai",
+   "desc": "Zezmer, town in Vilna Governorate",
+   "kind": "town",
+   "parent": "pl:lithuania",
+   "keys": [
+    "זזמר"
+   ]
+  },
+  {
+   "id": "pl:zakharivka",
+   "he": "זכריובקה",
+   "en": "Zakharivka",
+   "desc": "village in southern Russia (1905 pogrom report)",
+   "kind": "village",
+   "parent": "pl:ukraine",
+   "keys": [
+    "זכריובקה"
+   ]
+  },
+  {
+   "id": "pl:zlobokrich",
+   "he": "זלבקריץ'",
+   "en": "Zlobokrich",
+   "desc": "satirical fictional shtetl in a 1904 feuilleton",
+   "kind": "fictional town",
+   "keys": [
+    "זלבקריץ"
+   ]
+  },
+  {
+   "id": "pl:zelenka",
+   "he": "זלינקה",
+   "en": "Zelinka",
+   "desc": "unidentified (possibly fictional) shtetl in a 1904 feuilleton",
+   "kind": "place",
+   "parent": "pl:russian-empire",
+   "keys": [
+    "זלינקה"
+   ]
+  },
+  {
+   "id": "pl:samogitia",
+   "he": "ז'מוט (סמוגיטיה)",
+   "en": "Samogitia",
+   "desc": "region of Lithuania",
+   "kind": "region",
+   "parent": "pl:lithuania",
+   "keys": [
+    "זמוט (סמוגיטיה)"
+   ]
+  },
+  {
+   "id": "pl:zamosc",
+   "he": "זמושץ'",
+   "en": "Zamość",
+   "desc": "town in Lublin Governorate",
+   "kind": "town",
+   "parent": "pl:poland",
+   "keys": [
+    "זמושץ"
+   ]
+  },
+  {
+   "id": "pl:zemun",
+   "he": "זמון",
+   "en": "Zemun",
+   "desc": "Semlin, town opposite Belgrade",
+   "kind": "town",
+   "parent": "pl:austria-hungary",
+   "keys": [
+    "זמלין"
+   ]
+  },
+  {
+   "id": "pl:geneva",
+   "he": "ז'נבה",
+   "en": "Geneva",
+   "desc": "city in Switzerland",
+   "kind": "city",
+   "parent": "pl:switzerland",
+   "keys": [
+    "זנבה"
+   ]
+  },
+  {
+   "id": "pl:zinkiv",
+   "he": "זינקוב",
+   "en": "Zinkiv",
+   "desc": "town in Poltava Governorate",
+   "kind": "town",
+   "parent": "pl:ukraine",
+   "keys": [
+    "זנקוב (פלך פולטבה)"
+   ]
+  },
+  {
+   "id": "pl:khotyn",
+   "he": "חוטין",
+   "en": "Khotyn",
+   "desc": "town in Bessarabia",
+   "kind": "town",
+   "parent": "pl:bessarabia",
+   "keys": [
+    "חאטין"
+   ]
+  },
+  {
+   "id": "pl:aleppo",
+   "he": "חלב",
+   "en": "Aleppo",
+   "keys": [
+    "חאלב"
+   ]
+  },
+  {
+   "id": "pl:hola-prystan",
+   "he": "הולה פריסטן",
+   "en": "Hola Prystan",
+   "desc": "town near Kherson",
+   "kind": "town",
+   "parent": "pl:ukraine",
+   "keys": [
+    "חאלע פריסטן"
+   ]
+  },
+  {
+   "id": "pl:ethiopia",
+   "he": "אתיופיה",
+   "en": "Ethiopian Empire",
+   "keys": [
+    "חבש"
+   ]
+  },
+  {
+   "id": "pl:khorasan",
+   "he": "חורסאן",
+   "en": "Khorasan",
+   "desc": "province of Persia",
+   "kind": "province",
+   "parent": "pl:persia",
+   "keys": [
+    "חוראסאן"
+   ]
+  },
+  {
+   "id": "pl:khorol",
+   "he": "חורול",
+   "en": "Khorol",
+   "desc": "town in Poltava Governorate",
+   "kind": "town",
+   "parent": "pl:ukraine",
+   "keys": [
+    "חורול"
+   ]
+  },
+  {
+   "id": "pl:khmalensk",
+   "he": "חמלנסק",
+   "en": "Khmalensk",
+   "desc": "unidentified place in a 1910 Russian-Jewish news column",
+   "kind": "place",
+   "parent": "pl:russian-empire",
+   "keys": [
+    "חמלנסק"
+   ]
+  },
+  {
+   "id": "pl:haskoy",
+   "he": "חסקיוי",
+   "en": "Hasköy",
+   "desc": "Jewish quarter of Constantinople",
+   "kind": "quarter",
+   "parent": "pl:istanbul",
+   "keys": [
+    "חסקיוי"
+   ]
+  },
+  {
+   "id": "pl:chelm",
+   "he": "חלם",
+   "en": "Chełm",
+   "desc": "town in Lublin/Kholm Governorate",
+   "kind": "town",
+   "parent": "pl:poland",
+   "keys": [
+    "חעלם"
+   ]
+  },
+  {
+   "id": "pl:ezion-geber",
+   "he": "עציון גבר",
+   "en": "Ezion-Geber",
+   "desc": "biblical port on the Gulf of Aqaba",
+   "kind": "site",
+   "keys": [
+    "חציון גבר"
+   ]
+  },
+  {
+   "id": "pl:hameenlinna",
+   "he": "המנלינה (טבסטהוס)",
+   "en": "Hämeenlinna",
+   "desc": "Tavastehus, town in Finland",
+   "kind": "town",
+   "parent": "pl:finland",
+   "keys": [
+    "טבסטהוס"
+   ]
+  },
+  {
+   "id": "pl:nizhny-tagil",
+   "he": "ניז'ני טגיל",
+   "en": "Nizhny Tagil",
+   "desc": "town in Perm Governorate",
+   "kind": "town",
+   "parent": "pl:russian-empire",
+   "keys": [
+    "טגיל (פרובינציית פרם)"
+   ]
+  },
+  {
+   "id": "pl:tobolsk-governorate",
+   "he": "פלך טובולסק",
+   "en": "Tobolsk Governorate",
+   "keys": [
+    "טובולסק",
+    "נפת טובולסק"
+   ]
+  },
+  {
+   "id": "pl:talachyn",
+   "he": "טולוצ'ין",
+   "en": "Talachyn",
+   "desc": "Tolochin, town in Mogilev Governorate",
+   "kind": "town",
+   "parent": "pl:belarus",
+   "keys": [
+    "טולוצין"
+   ]
+  },
+  {
+   "id": "pl:tulchyn",
+   "he": "טולצ'ין",
+   "en": "Tulchyn",
+   "desc": "town in Podolia Governorate",
+   "kind": "town",
+   "parent": "pl:ukraine",
+   "keys": [
+    "טולצין"
+   ]
+  },
+  {
+   "id": "pl:tomaszow-mazowiecki",
+   "he": "טומשוב",
+   "en": "Tomaszów Mazowiecki",
+   "keys": [
+    "טומשוב רבסקי",
+    "טמשוב"
+   ]
+  },
+  {
+   "id": "pl:tur-malka",
+   "he": "טור מלכא",
+   "en": "Tur Malka",
+   "desc": "Talmudic 'King's Mountain' in Judea",
+   "kind": "site",
+   "parent": "pl:judea",
+   "keys": [
+    "טור מלכא"
+   ]
+  },
+  {
+   "id": "pl:tortorintsi",
+   "he": "טורטורינצי",
+   "en": "Tortorintsi",
+   "desc": "unidentified place in a 1908 world-news column",
+   "kind": "place",
+   "keys": [
+    "טורטורינצי"
+   ]
+  },
+  {
+   "id": "pl:tetiiv",
+   "he": "טטייב",
+   "en": "Tetiiv",
+   "desc": "town in Kiev Governorate",
+   "kind": "town",
+   "parent": "pl:ukraine",
+   "keys": [
+    "טטייב"
+   ]
+  },
+  {
+   "id": "pl:tianjin",
+   "he": "טיינג'ין",
+   "en": "Tianjin",
+   "keys": [
+    "טיינטסין"
+   ]
+  },
+  {
+   "id": "pl:sovetsk-kaliningrad-oblast",
+   "he": "טילזיט",
+   "en": "Sovetsk, Kaliningrad Oblast",
+   "desc": "Tilsit, town in East Prussia",
+   "kind": "town",
+   "parent": "pl:east-prussia",
+   "keys": [
+    "טילזית"
+   ]
+  },
+  {
+   "id": "pl:tykocin",
+   "he": "טיקוצ'ין",
+   "en": "Tykocin",
+   "desc": "town in Łomża Governorate",
+   "kind": "town",
+   "parent": "pl:poland",
+   "keys": [
+    "טיקאצין"
+   ]
+  },
+  {
+   "id": "pl:tiurantschen",
+   "he": "טיראנצן",
+   "en": "Tiurantschen",
+   "desc": "unidentified place in a 1904 polemical article",
+   "kind": "place",
+   "keys": [
+    "טיראנצן"
+   ]
+  },
+  {
+   "id": "pl:tiraspol",
+   "he": "טירספול",
+   "en": "Tiraspol",
+   "desc": "town in Kherson Governorate",
+   "kind": "town",
+   "parent": "pl:bessarabia",
+   "keys": [
+    "טיראספול",
+    "טירספול",
+    "מחוז טיראספול"
+   ]
+  },
+  {
+   "id": "pl:tyrol",
+   "he": "טירול",
+   "en": "Tyrol",
+   "desc": "crown land of Austria",
+   "kind": "region",
+   "parent": "pl:austria-hungary",
+   "keys": [
+    "טירול"
+   ]
+  },
+  {
+   "id": "pl:telsiai",
+   "he": "טלז",
+   "en": "Telšiai",
+   "desc": "Telz, town in Kovno Governorate",
+   "kind": "town",
+   "parent": "pl:lithuania",
+   "keys": [
+    "טלז"
+   ]
+  },
+  {
+   "id": "pl:timisoara",
+   "he": "טימישוארה",
+   "en": "Timișoara",
+   "desc": "Temesvár, city in Hungary",
+   "kind": "city",
+   "parent": "pl:austria-hungary",
+   "keys": [
+    "טמשוואר"
+   ]
+  },
+  {
+   "id": "pl:lake-tanganyika",
+   "he": "אגם טנגניקה",
+   "en": "Lake Tanganyika",
+   "desc": "lake in East Africa",
+   "kind": "lake",
+   "parent": "pl:east-africa",
+   "keys": [
+    "טנגנייקה"
+   ]
+  },
+  {
+   "id": "pl:texas",
+   "he": "טקסס",
+   "en": "Texas",
+   "desc": "U.S. state",
+   "kind": "state",
+   "parent": "pl:united-states",
+   "keys": [
+    "טקסס"
+   ]
+  },
+  {
+   "id": "pl:trakai",
+   "he": "טרקאי",
+   "en": "Trakai",
+   "desc": "Troki, town in Vilna Governorate",
+   "kind": "town",
+   "parent": "pl:lithuania",
+   "keys": [
+    "טרוק"
+   ]
+  },
+  {
+   "id": "pl:tring",
+   "he": "טרינג",
+   "en": "Tring",
+   "desc": "town in Hertfordshire, Rothschild estate",
+   "kind": "town",
+   "parent": "pl:united-kingdom",
+   "keys": [
+    "טרינג"
+   ]
+  },
+  {
+   "id": "pl:terva",
+   "he": "טרמז",
+   "en": "Terva",
+   "desc": "unidentified place in a 1910 Russian news column",
+   "kind": "place",
+   "parent": "pl:russian-empire",
+   "keys": [
+    "טרמז"
+   ]
+  },
+  {
+   "id": "pl:yelets",
+   "he": "ילץ",
+   "en": "Yelets",
+   "desc": "town in Oryol Governorate",
+   "kind": "town",
+   "parent": "pl:russian-empire",
+   "keys": [
+    "יֶלֶץ",
+    "ילץ"
+   ]
+  },
+  {
+   "id": "pl:kingisepp",
+   "he": "קינגיספ (יאמבורג)",
+   "en": "Kingisepp",
+   "desc": "Yamburg, town in St. Petersburg Governorate",
+   "kind": "town",
+   "parent": "pl:russian-empire",
+   "keys": [
+    "יאמבורג"
+   ]
+  },
+  {
+   "id": "pl:ivanava",
+   "he": "יאנוב (פולסי)",
+   "en": "Ivanava",
+   "desc": "Janów Poleski, town near Pinsk",
+   "kind": "town",
+   "parent": "pl:belarus",
+   "keys": [
+    "יאנובה"
+   ]
+  },
+  {
+   "id": "pl:yasnaya-polyana",
+   "he": "יאסניה פוליאנה",
+   "en": "Yasnaya Polyana",
+   "desc": "Leo Tolstoy's estate in Tula Governorate",
+   "kind": "estate",
+   "parent": "pl:russian-empire",
+   "keys": [
+    "יאסנאיא פוליאנה",
+    "יאסנאיה פוליאנה",
+    "יאסנאיה פולינה",
+    "יאסניה פוליאנה"
+   ]
+  },
+  {
+   "id": "pl:yasenki",
+   "he": "יאסנקי",
+   "en": "Yasenki",
+   "desc": "railway station near Yasnaya Polyana",
+   "kind": "station",
+   "parent": "pl:russian-empire",
+   "keys": [
+    "יאסנקי"
+   ]
+  },
+  {
+   "id": "pl:yehupetz",
+   "he": "יהופיץ",
+   "en": "Yehupetz (fictional)",
+   "keys": [
+    "יהופיץ",
+    "יהופעץ"
+   ]
+  },
+  {
+   "id": "pl:tartu",
+   "he": "טרטו (דרפט)",
+   "en": "Tartu",
+   "keys": [
+    "יוריֶיב (דורפט)",
+    "יורייב"
+   ]
+  },
+  {
+   "id": "pl:haisyn",
+   "he": "הייסין",
+   "en": "Haisyn",
+   "desc": "Gaisin, town in Podolia Governorate",
+   "kind": "town",
+   "parent": "pl:ukraine",
+   "keys": [
+    "ייסין"
+   ]
+  },
+  {
+   "id": "pl:edinet",
+   "he": "יעדינץ",
+   "en": "Edineț",
+   "desc": "Yedintsy, town in Bessarabia",
+   "kind": "town",
+   "parent": "pl:bessarabia",
+   "keys": [
+    "יעדינץ"
+   ]
+  },
+  {
+   "id": "pl:herzl-forest",
+   "he": "יער הרצל",
+   "en": "Herzl Forest",
+   "desc": "memorial forest planted by the JNF near Ben Shemen/Hulda",
+   "kind": "forest",
+   "parent": "pl:ottoman-palestine",
+   "keys": [
+    "יער הרצל"
+   ]
+  },
+  {
+   "id": "pl:black-forest",
+   "he": "היער השחור",
+   "en": "Black Forest",
+   "desc": "mountain range in Baden",
+   "kind": "mountains",
+   "parent": "pl:germany",
+   "keys": [
+    "יער השחור"
+   ]
+  },
+  {
+   "id": "pl:yekaterinburg",
+   "he": "יקטרינבורג",
+   "en": "Yekaterinburg",
+   "desc": "city in Perm Governorate",
+   "kind": "city",
+   "parent": "pl:russian-empire",
+   "keys": [
+    "יקטרינבורג"
+   ]
+  },
+  {
+   "id": "pl:jordan-river",
+   "he": "נהר הירדן",
+   "en": "Jordan River",
+   "desc": "river in Palestine",
+   "kind": "river",
+   "parent": "pl:ottoman-palestine",
+   "keys": [
+    "ירדן",
+    "נהר הירדן"
+   ]
+  },
+  {
+   "id": "pl:yaroslavl",
+   "he": "ירוסלב",
+   "en": "Yaroslavl",
+   "desc": "city on the Volga (identification uncertain)",
+   "kind": "city",
+   "parent": "pl:russian-empire",
+   "keys": [
+    "ירוסלב"
+   ]
+  },
+  {
+   "id": "pl:kingdom-of-kush",
+   "he": "כוש",
+   "en": "Kingdom of Kush",
+   "desc": "biblical Kush (Nubia/Ethiopia)",
+   "kind": "region",
+   "keys": [
+    "כוש"
+   ]
+  },
+  {
+   "id": "pl:alexanderplatz",
+   "he": "אלכסנדרפלאץ",
+   "en": "Alexanderplatz",
+   "desc": "square in Berlin",
+   "kind": "square",
+   "parent": "pl:berlin",
+   "keys": [
+    "כיכר אלכסנדר"
+   ]
+  },
+  {
+   "id": "pl:place-de-la-concorde",
+   "he": "כיכר הקונקורד",
+   "en": "Place de la Concorde",
+   "desc": "square in Paris",
+   "kind": "square",
+   "parent": "pl:paris",
+   "keys": [
+    "כיכר הקונקורד"
+   ]
+  },
+  {
+   "id": "pl:rutgers-square",
+   "he": "כיכר רטגרס",
+   "en": "Rutgers Square",
+   "desc": "square on the Lower East Side of New York",
+   "kind": "square",
+   "parent": "pl:new-york-city",
+   "keys": [
+    "כיכר רטגרס"
+   ]
+  },
+  {
+   "id": "pl:chmielnik",
+   "he": "חמלניק",
+   "en": "Chmielnik",
+   "desc": "town in Kielce Governorate",
+   "kind": "town",
+   "parent": "pl:poland",
+   "keys": [
+    "כמעליצק"
+   ]
+  },
+  {
+   "id": "pl:canaan",
+   "he": "כנען",
+   "en": "Canaan",
+   "desc": "biblical land of Canaan",
+   "kind": "region",
+   "parent": "pl:ottoman-palestine",
+   "keys": [
+    "כנען"
+   ]
+  },
+  {
+   "id": "pl:weinhartz",
+   "he": "כפר וינהארץ",
+   "en": "Weinhartz",
+   "desc": "unidentified village in a 1910 donation list",
+   "kind": "village",
+   "keys": [
+    "כפר וינהארץ"
+   ]
+  },
+  {
+   "id": "pl:yazhov",
+   "he": "כפר יזוב",
+   "en": "Yazhov",
+   "desc": "unidentified village (1903 Russian-Jewish news)",
+   "kind": "village",
+   "parent": "pl:russian-empire",
+   "keys": [
+    "כפר יזוב"
+   ]
+  },
+  {
+   "id": "pl:mount-carmel",
+   "he": "הכרמל",
+   "en": "Mount Carmel",
+   "desc": "mountain range near Haifa",
+   "kind": "mountain",
+   "parent": "pl:ottoman-palestine",
+   "keys": [
+    "כרמל"
+   ]
+  },
+  {
+   "id": "pl:leova",
+   "he": "לאובה",
+   "en": "Leova",
+   "desc": "town in Bessarabia",
+   "kind": "town",
+   "parent": "pl:bessarabia",
+   "keys": [
+    "לאובה (בסרביה)"
+   ]
+  },
+  {
+   "id": "pl:laive",
+   "he": "לאיווע",
+   "en": "Laive",
+   "desc": "unidentified shtetl (1903 feuilleton)",
+   "kind": "place",
+   "parent": "pl:russian-empire",
+   "keys": [
+    "לאיווע"
+   ]
+  },
+  {
+   "id": "pl:louisville-kentucky",
+   "he": "לואיוויל",
+   "en": "Louisville, Kentucky",
+   "desc": "city in Kentucky",
+   "kind": "city",
+   "parent": "pl:united-states",
+   "keys": [
+    "לואיוויל"
+   ]
+  },
+  {
+   "id": "pl:louisiana",
+   "he": "לואיזיאנה",
+   "en": "Louisiana",
+   "desc": "U.S. state",
+   "kind": "state",
+   "parent": "pl:united-states",
+   "keys": [
+    "לואיזיאנה"
+   ]
+  },
+  {
+   "id": "pl:lower-east-side",
+   "he": "לואר איסט סייד",
+   "en": "Lower East Side",
+   "desc": "Jewish immigrant district of Manhattan",
+   "kind": "quarter",
+   "parent": "pl:new-york-city",
+   "keys": [
+    "לואר איסט סייד"
+   ]
+  },
+  {
+   "id": "pl:lubny",
+   "he": "לובני",
+   "en": "Lubny",
+   "desc": "town in Poltava Governorate",
+   "kind": "town",
+   "parent": "pl:ukraine",
+   "keys": [
+    "לובני"
+   ]
+  },
+  {
+   "id": "pl:lubeck",
+   "he": "ליבק",
+   "en": "Lübeck",
+   "desc": "Hanseatic city",
+   "kind": "city",
+   "parent": "pl:germany",
+   "keys": [
+    "לובק"
+   ]
+  },
+  {
+   "id": "pl:luga",
+   "he": "לוגה",
+   "en": "Luga",
+   "desc": "town in St. Petersburg Governorate",
+   "kind": "town",
+   "parent": "pl:russian-empire",
+   "keys": [
+    "לוגה"
+   ]
+  },
+  {
+   "id": "pl:luhansk",
+   "he": "לוהנסק",
+   "en": "Luhansk",
+   "desc": "Lugansk, town in Yekaterinoslav Governorate",
+   "kind": "city",
+   "parent": "pl:ukraine",
+   "keys": [
+    "לוגנסק"
+   ]
+  },
+  {
+   "id": "pl:lod",
+   "he": "לוד",
+   "en": "Lod",
+   "desc": "Lydda",
+   "kind": "town",
+   "parent": "pl:ottoman-palestine",
+   "keys": [
+    "לוד"
+   ]
+  },
+  {
+   "id": "pl:lausanne",
+   "he": "לוזאן",
+   "en": "Lausanne",
+   "desc": "city in Switzerland",
+   "kind": "city",
+   "parent": "pl:switzerland",
+   "keys": [
+    "לוזאן"
+   ]
+  },
+  {
+   "id": "pl:lomza",
+   "he": "לומז'ה",
+   "en": "Łomża",
+   "desc": "town in Congress Poland",
+   "kind": "town",
+   "parent": "pl:poland",
+   "keys": [
+    "לומזה"
+   ]
+  },
+  {
+   "id": "pl:lucienville",
+   "he": "לוסיינוויל",
+   "en": "Lucienville",
+   "desc": "ICA Jewish colony in Entre Ríos, Argentina",
+   "kind": "colony",
+   "parent": "pl:argentina",
+   "keys": [
+    "לוסיינוויל (מושבה)",
+    "מושבת לוסיינוויל"
+   ]
+  },
+  {
+   "id": "pl:lupolovo",
+   "he": "לופולובו",
+   "en": "Lupolovo",
+   "desc": "suburb of Mogilev",
+   "kind": "quarter",
+   "parent": "pl:mogilev",
+   "keys": [
+    "לופלאבה"
+   ]
+  },
+  {
+   "id": "pl:ludza",
+   "he": "לודזה (לוצין)",
+   "en": "Ludza",
+   "desc": "Lutsin, town in Vitebsk Governorate",
+   "kind": "town",
+   "parent": "pl:latvia",
+   "keys": [
+    "לוצין (פלך ויטבסק)"
+   ]
+  },
+  {
+   "id": "pl:lukiskes",
+   "he": "לוקישקי",
+   "en": "Lukiškės",
+   "desc": "quarter of Vilna",
+   "kind": "quarter",
+   "parent": "pl:vilnius",
+   "keys": [
+    "לוקישקי"
+   ]
+  },
+  {
+   "id": "pl:liege",
+   "he": "ליאז'",
+   "en": "Liège",
+   "desc": "city in Belgium",
+   "kind": "city",
+   "parent": "pl:belgium",
+   "keys": [
+    "ליאז"
+   ]
+  },
+  {
+   "id": "pl:lyakhavichy",
+   "he": "ליאחוביץ'",
+   "en": "Lyakhavichy",
+   "desc": "Lyakhovichi, town in Minsk Governorate",
+   "kind": "town",
+   "parent": "pl:belarus",
+   "keys": [
+    "ליאכוב"
+   ]
+  },
+  {
+   "id": "pl:liepaja",
+   "he": "ליפאיה (ליבאו)",
+   "en": "Liepāja",
+   "keys": [
+    "ליבאבה",
+    "ליבוי (ליבאו)"
+   ]
+  },
+  {
+   "id": "pl:liebenberg",
+   "he": "ליבנברג",
+   "en": "Liebenberg",
+   "desc": "estate of Philipp zu Eulenburg in Brandenburg",
+   "kind": "estate",
+   "parent": "pl:germany",
+   "keys": [
+    "ליבנברג"
+   ]
+  },
+  {
+   "id": "pl:lida",
+   "he": "לידה",
+   "en": "Lida",
+   "desc": "town in Vilna Governorate",
+   "kind": "town",
+   "parent": "pl:belarus",
+   "keys": [
+    "לידה"
+   ]
+  },
+  {
+   "id": "pl:lydenburg",
+   "he": "לידנבורג",
+   "en": "Lydenburg",
+   "desc": "town in the Transvaal",
+   "kind": "town",
+   "parent": "pl:transvaal",
+   "keys": [
+    "לידנבורג",
+    "ליידנבורג"
+   ]
+  },
+  {
+   "id": "pl:leeds",
+   "he": "לידס",
+   "en": "Leeds",
+   "desc": "city in Yorkshire",
+   "kind": "city",
+   "parent": "pl:united-kingdom",
+   "keys": [
+    "לידס",
+    "ליידס"
+   ]
+  },
+  {
+   "id": "pl:lyubavichi",
+   "he": "ליובאוויטש",
+   "en": "Lyubavichi",
+   "desc": "seat of the Chabad dynasty, Mogilev Governorate",
+   "kind": "village",
+   "parent": "pl:russian-empire",
+   "keys": [
+    "ליובאוויטש"
+   ]
+  },
+  {
+   "id": "pl:lubartow",
+   "he": "לוברטוב",
+   "en": "Lubartów",
+   "desc": "town in Lublin Governorate",
+   "kind": "town",
+   "parent": "pl:poland",
+   "keys": [
+    "ליובארטוב"
+   ]
+  },
+  {
+   "id": "pl:livingstone-zambia",
+   "he": "ליווינגסטון",
+   "en": "Livingstone, Zambia",
+   "desc": "town in Northern Rhodesia (identification uncertain)",
+   "kind": "town",
+   "keys": [
+    "ליווינגסטון"
+   ]
+  },
+  {
+   "id": "pl:liezen",
+   "he": "ליזן",
+   "en": "Liezen",
+   "desc": "unidentified place in a 1909 report on the ITO conference",
+   "kind": "place",
+   "keys": [
+    "ליזן"
+   ]
+  },
+  {
+   "id": "pl:laizuva",
+   "he": "לייזובה",
+   "en": "Laižuva",
+   "desc": "shtetl in Kovno Governorate",
+   "kind": "town",
+   "parent": "pl:lithuania",
+   "keys": [
+    "לייזבה"
+   ]
+  },
+  {
+   "id": "pl:limerick",
+   "he": "לימריק",
+   "en": "Limerick",
+   "desc": "city in Ireland, scene of the 1904 anti-Jewish boycott",
+   "kind": "city",
+   "parent": "pl:ireland",
+   "keys": [
+    "לימריק"
+   ]
+  },
+  {
+   "id": "pl:leszno",
+   "he": "לשנו (ליסא)",
+   "en": "Leszno",
+   "desc": "Lissa, town in the Province of Posen",
+   "kind": "town",
+   "parent": "pl:germany",
+   "keys": [
+    "ליסא (פוזנן)"
+   ]
+  },
+  {
+   "id": "pl:governorate-of-livonia",
+   "he": "פלך ליפלנד",
+   "en": "Governorate of Livonia",
+   "keys": [
+    "ליפלנד"
+   ]
+  },
+  {
+   "id": "pl:lipetsk",
+   "he": "ליפצק",
+   "en": "Lipetsk",
+   "desc": "town in Tambov Governorate (identification uncertain)",
+   "kind": "city",
+   "parent": "pl:russian-empire",
+   "keys": [
+    "ליפצק"
+   ]
+  },
+  {
+   "id": "pl:lipcani",
+   "he": "ליפקאני",
+   "en": "Lipcani",
+   "desc": "Lipkany, town in Bessarabia",
+   "kind": "town",
+   "parent": "pl:bessarabia",
+   "keys": [
+    "ליפקאן"
+   ]
+  },
+  {
+   "id": "pl:lisbon",
+   "he": "ליסבון",
+   "en": "Lisbon",
+   "keys": [
+    "לישבון"
+   ]
+  },
+  {
+   "id": "pl:lachish",
+   "he": "לכיש",
+   "en": "Lachish",
+   "desc": "biblical city",
+   "kind": "site",
+   "parent": "pl:ottoman-palestine",
+   "keys": [
+    "לכיש"
+   ]
+  },
+  {
+   "id": "pl:londiani",
+   "he": "לונדיאני",
+   "en": "Londiani",
+   "desc": "town in British East Africa",
+   "kind": "town",
+   "parent": "pl:east-africa",
+   "keys": [
+    "לנדיאני"
+   ]
+  },
+  {
+   "id": "pl:helfer-finland",
+   "he": "הלפר",
+   "en": "Helfer",
+   "desc": "unidentified place in Finland (1908 report)",
+   "kind": "place",
+   "parent": "pl:finland",
+   "keys": [
+    "לפר"
+   ]
+  },
+  {
+   "id": "pl:leszno-street-warsaw",
+   "he": "רחוב לשנו",
+   "en": "Leszno Street",
+   "desc": "street in Warsaw",
+   "kind": "street",
+   "parent": "pl:warsaw",
+   "keys": [
+    "לשנו (רחוב בוורשה)"
+   ]
+  },
+  {
+   "id": "pl:mea-shearim",
+   "he": "מאה שערים",
+   "en": "Mea Shearim",
+   "desc": "neighborhood of Jerusalem",
+   "kind": "quarter",
+   "parent": "pl:jerusalem",
+   "keys": [
+    "מאה שערים"
+   ]
+  },
+  {
+   "id": "pl:mau-escarpment",
+   "he": "מאו",
+   "en": "Mau Escarpment",
+   "desc": "escarpment in British East Africa",
+   "kind": "region",
+   "parent": "pl:east-africa",
+   "keys": [
+    "מאו"
+   ]
+  },
+  {
+   "id": "pl:maly-prospekt",
+   "he": "מאלי פרוספקט",
+   "en": "Maly Prospekt",
+   "desc": "avenue on Vasilyevsky Island, St. Petersburg",
+   "kind": "street",
+   "parent": "pl:saint-petersburg",
+   "keys": [
+    "מאלי פרוספקט"
+   ]
+  },
+  {
+   "id": "pl:malmo",
+   "he": "מאלמה",
+   "en": "Malmö",
+   "desc": "city in Sweden",
+   "kind": "city",
+   "parent": "pl:sweden",
+   "keys": [
+    "מאלמה"
+   ]
+  },
+  {
+   "id": "pl:malech",
+   "he": "מאלץ'",
+   "en": "Malech",
+   "desc": "shtetl in Grodno Governorate",
+   "kind": "town",
+   "parent": "pl:belarus",
+   "keys": [
+    "מאלץ"
+   ]
+  },
+  {
+   "id": "pl:makindu",
+   "he": "מקינדו",
+   "en": "Makindu",
+   "desc": "station on the Uganda Railway",
+   "kind": "town",
+   "parent": "pl:east-africa",
+   "keys": [
+    "מאקינדו"
+   ]
+  },
+  {
+   "id": "pl:congo-free-state",
+   "he": "קונגו",
+   "en": "Congo Free State",
+   "keys": [
+    "מדבר בין קונגו"
+   ]
+  },
+  {
+   "id": "pl:media-region",
+   "he": "מדי",
+   "en": "Media (region)",
+   "desc": "ancient Media (Persia)",
+   "kind": "region",
+   "parent": "pl:persia",
+   "keys": [
+    "מדי"
+   ]
+  },
+  {
+   "id": "pl:mobalsk",
+   "he": "מובלסק",
+   "en": "Mobalsk",
+   "desc": "unidentified place in a 1907 contents list",
+   "kind": "place",
+   "parent": "pl:russian-empire",
+   "keys": [
+    "מובלסק"
+   ]
+  },
+  {
+   "id": "pl:modiin-ancient",
+   "he": "מודיעין",
+   "en": "Modiin (ancient)",
+   "desc": "ancient town of the Maccabees",
+   "kind": "site",
+   "parent": "pl:judea",
+   "keys": [
+    "מודיעין"
+   ]
+  },
+  {
+   "id": "pl:mohyliv-podilskyi",
+   "he": "מוהילב-פודולסקי",
+   "en": "Mohyliv-Podilskyi",
+   "desc": "town in Podolia Governorate",
+   "kind": "town",
+   "parent": "pl:ukraine",
+   "keys": [
+    "מוהילב (פודוליה)",
+    "מוהילב פודולסק"
+   ]
+  },
+  {
+   "id": "pl:mogilev",
+   "he": "מוהילב",
+   "en": "Mogilev",
+   "keys": [
+    "מוהילב על נהר דנייפר"
+   ]
+  },
+  {
+   "id": "pl:mazyr",
+   "he": "מוזיר",
+   "en": "Mazyr",
+   "desc": "Mozyr, town in Minsk Governorate",
+   "kind": "town",
+   "parent": "pl:belarus",
+   "keys": [
+    "מוזיר"
+   ]
+  },
+  {
+   "id": "pl:mombasa",
+   "he": "מומבסה",
+   "en": "Mombasa",
+   "desc": "port of British East Africa",
+   "kind": "city",
+   "parent": "pl:east-africa",
+   "keys": [
+    "מומבאסה",
+    "מומבסה"
+   ]
+  },
+  {
+   "id": "pl:montpellier",
+   "he": "מונפלייה",
+   "en": "Montpellier",
+   "desc": "city in France",
+   "kind": "city",
+   "parent": "pl:france",
+   "keys": [
+    "מונפליה"
+   ]
+  },
+  {
+   "id": "pl:moosomin",
+   "he": "מוסומין",
+   "en": "Moosomin",
+   "desc": "town in Saskatchewan near an early Jewish colony",
+   "kind": "town",
+   "parent": "pl:canada",
+   "keys": [
+    "מוסמן"
+   ]
+  },
+  {
+   "id": "pl:motza",
+   "he": "מוצא",
+   "en": "Motza",
+   "desc": "Jewish village near Jerusalem",
+   "kind": "village",
+   "parent": "pl:ottoman-palestine",
+   "keys": [
+    "מוצא"
+   ]
+  },
+  {
+   "id": "pl:moravia",
+   "he": "מורביה",
+   "en": "Moravia",
+   "keys": [
+    "מורביה"
+   ]
+  },
+  {
+   "id": "pl:colonia-mauricio",
+   "he": "מושבת מאוריסיו",
+   "en": "Colonia Mauricio",
+   "desc": "ICA Jewish colony in Buenos Aires Province",
+   "kind": "colony",
+   "parent": "pl:argentina",
+   "keys": [
+    "מושבה מאוריציו (ארגנטינה)"
+   ]
+  },
+  {
+   "id": "pl:novyi-buh",
+   "he": "נובי בוג",
+   "en": "Novyi Buh",
+   "desc": "town in Kherson Governorate with nearby Jewish colonies",
+   "kind": "town",
+   "parent": "pl:ukraine",
+   "keys": [
+    "מושבת נאוואבוג"
+   ]
+  },
+  {
+   "id": "pl:colonia-clara",
+   "he": "מושבת קלרה",
+   "en": "Colonia Clara",
+   "desc": "ICA Jewish colony in Entre Ríos, Argentina",
+   "kind": "colony",
+   "parent": "pl:argentina",
+   "keys": [
+    "מושבת קלרה"
+   ]
+  },
+  {
+   "id": "pl:mezhyrich",
+   "he": "מז'יריץ'",
+   "en": "Mezhyrich",
+   "desc": "Mezhirichi, town in Volhynia/Kiev region",
+   "kind": "town",
+   "parent": "pl:ukraine",
+   "keys": [
+    "מזיטש"
+   ]
+  },
+  {
+   "id": "pl:mazepovka",
+   "he": "מזפובקה",
+   "en": "Mazepovka",
+   "desc": "unidentified village in Little Russia (1903)",
+   "kind": "village",
+   "parent": "pl:ukraine",
+   "keys": [
+    "מזפובקה"
+   ]
+  },
+  {
+   "id": "pl:east-anglia",
+   "he": "מזרח אנגליה",
+   "en": "East Anglia",
+   "desc": "region of England",
+   "kind": "region",
+   "parent": "pl:united-kingdom",
+   "keys": [
+    "מזרח אנגליה"
+   ]
+  },
+  {
+   "id": "pl:east-africa-protectorate",
+   "he": "מזרח אפריקה הבריטית",
+   "en": "East Africa Protectorate",
+   "desc": "British East Africa, offered for Jewish settlement 1903",
+   "kind": "protectorate",
+   "parent": "pl:east-africa",
+   "keys": [
+    "מזרח אפריקה הבריטית"
+   ]
+  },
+  {
+   "id": "pl:german-east-africa",
+   "he": "מזרח אפריקה הגרמנית",
+   "en": "German East Africa",
+   "desc": "German colony",
+   "kind": "colony",
+   "parent": "pl:east-africa",
+   "keys": [
+    "מזרח אפריקה הגרמנית"
+   ]
+  },
+  {
+   "id": "pl:eastern-germany",
+   "he": "מזרח גרמניה",
+   "en": "Eastern Germany",
+   "desc": "eastern provinces of Germany",
+   "kind": "region",
+   "parent": "pl:germany",
+   "keys": [
+    "מזרח גרמניה"
+   ]
+  },
+  {
+   "id": "pl:mount-lebanon-mutasarrifate",
+   "he": "מחוז הר הלבנון",
+   "en": "Mount Lebanon Mutasarrifate",
+   "desc": "autonomous Ottoman province",
+   "kind": "province",
+   "parent": "pl:lebanon",
+   "keys": [
+    "מחוז הלבנון"
+   ]
+  },
+  {
+   "id": "pl:parma",
+   "he": "פארמה",
+   "en": "Parma",
+   "keys": [
+    "מחוז פארמה"
+   ]
+  },
+  {
+   "id": "pl:poltava-governorate",
+   "he": "פלך פולטבה",
+   "en": "Poltava Governorate",
+   "desc": "governorate of the Russian Empire",
+   "kind": "governorate",
+   "parent": "pl:ukraine",
+   "keys": [
+    "מחוז פולטבה"
+   ]
+  },
+  {
+   "id": "pl:kuban-oblast",
+   "he": "מחוז קובאן",
+   "en": "Kuban Oblast",
+   "desc": "oblast of the Russian Empire",
+   "kind": "oblast",
+   "parent": "pl:caucasus",
+   "keys": [
+    "מחוז קובאן"
+   ]
+  },
+  {
+   "id": "pl:kutno",
+   "he": "קוטנו",
+   "en": "Kutno",
+   "desc": "town in Warsaw Governorate",
+   "kind": "town",
+   "parent": "pl:poland",
+   "keys": [
+    "מחוז קוטנו"
+   ]
+  },
+  {
+   "id": "pl:kenya",
+   "he": "קניה",
+   "en": "Kenya",
+   "desc": "Kenya district / province of British East Africa",
+   "kind": "region",
+   "parent": "pl:east-africa",
+   "keys": [
+    "מחוז קניה"
+   ]
+  },
+  {
+   "id": "pl:myslowice",
+   "he": "מיסלוביץ",
+   "en": "Mysłowice",
+   "desc": "Myslowitz, border town in Prussian Silesia",
+   "kind": "town",
+   "parent": "pl:germany",
+   "keys": [
+    "מיסלוביץ"
+   ]
+  },
+  {
+   "id": "pl:mielin",
+   "he": "מיעלין",
+   "en": "Mielin",
+   "desc": "unidentified (possibly fictional) Galician shtetl in a 1904 satire",
+   "kind": "place",
+   "parent": "pl:galicia-eastern-europe",
+   "keys": [
+    "מיעלין"
+   ]
+  },
+  {
+   "id": "pl:mir-belarus",
+   "he": "מיר",
+   "en": "Mir, Belarus",
+   "desc": "town in Minsk Governorate, seat of the Mir Yeshiva",
+   "kind": "town",
+   "parent": "pl:belarus",
+   "keys": [
+    "מיר"
+   ]
+  },
+  {
+   "id": "pl:meron",
+   "he": "מירון",
+   "en": "Meron",
+   "desc": "village in Galilee, tomb of Shimon bar Yochai",
+   "kind": "village",
+   "parent": "pl:ottoman-palestine",
+   "keys": [
+    "מירון"
+   ]
+  },
+  {
+   "id": "pl:mishkov",
+   "he": "מישקוב",
+   "en": "Mishkov",
+   "desc": "unidentified place (1908)",
+   "kind": "place",
+   "parent": "pl:russian-empire",
+   "keys": [
+    "מישקוב"
+   ]
+  },
+  {
+   "id": "pl:mikveh-israel",
+   "he": "מקווה ישראל",
+   "en": "Mikveh Israel",
+   "keys": [
+    "מכוה ישראל"
+   ]
+  },
+  {
+   "id": "pl:great-central-hotel",
+   "he": "מלון גרייט סנטרל",
+   "en": "Great Central Hotel",
+   "desc": "hotel in London",
+   "kind": "hotel",
+   "parent": "pl:london",
+   "keys": [
+    "מלון גרייט סנטרל"
+   ]
+  },
+  {
+   "id": "pl:melitopol",
+   "he": "מליטופול",
+   "en": "Melitopol",
+   "desc": "town in Taurida Governorate",
+   "kind": "town",
+   "parent": "pl:ukraine",
+   "keys": [
+    "מליטופול"
+   ]
+  },
+  {
+   "id": "pl:malisht",
+   "he": "מלישט",
+   "en": "Malisht",
+   "desc": "unidentified place (1903)",
+   "kind": "place",
+   "parent": "pl:russian-empire",
+   "keys": [
+    "מלישט"
+   ]
+  },
+  {
+   "id": "pl:malchad",
+   "he": "מלצ'ד",
+   "en": "Malchad",
+   "desc": "unidentified place (1904)",
+   "kind": "place",
+   "parent": "pl:russian-empire",
+   "keys": [
+    "מלצד"
+   ]
+  },
+  {
+   "id": "pl:maltsov",
+   "he": "מלצוב",
+   "en": "Maltsov",
+   "desc": "unidentified place (1903)",
+   "kind": "place",
+   "parent": "pl:russian-empire",
+   "keys": [
+    "מלצוב"
+   ]
+  },
+  {
+   "id": "pl:malkin",
+   "he": "מלקין",
+   "en": "Malkin",
+   "desc": "unidentified place (1910), possibly Małkinia",
+   "kind": "place",
+   "parent": "pl:poland",
+   "keys": [
+    "מלקין"
+   ]
+  },
+  {
+   "id": "pl:congress-poland",
+   "he": "ממלכת פולין (פולין הקונגרסאית)",
+   "en": "Congress Poland",
+   "desc": "Kingdom of Poland under Russian rule",
+   "kind": "kingdom",
+   "parent": "pl:russian-empire",
+   "keys": [
+    "ממלכת פולין"
+   ]
+  },
+  {
+   "id": "pl:mannheim",
+   "he": "מנהיים",
+   "en": "Mannheim",
+   "desc": "city in Baden",
+   "kind": "city",
+   "parent": "pl:germany",
+   "keys": [
+    "מנהיים"
+   ]
+  },
+  {
+   "id": "pl:monastyryska",
+   "he": "מונסטריסקה",
+   "en": "Monastyryska",
+   "desc": "Monasterzyska, town in Galicia",
+   "kind": "town",
+   "parent": "pl:galicia-eastern-europe",
+   "keys": [
+    "מנסטרוזיסקה",
+    "מנסטרזיסקה",
+    "מנסטריסקה"
+   ]
+  },
+  {
+   "id": "pl:western-australia",
+   "he": "מערב אוסטרליה",
+   "en": "Western Australia",
+   "desc": "Australian state",
+   "kind": "state",
+   "parent": "pl:australia",
+   "keys": [
+    "מערב אוסטרליה"
+   ]
+  },
+  {
+   "id": "pl:west-london",
+   "he": "מערב לונדון",
+   "en": "West London",
+   "desc": "western part of London",
+   "kind": "quarter",
+   "parent": "pl:london",
+   "keys": [
+    "מערב לונדון"
+   ]
+  },
+  {
+   "id": "pl:cave-of-the-patriarchs",
+   "he": "מערת המכפלה",
+   "en": "Cave of the Patriarchs",
+   "desc": "holy site in Hebron",
+   "kind": "site",
+   "parent": "pl:hebron",
+   "keys": [
+    "מערת המכפלה"
+   ]
+  },
+  {
+   "id": "pl:merano",
+   "he": "מרנו",
+   "en": "Merano",
+   "desc": "Meran, spa town in Tyrol",
+   "kind": "town",
+   "parent": "pl:tyrol",
+   "keys": [
+    "מראן"
+   ]
+  },
+  {
+   "id": "pl:margavar",
+   "he": "מרגאוור",
+   "en": "Margavar",
+   "keys": [
+    "מרגברה"
+   ]
+  },
+  {
+   "id": "pl:mariagrad",
+   "he": "מריינגראד",
+   "en": "Mariagrad",
+   "desc": "unidentified place (1903)",
+   "kind": "place",
+   "parent": "pl:russian-empire",
+   "keys": [
+    "מריינגראד"
+   ]
+  },
+  {
+   "id": "pl:malbork",
+   "he": "מלבורק (מרינבורג)",
+   "en": "Malbork",
+   "desc": "Marienburg, town in West Prussia",
+   "kind": "town",
+   "parent": "pl:germany",
+   "keys": [
+    "מרינבורג"
+   ]
+  },
+  {
+   "id": "pl:central-america",
+   "he": "מרכז אמריקה",
+   "en": "Central America",
+   "desc": "region",
+   "kind": "region",
+   "keys": [
+    "מרכז אמריקה"
+   ]
+  },
+  {
+   "id": "pl:mremesen",
+   "he": "מרמסן",
+   "en": "Mremesen",
+   "desc": "unidentified place (1907)",
+   "kind": "place",
+   "keys": [
+    "מרמסן"
+   ]
+  },
+  {
+   "id": "pl:mszczonow",
+   "he": "משצ'ונוב",
+   "en": "Mszczonów",
+   "desc": "town in Warsaw Governorate",
+   "kind": "town",
+   "parent": "pl:poland",
+   "keys": [
+    "משצאנוב"
+   ]
+  },
+  {
+   "id": "pl:kaunas",
+   "he": "קובנה",
+   "en": "Kaunas",
+   "keys": [
+    "נאבקובנה (נֵי קובנה)"
+   ]
+  },
+  {
+   "id": "pl:nairobi",
+   "he": "ניירובי",
+   "en": "Nairobi",
+   "desc": "town in British East Africa",
+   "kind": "town",
+   "parent": "pl:east-africa",
+   "keys": [
+    "נאירובי",
+    "ניירובי"
+   ]
+  },
+  {
+   "id": "pl:nandi-hills",
+   "he": "נאנדי",
+   "en": "Nandi Hills",
+   "desc": "Nandi country in British East Africa",
+   "kind": "region",
+   "parent": "pl:east-africa",
+   "keys": [
+    "נאנדי"
+   ]
+  },
+  {
+   "id": "pl:naroshki",
+   "he": "נארושקי",
+   "en": "Naroshki",
+   "desc": "unidentified place (1903)",
+   "kind": "place",
+   "parent": "pl:russian-empire",
+   "keys": [
+    "נארושקי"
+   ]
+  },
+  {
+   "id": "pl:belaya-river",
+   "he": "נהר בלאיה",
+   "en": "Belaya (Kama)",
+   "desc": "river in the Urals",
+   "kind": "river",
+   "parent": "pl:russian-empire",
+   "keys": [
+    "נהר בלאיה"
+   ]
+  },
+  {
+   "id": "pl:jubba-river",
+   "he": "נהר ג'ובה",
+   "en": "Jubba River",
+   "desc": "river in East Africa",
+   "kind": "river",
+   "parent": "pl:east-africa",
+   "keys": [
+    "נהר גובה"
+   ]
+  },
+  {
+   "id": "pl:volga",
+   "he": "וולגה",
+   "en": "Volga",
+   "keys": [
+    "נהר הוולגה"
+   ]
+  },
+  {
+   "id": "pl:leaza-river",
+   "he": "נהר לאוזה",
+   "en": "Leaza river",
+   "desc": "river on the Uasin Gishu plateau visited by the 1905 Zionist expedition",
+   "kind": "river",
+   "parent": "pl:east-africa",
+   "keys": [
+    "נהר לאוזה"
+   ]
+  },
+  {
+   "id": "pl:nzoia-river",
+   "he": "נהר נזויה",
+   "en": "Nzoia River",
+   "desc": "river in British East Africa",
+   "kind": "river",
+   "parent": "pl:east-africa",
+   "keys": [
+    "נהר נצאיא"
+   ]
+  },
+  {
+   "id": "pl:songhua-river",
+   "he": "נהר סונגרי",
+   "en": "Songhua River",
+   "desc": "river in Manchuria",
+   "kind": "river",
+   "parent": "pl:manchuria",
+   "keys": [
+    "נהר סונגרי"
+   ]
+  },
+  {
+   "id": "pl:euphrates",
+   "he": "נהר פרת",
+   "en": "Euphrates",
+   "desc": "river in Mesopotamia",
+   "kind": "river",
+   "parent": "pl:mesopotamia",
+   "keys": [
+    "נהר פרת"
+   ]
+  },
+  {
+   "id": "pl:kama-river",
+   "he": "נהר קמה",
+   "en": "Kama (river)",
+   "desc": "river in Russia",
+   "kind": "river",
+   "parent": "pl:russian-empire",
+   "keys": [
+    "נהר קמה"
+   ]
+  },
+  {
+   "id": "pl:navahrudak",
+   "he": "נובוגרודק",
+   "en": "Navahrudak",
+   "desc": "Novogrudok, town in Minsk Governorate",
+   "kind": "town",
+   "parent": "pl:belarus",
+   "keys": [
+    "נובהרודוק",
+    "נובורדוק"
+   ]
+  },
+  {
+   "id": "pl:pulawy",
+   "he": "פולאווי (נובו אלכסנדריה)",
+   "en": "Puławy",
+   "desc": "Novo-Alexandria, town in Lublin Governorate",
+   "kind": "town",
+   "parent": "pl:poland",
+   "keys": [
+    "נובו אלכסנדריה"
+   ]
+  },
+  {
+   "id": "pl:novovorontsovka",
+   "he": "נובוורונצובקה",
+   "en": "Novovorontsovka",
+   "desc": "village in Kherson Governorate",
+   "kind": "village",
+   "parent": "pl:ukraine",
+   "keys": [
+    "נובואוורונצובקה"
+   ]
+  },
+  {
+   "id": "pl:zviahel",
+   "he": "נובוגרד-וולינסקי",
+   "en": "Zviahel",
+   "desc": "Novograd-Volynsk, town in Volhynia",
+   "kind": "town",
+   "parent": "pl:ukraine",
+   "keys": [
+    "נובוגרד וולינסק"
+   ]
+  },
+  {
+   "id": "pl:novomyrhorod",
+   "he": "נובומירגורוד",
+   "en": "Novomyrhorod",
+   "desc": "town in Kherson Governorate",
+   "kind": "town",
+   "parent": "pl:ukraine",
+   "keys": [
+    "נובומירגורד"
+   ]
+  },
+  {
+   "id": "pl:novopoltavka",
+   "he": "נובופולטבקה",
+   "en": "Novopoltavka",
+   "desc": "Jewish agricultural colony in Kherson Governorate",
+   "kind": "village",
+   "parent": "pl:ukraine",
+   "keys": [
+    "נובופולטבקה"
+   ]
+  },
+  {
+   "id": "pl:nowy-sacz",
+   "he": "נובי סונץ'",
+   "en": "Nowy Sącz",
+   "desc": "Neu-Sandez, town in western Galicia",
+   "kind": "town",
+   "parent": "pl:galicia-eastern-europe",
+   "keys": [
+    "נוי סנדץ"
+   ]
+  },
+  {
+   "id": "pl:nordhausen",
+   "he": "נורדהאוזן",
+   "en": "Nordhausen",
+   "desc": "town in Prussian Saxony",
+   "kind": "town",
+   "parent": "pl:germany",
+   "keys": [
+    "נורדהאוזן"
+   ]
+  },
+  {
+   "id": "pl:norderney",
+   "he": "נורדרניי",
+   "en": "Norderney",
+   "desc": "North Sea resort island",
+   "kind": "island",
+   "parent": "pl:germany",
+   "keys": [
+    "נורדרנאי"
+   ]
+  },
+  {
+   "id": "pl:colony-of-natal",
+   "he": "נטאל",
+   "en": "Colony of Natal",
+   "desc": "British colony",
+   "kind": "colony",
+   "parent": "pl:south-africa",
+   "keys": [
+    "נטאל"
+   ]
+  },
+  {
+   "id": "pl:lake-malawi",
+   "he": "אגם ניאסה",
+   "en": "Lake Malawi",
+   "desc": "Lake Nyasa",
+   "kind": "lake",
+   "parent": "pl:east-africa",
+   "keys": [
+    "ניאסה"
+   ]
+  },
+  {
+   "id": "pl:niger-river",
+   "he": "ניגר",
+   "en": "Niger River",
+   "desc": "river in West Africa",
+   "kind": "river",
+   "parent": "pl:west-africa",
+   "keys": [
+    "ניגר"
+   ]
+  },
+  {
+   "id": "pl:new-orleans",
+   "he": "ניו אורלינס",
+   "en": "New Orleans",
+   "desc": "city in Louisiana",
+   "kind": "city",
+   "parent": "pl:united-states",
+   "keys": [
+    "ניו אורלינס"
+   ]
+  },
+  {
+   "id": "pl:new-britain",
+   "he": "ניו בריטן",
+   "en": "New Britain",
+   "desc": "New Britain (identification uncertain)",
+   "kind": "place",
+   "keys": [
+    "ניו בריטן"
+   ]
+  },
+  {
+   "id": "pl:new-zealand",
+   "he": "ניו זילנד",
+   "en": "New Zealand",
+   "desc": "British dominion",
+   "kind": "country",
+   "keys": [
+    "ניו זילנד"
+   ]
+  },
+  {
+   "id": "pl:yingkou",
+   "he": "יינגקאו (ניוצ'ואנג)",
+   "en": "Yingkou",
+   "desc": "Newchwang, port in Manchuria",
+   "kind": "city",
+   "parent": "pl:manchuria",
+   "keys": [
+    "ניו צואנג"
+   ]
+  },
+  {
+   "id": "pl:new-court-london",
+   "he": "ניו קורט",
+   "en": "New Court",
+   "desc": "headquarters of N M Rothschild & Sons in London",
+   "kind": "building",
+   "parent": "pl:london",
+   "keys": [
+    "ניו קורט"
+   ]
+  },
+  {
+   "id": "pl:nile",
+   "he": "נילוס",
+   "en": "Nile",
+   "desc": "river in Africa",
+   "kind": "river",
+   "parent": "pl:egypt",
+   "keys": [
+    "נילוס"
+   ]
+  },
+  {
+   "id": "pl:ussuriysk",
+   "he": "אוסורייסק (ניקולסק)",
+   "en": "Ussuriysk",
+   "desc": "Nikolsk-Ussuriysky, town in the Russian Far East",
+   "kind": "town",
+   "parent": "pl:russian-empire",
+   "keys": [
+    "ניקולסק"
+   ]
+  },
+  {
+   "id": "pl:nuremberg",
+   "he": "נירנברג",
+   "en": "Nuremberg",
+   "desc": "city in Bavaria",
+   "kind": "city",
+   "parent": "pl:bavaria",
+   "keys": [
+    "נירנברג"
+   ]
+  },
+  {
+   "id": "pl:nalewki-street",
+   "he": "נלבקי",
+   "en": "Nalewki Street",
+   "keys": [
+    "נלבקי (ורשה)"
+   ]
+  },
+  {
+   "id": "pl:henley-on-thames",
+   "he": "הנלי",
+   "en": "Henley-on-Thames",
+   "desc": "town in England",
+   "kind": "town",
+   "parent": "pl:united-kingdom",
+   "keys": [
+    "נלי"
+   ]
+  },
+  {
+   "id": "pl:nemyriv",
+   "he": "נמירוב",
+   "en": "Nemyriv",
+   "desc": "town in Podolia Governorate",
+   "kind": "town",
+   "parent": "pl:ukraine",
+   "keys": [
+    "נמירוב"
+   ]
+  },
+  {
+   "id": "pl:new-york-city",
+   "he": "ניו יורק",
+   "en": "New York City",
+   "keys": [
+    "נמל ניו יורק"
+   ]
+  },
+  {
+   "id": "pl:nerevia",
+   "he": "נרביה",
+   "en": "Nerevia",
+   "desc": "unidentified place (1905)",
+   "kind": "place",
+   "keys": [
+    "נרביה"
+   ]
+  },
+  {
+   "id": "pl:narva",
+   "he": "נרווה",
+   "en": "Narva",
+   "desc": "town in St. Petersburg/Estland Governorate",
+   "kind": "town",
+   "parent": "pl:estonia",
+   "keys": [
+    "נרווה"
+   ]
+  },
+  {
+   "id": "pl:sao-paulo",
+   "he": "סאו פאולו",
+   "en": "São Paulo",
+   "desc": "city in Brazil",
+   "kind": "city",
+   "parent": "pl:brazil",
+   "keys": [
+    "סאן פאולו"
+   ]
+  },
+  {
+   "id": "pl:saraki",
+   "he": "סאראקי",
+   "en": "Saraki",
+   "desc": "unidentified place (1904)",
+   "kind": "place",
+   "keys": [
+    "סאראקי"
+   ]
+  },
+  {
+   "id": "pl:sventejurskaya",
+   "he": "סבנטויורסקה",
+   "en": "Sventejurskaya",
+   "desc": "unidentified place (1904)",
+   "kind": "place",
+   "parent": "pl:russian-empire",
+   "keys": [
+    "סבנטויורסקה"
+   ]
+  },
+  {
+   "id": "pl:svencionys",
+   "he": "שווענצ'וניס",
+   "en": "Švenčionys",
+   "desc": "Sventsiany, town in Vilna Governorate",
+   "kind": "town",
+   "parent": "pl:lithuania",
+   "keys": [
+    "סבנציאן",
+    "סווינציאני"
+   ]
+  },
+  {
+   "id": "pl:siedlce",
+   "he": "שדלצה",
+   "en": "Siedlce",
+   "keys": [
+    "סדלץ",
+    "סדלצה"
+   ]
+  },
+  {
+   "id": "pl:suez",
+   "he": "סואץ",
+   "en": "Suez",
+   "desc": "port city in Egypt",
+   "kind": "city",
+   "parent": "pl:egypt",
+   "keys": [
+    "סואץ"
+   ]
+  },
+  {
+   "id": "pl:suwalki",
+   "he": "סובאלק",
+   "en": "Suwałki",
+   "keys": [
+    "סובאלק"
+   ]
+  },
+  {
+   "id": "pl:svislach",
+   "he": "סוויסלוץ'",
+   "en": "Svislach",
+   "desc": "Svisloch, town in Grodno Governorate",
+   "kind": "town",
+   "parent": "pl:belarus",
+   "keys": [
+    "סוויסלוץ",
+    "סויסלאץ"
+   ]
+  },
+  {
+   "id": "pl:suchowola",
+   "he": "סוחובולה",
+   "en": "Suchowola",
+   "desc": "town in Grodno Governorate",
+   "kind": "town",
+   "parent": "pl:poland",
+   "keys": [
+    "סוחובולי"
+   ]
+  },
+  {
+   "id": "pl:sochaczew",
+   "he": "סוחצ'וב",
+   "en": "Sochaczew",
+   "desc": "town in Warsaw Governorate",
+   "kind": "town",
+   "parent": "pl:poland",
+   "keys": [
+    "סוחצוב"
+   ]
+  },
+  {
+   "id": "pl:sumatra",
+   "he": "סומטרה",
+   "en": "Sumatra",
+   "desc": "island in the Dutch East Indies",
+   "kind": "island",
+   "parent": "pl:dutch-east-indies",
+   "keys": [
+    "סומטרה"
+   ]
+  },
+  {
+   "id": "pl:somel",
+   "he": "סומל",
+   "en": "Somel",
+   "desc": "unidentified place (1909)",
+   "kind": "place",
+   "keys": [
+    "סומל"
+   ]
+  },
+  {
+   "id": "pl:somerset-west",
+   "he": "סומרסט ווסט",
+   "en": "Somerset West",
+   "desc": "town in the Cape Colony",
+   "kind": "town",
+   "parent": "pl:south-africa",
+   "keys": [
+    "סומרסט ווסט"
+   ]
+  },
+  {
+   "id": "pl:sestroretsk",
+   "he": "ססטרורצק",
+   "en": "Sestroretsk",
+   "desc": "resort town near St. Petersburg",
+   "kind": "town",
+   "parent": "pl:russian-empire",
+   "keys": [
+    "סוסטרורצק",
+    "סיסטרורצק"
+   ]
+  },
+  {
+   "id": "pl:suceava",
+   "he": "סוצ'אבה",
+   "en": "Suceava",
+   "desc": "town in Bukovina",
+   "kind": "town",
+   "parent": "pl:bukovina",
+   "keys": [
+    "סוצאבה"
+   ]
+  },
+  {
+   "id": "pl:sokolow-podlaski",
+   "he": "סוקולוב פודלסקי",
+   "en": "Sokołów Podlaski",
+   "desc": "town in Siedlce Governorate",
+   "kind": "town",
+   "parent": "pl:poland",
+   "keys": [
+    "סוקולוב"
+   ]
+  },
+  {
+   "id": "pl:sokolivka",
+   "he": "סוקולובקה",
+   "en": "Sokolivka",
+   "desc": "town in Kiev Governorate",
+   "kind": "town",
+   "parent": "pl:ukraine",
+   "keys": [
+    "סוקולובקה (גוברניית קייב)"
+   ]
+  },
+  {
+   "id": "pl:sokolka",
+   "he": "סוקולקה",
+   "en": "Sokółka",
+   "desc": "town in Grodno Governorate",
+   "kind": "town",
+   "parent": "pl:poland",
+   "keys": [
+    "סוקולקה"
+   ]
+  },
+  {
+   "id": "pl:suriname",
+   "he": "סורינאם",
+   "en": "Suriname",
+   "desc": "Dutch colony in South America",
+   "kind": "colony",
+   "keys": [
+    "סורינאם"
+   ]
+  },
+  {
+   "id": "pl:stavropol",
+   "he": "סטברופול",
+   "en": "Stavropol",
+   "desc": "city in the North Caucasus",
+   "kind": "city",
+   "parent": "pl:caucasus",
+   "keys": [
+    "סטברופול"
+   ]
+  },
+  {
+   "id": "pl:stepney",
+   "he": "סטפני",
+   "en": "Stepney",
+   "desc": "district of East London",
+   "kind": "quarter",
+   "parent": "pl:london",
+   "keys": [
+    "סטפני"
+   ]
+  },
+  {
+   "id": "pl:starobin",
+   "he": "סטרובין",
+   "en": "Starobin",
+   "desc": "shtetl in Minsk Governorate",
+   "kind": "town",
+   "parent": "pl:belarus",
+   "keys": [
+    "סטרבין"
+   ]
+  },
+  {
+   "id": "pl:sterlitamak",
+   "he": "סטרליטמק",
+   "en": "Sterlitamak",
+   "desc": "town in Ufa Governorate",
+   "kind": "town",
+   "parent": "pl:russian-empire",
+   "keys": [
+    "סטרליטמק"
+   ]
+  },
+  {
+   "id": "pl:strelna",
+   "he": "סטרלנה",
+   "en": "Strelna",
+   "desc": "suburb of St. Petersburg",
+   "kind": "town",
+   "parent": "pl:saint-petersburg",
+   "keys": [
+    "סטרלנא"
+   ]
+  },
+  {
+   "id": "pl:siberia",
+   "he": "סיביר",
+   "en": "Siberia",
+   "keys": [
+    "סיביריה"
+   ]
+  },
+  {
+   "id": "pl:sinai-peninsula",
+   "he": "חצי האי סיני",
+   "en": "Sinai Peninsula",
+   "keys": [
+    "סיני"
+   ]
+  },
+  {
+   "id": "pl:cincinnati",
+   "he": "סינסינטי",
+   "en": "Cincinnati",
+   "desc": "city in Ohio",
+   "kind": "city",
+   "parent": "pl:united-states",
+   "keys": [
+    "סינסינטי"
+   ]
+  },
+  {
+   "id": "pl:slavuta",
+   "he": "סלאווטה",
+   "en": "Slavuta",
+   "desc": "town in Volhynia (Yiddish form may read Shklov)",
+   "kind": "town",
+   "parent": "pl:ukraine",
+   "keys": [
+    "סלאבוטה"
+   ]
+  },
+  {
+   "id": "pl:vilijampole",
+   "he": "וילימפולה (סלובודקה)",
+   "en": "Vilijampolė",
+   "desc": "Slobodka, suburb of Kovno",
+   "kind": "quarter",
+   "parent": "pl:kaunas",
+   "keys": [
+    "סלבודקה"
+   ]
+  },
+  {
+   "id": "pl:slonim",
+   "he": "סלונים",
+   "en": "Slonim",
+   "desc": "town in Grodno Governorate",
+   "kind": "town",
+   "parent": "pl:belarus",
+   "keys": [
+    "סלונים",
+    "סלונים (גוברנית גרודנה)"
+   ]
+  },
+  {
+   "id": "pl:salamis",
+   "he": "סלמיס",
+   "en": "Salamis Island",
+   "desc": "Greek island",
+   "kind": "island",
+   "parent": "pl:greece",
+   "keys": [
+    "סלמיס"
+   ]
+  },
+  {
+   "id": "pl:smashov",
+   "he": "סמאשוב",
+   "en": "Smashov",
+   "desc": "unidentified place (1910)",
+   "kind": "place",
+   "keys": [
+    "סמאשוב"
+   ]
+  },
+  {
+   "id": "pl:ilyinsky-lane",
+   "he": "סמטת איליינסקי",
+   "en": "Ilyinsky Lane",
+   "desc": "lane in a Russian city (1903)",
+   "kind": "street",
+   "parent": "pl:russian-empire",
+   "keys": [
+    "סמטת איליינסקי"
+   ]
+  },
+  {
+   "id": "pl:samsun",
+   "he": "סמסון",
+   "en": "Samsun",
+   "desc": "Black Sea port in Anatolia",
+   "kind": "city",
+   "parent": "pl:ottoman-empire",
+   "keys": [
+    "סמסון"
+   ]
+  },
+  {
+   "id": "pl:samara-governorate",
+   "he": "פלך סמארה",
+   "en": "Samara Governorate",
+   "desc": "governorate of the Russian Empire",
+   "kind": "governorate",
+   "parent": "pl:russian-empire",
+   "keys": [
+    "סמרה"
+   ]
+  },
+  {
+   "id": "pl:grand-duchy-of-hesse",
+   "he": "הסן-דרמשטאט",
+   "en": "Grand Duchy of Hesse",
+   "desc": "Hesse-Darmstadt, German state",
+   "kind": "state",
+   "parent": "pl:germany",
+   "keys": [
+    "סן דארמשטאדט"
+   ]
+  },
+  {
+   "id": "pl:san-carlos",
+   "he": "סן קרלוס",
+   "en": "San Carlos",
+   "desc": "unidentified San Carlos (1903)",
+   "kind": "place",
+   "keys": [
+    "סן קרלוס"
+   ]
+  },
+  {
+   "id": "pl:san-rossore",
+   "he": "סן רוסורה",
+   "en": "San Rossore",
+   "desc": "royal estate near Pisa",
+   "kind": "estate",
+   "parent": "pl:italy",
+   "keys": [
+    "סן רוסורה"
+   ]
+  },
+  {
+   "id": "pl:senegal",
+   "he": "סנגל",
+   "en": "Senegal",
+   "desc": "French colony",
+   "kind": "colony",
+   "parent": "pl:west-africa",
+   "keys": [
+    "סנגל"
+   ]
+  },
+  {
+   "id": "pl:st-georgen",
+   "he": "סנט גאורגן",
+   "en": "St. Georgen",
+   "desc": "unidentified St. Georgen (1908)",
+   "kind": "place",
+   "keys": [
+    "סנט גאורגן"
+   ]
+  },
+  {
+   "id": "pl:saint-louis-haut-rhin",
+   "he": "סן לואי (סנט לודוויג)",
+   "en": "Saint-Louis, Haut-Rhin",
+   "desc": "St. Ludwig, town in Alsace near Basel",
+   "kind": "town",
+   "parent": "pl:germany",
+   "keys": [
+    "סנט לודוויג"
+   ]
+  },
+  {
+   "id": "pl:st-swithins-lane",
+   "he": "סנט סוויתינס ליין",
+   "en": "St Swithin's Lane",
+   "desc": "street in the City of London, site of New Court",
+   "kind": "street",
+   "parent": "pl:london",
+   "keys": [
+    "סנט סוויתיןס ליין"
+   ]
+  },
+  {
+   "id": "pl:center-avenue-pittsburgh",
+   "he": "סנטר אבניו",
+   "en": "Centre Avenue",
+   "desc": "street in Pittsburgh",
+   "kind": "street",
+   "parent": "pl:pittsburgh",
+   "keys": [
+    "סנטר אבניו"
+   ]
+  },
+  {
+   "id": "pl:skala-podilska",
+   "he": "סקאלה",
+   "en": "Skala-Podilska",
+   "desc": "Skała, town in Galicia",
+   "kind": "town",
+   "parent": "pl:galicia-eastern-europe",
+   "keys": [
+    "סקאלה"
+   ]
+  },
+  {
+   "id": "pl:scotland",
+   "he": "סקוטלנד",
+   "en": "Scotland",
+   "desc": "part of the United Kingdom",
+   "kind": "country",
+   "parent": "pl:united-kingdom",
+   "keys": [
+    "סקוטלנד"
+   ]
+  },
+  {
+   "id": "pl:saxony",
+   "he": "סקסוניה",
+   "en": "Saxony",
+   "keys": [
+    "סקסוניה"
+   ]
+  },
+  {
+   "id": "pl:skierniewice",
+   "he": "סקרנייביצה",
+   "en": "Skierniewice",
+   "desc": "town in Warsaw Governorate",
+   "kind": "town",
+   "parent": "pl:poland",
+   "keys": [
+    "סקרנייביצה"
+   ]
+  }
+ ],
+ "contextual": [
+  {
+   "key": "ברסט",
+   "articles": {
+    "dfr19070809-01.2.14": "pl:brest-belarus",
+    "hyt19110723-01.2.4": "pl:brest-france",
+    "hyt19110910-01.2.11": "pl:brest-france",
+    "unzerleben19090709-01.2.14": "pl:brest-belarus",
+    "dfr19030816-01.2.8": "pl:brest-belarus",
+    "dfr19050130-01.2.13": "pl:brest-belarus"
+   }
+  },
+  {
+   "key": "טריפולי",
+   "articles": {
+    "hyt19110501-01.2.13": "pl:tripoli-libya",
+    "hyt19110720-01.2.13": "pl:tripoli-libya",
+    "hyt19110908-01.2.5": "pl:tripoli-libya",
+    "hyt19110926-01.2.8": "pl:tripoli-libya",
+    "hyt19111001-01.2.1": "pl:tripoli-libya",
+    "hyt19111006-01.2.5": "pl:tripoli-libya",
+    "hyt19111006-01.2.8": "pl:tripoli-libya",
+    "hyt19111013-01.2.17": "pl:tripoli-libya",
+    "hyt19111121-01.2.15": "pl:tripoli-libya",
+    "hyt19111206-01.2.4": "pl:tripoli-libya",
+    "hyt19120111-01.2.19": "pl:tripoli-libya",
+    "hyt19120325-01.2.15": "pl:tripoli-libya",
+    "hyt19120425-01.2.15": "pl:tripoli-libya",
+    "hyt19120516-01.2.11": "pl:tripoli-libya",
+    "hyt19121024-01.2.19": "pl:tripoli-libya",
+    "hyt19121029-01.2.8": "pl:tripoli-libya",
+    "unzerleben19111022-01.2.2": "pl:tripoli-libya",
+    "unzerleben19111107-01.2.2": "pl:tripoli-libya",
+    "unzerleben19111115-01.2.2": "pl:tripoli-libya",
+    "unzerleben19111115-01.2.3": "pl:tripoli-libya",
+    "unzerleben19111116-01.2.5": "pl:tripoli-libya",
+    "unzerleben19111205-01.2.10": "pl:tripoli-libya",
+    "unzerleben19130330-01.2.13": "pl:tripoli-libya",
+    "unzerleben19130605-01.2.9": "pl:tripoli-libya",
+    "unzerleben19090625-01.2.12": "pl:tripoli-libya",
+    "dfr19040101-01.2.5": "pl:tripolitania"
+   }
+  }
+ ],
+ "drop": [
+  {
+   "key": "גלות",
+   "why": "generic noun \"exile\" (galut), not a place"
+  },
+  {
+   "key": "גלינאני",
+   "why": "apparently a person name (Galignani) in a street-renaming note, not a place"
+  },
+  {
+   "key": "לבנה",
+   "why": "\"the moon\" (di levone), rhetorical, not a place"
+  },
+  {
+   "key": "מדבר",
+   "why": "generic noun \"desert\""
+  },
+  {
+   "key": "מערב",
+   "why": "generic direction \"the West\""
+  },
+  {
+   "key": "ס ץ (עיירה)",
+   "why": "anonymized town name (\"S-z\"), no identifiable referent"
+  }
+ ]
+}

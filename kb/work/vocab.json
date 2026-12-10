@@ -1684,6 +1684,205 @@
    "related": [
     "top:ottoman-nationalities"
    ]
+  },
+  {
+   "id": "top:uganda-scheme",
+   "he": "תוכנית אוגנדה ותוכנית אל-עריש",
+   "en": "Uganda Scheme and El-Arish Scheme",
+   "broader": "top:zionism-eretz-israel",
+   "scope": "ההצעות הבריטיות למקלט יהודי – תוכנית אל-עריש בסיני (1902–1903) ותוכנית אוגנדה/מזרח אפריקה (1903–1905): המשא ומתן עם בריטניה, משלחת החקר, תנאי הארץ והתגובות בבריטניה ובמזרח אפריקה (הוויכוח והפילוג בתנועה – תחת מחלוקת אוגנדה; הטריטוריאליזם שאחרי 1905 – תחת טריטוריאליזם).",
+   "related": [
+    "pl:uganda",
+    "pl:east-africa",
+    "pl:sinai-peninsula",
+    "pl:united-kingdom",
+    "top:territorialism",
+    "top:zionist-diplomacy",
+    "ppl:theodor-herzl"
+   ]
+  },
+  {
+   "id": "top:uganda-controversy",
+   "he": "מחלוקת אוגנדה והפילוג בתנועה הציונית",
+   "en": "Uganda controversy and the Zionist split",
+   "broader": "top:uganda-scheme",
+   "scope": "הוויכוח על תוכנית אוגנדה בתוך התנועה הציונית: 'ציוני ציון' (ה'ניין-זאגער') מול תומכי ההצעה, ועידת חרקוב ואולטימטום אוסישקין, ההתנקשות בנורדאו, ניסיונות הפיוס, דחיית התוכנית בקונגרס השביעי ופרישת הטריטוריאליסטים.",
+   "related": [
+    "top:zionist-leadership-disputes",
+    "top:territorialism",
+    "ppl:max-nordau",
+    "ppl:theodor-herzl"
+   ]
+  },
+  {
+   "id": "top:zionist-congresses",
+   "he": "הקונגרסים הציוניים",
+   "en": "Zionist Congresses",
+   "broader": "top:zionist-movement",
+   "scope": "הקונגרסים הציוניים בכלל: הכנות, בחירת צירים, סדר היום, דיונים, החלטות ותגובות העיתונות; לקונגרס מסוים מוסיפים גם את האירוע שלו (הראשון, החמישי עד העשירי). ישיבות הוועד הפועל הגדול ('הקונגרס הקטן') – תחת הנהגת התנועה.",
+   "related": [
+    "pl:basel",
+    "org:world-zionist-organization"
+   ]
+  },
+  {
+   "id": "top:zionist-leadership-disputes",
+   "he": "הנהגת התנועה הציונית ומחלוקות פנימיות",
+   "en": "Zionist leadership, organization and internal disputes",
+   "broader": "top:zionist-movement",
+   "scope": "הנהגת ההסתדרות הציונית (הרצל, וולפסון, הוועד הפועל בווינה ובקלן, הוועד המרכזי ברוסיה), מבנה הארגון ובחירותיו, אופוזיציה ופלגים (הפרקציה הדמוקרטית), ביקורת פנימית, מאבקי כוח ו'הקונגרס הקטן'; מחלוקת אוגנדה – בנפרד.",
+   "related": [
+    "org:zionist-actions-committee",
+    "org:world-zionist-organization",
+    "ppl:theodor-herzl",
+    "ppl:david-wolffsohn",
+    "top:uganda-controversy"
+   ]
+  },
+  {
+   "id": "top:zionist-ideology",
+   "he": "זרמים ופולמוסים אידאולוגיים בציונות",
+   "en": "Zionist ideology and ideological currents",
+   "broader": "top:zionist-movement",
+   "scope": "ציונות מדינית, מעשית ותרבותית (רוחנית), תוכנית באזל ומשמעותה, חיבת ציון והציונות, פולמוס אחד העם–נורדאו, ציונות סוציאליסטית (פועלי ציון), 'עבודת ההווה' ותוכנית הלסינגפורס, ומקום הלאומיות והגאולה בציונות; ציונות מול טריטוריאליזם – תחת טריטוריאליזם.",
+   "related": [
+    "ppl:ahad-haam",
+    "ppl:max-nordau",
+    "top:jewish-politics-advocacy"
+   ]
+  },
+  {
+   "id": "top:mizrachi-religious-zionism",
+   "he": "המזרחי והציונות הדתית",
+   "en": "Mizrachi and religious Zionism",
+   "broader": "top:zionist-movement",
+   "scope": "תנועת המזרחי, אסיפותיה (לידה 1903, פרשבורג 1904) ועמדותיה בקונגרסים, ויחס הרבנים והציבור הדתי לציונות (התנגדות אורתודוקסית מובהקת – תחת התנגדות לציונות).",
+   "related": [
+    "top:jewish-religious-life",
+    "top:anti-zionism"
+   ]
+  },
+  {
+   "id": "top:zionist-local-activity",
+   "he": "אגודות ציוניות ופעילות ציונית בארצות השונות",
+   "en": "Zionist societies and local Zionist activity",
+   "broader": "top:zionist-movement",
+   "scope": "פעילות אגודות ציוניות מקומיות (אסיפות, נשפים, הרצאות, חגיגות חנוכה, אגודות נשים, נוער וסטודנטים), הפדרציות והוועידות הארציות (גרמניה, אנגליה, אמריקה, אוסטריה, דרום אפריקה), הציונות ברוסיה ויחס השלטונות הרוסיים אליה.",
+   "related": [
+    "org:english-zionist-federation",
+    "org:zionistische-vereinigung-fur-deutschland",
+    "grp:zionists"
+   ]
+  },
+  {
+   "id": "top:anti-zionism",
+   "he": "התנגדות לציונות וביקורת עליה",
+   "en": "Opposition to and criticism of Zionism",
+   "broader": "top:zionist-movement",
+   "scope": "התנגדות לציונות וביקורת עליה מבחוץ – מצד הבונד והסוציאליסטים, המתבוללים, האורתודוקסים, האוטונומיסטים והעיתונות הרוסית והכללית – ותשובות הציונים להם; ביקורת פנימית של ציונים – תחת הנהגת התנועה או זרמים אידאולוגיים.",
+   "related": [
+    "org:general-jewish-labour-bund",
+    "grp:anti-zionists",
+    "top:assimilation-conversion"
+   ]
+  },
+  {
+   "id": "top:jewish-colonial-trust",
+   "he": "אוצר התיישבות היהודים ובנק אנגלו-פלשתינה",
+   "en": "Jewish Colonial Trust and Anglo-Palestine Bank",
+   "broader": "top:zionist-movement",
+   "scope": "הבנק הקולוניאלי היהודי (אוצר התיישבות היהודים): מניותיו, אסיפותיו, תקנונו והמשפט על שינויו, רווחיו וניהולו, וחברת הבת בנק אנגלו-פלשתינה ופעילותו בארץ ישראל ובמזרח.",
+   "related": [
+    "org:jewish-colonial-trust",
+    "org:anglo-palestine-bank",
+    "top:finance-banking"
+   ]
+  },
+  {
+   "id": "top:jewish-national-fund",
+   "he": "הקרן הקיימת, השקל והמגביות הציוניות",
+   "en": "Jewish National Fund, shekel and Zionist fundraising",
+   "broader": "top:zionist-movement",
+   "scope": "הקרן הקיימת לישראל, ספר הזהב ויער הרצל, מס השקל, ומגביות ותרומות לתנועה הציונית ולמוסדותיה (תרומות לנפגעי פוגרומים – תחת צדקה וסעד).",
+   "related": [
+    "org:jewish-national-fund",
+    "top:jewish-philanthropy-relief",
+    "top:yishuv-settlement"
+   ]
+  },
+  {
+   "id": "top:zionist-diplomacy",
+   "he": "הדיפלומטיה הציונית",
+   "en": "Zionist diplomacy",
+   "broader": "top:zionist-movement",
+   "scope": "המגעים המדיניים של הנהגת הציונות עם שליטים וממשלות: הרצל אצל הקייזר, הסולטאן, פלווה וויטה, מלך איטליה והאפיפיור והממשלה הבריטית; ביקורי וולפסון בפטרבורג ובקושטא, ומדיניות הציונים כלפי שלטון הטורקים הצעירים אחרי 1908 (ההצעות הבריטיות עצמן – תחת תוכנית אוגנדה).",
+   "related": [
+    "ppl:theodor-herzl",
+    "ppl:david-wolffsohn",
+    "top:ottoman-palestine",
+    "top:young-turk-revolution"
+   ]
+  },
+  {
+   "id": "top:herzl-life-legacy",
+   "he": "הרצל: חייו, אישיותו, כתביו והערכתו",
+   "en": "Theodor Herzl: life, personality, writings and assessments",
+   "broader": "top:zionist-movement",
+   "scope": "ביוגרפיה של הרצל, זיכרונות עליו ומכתביו, אישיותו והערכת מנהיגותו, ה'פולחן' סביבו, וכתביו ('מדינת היהודים', 'אלטנוילנד', היומנים); מותו, האבל עליו והאזכרות – תחת האבל על הרצל והנצחתו.",
+   "related": [
+    "ppl:theodor-herzl",
+    "top:herzl-commemoration"
+   ]
+  },
+  {
+   "id": "top:herzl-commemoration",
+   "he": "האבל על הרצל והנצחתו",
+   "en": "Mourning and commemoration of Herzl",
+   "broader": "top:zionist-movement",
+   "scope": "תגובות על מות הרצל, הספדים, אסיפות אבל ואזכרות בקהילות, ימי השנה למותו (כ׳ בתמוז), הנצחה בשמות (יער הרצל, הגימנסיה הרצליה, רחובות), דיוקנאות ומזכרות וסיוע למשפחתו; למותו ולווייתו (יולי 1904) מוסיפים גם את האירוע.",
+   "related": [
+    "ppl:theodor-herzl",
+    "top:commemorations",
+    "top:jewish-national-fund"
+   ]
+  },
+  {
+   "id": "top:zionist-propaganda-press",
+   "he": "תעמולה, עיתונות וספרות ציונית",
+   "en": "Zionist propaganda, press and literature",
+   "broader": "top:zionist-movement",
+   "scope": "העיתונות הציונית (די וועלט ועוד), חוברות תעמולה וספרות ציונית עממית, הוצאות לאור ציוניות, גלויות ברכה, דגלים, תמונות ושירים ציוניים; כשהם מופיעים במודעות מכירה – גם מודעות ופרסומות.",
+   "related": [
+    "org:die-welt-zionist-weekly",
+    "top:jewish-press",
+    "top:ads-notices"
+   ]
+  },
+  {
+   "id": "top:jewish-emigration-movement",
+   "he": "ההגירה היהודית וארגונה",
+   "en": "Jewish emigration movement and its organization",
+   "broader": "top:migration",
+   "scope": "ההגירה היהודית ממזרח אירופה כתופעה: סיבותיה, ארגון ההגירה ולשכות מידע, סוכני הגירה והונאות, דרכי הנסיעה, נמלים ואניות, וההגירה לאנגליה, לדרום אפריקה ולארצות אחרות (לאמריקה – תחת הגירה לאמריקה; חוקי הגבלה – תחת מדיניות הגירה; לארץ ישראל – תחת היישוב).",
+   "related": [
+    "pl:united-kingdom",
+    "pl:south-africa",
+    "top:jewish-emigration-americas",
+    "top:immigration-restrictions"
+   ]
+  },
+  {
+   "id": "top:hebrew-yiddish-literature",
+   "he": "ספרות עברית ויידיש והוצאה לאור יהודית",
+   "en": "Hebrew and Yiddish literature and Jewish publishing",
+   "broader": "top:literature-serials",
+   "scope": "יצירות ויוצרים בעברית וביידיש (שלום עליכם, פרץ, ביאליק ועוד), ביקורת ספרות עברית ויידית, הוצאות ספרים יהודיות (אחיאסף, תושיה) ומכירת ספרים יהודיים; ספרות ציונית עממית – תחת תעמולה וספרות ציונית.",
+   "related": [
+    "top:jewish-languages",
+    "top:jewish-press",
+    "ppl:sholem-aleichem",
+    "ppl:hayim-nahman-bialik"
+   ]
   }
  ],
  "events": [
@@ -4319,6 +4518,333 @@
    "desc": "world's fair in Brussels",
    "qid_auto": null,
    "qid": null
+  },
+  {
+   "id": "ev:first-zionist-congress",
+   "he": "הקונגרס הציוני הראשון",
+   "en": "First Zionist Congress",
+   "en_alt": [
+    "Basel Program"
+   ],
+   "date": "1897-08-29",
+   "end": "1897-08-31",
+   "broader": "top:zionist-congresses",
+   "place": "pl:basel",
+   "participants": [
+    "org:world-zionist-organization"
+   ],
+   "desc": "founding congress of the Zionist Organization in Basel; adopted the Basel Program"
+  },
+  {
+   "id": "ev:fifth-zionist-congress",
+   "he": "הקונגרס הציוני החמישי",
+   "en": "Fifth Zionist Congress",
+   "en_alt": [],
+   "date": "1901-12-26",
+   "end": "1901-12-30",
+   "broader": "top:zionist-congresses",
+   "place": "pl:basel",
+   "participants": [
+    "org:world-zionist-organization"
+   ],
+   "desc": "Basel; established the Jewish National Fund; clash with the Democratic Faction over cultural work"
+  },
+  {
+   "id": "ev:sixth-zionist-congress",
+   "he": "הקונגרס הציוני השישי",
+   "en": "Sixth Zionist Congress",
+   "en_alt": [
+    "Uganda Congress"
+   ],
+   "date": "1903-08-23",
+   "end": "1903-08-28",
+   "broader": "top:zionist-congresses",
+   "place": "pl:basel",
+   "participants": [
+    "org:world-zionist-organization"
+   ],
+   "desc": "Basel, the 'Uganda Congress': debate and vote on the British East Africa offer and dispatch of a survey commission; walk-out of the 'Neinsager'; Herzl's last congress"
+  },
+  {
+   "id": "ev:seventh-zionist-congress",
+   "he": "הקונגרס הציוני השביעי",
+   "en": "Seventh Zionist Congress",
+   "en_alt": [],
+   "date": "1905-07-27",
+   "end": "1905-08-02",
+   "broader": "top:zionist-congresses",
+   "place": "pl:basel",
+   "participants": [
+    "org:world-zionist-organization"
+   ],
+   "desc": "Basel; first congress after Herzl's death; rejected the East Africa scheme, whereupon the territorialists seceded and founded the ITO"
+  },
+  {
+   "id": "ev:eighth-zionist-congress",
+   "he": "הקונגרס הציוני השמיני",
+   "en": "Eighth Zionist Congress",
+   "en_alt": [],
+   "date": "1907-08-14",
+   "end": "1907-08-21",
+   "broader": "top:zionist-congresses",
+   "place": "pl:the-hague",
+   "participants": [
+    "org:world-zionist-organization"
+   ],
+   "desc": "The Hague; 'synthetic Zionism' combining political and practical work; decision to open a Palestine Office in Jaffa"
+  },
+  {
+   "id": "ev:ninth-zionist-congress",
+   "he": "הקונגרס הציוני התשיעי",
+   "en": "Ninth Zionist Congress",
+   "en_alt": [],
+   "date": "1909-12-26",
+   "end": "1909-12-30",
+   "broader": "top:zionist-congresses",
+   "place": "pl:hamburg",
+   "participants": [
+    "org:world-zionist-organization"
+   ],
+   "desc": "Hamburg; first congress after the Young Turk revolution; attacks on president David Wolffsohn by the practical Zionists"
+  },
+  {
+   "id": "ev:el-arish-scheme",
+   "he": "תוכנית אל-עריש",
+   "en": "El-Arish scheme",
+   "en_alt": [
+    "El Arish expedition (1903)",
+    "Sinai Peninsula"
+   ],
+   "date": "1902-10",
+   "end": "1903-05",
+   "broader": "top:uganda-scheme",
+   "place": "pl:sinai-peninsula",
+   "participants": [
+    "pl:united-kingdom",
+    "pl:egypt",
+    "org:world-zionist-organization"
+   ],
+   "desc": "Herzl's negotiations with the British government (from his meeting with Joseph Chamberlain in Oct 1902) on Jewish settlement at El-Arish in Sinai; a Zionist survey commission visited in early 1903; the plan collapsed when Egypt refused Nile water (May 1903)"
+  },
+  {
+   "id": "ev:east-africa-survey-commission-1905",
+   "he": "משלחת החקר הציונית למזרח אפריקה",
+   "en": "Zionist survey commission to East Africa (1905)",
+   "en_alt": [
+    "British Uganda Programme",
+    "Uasin Gishu Plateau"
+   ],
+   "date": "1905",
+   "broader": "top:uganda-scheme",
+   "place": "pl:east-africa",
+   "participants": [
+    "pl:united-kingdom",
+    "org:world-zionist-organization"
+   ],
+   "desc": "commission of A. Kaiser, M. Wilbush and A. St. Hill Gibbons that surveyed the Uasin Gishu plateau in the first months of 1905; its negative report preceded the Seventh Congress (exact travel dates not fixed here, roughly Jan–Mar 1905)"
+  },
+  {
+   "id": "ev:kharkov-conference-1903",
+   "he": "ועידת חרקוב",
+   "en": "Kharkov Conference (1903)",
+   "en_alt": [
+    "Menachem Ussishkin"
+   ],
+   "date": "1903-11",
+   "broader": "top:uganda-controversy",
+   "place": "pl:kharkiv",
+   "participants": [
+    "org:world-zionist-organization"
+   ],
+   "desc": "conference of the Russian Zionist leaders opposed to the Uganda scheme (Ussishkin and the 'Zionei Zion'), which sent an ultimatum to Herzl; held in November 1903 (day not fixed here)"
+  },
+  {
+   "id": "ev:nordau-assassination-attempt-1903",
+   "he": "ההתנקשות בנורדאו",
+   "en": "Assassination attempt on Max Nordau (1903)",
+   "en_alt": [
+    "Max Nordau"
+   ],
+   "date": "1903-12-19",
+   "broader": "top:uganda-controversy",
+   "place": "pl:paris",
+   "participants": [],
+   "desc": "a young opponent of the Uganda scheme (Chaim Selig Louban) fired at Max Nordau at a Zionist Hanukkah ball in Paris; Nordau was unhurt"
+  },
+  {
+   "id": "ev:herzl-palestine-journey-1898",
+   "he": "מסע הרצל לארץ ישראל ופגישתו עם הקייזר",
+   "en": "Herzl's journey to Palestine and meeting with Wilhelm II (1898)",
+   "en_alt": [
+    "Theodor Herzl",
+    "Wilhelm II, German Emperor"
+   ],
+   "date": "1898-10",
+   "end": "1898-11",
+   "broader": "top:zionist-diplomacy",
+   "place": "pl:ottoman-palestine",
+   "participants": [
+    "pl:germany",
+    "pl:ottoman-palestine"
+   ],
+   "desc": "Herzl's visit to Palestine during Kaiser Wilhelm II's journey to the East: meeting at Mikveh Israel and audience in Jerusalem (late Oct–early Nov 1898), visits to the colonies"
+  },
+  {
+   "id": "ev:herzl-visit-to-russia-1903",
+   "he": "ביקור הרצל ברוסיה (פטרבורג ווילנה)",
+   "en": "Herzl's visit to Russia (1903)",
+   "en_alt": [
+    "Theodor Herzl",
+    "Vyacheslav von Plehve"
+   ],
+   "date": "1903-08",
+   "broader": "top:zionist-diplomacy",
+   "place": "pl:saint-petersburg",
+   "participants": [
+    "pl:russian-empire",
+    "org:world-zionist-organization"
+   ],
+   "desc": "Herzl's journey to St Petersburg (talks with Interior Minister Plehve and Finance Minister Witte) and his mass reception in Vilna, August 1903 (NS), shortly before the Sixth Congress"
+  },
+  {
+   "id": "ev:herzl-visit-to-rome-1904",
+   "he": "ביקור הרצל ברומא",
+   "en": "Herzl's visit to Rome (1904)",
+   "en_alt": [
+    "Theodor Herzl",
+    "Pope Pius X",
+    "Victor Emmanuel III"
+   ],
+   "date": "1904-01",
+   "broader": "top:zionist-diplomacy",
+   "place": "pl:rome",
+   "participants": [
+    "pl:italy"
+   ],
+   "desc": "Herzl's audiences with King Victor Emmanuel III and Pope Pius X in Rome, late January 1904"
+  },
+  {
+   "id": "ev:death-of-herzl",
+   "he": "מות הרצל ולווייתו",
+   "en": "Death and funeral of Theodor Herzl",
+   "en_alt": [
+    "Theodor Herzl"
+   ],
+   "date": "1904-07-03",
+   "end": "1904-07-07",
+   "broader": "top:herzl-commemoration",
+   "place": "pl:vienna",
+   "participants": [
+    "org:world-zionist-organization"
+   ],
+   "desc": "Herzl died at Edlach (Lower Austria) on 3 July 1904 and was buried in Vienna (Döbling) on 7 July 1904; covers the death, funeral and the immediate wave of mourning"
+  },
+  {
+   "id": "ev:wolffsohn-visit-st-petersburg-1908",
+   "he": "ביקור וולפסון בפטרבורג",
+   "en": "David Wolffsohn's visit to St Petersburg (1908)",
+   "en_alt": [
+    "David Wolffsohn"
+   ],
+   "date": "1908",
+   "broader": "top:zionist-diplomacy",
+   "place": "pl:saint-petersburg",
+   "participants": [
+    "pl:russian-empire",
+    "org:world-zionist-organization"
+   ],
+   "desc": "visit of Zionist Organization president David Wolffsohn to St Petersburg and his talks with Prime Minister Stolypin and Foreign Minister Izvolsky; reported in the press in mid-July 1908 (exact dates not fixed here)"
+  },
+  {
+   "id": "ev:helsingfors-conference-1906",
+   "he": "ועידת הלסינגפורס",
+   "en": "Helsingfors Conference (1906)",
+   "en_alt": [
+    "Helsingfors Program"
+   ],
+   "date": "1906-12",
+   "broader": "top:zionist-ideology",
+   "place": "pl:helsinki",
+   "participants": [
+    "org:world-zionist-organization"
+   ],
+   "desc": "third conference of Russian Zionists; adopted the Helsingfors Program of 'Gegenwartsarbeit' and national rights in the Diaspora (late Nov OS / early Dec NS 1906)"
+  },
+  {
+   "id": "ev:ito-founding-1905",
+   "he": "ייסוד ההסתדרות הטריטוריאליסטית (יט\"א)",
+   "en": "Founding of the Jewish Territorial Organization",
+   "en_alt": [
+    "Jewish Territorial Organization",
+    "Israel Zangwill"
+   ],
+   "date": "1905",
+   "broader": "top:territorialism",
+   "place": "pl:basel",
+   "participants": [
+    "org:jewish-territorial-organization"
+   ],
+   "desc": "the territorialists who seceded at the Seventh Zionist Congress founded the ITO under Israel Zangwill in Basel in summer 1905 (exact day not fixed here)"
+  },
+  {
+   "id": "ev:ito-conference-london-1909",
+   "he": "ועידת יט\"א בלונדון 1909",
+   "en": "ITO conference in London (1909)",
+   "en_alt": [
+    "Jewish Territorial Organization"
+   ],
+   "date": "1909-07",
+   "broader": "top:territorialism",
+   "place": "pl:london",
+   "participants": [
+    "org:jewish-territorial-organization"
+   ],
+   "desc": "conference of the Jewish Territorial Organization under Israel Zangwill in London, July 1909; discussed the Mesopotamia project"
+  },
+  {
+   "id": "ev:gomel-pogrom-1903",
+   "he": "פוגרום הומל",
+   "en": "Gomel pogrom",
+   "en_alt": [
+    "Homel pogrom"
+   ],
+   "date": "1903-09",
+   "broader": "top:pogroms",
+   "place": "pl:gomel",
+   "participants": [
+    "pl:russian-empire"
+   ],
+   "desc": "pogrom in Gomel (Homel), Belarus, at the turn of Aug/Sep 1903 (Aug 29 OS); marked by organized Jewish self-defence; followed by the Gomel trial (1904–1906)"
+  },
+  {
+   "id": "ev:dreyfus-affair",
+   "he": "פרשת דרייפוס",
+   "en": "Dreyfus affair",
+   "en_alt": [
+    "Alfred Dreyfus"
+   ],
+   "date": "1894-10-15",
+   "end": "1906-07-12",
+   "broader": "top:antisemitism-politics-press",
+   "place": "pl:france",
+   "participants": [
+    "pl:france"
+   ],
+   "desc": "arrest (Oct 1894), conviction and eventual rehabilitation (July 1906) of the Jewish French officer Alfred Dreyfus, and the political crisis around it"
+  },
+  {
+   "id": "ev:czernowitz-conference-1908",
+   "he": "ועידת צ'רנוביץ",
+   "en": "Czernowitz Conference",
+   "en_alt": [
+    "Czernowitz Yiddish Language Conference"
+   ],
+   "date": "1908-08-30",
+   "end": "1908-09-03",
+   "broader": "top:jewish-languages",
+   "place": "pl:chernivtsi",
+   "participants": [],
+   "desc": "first conference on the Yiddish language in Czernowitz, which declared Yiddish \"a national language of the Jewish people\""
   }
  ]
 }
