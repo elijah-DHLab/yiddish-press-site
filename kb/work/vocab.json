@@ -4533,7 +4533,9 @@
    "participants": [
     "org:world-zionist-organization"
    ],
-   "desc": "founding congress of the Zionist Organization in Basel; adopted the Basel Program"
+   "desc": "founding congress of the Zionist Organization in Basel; adopted the Basel Program",
+   "qid_auto": null,
+   "qid": "Q2470656"
   },
   {
    "id": "ev:fifth-zionist-congress",
@@ -4547,7 +4549,9 @@
    "participants": [
     "org:world-zionist-organization"
    ],
-   "desc": "Basel; established the Jewish National Fund; clash with the Democratic Faction over cultural work"
+   "desc": "Basel; established the Jewish National Fund; clash with the Democratic Faction over cultural work",
+   "qid_auto": "Q16129956",
+   "qid": "Q16129956"
   },
   {
    "id": "ev:sixth-zionist-congress",
@@ -4563,7 +4567,9 @@
    "participants": [
     "org:world-zionist-organization"
    ],
-   "desc": "Basel, the 'Uganda Congress': debate and vote on the British East Africa offer and dispatch of a survey commission; walk-out of the 'Neinsager'; Herzl's last congress"
+   "desc": "Basel, the 'Uganda Congress': debate and vote on the British East Africa offer and dispatch of a survey commission; walk-out of the 'Neinsager'; Herzl's last congress",
+   "qid_auto": "Q16129975",
+   "qid": "Q16129975"
   },
   {
    "id": "ev:seventh-zionist-congress",
@@ -4577,7 +4583,9 @@
    "participants": [
     "org:world-zionist-organization"
    ],
-   "desc": "Basel; first congress after Herzl's death; rejected the East Africa scheme, whereupon the territorialists seceded and founded the ITO"
+   "desc": "Basel; first congress after Herzl's death; rejected the East Africa scheme, whereupon the territorialists seceded and founded the ITO",
+   "qid_auto": "Q108321762",
+   "qid": "Q108321762"
   },
   {
    "id": "ev:eighth-zionist-congress",
@@ -4591,7 +4599,9 @@
    "participants": [
     "org:world-zionist-organization"
    ],
-   "desc": "The Hague; 'synthetic Zionism' combining political and practical work; decision to open a Palestine Office in Jaffa"
+   "desc": "The Hague; 'synthetic Zionism' combining political and practical work; decision to open a Palestine Office in Jaffa",
+   "qid_auto": "Q108324374",
+   "qid": "Q108324374"
   },
   {
    "id": "ev:ninth-zionist-congress",
@@ -4605,7 +4615,9 @@
    "participants": [
     "org:world-zionist-organization"
    ],
-   "desc": "Hamburg; first congress after the Young Turk revolution; attacks on president David Wolffsohn by the practical Zionists"
+   "desc": "Hamburg; first congress after the Young Turk revolution; attacks on president David Wolffsohn by the practical Zionists",
+   "qid_auto": "Q108324395",
+   "qid": "Q108324395"
   },
   {
    "id": "ev:el-arish-scheme",
@@ -4624,7 +4636,9 @@
     "pl:egypt",
     "org:world-zionist-organization"
    ],
-   "desc": "Herzl's negotiations with the British government (from his meeting with Joseph Chamberlain in Oct 1902) on Jewish settlement at El-Arish in Sinai; a Zionist survey commission visited in early 1903; the plan collapsed when Egypt refused Nile water (May 1903)"
+   "desc": "Herzl's negotiations with the British government (from his meeting with Joseph Chamberlain in Oct 1902) on Jewish settlement at El-Arish in Sinai; a Zionist survey commission visited in early 1903; the plan collapsed when Egypt refused Nile water (May 1903)",
+   "qid_auto": "Q36755",
+   "qid": null
   },
   {
    "id": "ev:east-africa-survey-commission-1905",
@@ -4641,7 +4655,9 @@
     "pl:united-kingdom",
     "org:world-zionist-organization"
    ],
-   "desc": "commission of A. Kaiser, M. Wilbush and A. St. Hill Gibbons that surveyed the Uasin Gishu plateau in the first months of 1905; its negative report preceded the Seventh Congress (exact travel dates not fixed here, roughly Jan–Mar 1905)"
+   "desc": "commission of A. Kaiser, M. Wilbush and A. St. Hill Gibbons that surveyed the Uasin Gishu plateau in the first months of 1905; its negative report preceded the Seventh Congress (exact travel dates not fixed here, roughly Jan–Mar 1905)",
+   "qid_auto": "Q664588",
+   "qid": null
   },
   {
    "id": "ev:kharkov-conference-1903",
@@ -4656,7 +4672,9 @@
    "participants": [
     "org:world-zionist-organization"
    ],
-   "desc": "conference of the Russian Zionist leaders opposed to the Uganda scheme (Ussishkin and the 'Zionei Zion'), which sent an ultimatum to Herzl; held in November 1903 (day not fixed here)"
+   "desc": "conference of the Russian Zionist leaders opposed to the Uganda scheme (Ussishkin and the 'Zionei Zion'), which sent an ultimatum to Herzl; held in November 1903 (day not fixed here)",
+   "qid_auto": null,
+   "qid": null
   },
   {
    "id": "ev:nordau-assassination-attempt-1903",
@@ -4669,7 +4687,9 @@
    "broader": "top:uganda-controversy",
    "place": "pl:paris",
    "participants": [],
-   "desc": "a young opponent of the Uganda scheme (Chaim Selig Louban) fired at Max Nordau at a Zionist Hanukkah ball in Paris; Nordau was unhurt"
+   "desc": "a young opponent of the Uganda scheme (Chaim Selig Louban) fired at Max Nordau at a Zionist Hanukkah ball in Paris; Nordau was unhurt",
+   "qid_auto": "Q6637818",
+   "qid": null
   },
   {
    "id": "ev:herzl-palestine-journey-1898",
@@ -4687,7 +4707,9 @@
     "pl:germany",
     "pl:ottoman-palestine"
    ],
-   "desc": "Herzl's visit to Palestine during Kaiser Wilhelm II's journey to the East: meeting at Mikveh Israel and audience in Jerusalem (late Oct–early Nov 1898), visits to the colonies"
+   "desc": "Herzl's visit to Palestine during Kaiser Wilhelm II's journey to the East: meeting at Mikveh Israel and audience in Jerusalem (late Oct–early Nov 1898), visits to the colonies",
+   "qid_auto": "Q15254432",
+   "qid": null
   },
   {
    "id": "ev:herzl-visit-to-russia-1903",
@@ -4704,7 +4726,9 @@
     "pl:russian-empire",
     "org:world-zionist-organization"
    ],
-   "desc": "Herzl's journey to St Petersburg (talks with Interior Minister Plehve and Finance Minister Witte) and his mass reception in Vilna, August 1903 (NS), shortly before the Sixth Congress"
+   "desc": "Herzl's journey to St Petersburg (talks with Interior Minister Plehve and Finance Minister Witte) and his mass reception in Vilna, August 1903 (NS), shortly before the Sixth Congress",
+   "qid_auto": "Q15254432",
+   "qid": null
   },
   {
    "id": "ev:herzl-visit-to-rome-1904",
@@ -4721,7 +4745,9 @@
    "participants": [
     "pl:italy"
    ],
-   "desc": "Herzl's audiences with King Victor Emmanuel III and Pope Pius X in Rome, late January 1904"
+   "desc": "Herzl's audiences with King Victor Emmanuel III and Pope Pius X in Rome, late January 1904",
+   "qid_auto": "Q15254432",
+   "qid": null
   },
   {
    "id": "ev:death-of-herzl",
@@ -4737,7 +4763,9 @@
    "participants": [
     "org:world-zionist-organization"
    ],
-   "desc": "Herzl died at Edlach (Lower Austria) on 3 July 1904 and was buried in Vienna (Döbling) on 7 July 1904; covers the death, funeral and the immediate wave of mourning"
+   "desc": "Herzl died at Edlach (Lower Austria) on 3 July 1904 and was buried in Vienna (Döbling) on 7 July 1904; covers the death, funeral and the immediate wave of mourning",
+   "qid_auto": "Q15254432",
+   "qid": null
   },
   {
    "id": "ev:wolffsohn-visit-st-petersburg-1908",
@@ -4753,7 +4781,9 @@
     "pl:russian-empire",
     "org:world-zionist-organization"
    ],
-   "desc": "visit of Zionist Organization president David Wolffsohn to St Petersburg and his talks with Prime Minister Stolypin and Foreign Minister Izvolsky; reported in the press in mid-July 1908 (exact dates not fixed here)"
+   "desc": "visit of Zionist Organization president David Wolffsohn to St Petersburg and his talks with Prime Minister Stolypin and Foreign Minister Izvolsky; reported in the press in mid-July 1908 (exact dates not fixed here)",
+   "qid_auto": null,
+   "qid": null
   },
   {
    "id": "ev:helsingfors-conference-1906",
@@ -4768,7 +4798,9 @@
    "participants": [
     "org:world-zionist-organization"
    ],
-   "desc": "third conference of Russian Zionists; adopted the Helsingfors Program of 'Gegenwartsarbeit' and national rights in the Diaspora (late Nov OS / early Dec NS 1906)"
+   "desc": "third conference of Russian Zionists; adopted the Helsingfors Program of 'Gegenwartsarbeit' and national rights in the Diaspora (late Nov OS / early Dec NS 1906)",
+   "qid_auto": null,
+   "qid": "Q6874779"
   },
   {
    "id": "ev:ito-founding-1905",
@@ -4784,7 +4816,9 @@
    "participants": [
     "org:jewish-territorial-organization"
    ],
-   "desc": "the territorialists who seceded at the Seventh Zionist Congress founded the ITO under Israel Zangwill in Basel in summer 1905 (exact day not fixed here)"
+   "desc": "the territorialists who seceded at the Seventh Zionist Congress founded the ITO under Israel Zangwill in Basel in summer 1905 (exact day not fixed here)",
+   "qid_auto": "Q28051082",
+   "qid": null
   },
   {
    "id": "ev:ito-conference-london-1909",
@@ -4799,7 +4833,9 @@
    "participants": [
     "org:jewish-territorial-organization"
    ],
-   "desc": "conference of the Jewish Territorial Organization under Israel Zangwill in London, July 1909; discussed the Mesopotamia project"
+   "desc": "conference of the Jewish Territorial Organization under Israel Zangwill in London, July 1909; discussed the Mesopotamia project",
+   "qid_auto": null,
+   "qid": null
   },
   {
    "id": "ev:gomel-pogrom-1903",
@@ -4814,7 +4850,9 @@
    "participants": [
     "pl:russian-empire"
    ],
-   "desc": "pogrom in Gomel (Homel), Belarus, at the turn of Aug/Sep 1903 (Aug 29 OS); marked by organized Jewish self-defence; followed by the Gomel trial (1904–1906)"
+   "desc": "pogrom in Gomel (Homel), Belarus, at the turn of Aug/Sep 1903 (Aug 29 OS); marked by organized Jewish self-defence; followed by the Gomel trial (1904–1906)",
+   "qid_auto": "Q108001130",
+   "qid": "Q108001130"
   },
   {
    "id": "ev:dreyfus-affair",
@@ -4830,7 +4868,9 @@
    "participants": [
     "pl:france"
    ],
-   "desc": "arrest (Oct 1894), conviction and eventual rehabilitation (July 1906) of the Jewish French officer Alfred Dreyfus, and the political crisis around it"
+   "desc": "arrest (Oct 1894), conviction and eventual rehabilitation (July 1906) of the Jewish French officer Alfred Dreyfus, and the political crisis around it",
+   "qid_auto": "Q173457",
+   "qid": "Q173457"
   },
   {
    "id": "ev:czernowitz-conference-1908",
@@ -4844,7 +4884,9 @@
    "broader": "top:jewish-languages",
    "place": "pl:chernivtsi",
    "participants": [],
-   "desc": "first conference on the Yiddish language in Czernowitz, which declared Yiddish \"a national language of the Jewish people\""
+   "desc": "first conference on the Yiddish language in Czernowitz, which declared Yiddish \"a national language of the Jewish people\"",
+   "qid_auto": "Q1781356",
+   "qid": "Q1781356"
   }
  ]
 }

@@ -7,7 +7,9 @@
    "keys": [
     "מקס מנדלשטם",
     "פרופ מנדלשטם"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": "Q1912439"
   },
   {
    "id": "ppl:menelik-ii",
@@ -15,7 +17,9 @@
    "en": "Menelik II",
    "keys": [
     "קיסר מנליק"
-   ]
+   ],
+   "qid_auto": "Q244748",
+   "qid": "Q244748"
   },
   {
    "id": "ppl:max-nordau",
@@ -27,7 +31,9 @@
     "נורדאו",
     "מאקס נורדוי",
     "מקס נורדוי"
-   ]
+   ],
+   "qid_auto": "Q472270",
+   "qid": "Q472270"
   },
   {
    "id": "ppl:israel-zangwill",
@@ -36,7 +42,9 @@
    "keys": [
     "ישראל צנגוויל",
     "צנגוויל"
-   ]
+   ],
+   "qid_auto": "Q113681",
+   "qid": "Q113681"
   },
   {
    "id": "ppl:nahum-sokolow",
@@ -46,7 +54,9 @@
     "נ. סוקולוב",
     "ג. סוקולוב",
     "ל. סוקולוב"
-   ]
+   ],
+   "qid_auto": "Q918966",
+   "qid": "Q918966"
   },
   {
    "id": "ppl:david-frischmann",
@@ -58,7 +68,9 @@
     ". פרישמן",
     "דוד פרישמן",
     "פרישמן"
-   ]
+   ],
+   "qid_auto": "Q705482",
+   "qid": "Q705482"
   },
   {
    "id": "ppl:hillel-zeitlin",
@@ -70,7 +82,9 @@
     "לל צמלין",
     " צייטלין",
     ". צייטלין"
-   ]
+   ],
+   "qid_auto": "Q966357",
+   "qid": "Q966357"
   },
   {
    "id": "ppl:nahum-slouschz",
@@ -80,7 +94,9 @@
     "נחום סלושץ",
     "דר ג. סלוצק",
     "פרופסור סלאושטש"
-   ]
+   ],
+   "qid_auto": "Q2901139",
+   "qid": "Q2901139"
   },
   {
    "id": "ppl:haim-nahum",
@@ -90,7 +106,9 @@
     ". נחום",
     "חכם באשי נחום",
     "רבי חיים נחום"
-   ]
+   ],
+   "qid_auto": "Q2160858",
+   "qid": "Q2160858"
   },
   {
    "id": "ppl:marcus-ehrenpreis",
@@ -98,7 +116,9 @@
    "en": "Marcus Ehrenpreis",
    "keys": [
     "דר מ. ערנפרייז"
-   ]
+   ],
+   "qid_auto": "Q1947397",
+   "qid": "Q1947397"
   },
   {
    "id": "ppl:peretz-smolenskin",
@@ -106,7 +126,9 @@
    "en": "Peretz Smolenskin",
    "keys": [
     "פרץ סמולנסקין"
-   ]
+   ],
+   "qid_auto": "Q1371532",
+   "qid": "Q1371532"
   },
   {
    "id": "ppl:pyotr-stolypin",
@@ -115,7 +137,9 @@
    "keys": [
     "פ. א. סטוליפין",
     "פיוטר סטוליפין"
-   ]
+   ],
+   "qid_auto": "Q138487",
+   "qid": "Q138487"
   },
   {
    "id": "ppl:vyacheslav-von-plehve",
@@ -124,7 +148,9 @@
    "keys": [
     "פלווה",
     "פלהווה"
-   ]
+   ],
+   "qid_auto": "Q351927",
+   "qid": "Q351927"
   },
   {
    "id": "ppl:w-t-stead",
@@ -132,7 +158,9 @@
    "en": "W. T. Stead",
    "keys": [
     "סטד"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": "Q288301"
   },
   {
    "id": "ppl:henrikh-sliozberg",
@@ -142,7 +170,9 @@
     "סליוזברג",
     "סליאזברג",
     "מ. סליוסברג"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": "Q4423463"
   },
   {
    "id": "ppl:aleksey-suvorin",
@@ -150,7 +180,9 @@
    "en": "Aleksey Suvorin",
    "keys": [
     "א. ס. סובורין"
-   ]
+   ],
+   "qid_auto": "Q2066821",
+   "qid": "Q2066821"
   },
   {
    "id": "ppl:alexander-nelidov",
@@ -158,7 +190,9 @@
    "en": "Alexander Nelidov",
    "keys": [
     "נלידוב"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": null
   },
   {
    "id": "ppl:dmitri-neidhardt",
@@ -167,7 +201,9 @@
    "keys": [
     "נידהארט",
     "סנטור נידהרדט"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": "Q4316390"
   },
   {
    "id": "ppl:armand-fallieres",
@@ -175,7 +211,9 @@
    "en": "Armand Fallières",
    "keys": [
     "נשיא ארמן פאליֶיר"
-   ]
+   ],
+   "qid_auto": "Q296673",
+   "qid": "Q296673"
   },
   {
    "id": "ppl:carlos-i-of-portugal",
@@ -183,7 +221,9 @@
    "en": "Carlos I of Portugal",
    "keys": [
     "דון קרלוס, מלך פורטוגל"
-   ]
+   ],
+   "qid_auto": "Q158874",
+   "qid": "Q158874"
   },
   {
    "id": "ppl:archduke-franz-ferdinand-of-austria",
@@ -191,7 +231,9 @@
    "en": "Archduke Franz Ferdinand of Austria",
    "keys": [
     "פרנץ פרדיננד"
-   ]
+   ],
+   "qid_auto": "Q43063",
+   "qid": "Q43063"
   },
   {
    "id": "ppl:pavel-milyukov",
@@ -199,7 +241,9 @@
    "en": "Pavel Milyukov",
    "keys": [
     "פאבל ניקולאייביץ"
-   ]
+   ],
+   "qid_auto": "Q380286",
+   "qid": "Q380286"
   },
   {
    "id": "ppl:mahmud-shevket-pasha",
@@ -207,7 +251,9 @@
    "en": "Mahmud Shevket Pasha",
    "keys": [
     "שבקת פאשה"
-   ]
+   ],
+   "qid_auto": "Q722306",
+   "qid": "Q722306"
   },
   {
    "id": "ppl:kamil-pasha",
@@ -216,7 +262,9 @@
    "keys": [
     "קיאמיל פאשא",
     "כמיל פאשה"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": "Q367997"
   },
   {
    "id": "ppl:mohammad-ali-shah-qajar",
@@ -224,7 +272,9 @@
    "en": "Mohammad Ali Shah Qajar",
    "keys": [
     "שאה פרס"
-   ]
+   ],
+   "qid_auto": "Q355603",
+   "qid": "Q355603"
   },
   {
    "id": "ppl:moses",
@@ -233,7 +283,9 @@
    "keys": [
     "משה רבנו (הנביא משה)",
     "משה"
-   ]
+   ],
+   "qid_auto": "Q100155310",
+   "qid": "Q9077"
   },
   {
    "id": "ppl:karl-marx",
@@ -241,7 +293,9 @@
    "en": "Karl Marx",
    "keys": [
     "מרקס"
-   ]
+   ],
+   "qid_auto": "Q9061",
+   "qid": "Q9061"
   },
   {
    "id": "ppl:nicholas-ii-of-russia",
@@ -249,7 +303,9 @@
    "en": "Nicholas II of Russia",
    "keys": [
     "צאר ניקולאי"
-   ]
+   ],
+   "qid_auto": "Q40787",
+   "qid": "Q40787"
   },
   {
    "id": "ppl:jacob-isaac-niemirower",
@@ -258,7 +314,9 @@
    "keys": [
     "דר נמירובר",
     "רב נמירובר"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": "Q2778326"
   },
   {
    "id": "ppl:eliyahu-moshe-panigel",
@@ -266,7 +324,9 @@
    "en": "Eliyahu Moshe Panigel",
    "keys": [
     "חיים אליהו פאניזיל"
-   ]
+   ],
+   "qid_auto": "Q5360964",
+   "qid": "Q5360964"
   },
   {
    "id": "ppl:nissim-mazliach",
@@ -274,7 +334,9 @@
    "en": "Nissim Mazliach",
    "keys": [
     "מצליח"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": "Q141834824"
   },
   {
    "id": "ppl:yehiel-michel-pines",
@@ -283,7 +345,9 @@
    "keys": [
     " פינס",
     "פינס"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": "Q1686101"
   },
   {
    "id": "ppl:y-sapir",
@@ -297,7 +361,9 @@
     "דר ספיר",
     "י. ספיר",
     "יוסף ספיר"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": null
   },
   {
    "id": "ppl:leon-paperin",
@@ -308,7 +374,9 @@
     "ל. פאפרין",
     "פאפרין",
     "פפרין"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": null
   },
   {
    "id": "ppl:m-spektor",
@@ -317,7 +385,9 @@
    "keys": [
     "מ ספקטור",
     "מ. ספקטור"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": null
   },
   {
    "id": "ppl:antoine-simon",
@@ -325,7 +395,9 @@
    "en": "Antoine Simon",
    "keys": [
     "גנרל סימון"
-   ]
+   ],
+   "qid_auto": "Q2856740",
+   "qid": null
   },
   {
    "id": "ppl:alexander-marmorek",
@@ -342,7 +414,9 @@
     "מרמורק"
    ],
    "role": "רופא ובקטריולוג, מנהיג ציוני בפריז",
-   "country": "pl:france"
+   "country": "pl:france",
+   "qid_auto": "Q1761225",
+   "qid": "Q1761225"
   },
   {
    "id": "ppl:oskar-marmorek",
@@ -356,7 +430,9 @@
     "מקס מרמורק"
    ],
    "role": "אדריכל, עסקן ציוני בווינה",
-   "country": "pl:austria-hungary"
+   "country": "pl:austria-hungary",
+   "qid_auto": "Q85911",
+   "qid": "Q85911"
   },
   {
    "id": "ppl:isidor-marmorek",
@@ -367,7 +443,9 @@
     "דר איזידור מרמורק",
     "דר י. ו. מרמורק"
    ],
-   "country": "pl:austria-hungary"
+   "country": "pl:austria-hungary",
+   "qid_auto": "Q64728118",
+   "qid": "Q64728118"
   },
   {
    "id": "ppl:leo-motzkin",
@@ -379,7 +457,9 @@
     "דר מסקין"
    ],
    "role": "מנהיג ציוני",
-   "country": "pl:russian-empire"
+   "country": "pl:russian-empire",
+   "qid_auto": "Q1380536",
+   "qid": "Q1380536"
   },
   {
    "id": "ppl:yechiel-tschlenow",
@@ -393,7 +473,9 @@
     "דר א. וו. צלנוב"
    ],
    "role": "רופא, מנהיג ציוני ברוסיה",
-   "country": "pl:russian-empire"
+   "country": "pl:russian-empire",
+   "qid_auto": "Q1280330",
+   "qid": "Q1280330"
   },
   {
    "id": "ppl:david-farbstein",
@@ -406,7 +488,9 @@
     "פרלשטיין"
    ],
    "role": "עורך דין, עסקן ציוני",
-   "country": "pl:switzerland"
+   "country": "pl:switzerland",
+   "qid_auto": "Q1174397",
+   "qid": "Q1174397"
   },
   {
    "id": "ppl:daniel-pasmanik",
@@ -421,7 +505,9 @@
     "דר פאסמניק"
    ],
    "role": "רופא ופובליציסט ציוני",
-   "country": "pl:russian-empire"
+   "country": "pl:russian-empire",
+   "qid_auto": "Q4346525",
+   "qid": "Q4346525"
   },
   {
    "id": "ppl:nachman-syrkin",
@@ -435,7 +521,9 @@
     "נ סירקין",
     "דר ג. סירקין"
    ],
-   "role": "הוגה הציונות הסוציאליסטית"
+   "role": "הוגה הציונות הסוציאליסטית",
+   "qid_auto": "Q1962474",
+   "qid": "Q1962474"
   },
   {
    "id": "ppl:joshua-syrkin",
@@ -445,7 +533,9 @@
    "keys": [
     "יהושע בן יעקב סירקין"
    ],
-   "country": "pl:russian-empire"
+   "country": "pl:russian-empire",
+   "qid_auto": "Q26037052",
+   "qid": "Q26037052"
   },
   {
    "id": "ppl:selig-soskin",
@@ -460,7 +550,9 @@
     "דר סאסקין",
     "סאסקין"
    ],
-   "role": "אגרונום ציוני"
+   "role": "אגרונום ציוני",
+   "qid_auto": "Q12070337",
+   "qid": "Q12070337"
   },
   {
    "id": "ppl:alfred-nossig",
@@ -478,7 +570,9 @@
     "דר נסיג",
     "נסיג"
    ],
-   "role": "פסל, סופר ועסקן ציוני"
+   "role": "פסל, סופר ועסקן ציוני",
+   "qid_auto": "Q1377376",
+   "qid": "Q1377376"
   },
   {
    "id": "ppl:alfred-naquet",
@@ -488,7 +582,9 @@
    "keys": [
     "אלפרד נאקה"
    ],
-   "country": "pl:france"
+   "country": "pl:france",
+   "qid_auto": "Q2340682",
+   "qid": "Q2340682"
   },
   {
    "id": "ppl:moses-gaster",
@@ -500,7 +596,9 @@
     "דר נאסטר"
    ],
    "role": "חכם הקהילה הספרדית בלונדון",
-   "country": "pl:united-kingdom"
+   "country": "pl:united-kingdom",
+   "qid_auto": "Q631006",
+   "qid": "Q631006"
   },
   {
    "id": "ppl:berthold-feiwel",
@@ -511,7 +609,9 @@
     "ברתולד פייוול",
     "ברתולד פייוועל"
    ],
-   "role": "סופר ועורך ציוני"
+   "role": "סופר ועורך ציוני",
+   "qid_auto": "Q827882",
+   "qid": "Q827882"
   },
   {
    "id": "ppl:leopold-nisselovich",
@@ -524,7 +624,9 @@
     "נייסלוביץ"
    ],
    "role": "ציר בדומה",
-   "country": "pl:russian-empire"
+   "country": "pl:russian-empire",
+   "qid_auto": null,
+   "qid": null
   },
   {
    "id": "ppl:henryk-nussbaum",
@@ -534,7 +636,9 @@
    "keys": [
     "נריק נוסבאום"
    ],
-   "country": "pl:russian-empire"
+   "country": "pl:russian-empire",
+   "qid_auto": null,
+   "qid": null
   },
   {
    "id": "ppl:simon-frug",
@@ -546,7 +650,9 @@
     "ש. פרוג",
     "פ. פרוג"
    ],
-   "role": "משורר"
+   "role": "משורר",
+   "qid_auto": "Q1390527",
+   "qid": "Q1390527"
   },
   {
    "id": "ppl:hersh-dovid-nomberg",
@@ -556,7 +662,9 @@
    "keys": [
     ". ד. נומברג"
    ],
-   "role": "סופר יידיש"
+   "role": "סופר יידיש",
+   "qid_auto": "Q1620347",
+   "qid": "Q1620347"
   },
   {
    "id": "ppl:mordecai-zeev-feierberg",
@@ -567,7 +675,9 @@
     "מ. ז. פייערברג",
     "מ. ז. פיארברג"
    ],
-   "role": "סופר עברי"
+   "role": "סופר עברי",
+   "qid_auto": null,
+   "qid": "Q7064938"
   },
   {
    "id": "ppl:david-pinski",
@@ -577,7 +687,9 @@
    "keys": [
     "דוד פינסקי"
    ],
-   "role": "מחזאי יידיש"
+   "role": "מחזאי יידיש",
+   "qid_auto": "Q443970",
+   "qid": "Q443970"
   },
   {
    "id": "ppl:noah-prylucki",
@@ -589,7 +701,9 @@
     "נה פרילוצקי"
    ],
    "role": "עיתונאי, מראשי היינט/מאמענט",
-   "country": "pl:russian-empire"
+   "country": "pl:russian-empire",
+   "qid_auto": null,
+   "qid": "Q2892558"
   },
   {
    "id": "ppl:s-ansky",
@@ -599,7 +713,9 @@
    "keys": [
     "ש. א. אנ סקי"
    ],
-   "role": "סופר וחוקר פולקלור"
+   "role": "סופר וחוקר פולקלור",
+   "qid_auto": "Q713443",
+   "qid": "Q713443"
   },
   {
    "id": "ppl:mordecai-ben-ami",
@@ -610,7 +726,9 @@
     "בן עמי",
     "מ. רבינוביץ (בן עמי)"
    ],
-   "role": "סופר"
+   "role": "סופר",
+   "qid_auto": null,
+   "qid": "Q6815771"
   },
   {
    "id": "ppl:alexander-zederbaum",
@@ -621,7 +739,9 @@
     "אלכסנדר צדרבוים",
     "צדרבוים"
    ],
-   "role": "עורך המליץ"
+   "role": "עורך המליץ",
+   "qid_auto": null,
+   "qid": "Q45307"
   },
   {
    "id": "ppl:i-l-peretz",
@@ -635,7 +755,9 @@
     "ל. פרץ",
     "פרץ"
    ],
-   "role": "סופר יידיש ועברית"
+   "role": "סופר יידיש ועברית",
+   "qid_auto": "Q425644",
+   "qid": "Q425644"
   },
   {
    "id": "ppl:mendele-mocher-sforim",
@@ -645,7 +767,9 @@
    "keys": [
     "מנדלי מוכר ספרים"
    ],
-   "role": "סופר"
+   "role": "סופר",
+   "qid_auto": "Q359694",
+   "qid": "Q359694"
   },
   {
    "id": "ppl:menachem-mendel-character",
@@ -655,7 +779,8 @@
    "keys": [
     "מנחם מענדל"
    ],
-   "kind": "fictional character"
+   "kind": "fictional character",
+   "qid": null
   },
   {
    "id": "ppl:leon-pinsker",
@@ -668,7 +793,9 @@
     "ליאון פינסקר",
     "פינסקר"
    ],
-   "role": "מנהיג חובבי ציון"
+   "role": "מנהיג חובבי ציון",
+   "qid_auto": "Q962710",
+   "qid": "Q962710"
   },
   {
    "id": "ppl:nehemiah-anton-nobel",
@@ -680,7 +807,9 @@
     "רב דר נובל"
    ],
    "role": "רב",
-   "country": "pl:germany"
+   "country": "pl:germany",
+   "qid_auto": null,
+   "qid": "Q106243"
   },
   {
    "id": "ppl:david-feuchtwang",
@@ -693,7 +822,9 @@
     "רב פיכטוואנג"
    ],
    "role": "רב בווינה",
-   "country": "pl:austria-hungary"
+   "country": "pl:austria-hungary",
+   "qid_auto": "Q24700967",
+   "qid": "Q24700967"
   },
   {
    "id": "ppl:harry-friedenwald",
@@ -705,7 +836,9 @@
     "פרידנוולד"
    ],
    "role": "נשיא הפדרציה הציונית האמריקנית",
-   "country": "pl:united-states"
+   "country": "pl:united-states",
+   "qid_auto": "Q7055084",
+   "qid": "Q7055084"
   },
   {
    "id": "ppl:david-fresco",
@@ -716,7 +849,9 @@
     "דוד פרסקו"
    ],
    "role": "עורך אל טיימפו",
-   "country": "pl:ottoman-empire"
+   "country": "pl:ottoman-empire",
+   "qid_auto": "Q41497104",
+   "qid": null
   },
   {
    "id": "ppl:shmuel-salant",
@@ -727,7 +862,9 @@
     "רב שמואל סלנט"
    ],
    "role": "רבה של ירושלים",
-   "country": "pl:ottoman-palestine"
+   "country": "pl:ottoman-palestine",
+   "qid_auto": null,
+   "qid": "Q428672"
   },
   {
    "id": "ppl:adolf-friedemann",
@@ -738,7 +875,9 @@
     "דר פרידמן"
    ],
    "role": "עורך דין, עסקן ציוני",
-   "country": "pl:germany"
+   "country": "pl:germany",
+   "qid_auto": "Q42434413",
+   "qid": "Q42434413"
   },
   {
    "id": "ppl:naftali-friedman",
@@ -749,7 +888,9 @@
     "נציג פרידמן"
    ],
    "role": "ציר בדומה",
-   "country": "pl:russian-empire"
+   "country": "pl:russian-empire",
+   "qid_auto": null,
+   "qid": "Q2027185"
   },
   {
    "id": "ppl:emil-margulies",
@@ -762,7 +903,9 @@
     "עוד מרגוליס"
    ],
    "role": "עורך דין, עסקן ציוני",
-   "country": "pl:austria-hungary"
+   "country": "pl:austria-hungary",
+   "qid_auto": "Q11878599",
+   "qid": "Q11878599"
   },
   {
    "id": "ppl:samuel-hirsch-margulies",
@@ -773,7 +916,9 @@
     "רב דר מרגוליס"
    ],
    "role": "רבה של פירנצה",
-   "country": "pl:italy"
+   "country": "pl:italy",
+   "qid_auto": "Q6122740",
+   "qid": "Q6122740"
   },
   {
    "id": "ppl:arnold-margolin",
@@ -784,7 +929,9 @@
     "עוד מרגולין"
    ],
    "role": "עורך דין",
-   "country": "pl:russian-empire"
+   "country": "pl:russian-empire",
+   "qid_auto": "Q695036",
+   "qid": "Q695036"
   },
   {
    "id": "ppl:abraham-podlishevsky",
@@ -798,7 +945,9 @@
     "א. פרלייבסקי"
    ],
    "role": "עסקן ציוני בוורשה",
-   "country": "pl:russian-empire"
+   "country": "pl:russian-empire",
+   "qid_auto": null,
+   "qid": null
   },
   {
    "id": "ppl:andrzej-niemojewski",
@@ -810,7 +959,9 @@
     "נימויבסקי",
     "אנדרזיי נמויבסקי"
    ],
-   "role": "סופר ופובליציסט פולני"
+   "role": "סופר ופובליציסט פולני",
+   "qid_auto": "Q3505543",
+   "qid": "Q3505543"
   },
   {
    "id": "ppl:joseph-chamberlain",
@@ -827,7 +978,9 @@
     "צמברלין"
    ],
    "role": "שר המושבות הבריטי",
-   "country": "pl:united-kingdom"
+   "country": "pl:united-kingdom",
+   "qid_auto": "Q315999",
+   "qid": "Q315999"
   },
   {
    "id": "ppl:robert-gascoyne-cecil-3rd-marquess-of-salisbury",
@@ -839,7 +992,9 @@
     "לורד סולסברי"
    ],
    "role": "ראש ממשלת בריטניה",
-   "country": "pl:united-kingdom"
+   "country": "pl:united-kingdom",
+   "qid_auto": "Q243705",
+   "qid": "Q243705"
   },
   {
    "id": "ppl:henry-percy-earl-percy",
@@ -850,7 +1005,9 @@
     "לורד פרסי"
    ],
    "role": "סגן שר החוץ הבריטי",
-   "country": "pl:united-kingdom"
+   "country": "pl:united-kingdom",
+   "qid_auto": "Q5726862",
+   "qid": "Q5726862"
   },
   {
    "id": "ppl:sir-donald-stewart-1st-baronet",
@@ -861,7 +1018,9 @@
     "דונלד סטיוארט"
    ],
    "role": "נציב פרוטקטורט מזרח אפריקה",
-   "country": "pl:united-kingdom"
+   "country": "pl:united-kingdom",
+   "qid_auto": "Q3713648",
+   "qid": null
   },
   {
    "id": "ppl:henry-de-worms-1st-baron-pirbright",
@@ -871,7 +1030,9 @@
    "keys": [
     "ברון דה וורמס (לורד פירברייט)"
    ],
-   "country": "pl:united-kingdom"
+   "country": "pl:united-kingdom",
+   "qid_auto": "Q5730821",
+   "qid": "Q5730821"
   },
   {
    "id": "ppl:stuart-samuel",
@@ -882,7 +1043,9 @@
     "ס. מ. סמואל"
    ],
    "role": "חבר הפרלמנט הבריטי",
-   "country": "pl:united-kingdom"
+   "country": "pl:united-kingdom",
+   "qid_auto": "Q7528992",
+   "qid": "Q7528992"
   },
   {
    "id": "ppl:sir-edward-sassoon-2nd-baronet",
@@ -893,7 +1056,9 @@
     "סאסון"
    ],
    "role": "חבר הפרלמנט הבריטי",
-   "country": "pl:united-kingdom"
+   "country": "pl:united-kingdom",
+   "qid_auto": null,
+   "qid": "Q7526609"
   },
   {
    "id": "ppl:sir-henry-norman-1st-baronet",
@@ -904,7 +1069,9 @@
     "נורמן"
    ],
    "role": "חבר הפרלמנט הבריטי",
-   "country": "pl:united-kingdom"
+   "country": "pl:united-kingdom",
+   "qid_auto": "Q3132978",
+   "qid": "Q3132978"
   },
   {
    "id": "ppl:john-sinclair-1st-baron-pentland",
@@ -915,7 +1082,9 @@
     "סינקלייר"
    ],
    "role": "חבר הפרלמנט הבריטי",
-   "country": "pl:united-kingdom"
+   "country": "pl:united-kingdom",
+   "qid_auto": "Q11727985",
+   "qid": "Q11727985"
   },
   {
    "id": "ppl:jan-smuts",
@@ -925,7 +1094,9 @@
    "keys": [
     "גנרל סמטס"
    ],
-   "role": "גנרל בורי"
+   "role": "גנרל בורי",
+   "qid_auto": "Q214321",
+   "qid": "Q214321"
   },
   {
    "id": "ppl:mikhail-skobelev",
@@ -936,7 +1107,9 @@
     "גנרל סקובלב"
    ],
    "role": "גנרל רוסי",
-   "country": "pl:russian-empire"
+   "country": "pl:russian-empire",
+   "qid_auto": "Q57173",
+   "qid": "Q57173"
   },
   {
    "id": "ppl:vladimir-stasov",
@@ -947,7 +1120,9 @@
     "ולדימיר סטסוב"
    ],
    "role": "מבקר אמנות",
-   "country": "pl:russian-empire"
+   "country": "pl:russian-empire",
+   "qid_auto": "Q464192",
+   "qid": "Q464192"
   },
   {
    "id": "ppl:vladimir-solovyov-philosopher",
@@ -958,7 +1133,9 @@
     "ולדימיר סולוביוב"
    ],
    "role": "פילוסוף רוסי",
-   "country": "pl:russian-empire"
+   "country": "pl:russian-empire",
+   "qid_auto": null,
+   "qid": "Q282280"
   },
   {
    "id": "ppl:grand-duke-michael-nikolaevich-of-russia",
@@ -968,7 +1145,9 @@
    "keys": [
     "דוכס הגדול מיכאיל ניקולאייביץ"
    ],
-   "country": "pl:russian-empire"
+   "country": "pl:russian-empire",
+   "qid_auto": "Q161199",
+   "qid": "Q161199"
   },
   {
    "id": "ppl:nikolai-sklifosovsky",
@@ -979,7 +1158,9 @@
     "פרופ סקליפוסובסקי"
    ],
    "role": "מנתח, פרופסור",
-   "country": "pl:russian-empire"
+   "country": "pl:russian-empire",
+   "qid_auto": "Q728726",
+   "qid": "Q728726"
   },
   {
    "id": "ppl:nikolai-charykov",
@@ -990,7 +1171,9 @@
     "צרייקוב"
    ],
    "role": "סגן שר החוץ הרוסי",
-   "country": "pl:russian-empire"
+   "country": "pl:russian-empire",
+   "qid_auto": null,
+   "qid": null
   },
   {
    "id": "ppl:mikhail-chelyshev",
@@ -1001,7 +1184,9 @@
     "צחנקלי"
    ],
    "role": "ציר בדומה",
-   "country": "pl:russian-empire"
+   "country": "pl:russian-empire",
+   "qid_auto": "Q4508640",
+   "qid": "Q4508640"
   },
   {
    "id": "ppl:anton-chekhov",
@@ -1014,7 +1199,9 @@
     "א. צקוב"
    ],
    "role": "סופר רוסי",
-   "country": "pl:russian-empire"
+   "country": "pl:russian-empire",
+   "qid_auto": "Q5685",
+   "qid": "Q5685"
   },
   {
    "id": "ppl:alexander-pushkin",
@@ -1025,7 +1212,9 @@
     "פושקין"
    ],
    "role": "משורר רוסי",
-   "country": "pl:russian-empire"
+   "country": "pl:russian-empire",
+   "qid_auto": "Q86493959",
+   "qid": "Q7200"
   },
   {
    "id": "ppl:friedrich-nietzsche",
@@ -1036,7 +1225,9 @@
     "ניטשה",
     "פרידריך ניטשה"
    ],
-   "role": "פילוסוף"
+   "role": "פילוסוף",
+   "qid_auto": "Q9358",
+   "qid": "Q9358"
   },
   {
    "id": "ppl:herbert-spencer",
@@ -1046,7 +1237,9 @@
    "keys": [
     "רברט ספנסר"
    ],
-   "role": "פילוסוף"
+   "role": "פילוסוף",
+   "qid_auto": "Q144535",
+   "qid": "Q144535"
   },
   {
    "id": "ppl:benjamin-franklin",
@@ -1055,7 +1248,9 @@
    "desc": "American statesman and scientist (1706–1790)",
    "keys": [
     "בנימין פרנקלין"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": "Q34969"
   },
   {
    "id": "ppl:louis-pasteur",
@@ -1065,7 +1260,9 @@
    "keys": [
     "לואי פסטר"
    ],
-   "country": "pl:france"
+   "country": "pl:france",
+   "qid_auto": "Q529",
+   "qid": "Q529"
   },
   {
    "id": "ppl:camille-flammarion",
@@ -1075,7 +1272,9 @@
    "keys": [
     "קמיל פלמריון"
    ],
-   "country": "pl:france"
+   "country": "pl:france",
+   "qid_auto": "Q295524",
+   "qid": "Q295524"
   },
   {
    "id": "ppl:anatole-france",
@@ -1085,7 +1284,9 @@
    "keys": [
     "אנטול פרנס"
    ],
-   "country": "pl:france"
+   "country": "pl:france",
+   "qid_auto": "Q42443",
+   "qid": "Q42443"
   },
   {
    "id": "ppl:socrates",
@@ -1094,7 +1295,9 @@
    "desc": "Greek philosopher",
    "keys": [
     "סוקרטס"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": "Q913"
   },
   {
    "id": "ppl:alexander-the-great",
@@ -1102,7 +1305,9 @@
    "en": "Alexander the Great",
    "keys": [
     "אלכסנדר מקדונסקי"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": "Q8409"
   },
   {
    "id": "ppl:cyrus-the-great",
@@ -1111,7 +1316,9 @@
    "desc": "founder of the Achaemenid Persian Empire",
    "keys": [
     "כורש מלך פרס"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": "Q8423"
   },
   {
    "id": "ppl:nebuchadnezzar-ii",
@@ -1120,7 +1327,9 @@
    "desc": "king of Babylon",
    "keys": [
     "נבוכדנאצר"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": "Q12591"
   },
   {
    "id": "ppl:sennacherib",
@@ -1129,7 +1338,9 @@
    "desc": "king of Assyria",
    "keys": [
     "סנחריב"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": "Q207140"
   },
   {
    "id": "ppl:zedekiah",
@@ -1138,7 +1349,9 @@
    "desc": "last king of Judah",
    "keys": [
     "צדקיהו"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": "Q184273"
   },
   {
    "id": "ppl:mattathias",
@@ -1147,7 +1360,9 @@
    "desc": "Hasmonean priest, father of Judah Maccabee",
    "keys": [
     "מתתיהו"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": "Q75048"
   },
   {
    "id": "ppl:meres",
@@ -1157,7 +1372,9 @@
    "keys": [
     "מרס"
    ],
-   "kind": "biblical figure"
+   "kind": "biblical figure",
+   "qid_auto": null,
+   "qid": null
   },
   {
    "id": "ppl:marsena",
@@ -1167,7 +1384,9 @@
    "keys": [
     "מרסנא"
    ],
-   "kind": "biblical figure"
+   "kind": "biblical figure",
+   "qid_auto": null,
+   "qid": "Q137798757"
   },
   {
    "id": "ppl:rabbi-akiva",
@@ -1176,7 +1395,9 @@
    "desc": "tanna (c. 50–135)",
    "keys": [
     "רבי עקיבא"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": "Q310821"
   },
   {
    "id": "ppl:yochanan-bar-nafcha",
@@ -1185,7 +1406,9 @@
    "desc": "amora of the Land of Israel (3rd century)",
    "keys": [
     "רבי יוחנן בר נפחא"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": "Q1397565"
   },
   {
    "id": "ppl:josephus",
@@ -1194,7 +1417,9 @@
    "desc": "Jewish historian (37–c. 100)",
    "keys": [
     "יוסף בן מתתיהו (יוספוס פלאוויוס)"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": "Q134461"
   },
   {
    "id": "ppl:jacob-emden",
@@ -1203,7 +1428,9 @@
    "desc": "German rabbi and polemicist (1697–1776)",
    "keys": [
     "יעקב עמדין"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": "Q473756"
   },
   {
    "id": "ppl:tzvi-ashkenazi",
@@ -1212,7 +1439,9 @@
    "desc": "rabbi of Amsterdam, the Hakham Tzvi (1656–1718)",
    "keys": [
     "חכם צבי"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": "Q244519"
   },
   {
    "id": "ppl:moses-sofer",
@@ -1221,7 +1450,9 @@
    "desc": "rabbi of Pressburg, the Hatam Sofer (1762–1839)",
    "keys": [
     "משה סופר (החתם סופר)"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": "Q707498"
   },
   {
    "id": "ppl:sabbatai-zevi",
@@ -1231,7 +1462,9 @@
    "keys": [
     "שבתאי צבי",
     "שבתי צבי"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": "Q299215"
   },
   {
    "id": "ppl:mordecai-manuel-noah",
@@ -1241,7 +1474,9 @@
    "keys": [
     "מרדכי מנוח נח"
    ],
-   "country": "pl:united-states"
+   "country": "pl:united-states",
+   "qid_auto": "Q1618997",
+   "qid": "Q1618997"
   },
   {
    "id": "ppl:negib-azoury",
@@ -1251,7 +1486,9 @@
    "keys": [
     "נגיב עזורי"
    ],
-   "role": "סופר לאומי ערבי"
+   "role": "סופר לאומי ערבי",
+   "qid_auto": null,
+   "qid": "Q1463304"
   },
   {
    "id": "ppl:fatma-sultan",
@@ -1261,7 +1498,9 @@
    "keys": [
     "נסיכה פטמה סולטן"
    ],
-   "country": "pl:ottoman-empire"
+   "country": "pl:ottoman-empire",
+   "qid_auto": "Q18279210",
+   "qid": null
   },
   {
    "id": "ppl:louis-marshall",
@@ -1271,7 +1510,9 @@
    "keys": [
     "לואיס מרשל"
    ],
-   "country": "pl:united-states"
+   "country": "pl:united-states",
+   "qid_auto": null,
+   "qid": "Q4882436"
   },
   {
    "id": "ppl:inman-sealby",
@@ -1281,7 +1522,9 @@
    "keys": [
     "קפטן סלבי"
    ],
-   "role": "קפטן אוניית רפובליק"
+   "role": "קפטן אוניית רפובליק",
+   "qid_auto": "Q141599483",
+   "qid": "Q141599483"
   },
   {
    "id": "ppl:der-nister",
@@ -1291,7 +1534,9 @@
    "keys": [
     "נסתר"
    ],
-   "role": "סופר יידיש"
+   "role": "סופר יידיש",
+   "qid_auto": "Q1196043",
+   "qid": "Q1196043"
   },
   {
    "id": "ppl:meldola-de-sola",
@@ -1301,7 +1546,9 @@
    "keys": [
     " דה סולה"
    ],
-   "role": "רב במונטריאול"
+   "role": "רב במונטריאול",
+   "qid_auto": "Q110233808",
+   "qid": "Q110233808"
   },
   {
    "id": "ppl:vladimir-tiomkin",
@@ -1311,7 +1558,9 @@
    "keys": [
     ". טיאר מקין"
    ],
-   "country": "pl:russian-empire"
+   "country": "pl:russian-empire",
+   "qid_auto": "Q4468052",
+   "qid": "Q4468052"
   },
   {
    "id": "ppl:reb-nachman-lilienblum-character",
@@ -1323,7 +1572,8 @@
     "רבי נחמן",
     "ר נחמן (דמות אנונימית של יהודי פשוט)"
    ],
-   "kind": "fictional character"
+   "kind": "fictional character",
+   "qid": null
   },
   {
    "id": "ppl:sanoi",
@@ -1333,7 +1583,9 @@
    "keys": [
     "סני"
    ],
-   "kind": "folklore figure"
+   "kind": "folklore figure",
+   "qid_auto": null,
+   "qid": "Q118233419"
   },
   {
    "id": "ppl:sansanoi",
@@ -1343,7 +1595,9 @@
    "keys": [
     "סנסיני"
    ],
-   "kind": "folklore figure"
+   "kind": "folklore figure",
+   "qid_auto": null,
+   "qid": null
   },
   {
    "id": "ppl:feivel-alter-character",
@@ -1353,7 +1607,8 @@
    "keys": [
     "פייוועל"
    ],
-   "kind": "fictional character"
+   "kind": "fictional character",
+   "qid": null
   },
   {
    "id": "ppl:reb-ozer-alter-character",
@@ -1363,7 +1618,8 @@
    "keys": [
     "ר עוזר"
    ],
-   "kind": "fictional character"
+   "kind": "fictional character",
+   "qid": null
   },
   {
    "id": "ppl:madame-nordau",
@@ -1372,7 +1628,9 @@
    "desc": "wife of Max Nordau, active in London 1904",
    "keys": [
     "מאדאם נורדאו"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": null
   },
   {
    "id": "ppl:stephens-el-arish-engineer",
@@ -1383,7 +1641,9 @@
     "סטיבנס",
     "מהנדס סטיבנס"
    ],
-   "role": "מהנדס"
+   "role": "מהנדס",
+   "qid_auto": "Q720632",
+   "qid": null
   },
   {
    "id": "ppl:slutsky-mizrachi-1903",
@@ -1393,14 +1653,18 @@
    "keys": [
     " סלוצקי",
     "סלוצקי"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": null
   },
   {
    "id": "ppl:makarov-kovno-1909",
    "he": "מקרוב",
    "en": "Makarov",
    "desc": "member of the Kovno council of sworn attorneys, 1909",
-   "keys": []
+   "keys": [],
+   "qid_auto": null,
+   "qid": null
   },
   {
    "id": "ppl:zeev-jabotinsky",
@@ -1408,7 +1672,9 @@
    "en": "Ze'ev Jabotinsky",
    "keys": [
     "נבוטינסקי"
-   ]
+   ],
+   "qid_auto": "Q319896",
+   "qid": "Q319896"
   },
   {
    "id": "ppl:francis-de-pressense",
@@ -1416,7 +1682,9 @@
    "en": "Francis de Pressensé",
    "keys": [
     "פרסנסה"
-   ]
+   ],
+   "qid_auto": "Q3081753",
+   "qid": "Q3081753"
   },
   {
    "id": "ppl:paul-nathan",
@@ -1424,7 +1692,9 @@
    "en": "Paul Nathan",
    "keys": [
     "דר נתן"
-   ]
+   ],
+   "qid_auto": "Q2061437",
+   "qid": "Q2061437"
   },
   {
    "id": "ppl:mikhail-aleksandrovich-stakhovich",
@@ -1432,7 +1702,9 @@
    "en": "Mikhail Aleksandrovich Stakhovich",
    "keys": [
     "סטאהוביץ"
-   ]
+   ],
+   "qid_auto": "Q1930252",
+   "qid": "Q1930252"
   },
   {
    "id": "ppl:prof-menamar-1910",
@@ -1441,7 +1713,8 @@
    "desc": "person named in a report on the Herzliya Gymnasium, Jaffa, 1910",
    "keys": [
     "פרופ מנמר"
-   ]
+   ],
+   "qid": null
   },
   {
    "id": "ppl:m-mansky-1903",
@@ -1450,7 +1723,8 @@
    "desc": "person named in Der Fraynd, Mar 1903",
    "keys": [
     "מ. מנסקי"
-   ]
+   ],
+   "qid": null
   },
   {
    "id": "ppl:menka-1903",
@@ -1459,7 +1733,8 @@
    "desc": "person named in Der Fraynd, Feb 1903",
    "keys": [
     "מנקה"
-   ]
+   ],
+   "qid": null
   },
   {
    "id": "ppl:menshel-1903",
@@ -1468,7 +1743,8 @@
    "desc": "person named in Der Fraynd, Jul 1903",
    "keys": [
     "דר מנשל"
-   ]
+   ],
+   "qid": null
   },
   {
    "id": "ppl:masagan-1908",
@@ -1477,7 +1753,8 @@
    "desc": "person named in Der Fraynd, Jun 1908",
    "keys": [
     "דר מסאגאן"
-   ]
+   ],
+   "qid": null
   },
   {
    "id": "ppl:albert-masse-1904",
@@ -1486,7 +1763,8 @@
    "desc": "person named in Der Fraynd, Sep 1904",
    "keys": [
     "אלברט מסה"
-   ]
+   ],
+   "qid": null
   },
   {
    "id": "ppl:rabbi-s-y-rabinovich-sosnowiec-1903",
@@ -1495,7 +1773,8 @@
    "desc": "rabbi of Sosnowiec named in Der Fraynd, Dec 1903",
    "keys": [
     "רב שי רבינוביץ מסוסנוביץ"
-   ]
+   ],
+   "qid": null
   },
   {
    "id": "ppl:rabbi-rabinovich-sopotkin-1904",
@@ -1504,7 +1783,8 @@
    "desc": "rabbi of Sopotkin named in Der Fraynd, July 1904",
    "keys": [
     "רב רבינוביץ מסופוצקין"
-   ]
+   ],
+   "qid": null
   },
   {
    "id": "ppl:masenson-1904",
@@ -1513,7 +1793,8 @@
    "desc": "person named in a letter from Jerusalem on Herzl's death, 1904",
    "keys": [
     "מסנזון"
-   ]
+   ],
+   "qid": null
   },
   {
    "id": "ppl:yu-myasnik-1905",
@@ -1522,7 +1803,9 @@
    "desc": "advertiser in Der Fraynd, May 1905",
    "keys": [
     "יו. מסניק"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": null
   },
   {
    "id": "ppl:masertsug-1910",
@@ -1531,7 +1814,8 @@
    "desc": "person named in Unzer Leben, Mar 1910",
    "keys": [
     "מסרצוג"
-   ]
+   ],
+   "qid": null
   },
   {
    "id": "ppl:g-luria-pinsk-1910",
@@ -1540,7 +1824,8 @@
    "desc": "Zionist from Pinsk named in Unzer Leben, June 1910",
    "keys": [
     "ג. לוריא מפינסק"
-   ]
+   ],
+   "qid": null
   },
   {
    "id": "ppl:rachel-matsovich-1909",
@@ -1549,7 +1834,8 @@
    "desc": "person named in Unzer Leben news, June 1909",
    "keys": [
     "רחל מצוביץ"
-   ]
+   ],
+   "qid": null
   },
   {
    "id": "ppl:daniel-makata-1910",
@@ -1558,7 +1844,8 @@
    "desc": "person named in Unzer Leben news on Jews abroad, Nov 1910",
    "keys": [
     "דניאל מקאטה"
-   ]
+   ],
+   "qid": null
   },
   {
    "id": "ppl:makata-1904",
@@ -1567,7 +1854,8 @@
    "desc": "person named in Der Fraynd, Jul 1904",
    "keys": [
     "מקאטה"
-   ]
+   ],
+   "qid": null
   },
   {
    "id": "ppl:macdonald-1903",
@@ -1576,7 +1864,8 @@
    "desc": "person named in a London letter in Der Fraynd, Aug 1903",
    "keys": [
     "מקדונלד"
-   ]
+   ],
+   "qid": null
   },
   {
    "id": "ppl:pan-gubinet-kiev-1905",
@@ -1585,7 +1874,8 @@
    "desc": "person named in an interview on East Africa (Uganda), Mar 1905",
    "keys": [
     "פאן גובינט מקייב"
-   ]
+   ],
+   "qid": null
   },
   {
    "id": "ppl:rabinovich-of-kishinev-1906",
@@ -1594,7 +1884,8 @@
    "desc": "person named in an obituary of the censor Y. Landau, 1906",
    "keys": [
     "רבינוביץ מקישינב"
-   ]
+   ],
+   "qid": null
   },
   {
    "id": "ppl:n-makalov-1910",
@@ -1603,7 +1894,9 @@
    "desc": "person in Warsaw local news, May 1910",
    "keys": [
     "ניקולאי מקלוב"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": null
   },
   {
    "id": "ppl:dr-l-mekler-1907",
@@ -1612,7 +1905,9 @@
    "desc": "physician murdered in Beshenkovichi, 1907",
    "keys": [
     "דר ל. מקלר"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": null
   },
   {
    "id": "ppl:i-b-margovitsky-1904",
@@ -1621,7 +1916,8 @@
    "desc": "person named in Der Fraynd, Jul 1904",
    "keys": [
     "י. ב. מרגוביצקי"
-   ]
+   ],
+   "qid": null
   },
   {
    "id": "ppl:dr-margulies-1909",
@@ -1630,7 +1926,8 @@
    "desc": "person named in Unzer Leben news, May 1909",
    "keys": [
     "דר מרגוליות"
-   ]
+   ],
+   "qid": null
   },
   {
    "id": "ppl:yechiel-margolin-1904",
@@ -1639,7 +1936,9 @@
    "desc": "advertiser in Der Fraynd, Aug 1904",
    "keys": [
     "יחיאל מרגולין"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": null
   },
   {
    "id": "ppl:margolin-1904",
@@ -1648,7 +1947,8 @@
    "desc": "person named in Der Fraynd, Oct 1904",
    "keys": [
     "דר מרגלין"
-   ]
+   ],
+   "qid": null
   },
   {
    "id": "ppl:grigory-mikhailovich-margulis-1903",
@@ -1657,7 +1957,8 @@
    "desc": "person named in a satirical letter on the Odessa Society for the Promotion of Culture, 1903",
    "keys": [
     "גרגורי מיכאילוביץ מרגלית"
-   ]
+   ],
+   "qid": null
   },
   {
    "id": "ppl:rebbe-of-rozhishche-1904",
@@ -1667,7 +1968,8 @@
    "keys": [
     "אדמור מרוזישצב"
    ],
-   "kind": "hasidic rebbe"
+   "kind": "hasidic rebbe",
+   "qid": null
   },
   {
    "id": "ppl:merzhevsky-1903",
@@ -1676,7 +1978,8 @@
    "desc": "person named in Der Fraynd, Sep 1903",
    "keys": [
     "מרזבסקי"
-   ]
+   ],
+   "qid": null
   },
   {
    "id": "ppl:marchinger-1909",
@@ -1685,7 +1988,8 @@
    "desc": "person named in Unzer Leben, Feb 1909",
    "keys": [
     "מרטשינגר"
-   ]
+   ],
+   "qid": null
   },
   {
    "id": "ppl:asher-merlink-1910",
@@ -1694,7 +1998,8 @@
    "desc": "person named in Der Fraynd Russian-Jewish news, Oct 1910",
    "keys": [
     "אשר מרלינק"
-   ]
+   ],
+   "qid": null
   },
   {
    "id": "ppl:marno-1903",
@@ -1703,7 +2008,9 @@
    "desc": "speaker at the Mizrachi conference in Lida, 1903",
    "keys": [
     "מרנו"
-   ]
+   ],
+   "qid_auto": "Q87988",
+   "qid": null
   },
   {
    "id": "ppl:marchen-1907",
@@ -1712,7 +2019,8 @@
    "desc": "person named in Der Fraynd, Sep 1907",
    "keys": [
     "מר מרצן"
-   ]
+   ],
+   "qid": null
   },
   {
    "id": "ppl:s-markovich-1903",
@@ -1721,7 +2029,8 @@
    "desc": "person named in Der Fraynd, Jun 1903",
    "keys": [
     "ס. מרקוביץ"
-   ]
+   ],
+   "qid": null
   },
   {
    "id": "ppl:rudolf-marcuse-1908",
@@ -1730,7 +2039,8 @@
    "desc": "person named in Unzer Leben, Dec 1908",
    "keys": [
     "רודולף מרקוזה"
-   ]
+   ],
+   "qid": null
   },
   {
    "id": "ppl:bertha-marcus-1910",
@@ -1739,7 +2049,9 @@
    "desc": "Zionist woman in Florence, friend of Herzl (d. 1910)",
    "keys": [
     "ברטה מרקוס"
-   ]
+   ],
+   "qid_auto": "Q105363719",
+   "qid": null
   },
   {
    "id": "ppl:tobias-marcus-1910",
@@ -1748,7 +2060,9 @@
    "desc": "husband of Bertha Marcus, friend of Herzl",
    "keys": [
     "טוביאס מרקוס"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": null
   },
   {
    "id": "ppl:mr-marcus-1905",
@@ -1757,7 +2071,8 @@
    "desc": "person named in Prof. Kaiser's Uganda expedition report, 1905",
    "keys": [
     "מר מרקוס"
-   ]
+   ],
+   "qid": null
   },
   {
    "id": "ppl:marcus-1905",
@@ -1766,7 +2081,8 @@
    "desc": "person named in an interview on East Africa (Uganda), Mar 1905",
    "keys": [
     "מרקוס"
-   ]
+   ],
+   "qid": null
   },
   {
    "id": "ppl:moshukhachov-1910",
@@ -1775,7 +2091,8 @@
    "desc": "person named in Unzer Leben, Nov 1910",
    "keys": [
     "משוחצב"
-   ]
+   ],
+   "qid": null
   },
   {
    "id": "ppl:ch-meshurnovich-1907",
@@ -1784,7 +2101,8 @@
    "desc": "person named in Der Fraynd, Jul 1907",
    "keys": [
     "רב ח. משורנוביץ"
-   ]
+   ],
+   "qid": null
   },
   {
    "id": "ppl:dora-moshkovich-1910",
@@ -1793,7 +2111,9 @@
    "desc": "person in family announcements in Unzer Leben, Jan 1910",
    "keys": [
     "דורה משקוביץ"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": null
   },
   {
    "id": "ppl:m-k-n-1903",
@@ -1802,7 +2122,9 @@
    "desc": "correspondent signature in Der Fraynd, Jan 1903",
    "keys": [
     "מ. ק ן"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": null
   },
   {
    "id": "ppl:prof-naumenko-1908",
@@ -1812,7 +2134,8 @@
    "keys": [
     "פרופסור נאומנקו"
    ],
-   "country": "pl:russian-empire"
+   "country": "pl:russian-empire",
+   "qid": null
   },
   {
    "id": "ppl:dr-s-natmliev-1909",
@@ -1821,7 +2144,9 @@
    "desc": "author of a memoir of Cesare Lombroso in Haynt, 1909",
    "keys": [
     "דר ס. נאטמליעב"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": null
   },
   {
    "id": "ppl:naidich-1910",
@@ -1830,7 +2155,9 @@
    "desc": "advertiser in Unzer Leben, July 1910",
    "keys": [
     "נאידיץ"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": null
   },
   {
    "id": "ppl:naiman-1903",
@@ -1839,7 +2166,9 @@
    "desc": "participant in the 1903 assembly of Palestinian Jewry (Zikhron Ya'akov)",
    "keys": [
     "נאימן"
-   ]
+   ],
+   "qid_auto": "Q45594565",
+   "qid": null
   },
   {
    "id": "ppl:albert-namanson-1910",
@@ -1848,7 +2177,8 @@
    "desc": "person named in Haynt, Sep 1910",
    "keys": [
     "דר אלברט נאמאנזאהן"
-   ]
+   ],
+   "qid": null
   },
   {
    "id": "ppl:dr-j-neumann-1903",
@@ -1860,7 +2190,9 @@
     "דר י. נאמען",
     "דר נימן"
    ],
-   "kind": "physician"
+   "kind": "physician",
+   "qid_auto": null,
+   "qid": null
   },
   {
    "id": "ppl:novomisky-1909",
@@ -1869,7 +2201,8 @@
    "desc": "person named in Haynt, Dec 1909",
    "keys": [
     "נבומיסקי"
-   ]
+   ],
+   "qid": null
   },
   {
    "id": "ppl:musa-nagiyev",
@@ -1879,7 +2212,9 @@
    "keys": [
     "מוסא נגייב"
    ],
-   "country": "pl:russian-empire"
+   "country": "pl:russian-empire",
+   "qid_auto": "Q4311562",
+   "qid": "Q4311562"
   },
   {
    "id": "ppl:neumark-1904",
@@ -1888,7 +2223,8 @@
    "desc": "person named in Der Fraynd, Jan 1904",
    "keys": [
     "דר נוימרק"
-   ]
+   ],
+   "qid": null
   },
   {
    "id": "ppl:noldsamer-1904",
@@ -1897,7 +2233,8 @@
    "desc": "person named in Der Fraynd, Jul 1904",
    "keys": [
     "דר נולדזמר"
-   ]
+   ],
+   "qid": null
   },
   {
    "id": "ppl:nolt-1909",
@@ -1906,7 +2243,8 @@
    "desc": "person named in Haynt, Dec 1909",
    "keys": [
     "דר נולט"
-   ]
+   ],
+   "qid": null
   },
   {
    "id": "ppl:pierre-nord-alexis",
@@ -1917,7 +2255,9 @@
     "אלכסיס נורד"
    ],
    "role": "נשיא האיטי",
-   "kind": "president"
+   "kind": "president",
+   "qid_auto": "Q886447",
+   "qid": "Q886447"
   },
   {
    "id": "ppl:n-nathan-1907",
@@ -1926,7 +2266,8 @@
    "desc": "person named in Der Fraynd, Jul 1907",
    "keys": [
     "נ. נטהן"
-   ]
+   ],
+   "qid": null
   },
   {
    "id": "ppl:natanson-satire-1903",
@@ -1935,7 +2276,9 @@
    "desc": "name in a satire on the antisemitic press, Der Fraynd, Jan 1903",
    "keys": [
     "נטנזון"
-   ]
+   ],
+   "qid_auto": "Q27940975",
+   "qid": null
   },
   {
    "id": "ppl:dr-niederman-1909",
@@ -1944,7 +2287,9 @@
    "desc": "chief rabbi named at Oskar Marmorek's funeral in Vienna, 1909",
    "keys": [
     "רב הראשי דר נידרמן"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": null
   },
   {
    "id": "ppl:neishul-1903",
@@ -1953,7 +2298,8 @@
    "desc": "person named in Der Fraynd, Aug 1903",
    "keys": [
     "נייַשול"
-   ]
+   ],
+   "qid": null
   },
   {
    "id": "ppl:neigler-1905",
@@ -1962,7 +2308,8 @@
    "desc": "person named in Der Fraynd, Mar 1905",
    "keys": [
     "נייגלר"
-   ]
+   ],
+   "qid": null
   },
   {
    "id": "ppl:yehoshua-neuhaus-1910",
@@ -1971,7 +2318,9 @@
    "desc": "advertiser in Haynt, Jan 1910",
    "keys": [
     "יהושע נייהויז"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": null
   },
   {
    "id": "ppl:neitan-1904",
@@ -1980,7 +2329,8 @@
    "desc": "person named in Der Fraynd, May 1904",
    "keys": [
     "נייטאן"
-   ]
+   ],
+   "qid": null
   },
   {
    "id": "ppl:isaac-nissenbaum",
@@ -1993,7 +2343,9 @@
     "ניסנבוים"
    ],
    "role": "דרשן ומנהיג המזרחי",
-   "country": "pl:russian-empire"
+   "country": "pl:russian-empire",
+   "qid_auto": null,
+   "qid": "Q12408268"
   },
   {
    "id": "ppl:a-niman-1903",
@@ -2002,7 +2354,8 @@
    "desc": "person named in Der Fraynd, Mar 1903",
    "keys": [
     "א. נימאן"
-   ]
+   ],
+   "qid": null
   },
   {
    "id": "ppl:avraham-manas-neiman-1910",
@@ -2011,7 +2364,9 @@
    "desc": "person in family announcements in Unzer Leben, Jan 1910",
    "keys": [
     "אברהם מנס נימן"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": null
   },
   {
    "id": "ppl:israel-neiman-1910",
@@ -2020,7 +2375,8 @@
    "desc": "person named in Unzer Leben telegrams, July 1910",
    "keys": [
     "ישראל נימן"
-   ]
+   ],
+   "qid": null
   },
   {
    "id": "ppl:nimenbaum-1909",
@@ -2029,7 +2385,8 @@
    "desc": "person named in Haynt, Apr 1909",
    "keys": [
     "נימנבוים"
-   ]
+   ],
+   "qid": null
   },
   {
    "id": "ppl:efraim-neimark-1904",
@@ -2038,7 +2395,8 @@
    "desc": "person named in Der Fraynd provincial news (Zhitomir), Aug 1904",
    "keys": [
     "אפרים נימרק"
-   ]
+   ],
+   "qid": null
   },
   {
    "id": "ppl:z-nitskes-1908",
@@ -2047,7 +2405,8 @@
    "desc": "person named in Unzer Leben, Jul 1908",
    "keys": [
     "ז. ניצקס"
-   ]
+   ],
+   "qid": null
   },
   {
    "id": "ppl:a-nishul-1910",
@@ -2056,7 +2415,8 @@
    "desc": "person named in Unzer Leben, May 1910",
    "keys": [
     "א. נישול"
-   ]
+   ],
+   "qid": null
   },
   {
    "id": "ppl:v-nitamin-1903",
@@ -2065,7 +2425,9 @@
    "desc": "author of a letter to the editor of Der Fraynd, July 1903",
    "keys": [
     "ו. ניתאמין"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": null
   },
   {
    "id": "ppl:l-nemirovsky-1904",
@@ -2074,7 +2436,8 @@
    "desc": "person named in Der Fraynd, Sep 1904",
    "keys": [
     "ל. נמירובסקי"
-   ]
+   ],
+   "qid": null
   },
   {
    "id": "ppl:henpris-1903",
@@ -2083,7 +2446,8 @@
    "desc": "person named in Der Fraynd, Aug 1903",
    "keys": [
     "נפריס"
-   ]
+   ],
+   "qid": null
   },
   {
    "id": "ppl:neroslavska-1908",
@@ -2092,7 +2456,8 @@
    "desc": "person named in Unzer Leben, Nov 1908",
    "keys": [
     "נרוסלבסקה"
-   ]
+   ],
+   "qid": null
   },
   {
    "id": "ppl:ben-neriah-1903",
@@ -2101,7 +2466,8 @@
    "desc": "person named in a report on the Sixth Zionist Congress, 1903",
    "keys": [
     "בן נריה"
-   ]
+   ],
+   "qid": null
   },
   {
    "id": "ppl:nathan-1907",
@@ -2110,7 +2476,8 @@
    "desc": "person named in Unzer Leben, Jul 1907",
    "keys": [
     "נתן"
-   ]
+   ],
+   "qid": null
   },
   {
    "id": "ppl:natanson-bialystok-1903",
@@ -2119,7 +2486,8 @@
    "desc": "person named in Der Fraynd provincial letters, Feb 1903",
    "keys": [
     "נתנזון"
-   ]
+   ],
+   "qid": null
   },
   {
    "id": "ppl:n-s-1905",
@@ -2128,7 +2496,9 @@
    "desc": "writer in HaTsefira cited in Der Fraynd, Sept 1905",
    "keys": [
     "נ. ס."
-   ]
+   ],
+   "qid_auto": null,
+   "qid": null
   },
   {
    "id": "ppl:alp-sagen-1909",
@@ -2137,7 +2507,8 @@
    "desc": "person named in Der Fraynd, Jul 1909",
    "keys": [
     "אלפ סאגען"
-   ]
+   ],
+   "qid": null
   },
   {
    "id": "ppl:david-sava-1903",
@@ -2146,7 +2517,9 @@
    "desc": "Warsaw publisher of Ch. Y. Buchbinder's pamphlet Uganda, 1903",
    "keys": [
     "דוד סאוואַ"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": null
   },
   {
    "id": "ppl:grzegorz-sawatiuk-1908",
@@ -2155,7 +2528,8 @@
    "desc": "person named in Unzer Leben, Oct 1908",
    "keys": [
     "גרגוז סאוואטיוק"
-   ]
+   ],
+   "qid": null
   },
   {
    "id": "ppl:savin-1908",
@@ -2164,7 +2538,8 @@
    "desc": "person named in Unzer Leben, Sep 1908",
    "keys": [
     "סאווין"
-   ]
+   ],
+   "qid": null
   },
   {
    "id": "ppl:andrei-sayan-1903",
@@ -2173,7 +2548,8 @@
    "desc": "person named in Der Fraynd, Oct 1903",
    "keys": [
     "אנדריי סאיאן"
-   ]
+   ],
+   "qid": null
   },
   {
    "id": "ppl:husayn-ibn-salir-1904",
@@ -2182,7 +2558,8 @@
    "desc": "person named in an article on the Jews of Afghanistan, 1904",
    "keys": [
     "חוסיין אבן סאליר"
-   ]
+   ],
+   "qid": null
   },
   {
    "id": "ppl:g-sanders-montreal-1903",
@@ -2192,7 +2569,9 @@
    "keys": [
     "ג. סאנדערס",
     "ג. סנדרס"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": null
   },
   {
    "id": "ppl:shmuel-soskin-1904",
@@ -2201,7 +2580,8 @@
    "desc": "person named in Der Fraynd Russian-Jewish news, Oct 1904",
    "keys": [
     "שמואל סאסקין"
-   ]
+   ],
+   "qid": null
   },
   {
    "id": "ppl:sapotskin-1903",
@@ -2210,7 +2590,8 @@
    "desc": "person named in Der Fraynd, Mar 1903",
    "keys": [
     "סאפוצקין"
-   ]
+   ],
+   "qid": null
   },
   {
    "id": "ppl:sakker-1903",
@@ -2220,7 +2601,8 @@
    "keys": [
     "מר סאקר",
     "סאקר"
-   ]
+   ],
+   "qid": null
   },
   {
    "id": "ppl:saran-1904",
@@ -2229,7 +2611,8 @@
    "desc": "person named in an article on Herzl's play Wilddiebe in Warsaw, 1904",
    "keys": [
     "סאראן"
-   ]
+   ],
+   "qid": null
   },
   {
    "id": "ppl:dr-sgiya-1903",
@@ -2238,7 +2621,9 @@
    "desc": "participant in the 1903 assembly of Palestinian Jewry (Zikhron Ya'akov)",
    "keys": [
     "דר סגיה"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": null
   },
   {
    "id": "ppl:a-segal-1903",
@@ -2247,7 +2632,9 @@
    "desc": "young Hebrew writer from Odessa who died in Vienna, Feb 1903",
    "keys": [
     "א. סגל"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": null
   },
   {
    "id": "ppl:a-i-sviyadoshch-1903",
@@ -2258,7 +2645,9 @@
     "א. י. סוויאדאשץ",
     "א. י. סוויאדושץ",
     "א. י. סויראשץ"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": null
   },
   {
    "id": "ppl:reb-leyzer-svishch-1903",
@@ -2267,7 +2656,8 @@
    "desc": "person named in a satirical column in Der Fraynd, Apr 1903",
    "keys": [
     "ר ליזר סוויטש"
-   ]
+   ],
+   "qid": null
   },
   {
    "id": "ppl:sazonovich-1907",
@@ -2276,7 +2666,8 @@
    "desc": "person named in Der Fraynd, May 1907",
    "keys": [
     "סוזנוביץ"
-   ]
+   ],
+   "qid": null
   },
   {
    "id": "ppl:sukhanov-1908",
@@ -2285,7 +2676,8 @@
    "desc": "person named in Haynt, Aug 1908",
    "keys": [
     "סוחנוב"
-   ]
+   ],
+   "qid": null
   },
   {
    "id": "ppl:sukharev-1903",
@@ -2294,7 +2686,8 @@
    "desc": "person named in Der Fraynd, May 1903",
    "keys": [
     "סוחרוב"
-   ]
+   ],
+   "qid": null
   },
   {
    "id": "ppl:efraim-fishel-soyka-1908",
@@ -2303,7 +2696,9 @@
    "desc": "New Year greeting advertiser in Unzer Leben, Sept 1908",
    "keys": [
     "אפרים פישל סויקא"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": null
   },
   {
    "id": "ppl:kh-solovei-1904",
@@ -2312,7 +2707,9 @@
    "desc": "advertiser in Der Fraynd, Aug 1904",
    "keys": [
     "ח. סולוביי"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": null
   },
   {
    "id": "ppl:dr-soloveitchik-warsaw-1903",
@@ -2324,7 +2721,9 @@
     "דר סלוביציק",
     "דר סלוויישיק"
    ],
-   "kind": "physician"
+   "kind": "physician",
+   "qid_auto": null,
+   "qid": null
   },
   {
    "id": "ppl:dr-jacob-sohn-1903",
@@ -2333,7 +2732,9 @@
    "desc": "delegate named at the Sixth Zionist Congress, 1903",
    "keys": [
     "דר יעקב סון"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": null
   },
   {
    "id": "ppl:susman-1909",
@@ -2342,7 +2743,8 @@
    "desc": "person named in Unzer Leben, Feb 1909",
    "keys": [
     "סוסמן"
-   ]
+   ],
+   "qid": null
   },
   {
    "id": "ppl:moshe-chaim-sofer-1904",
@@ -2351,7 +2753,8 @@
    "desc": "person named in Der Fraynd Russian-Jewish news, Oct 1904",
    "keys": [
     "משה חיים סופר"
-   ]
+   ],
+   "qid": null
   },
   {
    "id": "ppl:kh-suramin-1903",
@@ -2360,7 +2763,8 @@
    "desc": "person named in Der Fraynd provincial news, Jan 1903",
    "keys": [
     "ח. סוראמין"
-   ]
+   ],
+   "qid": null
   },
   {
    "id": "ppl:m-stavsky-1909",
@@ -2369,7 +2773,9 @@
    "desc": "author of Warsaw street sketches in Haynt, 1909",
    "keys": [
     "מ. סטבסקי"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": null
   },
   {
    "id": "ppl:stilauer-1908",
@@ -2378,7 +2784,8 @@
    "desc": "person named in Unzer Leben, Sep 1908",
    "keys": [
     "סטילאוור"
-   ]
+   ],
+   "qid": null
   },
   {
    "id": "ppl:stepanov-kovno-1909",
@@ -2387,7 +2794,9 @@
    "desc": "chairman of the Kovno council of sworn attorneys, 1909",
    "keys": [
     "סטפנוב"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": null
   },
   {
    "id": "ppl:stephenson-1903",
@@ -2396,7 +2805,9 @@
    "desc": "name cited in a satirical Uganda column, Oct 1903",
    "keys": [
     "סטפנסון"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": null
   },
   {
    "id": "ppl:chaim-ben-david-struck-1903",
@@ -2405,7 +2816,8 @@
    "desc": "person named in a Warsaw letter in Der Fraynd, Mar 1903",
    "keys": [
     "חיים בן דוד סטרוק"
-   ]
+   ],
+   "qid": null
   },
   {
    "id": "ppl:simon-1904",
@@ -2414,7 +2826,8 @@
    "desc": "person named in Der Fraynd, Jul 1904",
    "keys": [
     "סיימון"
-   ]
+   ],
+   "qid": null
   },
   {
    "id": "ppl:martin-simon-1904",
@@ -2423,7 +2836,8 @@
    "desc": "person named in Der Fraynd, May 1904",
    "keys": [
     "מרטין סימון"
-   ]
+   ],
+   "qid": null
   },
   {
    "id": "ppl:simmons-1910",
@@ -2432,7 +2846,8 @@
    "desc": "person named in Unzer Leben, Mar 1910",
    "keys": [
     "מר סימונס"
-   ]
+   ],
+   "qid": null
   },
   {
    "id": "ppl:siman-1909",
@@ -2441,7 +2856,8 @@
    "desc": "person named in Haynt, Dec 1909",
    "keys": [
     "דר סימן"
-   ]
+   ],
+   "qid": null
   },
   {
    "id": "ppl:sinadino-1908",
@@ -2450,7 +2866,8 @@
    "desc": "person named in Unzer Leben, May 1908",
    "keys": [
     "סינדינה"
-   ]
+   ],
+   "qid": null
   },
   {
    "id": "ppl:sichinsky-1909",
@@ -2459,7 +2876,8 @@
    "desc": "person named in Unzer Leben, Jun 1909",
    "keys": [
     "סיצינסקי"
-   ]
+   ],
+   "qid": null
   },
   {
    "id": "ppl:sirata-1903",
@@ -2468,7 +2886,8 @@
    "desc": "person named in Der Fraynd, Mar 1903",
    "keys": [
     "סיראטה"
-   ]
+   ],
+   "qid": null
   },
   {
    "id": "ppl:slonimsky-1904",
@@ -2477,7 +2896,8 @@
    "desc": "person named in Der Fraynd, Aug 1904",
    "keys": [
     "סלונימסקי"
-   ]
+   ],
+   "qid": null
   },
   {
    "id": "ppl:d-b-slutsky-1909",
@@ -2486,7 +2906,9 @@
    "desc": "Yiddish short-story writer in Der Fraynd, 1909",
    "keys": [
     "ד. ב. סלוצקי"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": null
   },
   {
    "id": "ppl:slutsky-1903",
@@ -2495,7 +2917,8 @@
    "desc": "person named in Der Fraynd, Jul 1903",
    "keys": [
     "דר סלוצקי"
-   ]
+   ],
+   "qid": null
   },
   {
    "id": "ppl:zalman-slutsky-1908",
@@ -2504,7 +2927,8 @@
    "desc": "person named in Der Fraynd, Jan 1908",
    "keys": [
     "רב זלמן סלוצקי"
-   ]
+   ],
+   "qid": null
   },
   {
    "id": "ppl:timum-saltovsky-1908",
@@ -2513,7 +2937,8 @@
    "desc": "person named in Unzer Leben, Jun 1908",
    "keys": [
     "טימום סלטובסקי"
-   ]
+   ],
+   "qid": null
   },
   {
    "id": "ppl:m-salomon-1903",
@@ -2522,7 +2947,9 @@
    "desc": "advertiser in Der Fraynd, Apr 1903",
    "keys": [
     "מ. סליומון"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": null
   },
   {
    "id": "ppl:samsam-salmank-1909",
@@ -2531,7 +2958,8 @@
    "desc": "person named in Haynt latest news, Apr 1909",
    "keys": [
     "סמסם סלמאנק"
-   ]
+   ],
+   "qid": null
   },
   {
    "id": "ppl:david-sledz-1908",
@@ -2540,7 +2968,9 @@
    "desc": "donor in a list of contributions in Unzer Leben, Sept 1908",
    "keys": [
     "דוד סלעדז"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": null
   },
   {
    "id": "ppl:selerlsky-1908",
@@ -2549,7 +2979,8 @@
    "desc": "person named in Haynt, Sep 1908",
    "keys": [
     "סלרלסקי"
-   ]
+   ],
+   "qid": null
   },
   {
    "id": "ppl:samuel-1904",
@@ -2558,7 +2989,8 @@
    "desc": "person named in Der Fraynd, Nov 1904",
    "keys": [
     "דר סמואל"
-   ]
+   ],
+   "qid": null
   },
   {
    "id": "ppl:samton-1904",
@@ -2567,7 +2999,8 @@
    "desc": "person named in Der Fraynd, Jul 1904",
    "keys": [
     "סמטון"
-   ]
+   ],
+   "qid": null
   },
   {
    "id": "ppl:samir-1909",
@@ -2576,7 +3009,8 @@
    "desc": "person named in Haynt, Dec 1909",
    "keys": [
     "דר סמיר"
-   ]
+   ],
+   "qid": null
   },
   {
    "id": "ppl:smam-1904",
@@ -2585,7 +3019,8 @@
    "desc": "person named in Der Fraynd Russian-Jewish news, Nov 1904",
    "keys": [
     "סמם"
-   ]
+   ],
+   "qid": null
   },
   {
    "id": "ppl:samarov-1909",
@@ -2594,7 +3029,8 @@
    "desc": "person named in Unzer Leben, Jan 1909",
    "keys": [
     "סמרוב"
-   ]
+   ],
+   "qid": null
   },
   {
    "id": "ppl:sangursky-1903",
@@ -2603,7 +3039,8 @@
    "desc": "person named in Der Fraynd, Jan 1903",
    "keys": [
     "סנגורסקי"
-   ]
+   ],
+   "qid": null
   },
   {
    "id": "ppl:itzki-speritsie-1909",
@@ -2612,7 +3049,8 @@
    "desc": "person named in Der Fraynd, Jan 1909",
    "keys": [
     "איצקי ספריצה"
-   ]
+   ],
+   "qid": null
   },
   {
    "id": "ppl:sprashinsky-1904",
@@ -2621,7 +3059,8 @@
    "desc": "person named in Der Fraynd, Jul 1904",
    "keys": [
     "דר ספרשינסקי"
-   ]
+   ],
+   "qid": null
   },
   {
    "id": "ppl:skariatin-1908",
@@ -2630,7 +3069,8 @@
    "desc": "person named in Haynt, Oct 1908",
    "keys": [
     "סקאריאטין"
-   ]
+   ],
+   "qid": null
   },
   {
    "id": "ppl:skinner-1904",
@@ -2639,7 +3079,8 @@
    "desc": "person named in Der Fraynd, Jan 1904",
    "keys": [
     "מר סקינר"
-   ]
+   ],
+   "qid": null
   },
   {
    "id": "ppl:sklovsky-1904",
@@ -2648,7 +3089,8 @@
    "desc": "person named in Der Fraynd, Jan 1904",
    "keys": [
     "דר סקלובסקי"
-   ]
+   ],
+   "qid": null
   },
   {
    "id": "ppl:z-sh-srebrek-1903",
@@ -2658,7 +3100,9 @@
    "keys": [
     "ז. ש. סרבּרסקי",
     "ז. ש. סרברק"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": null
   },
   {
    "id": "ppl:yosef-sarniak-1904",
@@ -2667,7 +3111,8 @@
    "desc": "person named in Der Fraynd Russian-Jewish news, Oct 1904",
    "keys": [
     "יוסף סרניאק"
-   ]
+   ],
+   "qid": null
   },
   {
    "id": "ppl:isser-the-wagoner-1903",
@@ -2676,7 +3121,8 @@
    "desc": "person named in Der Fraynd provincial news, Jan 1903",
    "keys": [
     "איסר בעל עגלה"
-   ]
+   ],
+   "qid": null
   },
   {
    "id": "ppl:egem-1904",
@@ -2685,7 +3131,9 @@
    "desc": "speaker at a Herzl memorial in Vienna, July 1904",
    "keys": [
     "עגעם"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": null
   },
   {
    "id": "ppl:rudi-elin-1910",
@@ -2694,7 +3142,8 @@
    "desc": "person named in Der Moment, Dec 1910",
    "keys": [
     "רודי עלין"
-   ]
+   ],
+   "qid": null
   },
   {
    "id": "ppl:m-ender-1909",
@@ -2703,7 +3152,9 @@
    "desc": "factory owner near Piotrków whose manager was robbed, June 1909",
    "keys": [
     "מ. ענדער"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": null
   },
   {
    "id": "ppl:efron-1903",
@@ -2712,7 +3163,8 @@
    "desc": "person named in a letter from Libau, Feb 1903",
    "keys": [
     "עפרון"
-   ]
+   ],
+   "qid": null
   },
   {
    "id": "ppl:eliezer-epstein-1903",
@@ -2721,7 +3173,8 @@
    "desc": "person named in Der Fraynd provincial news (Białystok), Feb 1903",
    "keys": [
     "אליעזר עפשטיין"
-   ]
+   ],
+   "qid": null
   },
   {
    "id": "ppl:dov-ber-epstein-1903",
@@ -2730,7 +3183,8 @@
    "desc": "person named in Der Fraynd provincial news, Jan 1903",
    "keys": [
     "דובער עפשטיין"
-   ]
+   ],
+   "qid": null
   },
   {
    "id": "ppl:tsipora-epstein-1910",
@@ -2739,7 +3193,9 @@
    "desc": "donor in a list of contributions in Unzer Leben, Oct 1910",
    "keys": [
     "צפורה עפשטיין"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": null
   },
   {
    "id": "ppl:yitzhak-erter-1904",
@@ -2749,7 +3205,9 @@
    "keys": [
     "יצחק ערטער",
     "יצחק ערטר"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": null
   },
   {
    "id": "ppl:i-ehrlich-1906",
@@ -2758,7 +3216,8 @@
    "desc": "person named in Der Fraynd, May 1906",
    "keys": [
     "י. ערליך"
-   ]
+   ],
+   "qid": null
   },
   {
    "id": "ppl:a-ehrenberg-1910",
@@ -2767,7 +3226,8 @@
    "desc": "person named in Unzer Leben, May 1910",
    "keys": [
     "א. ערנברג"
-   ]
+   ],
+   "qid": null
   },
   {
    "id": "ppl:pavlovich-1903",
@@ -2776,7 +3236,8 @@
    "desc": "person named in Der Fraynd, Oct 1903",
    "keys": [
     "פאולוביץ"
-   ]
+   ],
+   "qid": null
   },
   {
    "id": "ppl:regina-pavlovna-character",
@@ -2786,7 +3247,8 @@
    "keys": [
     "רגינה פאולובנה"
    ],
-   "kind": "fictional character"
+   "kind": "fictional character",
+   "qid": null
   },
   {
    "id": "ppl:a-paulishevsky-1909",
@@ -2795,7 +3257,9 @@
    "desc": "participant in the Zionist Greater Actions Committee meeting in Cologne, 1909",
    "keys": [
     "א. פאולישעווסקי"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": null
   },
   {
    "id": "ppl:pavlenkov-1907",
@@ -2804,7 +3268,8 @@
    "desc": "person named in Der Fraynd, Aug 1907",
    "keys": [
     "פאולנקוב"
-   ]
+   ],
+   "qid": null
   },
   {
    "id": "ppl:leah-rivka-palar-1908",
@@ -2813,7 +3278,9 @@
    "desc": "donor in a list of contributions in Unzer Leben, Sept 1908",
    "keys": [
     "לאה רבקה פאלאר"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": null
   },
   {
    "id": "ppl:e-a-pass-1904",
@@ -2822,7 +3289,9 @@
    "desc": "advertiser in Der Fraynd, Aug 1904",
    "keys": [
     "א. א. פאס"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": null
   },
   {
    "id": "ppl:popov-1908",
@@ -2831,7 +3300,9 @@
    "desc": "man who assaulted Pavel Milyukov, 1908",
    "keys": [
     "פאפוב"
-   ]
+   ],
+   "qid_auto": "Q1990021",
+   "qid": null
   },
   {
    "id": "ppl:elias-pasha-1909",
@@ -2841,7 +3312,8 @@
    "keys": [
     "אליאס פאשא"
    ],
-   "country": "pl:ottoman-empire"
+   "country": "pl:ottoman-empire",
+   "qid": null
   },
   {
    "id": "ppl:osman-zhit-pasha-1908",
@@ -2851,7 +3323,9 @@
    "keys": [
     "עותמאן זיט פאשא"
    ],
-   "country": "pl:ottoman-empire"
+   "country": "pl:ottoman-empire",
+   "qid_auto": null,
+   "qid": null
   },
   {
    "id": "ppl:parerevsky-1903",
@@ -2860,7 +3334,8 @@
    "desc": "person named in Der Fraynd, Sep 1903",
    "keys": [
     "פדרבסקי"
-   ]
+   ],
+   "qid": null
   },
   {
    "id": "ppl:infante-don-pedro-1908",
@@ -2869,7 +3344,9 @@
    "desc": "Spanish infante honoured at Tsarskoye Selo, May 1908",
    "keys": [
     "דון פדרו"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": null
   },
   {
    "id": "ppl:dr-n-federman-1908",
@@ -2878,7 +3355,8 @@
    "desc": "person named in a Berlin letter in Unzer Leben, July 1908",
    "keys": [
     "דר נ. פדרמן"
-   ]
+   ],
+   "qid": null
   },
   {
    "id": "ppl:m-j-fogel-1905",
@@ -2887,7 +3365,9 @@
    "desc": "advertiser in Der Fraynd, Jan 1905",
    "keys": [
     "מ. פוגל"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": null
   },
   {
    "id": "ppl:dr-vogelson-1903",
@@ -2896,7 +3376,8 @@
    "desc": "person named in Der Fraynd provincial news, Feb 1903",
    "keys": [
     "דר פוגלזון"
-   ]
+   ],
+   "qid": null
   },
   {
    "id": "ppl:dr-vogelstein-1910",
@@ -2905,7 +3386,8 @@
    "desc": "person named in Unzer Leben telegrams, July 1910",
    "keys": [
     "דר פוגלשטיין"
-   ]
+   ],
+   "qid": null
   },
   {
    "id": "ppl:david-podolsky-1904",
@@ -2914,7 +3396,8 @@
    "desc": "person named in reports on Herzl memorials, July 1904",
    "keys": [
     "דוד פודולסקי"
-   ]
+   ],
+   "qid": null
   },
   {
    "id": "ppl:samuel-abraham-poznanski",
@@ -2928,7 +3411,9 @@
     "דר פוזנסקי"
    ],
    "role": "דרשן בית הכנסת הגדול בוורשה",
-   "country": "pl:russian-empire"
+   "country": "pl:russian-empire",
+   "qid_auto": "Q2355571",
+   "qid": "Q2355571"
   },
   {
    "id": "ppl:henryk-pulawski-1909",
@@ -2937,7 +3422,9 @@
    "desc": "person in announcements in Unzer Leben, June 1909",
    "keys": [
     "נריק פולבסקי"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": null
   },
   {
    "id": "ppl:rabbi-of-poltava-1903",
@@ -2946,7 +3433,8 @@
    "desc": "rabbi of Poltava named in Der Fraynd, Feb 1903",
    "keys": [
     "רב פולטבה"
-   ]
+   ],
+   "qid": null
   },
   {
    "id": "ppl:dr-m-s-paley-1903",
@@ -2955,7 +3443,8 @@
    "desc": "person named in Der Fraynd provincial news, Feb 1903",
    "keys": [
     "דר מ. ס. פולי"
-   ]
+   ],
+   "qid": null
   },
   {
    "id": "ppl:bentsion-poliak-1904",
@@ -2964,7 +3453,8 @@
    "desc": "person named in Der Fraynd Russian-Jewish news, Oct 1904",
    "keys": [
     "בנציון פוליאק"
-   ]
+   ],
+   "qid": null
   },
   {
    "id": "ppl:s-poliak-1903",
@@ -2973,7 +3463,8 @@
    "desc": "person named in Der Fraynd, Apr 1903",
    "keys": [
     "ס. פוליאק"
-   ]
+   ],
+   "qid": null
   },
   {
    "id": "ppl:eliezer-poliakov-1910",
@@ -2982,7 +3473,8 @@
    "desc": "person named in Unzer Leben, June 1910",
    "keys": [
     "אליעזר פוליאקוב"
-   ]
+   ],
+   "qid": null
   },
   {
    "id": "ppl:lazar-poliakov",
@@ -2992,7 +3484,9 @@
    "keys": [
     "לאזאר פוליאקוב"
    ],
-   "country": "pl:russian-empire"
+   "country": "pl:russian-empire",
+   "qid_auto": null,
+   "qid": null
   },
   {
    "id": "ppl:polinova-1903",
@@ -3001,7 +3495,8 @@
    "desc": "person named in Der Fraynd, Jan 1903",
    "keys": [
     "פולינובה"
-   ]
+   ],
+   "qid": null
   },
   {
    "id": "ppl:pollak-1910",
@@ -3010,7 +3505,8 @@
    "desc": "person named in Unzer Leben, Mar 1910",
    "keys": [
     "דר פולק"
-   ]
+   ],
+   "qid": null
   },
   {
    "id": "ppl:pollak-1909",
@@ -3019,7 +3515,8 @@
    "desc": "person named in Haynt, Apr 1909",
    "keys": [
     "פרופסור פולק"
-   ]
+   ],
+   "qid": null
   },
   {
    "id": "ppl:pomerantz-1903",
@@ -3028,7 +3525,8 @@
    "desc": "person named in Der Fraynd, Aug 1903",
    "keys": [
     "פומרנץ"
-   ]
+   ],
+   "qid": null
   },
   {
    "id": "ppl:sh-pomerants-1903",
@@ -3037,7 +3535,9 @@
    "desc": "advertiser in Der Fraynd, Feb 1903",
    "keys": [
     "ש. פומרנץ"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": null
   },
   {
    "id": "ppl:dr-funk-1903",
@@ -3046,7 +3546,8 @@
    "desc": "person named in a review of a Sixth Congress pamphlet, Nov 1903",
    "keys": [
     "דר פונק"
-   ]
+   ],
+   "qid": null
   },
   {
    "id": "ppl:yitzhak-funk-1903",
@@ -3055,7 +3556,9 @@
    "desc": "bookseller in Vilna advertising in Der Fraynd, 1903–1904",
    "keys": [
     "יצחק פונק"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": null
   },
   {
    "id": "ppl:avraham-funkin-1907",
@@ -3064,7 +3567,8 @@
    "desc": "person named in Der Fraynd Jewish news, July 1907",
    "keys": [
     "אברהם פונקין"
-   ]
+   ],
+   "qid": null
   },
   {
    "id": "ppl:a-poplavsky-1904",
@@ -3073,7 +3577,8 @@
    "desc": "person named in Der Fraynd, Oct 1904",
    "keys": [
     "א. פופלבסקי"
-   ]
+   ],
+   "qid": null
   },
   {
    "id": "ppl:rokhl-fur-1904",
@@ -3082,7 +3587,9 @@
    "desc": "woman seeking her husband in a Der Fraynd notice, May 1904",
    "keys": [
     "רחל פור"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": null
   },
   {
    "id": "ppl:petukhov-1909",
@@ -3091,7 +3598,8 @@
    "desc": "person named in Unzer Leben, Feb 1909",
    "keys": [
     "פטוחוב"
-   ]
+   ],
+   "qid": null
   },
   {
    "id": "ppl:yaakov-ben-leib-patman-1903",
@@ -3100,7 +3608,9 @@
    "desc": "author of a Hebrew book received by Der Fraynd, 1903",
    "keys": [
     "יעקב בן ליב פטמן"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": null
   },
   {
    "id": "ppl:p-petzhold-1909",
@@ -3109,7 +3619,8 @@
    "desc": "person named in Łódź news in Unzer Leben, June 1909",
    "keys": [
     "פ. פטצהאלד"
-   ]
+   ],
+   "qid": null
   },
   {
    "id": "ppl:voskresensky-petrov-1910",
@@ -3118,7 +3629,8 @@
    "desc": "person named in Haynt headlines, Jan 1910",
    "keys": [
     "וסקרסנסקי פטרוב"
-   ]
+   ],
+   "qid": null
   },
   {
    "id": "ppl:m-fyodorov-1909",
@@ -3127,7 +3639,8 @@
    "desc": "person named in Warsaw local news, July 1909",
    "keys": [
     "מ. פיאדורוב"
-   ]
+   ],
+   "qid": null
   },
   {
    "id": "ppl:fyodorov-1909",
@@ -3136,7 +3649,9 @@
    "desc": "person in reports on the plot to assassinate Count Witte, 1909",
    "keys": [
     "פיאדורוב"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": null
   },
   {
    "id": "ppl:nachman-piatnitsky-1908",
@@ -3145,7 +3660,9 @@
    "desc": "New Year greeting advertiser in Unzer Leben, Sept 1908",
    "keys": [
     "נחמן פיאנטניצקי"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": null
   },
   {
    "id": "ppl:l-feigin-1905",
@@ -3155,7 +3672,9 @@
    "keys": [
     "ל. פיגין",
     "ל. פייגין"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": null
   },
   {
    "id": "ppl:dr-pitlovich-1909",
@@ -3164,7 +3683,8 @@
    "desc": "person named in Unzer Leben news, May 1909",
    "keys": [
     "דר פיטלוביץ"
-   ]
+   ],
+   "qid": null
   },
   {
    "id": "ppl:yitzhak-hakohen-feigenbaum-1909",
@@ -3173,7 +3693,8 @@
    "desc": "person named in Haynt advertisements, Dec 1909",
    "keys": [
     "יצחק הכהן פייגנבוים"
-   ]
+   ],
+   "qid": null
   },
   {
    "id": "ppl:feinberg-1904",
@@ -3182,7 +3703,8 @@
    "desc": "person named in Der Fraynd, Dec 1904",
    "keys": [
     "פיינברג"
-   ]
+   ],
+   "qid": null
   },
   {
    "id": "ppl:dr-feinstein-1903",
@@ -3194,7 +3716,9 @@
     "דר פינקשטיין",
     "דר פינשטיין"
    ],
-   "kind": "physician"
+   "kind": "physician",
+   "qid_auto": null,
+   "qid": null
   },
   {
    "id": "ppl:sh-feinstein-1903",
@@ -3203,7 +3727,8 @@
    "desc": "person named in Der Fraynd, Mar 1903",
    "keys": [
     "ש. פיינשטיין"
-   ]
+   ],
+   "qid": null
   },
   {
    "id": "ppl:m-fichtenbaum-1910",
@@ -3212,7 +3737,8 @@
    "desc": "person named in Haynt, Sep 1910",
    "keys": [
     "מ. פיכטנבוים"
-   ]
+   ],
+   "qid": null
   },
   {
    "id": "ppl:roza-piliot-1910",
@@ -3221,7 +3747,9 @@
    "desc": "person in family announcements in Unzer Leben, Jan 1910",
    "keys": [
     "רוזה פיליוט"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": null
   },
   {
    "id": "ppl:martin-philippson",
@@ -3232,7 +3760,9 @@
     "פרופ פיליפסון"
    ],
    "role": "היסטוריון",
-   "country": "pl:germany"
+   "country": "pl:germany",
+   "qid_auto": "Q88704",
+   "qid": "Q88704"
   },
   {
    "id": "ppl:pyotr-pilsky",
@@ -3242,7 +3772,9 @@
    "keys": [
     "פטר פילסקי"
    ],
-   "country": "pl:russian-empire"
+   "country": "pl:russian-empire",
+   "qid_auto": null,
+   "qid": null
   },
   {
    "id": "ppl:bran-fiman-1904",
@@ -3251,7 +3783,8 @@
    "desc": "person named in an article on Herzl's play Wilddiebe in Warsaw, 1904",
    "keys": [
     "בראן פימאן"
-   ]
+   ],
+   "qid": null
   },
   {
    "id": "ppl:pin-1904",
@@ -3260,7 +3793,9 @@
    "desc": "Zionist figure pictured on Vilna notebook covers with Herzl, Nordau and Zangwill, 1904",
    "keys": [
     "פין"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": null
   },
   {
    "id": "ppl:jean-finot",
@@ -3270,7 +3805,9 @@
    "keys": [
     "זאן פינו"
    ],
-   "country": "pl:france"
+   "country": "pl:france",
+   "qid_auto": "Q10306541",
+   "qid": "Q10306541"
   },
   {
    "id": "ppl:senator-pinto-1907",
@@ -3279,7 +3816,9 @@
    "desc": "senator named at the Eighth Zionist Congress in The Hague, 1907",
    "keys": [
     "סנאטור פינטו"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": null
   },
   {
    "id": "ppl:pinye-1908",
@@ -3288,7 +3827,8 @@
    "desc": "person or character named in Unzer Leben, Mar 1908",
    "keys": [
     "פיניע"
-   ]
+   ],
+   "qid": null
   },
   {
    "id": "ppl:dr-pink-1903",
@@ -3297,7 +3837,8 @@
    "desc": "person named in Der Fraynd, Sep 1903",
    "keys": [
     "דר פינק"
-   ]
+   ],
+   "qid": null
   },
   {
    "id": "ppl:dr-pinkus-1903",
@@ -3307,7 +3848,8 @@
    "keys": [
     "דר פינקוס",
     "פינקוס"
-   ]
+   ],
+   "qid": null
   },
   {
    "id": "ppl:m-finkind-1903",
@@ -3316,7 +3858,8 @@
    "desc": "person named in Der Fraynd, Jan 1903",
    "keys": [
     "מ. פינקינד"
-   ]
+   ],
+   "qid": null
   },
   {
    "id": "ppl:finkelstein-1903",
@@ -3325,7 +3868,8 @@
    "desc": "person named in Der Fraynd, Aug 1903",
    "keys": [
     "פינקלשטיין"
-   ]
+   ],
+   "qid": null
   },
   {
    "id": "ppl:a-piskliak-1908",
@@ -3334,7 +3878,8 @@
    "desc": "person named in Unzer Leben, Sep 1908",
    "keys": [
     "א. פיסקליאק"
-   ]
+   ],
+   "qid": null
   },
   {
    "id": "ppl:gershon-pierzhnianka-1910",
@@ -3343,7 +3888,9 @@
    "desc": "donor in a list of contributions in Unzer Leben, Oct 1910",
    "keys": [
     "גרשון פיערזניאנקא"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": null
   },
   {
    "id": "ppl:i-pik-1910",
@@ -3352,7 +3899,8 @@
    "desc": "person named in Unzer Leben, Jun 1910",
    "keys": [
     "י. פיק"
-   ]
+   ],
+   "qid": null
   },
   {
    "id": "ppl:israel-pik-1904",
@@ -3361,7 +3909,9 @@
    "desc": "advertiser in Der Fraynd, June 1904",
    "keys": [
     "ישראל פיק"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": null
   },
   {
    "id": "ppl:i-i-pirozhnikov-1904",
@@ -3370,7 +3920,9 @@
    "desc": "advertiser in Der Fraynd, Aug 1904",
    "keys": [
     "י. י. פירוזניקוב"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": null
   },
   {
    "id": "ppl:rabbi-yeshaya-fish-1903",
@@ -3379,7 +3931,9 @@
    "desc": "rabbi whose murder in Kielce was tried in 1903",
    "keys": [
     "רב ישעיה פיש"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": null
   },
   {
    "id": "ppl:mishe-fishzon-1909",
@@ -3388,7 +3942,8 @@
    "desc": "person named in Haynt, Jul 1909",
    "keys": [
     "מישע פישזון"
-   ]
+   ],
+   "qid": null
   },
   {
    "id": "ppl:t-fishlevich-1903",
@@ -3397,7 +3952,9 @@
    "desc": "advertiser in Der Fraynd, Aug 1903",
    "keys": [
     "ט. פישלביץ"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": null
   },
   {
    "id": "ppl:v-fischer-1905",
@@ -3406,7 +3963,8 @@
    "desc": "person named in Der Fraynd, Apr 1905",
    "keys": [
     "ו. פישר"
-   ]
+   ],
+   "qid": null
   },
   {
    "id": "ppl:moshe-fisher-1908",
@@ -3415,7 +3973,9 @@
    "desc": "New Year greeting advertiser in Unzer Leben, Sept 1908",
    "keys": [
     "משה פישר"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": null
   },
   {
    "id": "ppl:dr-pekkrantz-1904",
@@ -3427,7 +3987,9 @@
     "דר פקראנץ",
     "דר פקרנק"
    ],
-   "kind": "physician"
+   "kind": "physician",
+   "qid_auto": null,
+   "qid": null
   },
   {
    "id": "ppl:rivka-feldzad-1910",
@@ -3436,7 +3998,9 @@
    "desc": "donor in a list of contributions in Unzer Leben, Oct 1910",
    "keys": [
     "רבקה פלדזד"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": null
   },
   {
    "id": "ppl:meir-feldman-1910",
@@ -3445,7 +4009,8 @@
    "desc": "person named in Unzer Leben news from Galicia, July 1910",
    "keys": [
     "מאיר פלדמן"
-   ]
+   ],
+   "qid": null
   },
   {
    "id": "ppl:feldman-1903",
@@ -3454,7 +4019,8 @@
    "desc": "person named in Der Fraynd, Aug 1903",
    "keys": [
     "פלדמן"
-   ]
+   ],
+   "qid": null
   },
   {
    "id": "ppl:m-feldstein-1907",
@@ -3463,7 +4029,8 @@
    "desc": "person named in Der Fraynd, Oct 1907",
    "keys": [
     "מ. פלדשטיין"
-   ]
+   ],
+   "qid": null
   },
   {
    "id": "ppl:fliegenman-1903",
@@ -3472,7 +4039,8 @@
    "desc": "person named in Der Fraynd, Jan 1903",
    "keys": [
     "פליגנמן"
-   ]
+   ],
+   "qid": null
   },
   {
    "id": "ppl:pelikan-1908",
@@ -3481,7 +4049,8 @@
    "desc": "person named in Der Fraynd, Jul 1908",
    "keys": [
     "פליקן"
-   ]
+   ],
+   "qid": null
   },
   {
    "id": "ppl:rivka-felner-1908",
@@ -3490,7 +4059,9 @@
    "desc": "New Year greeting advertiser in Unzer Leben, Sept 1908",
    "keys": [
     "רבקה פלנר"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": null
   },
   {
    "id": "ppl:fels-1909",
@@ -3499,7 +4070,8 @@
    "desc": "person named in Haynt, Jul 1909",
    "keys": [
     "פלס"
-   ]
+   ],
+   "qid": null
   },
   {
    "id": "ppl:pelzerman-1905",
@@ -3508,7 +4080,8 @@
    "desc": "person named in Der Fraynd, Mar 1905",
    "keys": [
     "פלצרמן"
-   ]
+   ],
+   "qid": null
   },
   {
    "id": "ppl:hirsh-hillel-pamper-1909",
@@ -3517,7 +4090,8 @@
    "desc": "person named in Unzer Leben, June 1909",
    "keys": [
     "ירש הלל פמפר"
-   ]
+   ],
+   "qid": null
   },
   {
    "id": "ppl:s-fenigshtein-1904",
@@ -3526,7 +4100,9 @@
    "desc": "advertiser in Der Fraynd, June 1904",
    "keys": [
     "ס. פניגשטיין"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": null
   },
   {
    "id": "ppl:panri-1904",
@@ -3535,7 +4111,8 @@
    "desc": "person named in Der Fraynd, Jul 1904",
    "keys": [
     "דר פנרי"
-   ]
+   ],
+   "qid": null
   },
   {
    "id": "ppl:dora-pasmalik-1904",
@@ -3544,7 +4121,9 @@
    "desc": "advertiser in Der Fraynd, Aug 1904",
    "keys": [
     "דורה פסמליק"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": null
   },
   {
    "id": "ppl:israel-pesker-1910",
@@ -3553,7 +4132,8 @@
    "desc": "person named in Unzer Leben, June 1910",
    "keys": [
     "ישראל פסקר"
-   ]
+   ],
+   "qid": null
   },
   {
    "id": "ppl:asher-feldman-1910",
@@ -3562,7 +4142,9 @@
    "desc": "advertiser in Haynt, Jan 1910",
    "keys": [
     "אשר פעלדמאן"
-   ]
+   ],
+   "qid_auto": "Q122911000",
+   "qid": null
   },
   {
    "id": "ppl:ber-pfeifermacher-1904",
@@ -3571,7 +4153,8 @@
    "desc": "person named in Der Fraynd Russian-Jewish news, Oct 1904",
    "keys": [
     "בער פפייפרמאכר"
-   ]
+   ],
+   "qid": null
   },
   {
    "id": "ppl:papiermeister-1903",
@@ -3580,7 +4163,9 @@
    "desc": "participant in the 1903 assembly of Palestinian Jewry (Zikhron Ya'akov)",
    "keys": [
     "פפירמייסטר"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": null
   },
   {
    "id": "ppl:yaakov-pepper-1908",
@@ -3589,7 +4174,9 @@
    "desc": "New Year greeting advertiser in Unzer Leben, Sept 1908",
    "keys": [
     "יעקב פפר"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": null
   },
   {
    "id": "ppl:m-s-faktor-1903",
@@ -3598,7 +4185,8 @@
    "desc": "person named in Der Fraynd, Oct 1903",
    "keys": [
     "מ. ס. פקטור"
-   ]
+   ],
+   "qid": null
   },
   {
    "id": "ppl:shlomo-pekler-1910",
@@ -3607,7 +4195,8 @@
    "desc": "person named in Unzer Leben telegrams, July 1910",
    "keys": [
     "שלמה פקלר"
-   ]
+   ],
+   "qid": null
   },
   {
    "id": "ppl:julia-paradowska-1910",
@@ -3616,7 +4205,9 @@
    "desc": "person in announcements in Unzer Leben, Mar 1910",
    "keys": [
     "יוליה פראדובסקה"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": null
   },
   {
    "id": "ppl:d-protopopsky-1904",
@@ -3625,7 +4216,8 @@
    "desc": "person named in Der Fraynd, Nov 1904",
    "keys": [
     "ד. פראטופופסקי"
-   ]
+   ],
+   "qid": null
   },
   {
    "id": "ppl:student-frankl-1904",
@@ -3634,7 +4226,9 @@
    "desc": "student speaker at a Herzl memorial in Vienna, 1904",
    "keys": [
     "פראנקל"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": null
   },
   {
    "id": "ppl:m-prashker-1910",
@@ -3643,7 +4237,9 @@
    "desc": "advertiser in Haynt, Jan 1910",
    "keys": [
     "מ. פראשקער"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": null
   },
   {
    "id": "ppl:baroness-frudris-1903",
@@ -3652,7 +4248,9 @@
    "desc": "participant in an Antokolsky memorial evening in Vilna, 1903",
    "keys": [
     "ברונית פרודריס"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": null
   },
   {
    "id": "ppl:mrs-frauwagner-1910",
@@ -3661,7 +4259,9 @@
    "desc": "member of the Jewish national women's association in Berlin, 1910",
    "keys": [
     "גברת פרוואגנר"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": null
   },
   {
    "id": "ppl:i-frohman-1909",
@@ -3670,7 +4270,8 @@
    "desc": "person named in Unzer Leben, Jun 1909",
    "keys": [
     "י. פרוכמן"
-   ]
+   ],
+   "qid": null
   },
   {
    "id": "ppl:s-b-frumkin-1910",
@@ -3679,7 +4280,8 @@
    "desc": "person named in Unzer Leben, May 1910",
    "keys": [
     "ס. ב. פרומקין"
-   ]
+   ],
+   "qid": null
   },
   {
    "id": "ppl:chen-fromer-1910",
@@ -3688,7 +4290,9 @@
    "desc": "donor in a list of contributions in Unzer Leben, Oct 1910",
    "keys": [
     "חן פרומר"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": null
   },
   {
    "id": "ppl:prushansky-1905",
@@ -3697,7 +4301,8 @@
    "desc": "person named in Der Fraynd, Jun 1905",
    "keys": [
     "פרושנסקי"
-   ]
+   ],
+   "qid": null
   },
   {
    "id": "ppl:g-prushevsky-1909",
@@ -3706,7 +4311,8 @@
    "desc": "person named in Unzer Leben, Apr 1909",
    "keys": [
     "ג. פרושעיווסקי"
-   ]
+   ],
+   "qid": null
   },
   {
    "id": "ppl:regina-frydlender-1909",
@@ -3715,7 +4321,9 @@
    "desc": "person in announcements in Unzer Leben, July 1909",
    "keys": [
     "רגינה פרידלנדר"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": null
   },
   {
    "id": "ppl:adolf-friedmann-1904",
@@ -3724,7 +4332,9 @@
    "desc": "advertiser in Der Fraynd, Aug 1904",
    "keys": [
     "אדולף פרידמן"
-   ]
+   ],
+   "qid_auto": "Q104656026",
+   "qid": null
   },
   {
    "id": "ppl:zusia-friedman-1909",
@@ -3733,7 +4343,9 @@
    "desc": "advertiser in Haynt, Mar 1909",
    "keys": [
     "זוסיא פרידמן"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": null
   },
   {
    "id": "ppl:freidenberg-1903",
@@ -3742,7 +4354,8 @@
    "desc": "person named in Der Fraynd, Jul 1903",
    "keys": [
     "פרידנברג"
-   ]
+   ],
+   "qid": null
   },
   {
    "id": "ppl:friedetsky-1910",
@@ -3751,7 +4364,9 @@
    "desc": "donor in a list of contributions in Unzer Leben, Oct 1910",
    "keys": [
     "פריידצקי"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": null
   },
   {
    "id": "ppl:i-l-freis-1905",
@@ -3760,7 +4375,8 @@
    "desc": "person named in Der Fraynd, Jul 1905",
    "keys": [
     "י. ל. פרייס"
-   ]
+   ],
+   "qid": null
   },
   {
    "id": "ppl:preis-1908",
@@ -3769,7 +4385,8 @@
    "desc": "person named in Unzer Leben, Feb 1908",
    "keys": [
     "פרופסור פרייס"
-   ]
+   ],
+   "qid": null
   },
   {
    "id": "ppl:m-freier-1908",
@@ -3778,7 +4395,8 @@
    "desc": "person named in Unzer Leben, Oct 1908",
    "keys": [
     "מ. פרייער"
-   ]
+   ],
+   "qid": null
   },
   {
    "id": "ppl:yosef-freiman-1909",
@@ -3787,7 +4405,8 @@
    "desc": "person named in Unzer Leben, Jun 1909",
    "keys": [
     "יוסף פרימן"
-   ]
+   ],
+   "qid": null
   },
   {
    "id": "ppl:ts-prinovich-1904",
@@ -3796,7 +4415,8 @@
    "desc": "person named in Der Fraynd, Jul 1904",
    "keys": [
     "רב צ. פרינאוויטש"
-   ]
+   ],
+   "qid": null
   },
   {
    "id": "ppl:i-fried-1904",
@@ -3805,7 +4425,8 @@
    "desc": "person named in Der Fraynd, Apr 1904",
    "keys": [
     "דר י. פריעד"
-   ]
+   ],
+   "qid": null
   },
   {
    "id": "ppl:dov-perlov-1908",
@@ -3814,7 +4435,8 @@
    "desc": "person named in Warsaw local news, Sept 1908",
    "keys": [
     "דוב פרלוב"
-   ]
+   ],
+   "qid": null
   },
   {
    "id": "ppl:gedalyahu-perlmutter-1908",
@@ -3823,7 +4445,8 @@
    "desc": "donor to the Herzl Forest named in Unzer Leben, July 1908",
    "keys": [
     "גדליהו פרלמוטר"
-   ]
+   ],
+   "qid": null
   },
   {
    "id": "ppl:perlman-1904",
@@ -3832,7 +4455,8 @@
    "desc": "person named in Der Fraynd, Jul 1904",
    "keys": [
     "דר פרלמן"
-   ]
+   ],
+   "qid": null
   },
   {
    "id": "ppl:perels-1903",
@@ -3841,7 +4465,8 @@
    "desc": "person named in Der Fraynd, Aug 1903",
    "keys": [
     "פרלס"
-   ]
+   ],
+   "qid": null
   },
   {
    "id": "ppl:a-perlzweig-1903",
@@ -3850,7 +4475,8 @@
    "desc": "person named in Der Fraynd, Aug 1903",
    "keys": [
     "א. פרלצווייג"
-   ]
+   ],
+   "qid": null
   },
   {
    "id": "ppl:moshe-premet-1903",
@@ -3859,7 +4485,8 @@
    "desc": "person named in Der Fraynd, Aug 1903",
    "keys": [
     "משה פרמט"
-   ]
+   ],
+   "qid": null
   },
   {
    "id": "ppl:ben-r-israel-parnes-1904",
@@ -3868,7 +4495,8 @@
    "desc": "person named in Der Fraynd, Jul 1904",
    "keys": [
     "בן ר ישראל פרנס"
-   ]
+   ],
+   "qid": null
   },
   {
    "id": "ppl:adolf-franz-1904",
@@ -3877,7 +4505,9 @@
    "desc": "advertiser in Der Fraynd, Apr 1904",
    "keys": [
     "אדולף פרנץ"
-   ]
+   ],
+   "qid_auto": "Q365343",
+   "qid": null
   },
   {
    "id": "ppl:karl-emil-franzos",
@@ -3887,7 +4517,9 @@
    "keys": [
     "קרל אמיל פרנצוז"
    ],
-   "role": "סופר"
+   "role": "סופר",
+   "qid_auto": "Q78846",
+   "qid": "Q78846"
   },
   {
    "id": "ppl:frank-1909",
@@ -3896,7 +4528,8 @@
    "desc": "person named in Haynt, Dec 1909",
    "keys": [
     "דר פרנק"
-   ]
+   ],
+   "qid": null
   },
   {
    "id": "ppl:a-frenkel-1908",
@@ -3905,7 +4538,8 @@
    "desc": "person named in Unzer Leben, Jul 1908",
    "keys": [
     "א. פרנקל"
-   ]
+   ],
+   "qid": null
   },
   {
    "id": "ppl:mrs-frankel-1904",
@@ -3914,7 +4548,8 @@
    "desc": "person named in Der Fraynd news from Leeds, July 1904",
    "keys": [
     "גברת פרנקל"
-   ]
+   ],
+   "qid": null
   },
   {
    "id": "ppl:d-fraenkel-1903",
@@ -3923,7 +4558,9 @@
    "desc": "advertiser in Der Fraynd, Oct 1903",
    "keys": [
     "ד. פרנקל"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": null
   },
   {
    "id": "ppl:yitzhak-frenkel-1904",
@@ -3932,7 +4569,8 @@
    "desc": "person named in Der Fraynd, Jul 1904",
    "keys": [
     "יצחק פרנקל"
-   ]
+   ],
+   "qid": null
   },
   {
    "id": "ppl:henik-frenkel-1908",
@@ -3941,7 +4579,8 @@
    "desc": "person named in Unzer Leben, Jul 1908",
    "keys": [
     "ניק פרנקל"
-   ]
+   ],
+   "qid": null
   },
   {
    "id": "ppl:frankel-vienna-1904",
@@ -3950,7 +4589,8 @@
    "desc": "person named in Herzl memorial reports from Vienna, July 1904",
    "keys": [
     "פרנקל"
-   ]
+   ],
+   "qid": null
   },
   {
    "id": "ppl:franklin-1904",
@@ -3959,7 +4599,8 @@
    "desc": "person named in Herzl memorial reports in Der Fraynd, July 1904",
    "keys": [
     "פרנקלין"
-   ]
+   ],
+   "qid": null
   },
   {
    "id": "ppl:frankfeld-1906",
@@ -3968,7 +4609,8 @@
    "desc": "person named in Unzer Leben, Aug 1906",
    "keys": [
     "פרנקפלד"
-   ]
+   ],
+   "qid": null
   },
   {
    "id": "ppl:meir-frenk-1908",
@@ -3977,7 +4619,9 @@
    "desc": "New Year greeting advertiser in Unzer Leben, Sept 1908",
    "keys": [
     "מאיר פרענק"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": null
   },
   {
    "id": "ppl:dr-a-p-n-1903",
@@ -3986,7 +4630,9 @@
    "desc": "author of articles on colonization and acclimatization in Der Fraynd, 1903",
    "keys": [
     "דר א. פ—ן"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": null
   },
   {
    "id": "ppl:s-c-1908",
@@ -3995,7 +4641,9 @@
    "desc": "correspondent signature in Unzer Leben, July 1908",
    "keys": [
     "ס. ץ."
-   ]
+   ],
+   "qid_auto": "Q129790134",
+   "qid": null
   },
   {
    "id": "ppl:charny-1909",
@@ -4004,7 +4652,8 @@
    "desc": "person named in Unzer Leben, May 1909",
    "keys": [
     "צארני"
-   ]
+   ],
+   "qid": null
   },
   {
    "id": "ppl:tsadikov-1903",
@@ -4013,7 +4662,8 @@
    "desc": "person named in Der Fraynd provincial news, Jan 1903",
    "keys": [
     "צדיקוב"
-   ]
+   ],
+   "qid": null
   },
   {
    "id": "ppl:harry-tsvetin-1910",
@@ -4022,7 +4672,9 @@
    "desc": "author of an opinion piece in Der Moment, Dec 1910",
    "keys": [
     "רי צווטין"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": null
   },
   {
    "id": "ppl:dr-zweig-1903",
@@ -4033,7 +4685,9 @@
     "דר צוויג",
     "דר צווייג"
    ],
-   "country": "pl:austria-hungary"
+   "country": "pl:austria-hungary",
+   "qid_auto": null,
+   "qid": null
   },
   {
    "id": "ppl:zutt-1903",
@@ -4042,7 +4696,8 @@
    "desc": "person named in Der Fraynd, Aug 1903",
    "keys": [
     "דר צוט"
-   ]
+   ],
+   "qid": null
   },
   {
    "id": "ppl:hersh-tsukerfein-1904",
@@ -4051,7 +4706,9 @@
    "desc": "advertiser in Der Fraynd, Jan 1904",
    "keys": [
     "ערש צוקערפיין"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": null
   },
   {
    "id": "ppl:a-zucker-1904",
@@ -4060,7 +4717,8 @@
    "desc": "person named in Der Fraynd, Jun 1904",
    "keys": [
     "א. צוקר"
-   ]
+   ],
+   "qid": null
   },
   {
    "id": "ppl:zuckerman-1904",
@@ -4069,7 +4727,8 @@
    "desc": "person named in Der Fraynd, Jan 1904",
    "keys": [
     "צוקרמן"
-   ]
+   ],
+   "qid": null
   },
   {
    "id": "ppl:s-zukershtein-1907",
@@ -4078,7 +4737,9 @@
    "desc": "advertiser in Der Fraynd, Oct 1907",
    "keys": [
     "ש. צוקרשטיין"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": null
   },
   {
    "id": "ppl:simcha-ben-zion",
@@ -4089,7 +4750,9 @@
     "בן ציון",
     "ש. בן ציון"
    ],
-   "role": "סופר עברי"
+   "role": "סופר עברי",
+   "qid_auto": null,
+   "qid": "Q2905102"
   },
   {
    "id": "ppl:zeitlin-provocateur-1909",
@@ -4098,7 +4761,9 @@
    "desc": "woman provocateur in a 1909 police affair",
    "keys": [
     "ציטלין"
-   ]
+   ],
+   "qid_auto": "Q47129570",
+   "qid": null
   },
   {
    "id": "ppl:zeyenstart-1904",
@@ -4107,7 +4772,8 @@
    "desc": "person named in Der Fraynd, Jul 1904",
    "keys": [
     "רב צייאנשטארט"
-   ]
+   ],
+   "qid": null
   },
   {
    "id": "ppl:i-zeisenstadt-1904",
@@ -4116,7 +4782,8 @@
    "desc": "person named in Der Fraynd, Jul 1904",
    "keys": [
     "י. צייזנשטדט"
-   ]
+   ],
+   "qid": null
   },
   {
    "id": "ppl:natan-tseitak-1908",
@@ -4125,7 +4792,9 @@
    "desc": "New Year greeting advertiser in Unzer Leben, Sept 1908",
    "keys": [
     "נתן צייטאק"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": null
   },
   {
    "id": "ppl:dina-zeitlin-1903",
@@ -4134,7 +4803,9 @@
    "desc": "author of an opinion letter on Jewish women in Der Fraynd, 1903",
    "keys": [
     "דינה צייטלין"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": null
   },
   {
    "id": "ppl:moshe-ben-leib-zeitlin-1907",
@@ -4143,7 +4814,9 @@
    "desc": "young Zionist publicist killed in a railway accident in Holland, 1907",
    "keys": [
     "משה בן ליב צייטלין"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": null
   },
   {
    "id": "ppl:zeitron-1905",
@@ -4152,7 +4825,8 @@
    "desc": "person named in Der Fraynd, Aug 1905",
    "keys": [
     "דר צייטרון"
-   ]
+   ],
+   "qid": null
   },
   {
    "id": "ppl:tsilov-1904",
@@ -4161,7 +4835,8 @@
    "desc": "person named in Der Fraynd, Jan 1904",
    "keys": [
     "צילאו"
-   ]
+   ],
+   "qid": null
   },
   {
    "id": "ppl:tsilkov-1904",
@@ -4170,7 +4845,8 @@
    "desc": "person named in Der Fraynd, Jul 1904",
    "keys": [
     "דר צילקוב"
-   ]
+   ],
+   "qid": null
   },
   {
    "id": "ppl:zimbalist-1903",
@@ -4179,7 +4855,8 @@
    "desc": "person named in Der Fraynd, Feb 1903",
    "keys": [
     "צימבאליסט"
-   ]
+   ],
+   "qid": null
   },
   {
    "id": "ppl:efraim-zimbalist-1910",
@@ -4188,7 +4865,8 @@
    "desc": "person named in Unzer Leben, Sep 1910",
    "keys": [
     "אפרים צימבליסט"
-   ]
+   ],
+   "qid": null
   },
   {
    "id": "ppl:tsimerinsky-1903",
@@ -4197,7 +4875,9 @@
    "desc": "participant in the 1903 assembly of Palestinian Jewry (Zikhron Ya'akov)",
    "keys": [
     "צימרינסקי"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": null
   },
   {
    "id": "ppl:dr-i-zinberg-1904",
@@ -4206,7 +4886,9 @@
    "desc": "author of anti-Zionist articles in Der Fraynd, 1904",
    "keys": [
     "דר י. צינברג"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": null
   },
   {
    "id": "ppl:jan-cieplak",
@@ -4217,7 +4899,9 @@
     "בישוף ציפליאק"
    ],
    "role": "בישוף קתולי",
-   "country": "pl:russian-empire"
+   "country": "pl:russian-empire",
+   "qid_auto": "Q2638523",
+   "qid": "Q2638523"
   },
   {
    "id": "ppl:yaakov-tsipelshter-1903",
@@ -4228,7 +4912,9 @@
     "יעקב ציפלעשטער",
     "י. ציפלשטר",
     "יעקב ציפלשטר"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": null
   },
   {
    "id": "ppl:g-zipper-1909",
@@ -4237,7 +4923,8 @@
    "desc": "person named in Der Fraynd, Jul 1909",
    "keys": [
     "דר ג. ציפר"
-   ]
+   ],
+   "qid": null
   },
   {
    "id": "ppl:yosef-tsifarkes-1905",
@@ -4246,7 +4933,8 @@
    "desc": "person named in Der Fraynd, Jun 1905",
    "keys": [
     "יוסף ציפרקס"
-   ]
+   ],
+   "qid": null
   },
   {
    "id": "ppl:tchaikovsky-1907",
@@ -4255,7 +4943,8 @@
    "desc": "person named in Unzer Leben, Jul 1907",
    "keys": [
     "ציקובסקי"
-   ]
+   ],
+   "qid": null
   },
   {
    "id": "ppl:mikhail-chelnokov",
@@ -4265,7 +4954,9 @@
    "keys": [
     "צלנוקוב"
    ],
-   "country": "pl:russian-empire"
+   "country": "pl:russian-empire",
+   "qid_auto": "Q4508458",
+   "qid": "Q4508458"
   },
   {
    "id": "ppl:zemach-1909",
@@ -4274,7 +4965,8 @@
    "desc": "person named in Der Fraynd, Jul 1909",
    "keys": [
     "דר צמח"
-   ]
+   ],
+   "qid": null
   },
   {
    "id": "ppl:l-tserlikh-1908",
@@ -4283,7 +4975,9 @@
    "desc": "donor in a list of contributions in Unzer Leben, Sept 1908",
    "keys": [
     "ל. צרליך"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": null
   }
  ],
  "contextual": [

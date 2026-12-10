@@ -11,7 +11,9 @@
     "שומרי שבת",
     "מחזיקי הדת",
     "אורתודוקסים"
-   ]
+   ],
+   "qid_auto": "Q80970",
+   "qid": "Q80970"
   },
   {
    "id": "grp:haredi-jews",
@@ -19,7 +21,9 @@
    "en": "Haredi Judaism",
    "keys": [
     "חרדים"
-   ]
+   ],
+   "qid_auto": "Q212912",
+   "qid": "Q212912"
   },
   {
    "id": "grp:ukrainians",
@@ -27,7 +31,9 @@
    "en": "Ukrainians",
    "keys": [
     "אוקראינים"
-   ]
+   ],
+   "qid_auto": "Q44806",
+   "qid": "Q44806"
   },
   {
    "id": "grp:ruthenians",
@@ -36,7 +42,9 @@
    "keys": [
     "רותנים",
     "רוטנים"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": "Q700926"
   },
   {
    "id": "grp:intelligentsia",
@@ -44,7 +52,9 @@
    "en": "Intelligentsia",
    "keys": [
     "אינטליגנציה לא יהודית"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": "Q381142"
   },
   {
    "id": "grp:assimilated-jews",
@@ -57,7 +67,9 @@
     "אסימילנטים",
     "אסימילציונים",
     "יהודים דוברי גרמנית ליברלים"
-   ]
+   ],
+   "qid_auto": "Q12294354",
+   "qid": null
   },
   {
    "id": "grp:anti-zionists",
@@ -69,7 +81,9 @@
     "מתנגדי הציונות",
     "יריבי הציונות",
     "שונאי ציון"
-   ]
+   ],
+   "qid_auto": "Q584548",
+   "qid": "Q584548"
   },
   {
    "id": "grp:antisemites",
@@ -78,7 +92,9 @@
    "keys": [
     "אויבי היהודים",
     "אנטישמים בריטים"
-   ]
+   ],
+   "qid_auto": "Q22649",
+   "qid": "Q22649"
   },
   {
    "id": "grp:pogromists",
@@ -86,7 +102,9 @@
    "en": "Pogrom",
    "keys": [
     "פורעים"
-   ]
+   ],
+   "qid_auto": "Q177716",
+   "qid": null
   },
   {
    "id": "grp:christians",
@@ -94,7 +112,9 @@
    "en": "Christians",
    "keys": [
     "נוצרים פרוגרסיבים"
-   ]
+   ],
+   "qid_auto": "Q106039",
+   "qid": "Q106039"
   },
   {
    "id": "grp:priests",
@@ -102,7 +122,9 @@
    "en": "Priest",
    "keys": [
     "כמרים נוצרים"
-   ]
+   ],
+   "qid_auto": "Q42603",
+   "qid": "Q42603"
   },
   {
    "id": "grp:orthodox-priests",
@@ -110,7 +132,9 @@
    "en": "Priesthood (Orthodox Church)",
    "keys": [
     "אנשי כמורה אורתודוקסית"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": null
   },
   {
    "id": "grp:eastern-orthodox-christians",
@@ -118,7 +142,9 @@
    "en": "Eastern Orthodox Church",
    "keys": [
     "רוסים אורתודוקסים"
-   ]
+   ],
+   "qid_auto": "Q35032",
+   "qid": "Q35032"
   },
   {
    "id": "grp:protestants",
@@ -126,7 +152,9 @@
    "en": "Protestantism",
    "keys": [
     "אוונגליסטים"
-   ]
+   ],
+   "qid_auto": "Q23540",
+   "qid": "Q23540"
   },
   {
    "id": "grp:missionaries",
@@ -134,7 +162,9 @@
    "en": "Missionary",
    "keys": [
     "מיסיונרים אנגליים"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": "Q219477"
   },
   {
    "id": "grp:apostates",
@@ -144,7 +174,9 @@
     "מתנצרים",
     "יהודים מומרים",
     "יהודים מוטבלים"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": null
   },
   {
    "id": "grp:jewish-free-thinkers",
@@ -153,7 +185,9 @@
    "keys": [
     "אפיקורסים",
     "חילונים"
-   ]
+   ],
+   "qid_auto": "Q6190131",
+   "qid": null
   },
   {
    "id": "grp:sephardi-jews",
@@ -163,7 +197,9 @@
     "יהודי ספרד",
     "יהודים ספרדים פורטוגזים",
     "יהודים פורטוגזים"
-   ]
+   ],
+   "qid_auto": "Q102251",
+   "qid": "Q102251"
   },
   {
    "id": "grp:ashkenazi-jews",
@@ -171,7 +207,9 @@
    "en": "Ashkenazi Jews",
    "keys": [
     "יהודים אשכנזים"
-   ]
+   ],
+   "qid_auto": "Q34069",
+   "qid": "Q34069"
   },
   {
    "id": "grp:rabbis",
@@ -186,7 +224,9 @@
     "רבנים הונגריים",
     "רבנים ליטאים",
     "רבנים רוסיים"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": "Q133485"
   },
   {
    "id": "grp:reform-rabbis",
@@ -195,7 +235,9 @@
    "keys": [
     "רבנים רפורמים",
     "רבנים רפורמים אמריקאים"
-   ]
+   ],
+   "qid_auto": "Q1133485",
+   "qid": null
   },
   {
    "id": "grp:kohanim",
@@ -203,7 +245,9 @@
    "en": "Kohen",
    "keys": [
     "כהנים"
-   ]
+   ],
+   "qid_auto": "Q728973",
+   "qid": "Q728973"
   },
   {
    "id": "grp:jewish-merchants",
@@ -215,7 +259,9 @@
     "סוחרים קטנים",
     "סוחרים ורוכלים עניים",
     "סוחרים ואנשי אוויר"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": null
   },
   {
    "id": "grp:butchers",
@@ -223,7 +269,9 @@
    "en": "Butcher",
    "keys": [
     "קצבים יהודים"
-   ]
+   ],
+   "qid_auto": "Q329737",
+   "qid": "Q329737"
   },
   {
    "id": "grp:jewish-bourgeoisie",
@@ -235,7 +283,9 @@
     "בעלי בתים ציונים",
     "בעלי בתים ובעלי מלאכה",
     "מפלגות בורגניות יהודיות"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": null
   },
   {
    "id": "grp:bourgeoisie",
@@ -244,7 +294,9 @@
    "keys": [
     "בורגנים",
     "מעמד הבינוני"
-   ]
+   ],
+   "qid_auto": "Q52090",
+   "qid": "Q52090"
   },
   {
    "id": "grp:industrialists",
@@ -253,7 +305,9 @@
    "keys": [
     "בעלי מפעלים יהודים",
     "פבריקנטים"
-   ]
+   ],
+   "qid_auto": "Q6606110",
+   "qid": "Q6606110"
   },
   {
    "id": "grp:jewish-capitalists",
@@ -261,7 +315,9 @@
    "en": "Jewish capitalists",
    "keys": [
     "קפיטליסטים/עשירים יהודים"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": null
   },
   {
    "id": "grp:american-jews",
@@ -269,7 +325,9 @@
    "en": "American Jews",
    "keys": [
     "יהודי ארצות הברית"
-   ]
+   ],
+   "qid_auto": "Q678551",
+   "qid": "Q678551"
   },
   {
    "id": "grp:dutch-jews",
@@ -277,7 +335,9 @@
    "en": "History of the Jews in the Netherlands",
    "keys": [
     "יהודים הולנדים"
-   ]
+   ],
+   "qid_auto": "Q2099287",
+   "qid": null
   },
   {
    "id": "grp:mizrahi-jews",
@@ -285,7 +345,9 @@
    "en": "Mizrahi Jews",
    "keys": [
     "יהודי בבל ומצרים"
-   ]
+   ],
+   "qid_auto": "Q501837",
+   "qid": "Q501837"
   },
   {
    "id": "grp:bukharan-jews",
@@ -293,7 +355,9 @@
    "en": "Bukharan Jews",
    "keys": [
     "יהודי בוכרה"
-   ]
+   ],
+   "qid_auto": "Q44949",
+   "qid": "Q44949"
   },
   {
    "id": "grp:bessarabian-jews",
@@ -301,7 +365,9 @@
    "en": "History of the Jews in Bessarabia",
    "keys": [
     "יהודי בסרביה והגוברנים הסמוכים"
-   ]
+   ],
+   "qid_auto": "Q5869624",
+   "qid": null
   },
   {
    "id": "grp:jews-of-ottoman-palestine",
@@ -314,7 +380,9 @@
     "חלוקה יהודים",
     "צירים פלשתינאים",
     "יהודים דתיים בארץ ישראל"
-   ]
+   ],
+   "qid_auto": "Q2845775",
+   "qid": "Q2845775"
   },
   {
    "id": "grp:jewish-settlers-in-palestine",
@@ -327,7 +395,9 @@
     "מתיישבים צעירים",
     "תושבי המושבות היהודיות בארץ ישראל",
     "ראשונים"
-   ]
+   ],
+   "qid_auto": "Q933141",
+   "qid": null
   },
   {
    "id": "grp:jewish-agricultural-colonists",
@@ -338,7 +408,9 @@
     "מתיישבים יהודים",
     "קולוניסטים יהודים",
     "מושבאים יהודים"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": null
   },
   {
    "id": "grp:jewish-colonists-in-argentina",
@@ -346,7 +418,9 @@
    "en": "Jewish gauchos",
    "keys": [
     "מתיישבי קולוניות הברון הירש"
-   ]
+   ],
+   "qid_auto": "Q6190051",
+   "qid": "Q6190051"
   },
   {
    "id": "grp:western-european-jews",
@@ -355,7 +429,9 @@
    "keys": [
     "יהודי המערב",
     "יהודי אירופה המערבית"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": null
   },
   {
    "id": "grp:eastern-european-jews",
@@ -366,7 +442,9 @@
     "יהודים רוסים ופולנים",
     "יהודים רוסים פולנים",
     "יהודים רוסים, פולנים ורומנים בצרפת"
-   ]
+   ],
+   "qid_auto": "Q16129257",
+   "qid": null
   },
   {
    "id": "grp:litvaks",
@@ -376,7 +454,9 @@
     "יהודי ליטא",
     "יהודים ליטאים",
     "ליטבקים"
-   ]
+   ],
+   "qid_auto": "Q1421205",
+   "qid": "Q1421205"
   },
   {
    "id": "grp:french-jews",
@@ -384,7 +464,9 @@
    "en": "History of the Jews in France",
    "keys": [
     "יהודי צרפת ואיטליה"
-   ]
+   ],
+   "qid_auto": "Q702758",
+   "qid": "Q124100109"
   },
   {
    "id": "grp:russian-jews",
@@ -393,7 +475,9 @@
    "keys": [
     "יהודי רוסיה ורומניה",
     "יהודי תחום המושב"
-   ]
+   ],
+   "qid_auto": "Q2031644",
+   "qid": "Q32360797"
   },
   {
    "id": "grp:turkish-jews",
@@ -403,7 +487,9 @@
     "יהודי תורכיה",
     "יהודים טורקיים",
     "יהודים תושבי טורקיה"
-   ]
+   ],
+   "qid_auto": "Q560816",
+   "qid": null
   },
   {
    "id": "grp:jews",
@@ -417,7 +503,9 @@
     "עם ישראל",
     "כלל ישראל",
     "קהילות יהודיות"
-   ]
+   ],
+   "qid_auto": "Q7325",
+   "qid": "Q7325"
   },
   {
    "id": "grp:jewish-nationalists",
@@ -428,7 +516,9 @@
     "לאומיים",
     "לאומיים יהודים",
     "נציונליסטים יהודים"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": null
   },
   {
    "id": "grp:liberals",
@@ -437,7 +527,9 @@
    "keys": [
     "יהודים ליברלים רדיקליים",
     "ליברלים והשמרנים הגרמנים"
-   ]
+   ],
+   "qid_auto": "Q6216",
+   "qid": "Q6216"
   },
   {
    "id": "grp:jewish-emigrants",
@@ -448,7 +540,9 @@
     "יהודים מהגרים באנגליה",
     "מהגרים יהודים בלונדון",
     "מהגרים יהודים בצרפת"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": null
   },
   {
    "id": "grp:jewish-emigrants-from-russia",
@@ -458,7 +552,9 @@
     "מהגרים יהודים רוסים",
     "מהגרים יהודים רוסים ופולנים",
     "מהגרים וסטודנטים יהודים רוסים"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": null
   },
   {
    "id": "grp:emigrants",
@@ -468,7 +564,9 @@
     "מהגרים זרים",
     "מהגרים אנגלים",
     "נשים ונערות מהגרות"
-   ]
+   ],
+   "qid_auto": "Q187668",
+   "qid": null
   },
   {
    "id": "grp:kishinev-orphans",
@@ -476,7 +574,9 @@
    "en": "Kishinev pogrom orphans",
    "keys": [
     "יתומי קישינב"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": null
   },
   {
    "id": "grp:jewish-refugees",
@@ -484,7 +584,9 @@
    "en": "Jewish refugees",
    "keys": [
     "פליטי הפוגרום"
-   ]
+   ],
+   "qid_auto": "Q878794",
+   "qid": null
   },
   {
    "id": "grp:women-and-children",
@@ -492,7 +594,9 @@
    "en": "Women and children",
    "keys": [
     "אלמנות ויתומים"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": null
   },
   {
    "id": "grp:orphans",
@@ -501,7 +605,9 @@
    "keys": [
     "יתומים",
     "יתומים יהודים"
-   ]
+   ],
+   "qid_auto": "Q193279",
+   "qid": "Q193279"
   },
   {
    "id": "grp:jewish-youth",
@@ -515,7 +621,9 @@
     "צעירים",
     "צעירים יהודים",
     "צעירים יהודים ממערב אירופה"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": null
   },
   {
    "id": "grp:maskilim",
@@ -523,7 +631,9 @@
    "en": "Haskalah",
    "keys": [
     "צעירים משכילים"
-   ]
+   ],
+   "qid_auto": "Q472670",
+   "qid": null
   },
   {
    "id": "grp:jewish-students",
@@ -536,7 +646,9 @@
     "סטודנטים יהודים בברלין",
     "סטודנטים יהודים רוסים",
     "סטודנטים יהודים רוסים לא ציונים"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": null
   },
   {
    "id": "grp:students",
@@ -546,7 +658,9 @@
     "גימנזיסטים",
     "תלמידים",
     "סטודנטים חופשיים"
-   ]
+   ],
+   "qid_auto": "Q48282",
+   "qid": "Q48282"
   },
   {
    "id": "grp:jewish-reservists",
@@ -554,7 +668,9 @@
    "en": "Jewish reservists",
    "keys": [
     "חיילי מילואים יהודים"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": null
   },
   {
    "id": "grp:jewish-women",
@@ -563,7 +679,9 @@
    "keys": [
     "עקרות בית יהודיות",
     "בנות ישראל"
-   ]
+   ],
+   "qid_auto": "Q131192140",
+   "qid": null
   },
   {
    "id": "grp:jewish-workers",
@@ -573,7 +691,9 @@
     "פועלות יהודיות",
     "פרולטריון יהודי",
     "פרולטריון נודד יהודי"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": null
   },
   {
    "id": "grp:workers",
@@ -584,7 +704,9 @@
     "מעמד הפועלים",
     "עובדים",
     "פועלים לבנים"
-   ]
+   ],
+   "qid_auto": "Q191159",
+   "qid": "Q191159"
   },
   {
    "id": "grp:peasants",
@@ -592,7 +714,9 @@
    "en": "Peasant",
    "keys": [
     "איכרים ליטאים"
-   ]
+   ],
+   "qid_auto": "Q838811",
+   "qid": "Q838811"
   },
   {
    "id": "grp:africans",
@@ -607,7 +731,9 @@
     "שבטים אפריקאיים",
     "קאפרים",
     "קפרים"
-   ]
+   ],
+   "qid_auto": "Q817393",
+   "qid": "Q817393"
   },
   {
    "id": "grp:english",
@@ -616,7 +742,9 @@
    "keys": [
     "תושבים אנגלים",
     "דירקטורים אנגלים"
-   ]
+   ],
+   "qid_auto": "Q42406",
+   "qid": "Q42406"
   },
   {
    "id": "grp:latvians",
@@ -624,7 +752,9 @@
    "en": "Latvians",
    "keys": [
     "לטישים"
-   ]
+   ],
+   "qid_auto": "Q49540",
+   "qid": "Q49540"
   },
   {
    "id": "grp:ancient-romans",
@@ -632,7 +762,9 @@
    "en": "Ancient Rome",
    "keys": [
     "רומיים"
-   ]
+   ],
+   "qid_auto": "Q1747689",
+   "qid": null
   },
   {
    "id": "grp:inorodtsy",
@@ -641,7 +773,9 @@
    "keys": [
     "עמים לא רוסיים",
     "אוכלוסייה לא רוסית"
-   ]
+   ],
+   "qid_auto": "Q1996898",
+   "qid": "Q1996898"
   },
   {
    "id": "grp:national-minorities",
@@ -649,7 +783,9 @@
    "en": "National minority",
    "keys": [
     "עמים מדוכאים"
-   ]
+   ],
+   "qid_auto": "Q769696",
+   "qid": "Q769696"
   },
   {
    "id": "grp:peoples-of-turkey",
@@ -658,7 +794,9 @@
    "keys": [
     "לאומים באימפריה העותמאנית",
     "עמים עותמאניים"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": null
   },
   {
    "id": "grp:europeans",
@@ -667,7 +805,9 @@
    "keys": [
     "עמי אירופה",
     "עמים אירופיים"
-   ]
+   ],
+   "qid_auto": "Q394067",
+   "qid": "Q394067"
   },
   {
    "id": "grp:foreigners",
@@ -675,7 +815,9 @@
    "en": "Foreigners",
    "keys": [
     "עמים זרים"
-   ]
+   ],
+   "qid_auto": "Q473741",
+   "qid": null
   },
   {
    "id": "grp:nationalists",
@@ -683,7 +825,9 @@
    "en": "Nationalism",
    "keys": [
     "לאומנים גליצאים"
-   ]
+   ],
+   "qid_auto": "Q6235",
+   "qid": "Q6235"
   },
   {
    "id": "grp:revolutionaries",
@@ -691,7 +835,9 @@
    "en": "Revolutionary",
    "keys": [
     "מהפכנים ורֵאקציונרים"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": "Q3242115"
   },
   {
    "id": "grp:nobility",
@@ -699,7 +845,9 @@
    "en": "Nobility",
    "keys": [
     "אצולה אירופית"
-   ]
+   ],
+   "qid_auto": "Q134737",
+   "qid": "Q134737"
   },
   {
    "id": "grp:russian-nobility",
@@ -707,7 +855,9 @@
    "en": "Russian nobility",
    "keys": [
     "אצילים מוסקבאים"
-   ]
+   ],
+   "qid_auto": "Q971558",
+   "qid": "Q971558"
   },
   {
    "id": "grp:german-nobility",
@@ -715,7 +865,9 @@
    "en": "German nobility",
    "keys": [
     "אריסטוקרטיה גרמנית"
-   ]
+   ],
+   "qid_auto": "Q479867",
+   "qid": "Q479867"
   },
   {
    "id": "grp:polish-nobility",
@@ -724,7 +876,9 @@
    "keys": [
     "פריצים",
     "פריצים פולנים"
-   ]
+   ],
+   "qid_auto": "Q311995",
+   "qid": "Q311995"
   },
   {
    "id": "grp:ottomans",
@@ -732,7 +886,9 @@
    "en": "Ottoman Turks",
    "keys": [
     "טורקים עותמאנים"
-   ]
+   ],
+   "qid_auto": "Q2359535",
+   "qid": "Q2359535"
   },
   {
    "id": "grp:turkish-subjects",
@@ -740,7 +896,9 @@
    "en": "Ottoman nationality",
    "keys": [
     "נתינים טורקיים"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": null
   },
   {
    "id": "grp:young-turks",
@@ -749,7 +907,9 @@
    "keys": [
     "צעירי טורקיה",
     "צעירים הטורקים"
-   ]
+   ],
+   "qid_auto": "Q83896",
+   "qid": "Q83896"
   },
   {
    "id": "grp:russians",
@@ -758,7 +918,9 @@
    "keys": [
     "נוסעים רוסים",
     "עם הרוסי"
-   ]
+   ],
+   "qid_auto": "Q49542",
+   "qid": "Q49542"
   },
   {
    "id": "grp:russian-nationalists",
@@ -766,7 +928,9 @@
    "en": "Russian nationalism",
    "keys": [
     "אנשי הימין הרוסי"
-   ]
+   ],
+   "qid_auto": "Q2354258",
+   "qid": "Q2354258"
   },
   {
    "id": "grp:political-right",
@@ -774,7 +938,9 @@
    "en": "Right-wing politics",
    "keys": [
     "ימין הקיצוני"
-   ]
+   ],
+   "qid_auto": "Q76074",
+   "qid": "Q76074"
   },
   {
    "id": "grp:persian-cossacks",
@@ -782,7 +948,9 @@
    "en": "Persian Cossack Brigade",
    "keys": [
     "קוזקים פרסיים"
-   ]
+   ],
+   "qid_auto": "Q1515896",
+   "qid": "Q1515896"
   },
   {
    "id": "grp:german-colonists",
@@ -790,7 +958,9 @@
    "en": "German colonists",
    "keys": [
     "קולוניסטים גרמנים"
-   ]
+   ],
+   "qid_auto": "Q24931090",
+   "qid": null
   },
   {
    "id": "grp:rothschild-family",
@@ -799,7 +969,9 @@
    "keys": [
     "משפחת רוטשילד",
     "רוטשילדים"
-   ]
+   ],
+   "qid_auto": "Q159386",
+   "qid": "Q159386"
   },
   {
    "id": "grp:jewish-public-figures",
@@ -809,7 +981,9 @@
     "נציגי הקהילות",
     "עסקנים יהודיים",
     "פרנסים ורבנות"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": null
   },
   {
    "id": "grp:journalists",
@@ -818,7 +992,9 @@
    "keys": [
     "עיתונאים אנגליים",
     "עיתונות פולנית"
-   ]
+   ],
+   "qid_auto": "Q1930187",
+   "qid": "Q1930187"
   },
   {
    "id": "grp:zionists",
@@ -828,7 +1004,9 @@
     "ציונים באודסה ובווינה",
     "ציונים ניטרליים",
     "ציונים כשרים"
-   ]
+   ],
+   "qid_auto": "Q42388",
+   "qid": "Q42388"
   },
   {
    "id": "grp:german-zionists",
@@ -838,7 +1016,9 @@
     "ציונים גרמניים",
     "ציונים ברלינאים",
     "צירים גרמנים"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": null
   },
   {
    "id": "grp:territorialists",
@@ -846,7 +1026,9 @@
    "en": "Jewish Territorialism",
    "keys": [
     "טריטוריאליסטים פרולטריים"
-   ]
+   ],
+   "qid_auto": "Q6189967",
+   "qid": "Q6189967"
   },
   {
    "id": "org:general-jewish-labour-bund",
@@ -856,7 +1038,9 @@
     "בונדאים",
     "בונדיסטים",
     "בונדאים מהפכנים"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": "Q647460"
   },
   {
    "id": "org:union-of-the-russian-people",
@@ -865,7 +1049,9 @@
    "keys": [
     "אנשי האיחוד",
     "חברי ברית העם הרוסי"
-   ]
+   ],
+   "qid_auto": "Q580690",
+   "qid": "Q580690"
   },
   {
    "id": "org:black-hundreds",
@@ -875,7 +1061,9 @@
     "שחורי מאות",
     "רוסים אמיתיים",
     "רוסים האמיתיים"
-   ]
+   ],
+   "qid_auto": "Q940855",
+   "qid": "Q940855"
   },
   {
    "id": "org:bnai-brith",
@@ -883,7 +1071,9 @@
    "en": "B'nai B'rith",
    "keys": [
     "חברי בני ברית"
-   ]
+   ],
+   "qid_auto": "Q248686",
+   "qid": "Q248686"
   },
   {
    "id": "org:socialist-revolutionary-party",
@@ -891,7 +1081,9 @@
    "en": "Socialist Revolutionary Party",
    "keys": [
     "סוציאל רבולוציונרים"
-   ]
+   ],
+   "qid_auto": "Q217009",
+   "qid": "Q217009"
   },
   {
    "id": "org:polish-socialist-party",
@@ -899,7 +1091,9 @@
    "en": "Polish Socialist Party",
    "keys": [
     "סוציאליסטים פולנים"
-   ]
+   ],
+   "qid_auto": "Q210431",
+   "qid": "Q210431"
   },
   {
    "id": "grp:ugandists",
@@ -917,7 +1111,9 @@
     "תומכי תוכנית אוגנדה",
     "תומכי תכנית אפריקה",
     "מגינים"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": null
   },
   {
    "id": "grp:tziyonei-tziyon",
@@ -947,7 +1143,9 @@
     "אידיאליסטים",
     "ציונים האידיאליסטים",
     "ציונים טהורים"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": "Q12410885"
   },
   {
    "id": "grp:political-zionists",
@@ -965,7 +1163,9 @@
     "רצליסטים",
     "צרטריסטים",
     "ימין והפוליטיקאים בציונות"
-   ]
+   ],
+   "qid_auto": "Q6944253",
+   "qid": "Q6944253"
   },
   {
    "id": "grp:practical-zionists",
@@ -976,7 +1176,9 @@
    "parent": "grp:zionists",
    "keys": [
     "ציונים מעשיים"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": null
   },
   {
    "id": "grp:cultural-zionists",
@@ -988,7 +1190,9 @@
    "keys": [
     "ציונים תרבותיים",
     "אחד העמיסטים"
-   ]
+   ],
+   "qid_auto": "Q2912010",
+   "qid": "Q2912010"
   },
   {
    "id": "grp:secular-zionists",
@@ -1000,7 +1204,9 @@
    "keys": [
     "ציונים חופשיים",
     "ציונים חילוניים"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": null
   },
   {
    "id": "grp:russian-zionists",
@@ -1022,7 +1228,9 @@
     "נציגים ציוניים רוסים",
     "חברים רוסיים",
     "חברים רוסיים בהנהגה הציונית"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": null
   },
   {
    "id": "grp:murshim",
@@ -1036,7 +1244,9 @@
     "נאמנים רוסים",
     "מורשים (נציגים) רוסים",
     "נציגים"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": null
   },
   {
    "id": "grp:zionist-congress-delegates",
@@ -1055,7 +1265,9 @@
     "משלחים",
     "נציגים ומורשים ציוניים",
     "צירים ציוניים"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": null
   },
   {
    "id": "grp:western-european-zionists",
@@ -1073,7 +1285,9 @@
     "ציונים מחוץ לרוסיה",
     "ציונים זרים",
     "צירים גרמנים, אוסטרים, אנגלים, איטלקים וצרפתים"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": null
   },
   {
    "id": "grp:austrian-zionists",
@@ -1089,7 +1303,9 @@
     "ציונים וינאים",
     "צירים אוסטריים",
     "צירים אוסטרים"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": null
   },
   {
    "id": "grp:american-zionists",
@@ -1103,7 +1319,9 @@
     "ציונים אמריקאנים",
     "ציונים אמריקנים",
     "צירים אמריקאים"
-   ]
+   ],
+   "qid_auto": "Q124343119",
+   "qid": "Q124343119"
   },
   {
    "id": "grp:british-zionists",
@@ -1117,7 +1335,9 @@
     "ציונים אנגלים",
     "צירים אנגלים",
     "צירים אנגלים ואמריקאים"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": null
   },
   {
    "id": "grp:italian-zionists",
@@ -1128,7 +1348,9 @@
    "parent": "grp:western-european-zionists",
    "keys": [
     "ציונים איטלקים"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": null
   },
   {
    "id": "grp:belgian-zionists",
@@ -1139,7 +1361,9 @@
    "parent": "grp:western-european-zionists",
    "keys": [
     "ציונים בלגים"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": null
   },
   {
    "id": "grp:danish-zionists",
@@ -1150,7 +1374,9 @@
    "parent": "grp:western-european-zionists",
    "keys": [
     "ציונים דנים"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": null
   },
   {
    "id": "grp:french-zionists",
@@ -1161,7 +1387,9 @@
    "parent": "grp:western-european-zionists",
    "keys": [
     "ציונים צרפתים"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": null
   },
   {
    "id": "grp:swiss-zionists",
@@ -1172,7 +1400,9 @@
    "parent": "grp:western-european-zionists",
    "keys": [
     "ציונים שוויצרים"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": null
   },
   {
    "id": "grp:romanian-zionists",
@@ -1183,7 +1413,9 @@
    "parent": "grp:zionists",
    "keys": [
     "ציונים רומנים"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": null
   },
   {
    "id": "grp:polish-zionists",
@@ -1194,7 +1426,9 @@
    "parent": "grp:zionists",
    "keys": [
     "ציונים פולנים"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": null
   },
   {
    "id": "grp:galician-zionists",
@@ -1205,7 +1439,9 @@
    "parent": "grp:austrian-zionists",
    "keys": [
     "ציונים גליציאנים"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": null
   },
   {
    "id": "grp:south-african-zionists",
@@ -1216,7 +1452,9 @@
    "parent": "grp:zionists",
    "keys": [
     "ציונים אפריקנים"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": null
   },
   {
    "id": "grp:zionist-students",
@@ -1227,7 +1465,9 @@
    "parent": "grp:zionists",
    "keys": [
     "סטודנטים ציונים"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": null
   },
   {
    "id": "grp:zionist-youth",
@@ -1240,7 +1480,9 @@
     "נוער ציוני",
     "צעירים ציונים",
     "ציונים צעירים"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": null
   },
   {
    "id": "grp:zionist-women",
@@ -1252,7 +1494,9 @@
    "keys": [
     "נשים ציוניות",
     "נשים צירות"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": null
   },
   {
    "id": "grp:shekel-payers",
@@ -1264,7 +1508,9 @@
    "keys": [
     "משלמי שקל",
     "שקל ציונים"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": null
   },
   {
    "id": "grp:non-zionists",
@@ -1277,7 +1523,9 @@
     "לא ציונים",
     "לא ציונים בעלי הלך רוח לאומי",
     "סקפטיקנים יהודים"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": null
   },
   {
    "id": "org:mizrachi-religious-zionism",
@@ -1295,7 +1543,9 @@
     "אנשי המזרחי",
     "ציונים דתיים",
     "ציונים אורתודוקסים"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": "Q1938856"
   },
   {
    "id": "org:hovevei-zion",
@@ -1307,7 +1557,9 @@
    "keys": [
     "חובבי ציון",
     "חובבים"
-   ]
+   ],
+   "qid_auto": "Q1071744",
+   "qid": "Q1071744"
   },
   {
    "id": "org:poale-zion",
@@ -1321,7 +1573,9 @@
     "פועלים ציוניים",
     "פועלים ציונים",
     "ציונים שמאליים"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": "Q1471943"
   },
   {
    "id": "org:zionist-socialist-workers-party",
@@ -1333,7 +1587,9 @@
    "keys": [
     "ציונים סוציאליסטים",
     "סוציאליסטים ציוניים"
-   ]
+   ],
+   "qid_auto": "Q4353023",
+   "qid": "Q4353023"
   },
   {
    "id": "org:democratic-fraction",
@@ -1342,7 +1598,9 @@
    "desc": "opposition faction within the Zionist movement led by Leo Motzkin and Chaim Weizmann (1901-1904)",
    "kind": "political faction",
    "country": "pl:russian-empire",
-   "keys": []
+   "keys": [],
+   "qid_auto": null,
+   "qid": "Q1186113"
   },
   {
    "id": "org:union-of-socialists-revolutionaries-maximalists",
@@ -1353,7 +1611,9 @@
    "country": "pl:russian-empire",
    "keys": [
     "מקסימליסטים"
-   ]
+   ],
+   "qid_auto": "Q2382907",
+   "qid": "Q2382907"
   },
   {
    "id": "grp:hasidic-rebbes",
@@ -1364,7 +1624,9 @@
    "parent": "grp:hasidim",
    "keys": [
     "אדמורים"
-   ]
+   ],
+   "qid_auto": "Q359351",
+   "qid": "Q359351"
   },
   {
    "id": "grp:chabad",
@@ -1375,7 +1637,9 @@
    "parent": "grp:hasidim",
    "keys": [
     "חסידי חבד"
-   ]
+   ],
+   "qid_auto": "Q737685",
+   "qid": "Q737685"
   },
   {
    "id": "grp:rotmistrivka-hasidim",
@@ -1386,7 +1650,9 @@
    "parent": "grp:hasidim",
    "keys": [
     "חסידי רחמיסטרובקה"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": null
   },
   {
    "id": "grp:getzelists",
@@ -1397,7 +1663,9 @@
    "parent": "grp:orthodox-jews",
    "keys": [
     "גצליסטים"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": null
   },
   {
    "id": "grp:misnagdim",
@@ -1406,7 +1674,9 @@
    "desc": "Lithuanian-style opponents of Hasidism",
    "kind": "religious group",
    "parent": "grp:jews",
-   "keys": []
+   "keys": [],
+   "qid_auto": "Q742796",
+   "qid": "Q742796"
   },
   {
    "id": "grp:protestrabbiner",
@@ -1417,7 +1687,9 @@
    "parent": "grp:rabbis",
    "keys": [
     "רבני המחאה בגרמניה"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": "Q2113604"
   },
   {
    "id": "grp:crown-rabbis",
@@ -1428,7 +1700,9 @@
    "parent": "grp:rabbis",
    "keys": [
     "רבנים מטעם הממשלה"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": "Q20203031"
   },
   {
    "id": "grp:torah-scholars",
@@ -1439,7 +1713,9 @@
    "parent": "grp:jews",
    "keys": [
     "תלמידי חכמים"
-   ]
+   ],
+   "qid_auto": "Q2907480",
+   "qid": "Q2907480"
   },
   {
    "id": "grp:yeshiva-students",
@@ -1452,7 +1728,9 @@
     "בחורי ישיבה",
     "תלמידי ישיבה",
     "תלמידי ישיבות"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": null
   },
   {
    "id": "grp:melamdim",
@@ -1464,7 +1742,9 @@
    "keys": [
     "מלמדים",
     "מלמדים ומורים יהודים"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": "Q646002"
   },
   {
    "id": "grp:hazzanim",
@@ -1475,7 +1755,9 @@
    "parent": "grp:jews",
    "keys": [
     "חזנים"
-   ]
+   ],
+   "qid_auto": "Q1067977",
+   "qid": "Q1067977"
   },
   {
    "id": "grp:shochtim",
@@ -1486,7 +1768,9 @@
    "parent": "grp:jews",
    "keys": [
     "שוחטים"
-   ]
+   ],
+   "qid_auto": "Q2777958",
+   "qid": "Q2777958"
   },
   {
    "id": "grp:maggidim",
@@ -1498,7 +1782,9 @@
    "keys": [
     "מגידים",
     "מגידים ומשכילים"
-   ]
+   ],
+   "qid_auto": "Q1884050",
+   "qid": "Q1884050"
   },
   {
    "id": "grp:gabbaim",
@@ -1510,7 +1796,9 @@
    "keys": [
     "גבאים",
     "גבאים ובעלי בתים"
-   ]
+   ],
+   "qid_auto": "Q1488015",
+   "qid": "Q1488015"
   },
   {
    "id": "grp:jewish-teachers",
@@ -1525,7 +1813,9 @@
     "מורים ופרופסורים יהודים",
     "מורים לאומיים",
     "מורים עממיים"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": null
   },
   {
    "id": "grp:hebrew-teachers",
@@ -1538,7 +1828,9 @@
     "מורים העבריים",
     "מורים לעברית",
     "מורים עבריים"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": null
   },
   {
    "id": "grp:jewish-writers",
@@ -1553,7 +1845,9 @@
     "סופרים יהודים באודסה",
     "סופרים ואמנים יהודים",
     "סופרים וספרות"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": null
   },
   {
    "id": "grp:hebrew-writers",
@@ -1564,7 +1858,9 @@
    "parent": "grp:jewish-writers",
    "keys": [
     "סופרים עבריים"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": null
   },
   {
    "id": "grp:russian-writers",
@@ -1575,7 +1871,9 @@
    "parent": "grp:russians",
    "keys": [
     "סופרים רוסים"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": null
   },
   {
    "id": "grp:jewish-artists",
@@ -1586,7 +1884,9 @@
    "parent": "grp:jews",
    "keys": [
     "אמנים יהודים"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": null
   },
   {
    "id": "grp:jewish-journalists",
@@ -1598,7 +1898,9 @@
    "keys": [
     "עיתונאים יהודים",
     "נציגי עיתונות יהודית"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": null
   },
   {
    "id": "grp:jewish-physicians",
@@ -1609,7 +1911,9 @@
    "parent": "grp:jews",
    "keys": [
     "רופאים יהודים"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": null
   },
   {
    "id": "grp:jewish-bankers",
@@ -1621,7 +1925,9 @@
    "keys": [
     "בנקאים יהודים",
     "פיננסיסטים יהודים"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": null
   },
   {
    "id": "grp:wealthy-jews",
@@ -1642,7 +1948,9 @@
     "יהודים עשירים מאומצי אמריקניות",
     "בעלי בתים וגבירים",
     "גבירים ובעלי בתים"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": null
   },
   {
    "id": "grp:jewish-philanthropists",
@@ -1654,7 +1962,9 @@
    "keys": [
     "פילנתרופים",
     "פילנתרופים יהודים"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": null
   },
   {
    "id": "grp:jewish-artisans",
@@ -1668,7 +1978,9 @@
     "בעלי מלאכה ועניים יהודים",
     "בעלי מלאכה ופועלים",
     "סוחרים ובעלי מלאכה יהודים"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": null
   },
   {
    "id": "grp:shareholders",
@@ -1679,7 +1991,9 @@
    "keys": [
     "בעלי מניות",
     "בעלי מניות יהודים"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": null
   },
   {
    "id": "grp:booksellers",
@@ -1690,7 +2004,9 @@
    "parent": "grp:merchants",
    "keys": [
     "סוחרי ספרים"
-   ]
+   ],
+   "qid_auto": "Q200764",
+   "qid": "Q998550"
   },
   {
    "id": "grp:russian-merchants",
@@ -1701,7 +2017,9 @@
    "parent": "grp:merchants",
    "keys": [
     "סוחרים רוסים"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": null
   },
   {
    "id": "grp:commercial-clerks",
@@ -1714,7 +2032,9 @@
     "פקידי מכירות",
     "פקידי מסחר",
     "פריקאשציקים"
-   ]
+   ],
+   "qid_auto": "Q42904238",
+   "qid": null
   },
   {
    "id": "grp:jewish-poor",
@@ -1729,7 +2049,9 @@
     "עניים ומקבצי נדבות",
     "עמך העני",
     "יהודים עניים"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": null
   },
   {
    "id": "grp:jewish-masses",
@@ -1744,7 +2066,9 @@
     "מוני העם היהודי",
     "עם פשוט",
     "קוראי יידיש"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": null
   },
   {
    "id": "grp:hebraists",
@@ -1756,7 +2080,9 @@
    "keys": [
     "חובבי שפת עבר",
     "קוראי עברית"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": null
   },
   {
    "id": "grp:jewish-parents",
@@ -1767,7 +2093,9 @@
    "parent": "grp:jews",
    "keys": [
     "ורים יהודים"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": null
   },
   {
    "id": "grp:jewish-gymnasts",
@@ -1778,7 +2106,9 @@
    "parent": "grp:jews",
    "keys": [
     "מתעמלים יהודים"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": null
   },
   {
    "id": "grp:jewish-soldiers",
@@ -1790,7 +2120,9 @@
    "keys": [
     "חיילים יהודים",
     "חיילים יהודים משוחררים"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": null
   },
   {
    "id": "grp:cantonists",
@@ -1801,7 +2133,9 @@
    "parent": "grp:jewish-soldiers",
    "keys": [
     "חיילים ניקולאיים"
-   ]
+   ],
+   "qid_auto": "Q1728097",
+   "qid": "Q1728097"
   },
   {
    "id": "grp:jewish-intelligentsia",
@@ -1817,7 +2151,9 @@
     "אינטליגנטים",
     "אינטליגנציה של וילנה",
     "אינטליגנציה הלא ציונית"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": null
   },
   {
    "id": "grp:russian-intelligentsia",
@@ -1828,7 +2164,9 @@
    "parent": "grp:intelligentsia",
    "keys": [
     "אינטליגנציה הרוסית"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": null
   },
   {
    "id": "grp:jewish-anarchists",
@@ -1839,7 +2177,9 @@
    "parent": "grp:anarchists",
    "keys": [
     "יהודים אנרכיסטים"
-   ]
+   ],
+   "qid_auto": "Q6190000",
+   "qid": "Q6190000"
   },
   {
    "id": "grp:jewish-socialists",
@@ -1851,7 +2191,9 @@
    "keys": [
     "סוציאליסטים יהודים",
     "יהודים דמוקרטים"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": null
   },
   {
    "id": "grp:jewish-autonomists",
@@ -1862,7 +2204,9 @@
    "parent": "grp:jews",
    "keys": [
     "אוטונומיסטים"
-   ]
+   ],
+   "qid_auto": "Q655160",
+   "qid": "Q655160"
   },
   {
    "id": "grp:marxists",
@@ -1873,7 +2217,9 @@
    "parent": "grp:socialists",
    "keys": [
     "מרקסיסטים"
-   ]
+   ],
+   "qid_auto": "Q7264",
+   "qid": "Q7264"
   },
   {
    "id": "grp:trade-unionists",
@@ -1884,7 +2230,9 @@
    "parent": "grp:workers",
    "keys": [
     "טרייד יוניסטים"
-   ]
+   ],
+   "qid_auto": "Q49780",
+   "qid": "Q49780"
   },
   {
    "id": "grp:russian-revolutionaries",
@@ -1895,7 +2243,9 @@
    "parent": "grp:revolutionaries",
    "keys": [
     "מהפכנים רוסים"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": null
   },
   {
    "id": "grp:turkish-nationalists",
@@ -1906,7 +2256,9 @@
    "parent": "grp:nationalists",
    "keys": [
     "לאומנים טורקים"
-   ]
+   ],
+   "qid_auto": "Q3568928",
+   "qid": "Q3568928"
   },
   {
    "id": "grp:french-nationalists",
@@ -1917,7 +2269,9 @@
    "parent": "grp:nationalists",
    "keys": [
     "לאומנים צרפתים"
-   ]
+   ],
+   "qid_auto": "Q3874022",
+   "qid": "Q3874022"
   },
   {
    "id": "grp:dreyfusards",
@@ -1927,7 +2281,9 @@
    "kind": "political group",
    "keys": [
     "דרייפוסארים"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": "Q2344884"
   },
   {
    "id": "grp:philosemites",
@@ -1937,7 +2293,9 @@
    "kind": "group",
    "keys": [
     "פילושמים"
-   ]
+   ],
+   "qid_auto": "Q1428856",
+   "qid": "Q1428856"
   },
   {
    "id": "grp:censors",
@@ -1947,7 +2305,9 @@
    "kind": "officials",
    "keys": [
     "צנזורים"
-   ]
+   ],
+   "qid_auto": "Q4503891",
+   "qid": null
   },
   {
    "id": "grp:ottoman-officials",
@@ -1959,7 +2319,9 @@
    "keys": [
     "בעלי תפקידים טורקים",
     "פקידים עותמאנים"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": null
   },
   {
    "id": "grp:british-aristocracy",
@@ -1970,7 +2332,9 @@
    "parent": "grp:nobility",
    "keys": [
     "אריסטוקרטים אנגלים"
-   ]
+   ],
+   "qid_auto": "Q3769470",
+   "qid": "Q3769470"
   },
   {
    "id": "grp:russian-peasants",
@@ -1981,7 +2345,9 @@
    "parent": "grp:peasants",
    "keys": [
     "איכרים רוסים"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": null
   },
   {
    "id": "grp:russian-workers",
@@ -1993,7 +2359,9 @@
    "keys": [
     "פועלי פבריקות בפטרבורג",
     "פועלים מוסקבאים"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": null
   },
   {
    "id": "grp:polish-workers",
@@ -2004,7 +2372,9 @@
    "parent": "grp:workers",
    "keys": [
     "פועלים פולנים"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": null
   },
   {
    "id": "grp:jewish-workers-in-palestine",
@@ -2019,7 +2389,9 @@
     "פועלים ומתיישבים בארץ ישראל",
     "פועלים אידיאליסטים",
     "פועלים חקלאיים"
-   ]
+   ],
+   "qid_auto": "Q970112",
+   "qid": null
   },
   {
    "id": "grp:romanian-students",
@@ -2030,7 +2402,9 @@
    "parent": "grp:students",
    "keys": [
     "סטודנטים רומנים"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": null
   },
   {
    "id": "grp:russian-pilgrims",
@@ -2041,7 +2415,9 @@
    "parent": "grp:pilgrims",
    "keys": [
     "עולי רגל רוסים"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": null
   },
   {
    "id": "grp:bosyaks",
@@ -2052,7 +2428,9 @@
    "keys": [
     "בסיאקים",
     "בסרבים"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": null
   },
   {
    "id": "grp:kishinev-pogrom-victims",
@@ -2063,7 +2441,9 @@
    "parent": "grp:jews-of-chisinau",
    "keys": [
     "קורבנות פרעות קישינב"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": null
   },
   {
    "id": "grp:gentiles",
@@ -2075,7 +2455,9 @@
     "גויים",
     "אומות העולם",
     "לא יהודים"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": null
   },
   {
    "id": "grp:pagans",
@@ -2085,7 +2467,9 @@
    "kind": "religious category",
    "keys": [
     "עובדי אלילים"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": "Q29536"
   },
   {
    "id": "grp:lutherans",
@@ -2096,7 +2480,9 @@
    "parent": "grp:protestants",
    "keys": [
     "לותרנים"
-   ]
+   ],
+   "qid_auto": "Q75809",
+   "qid": "Q75809"
   },
   {
    "id": "grp:converts-to-judaism",
@@ -2107,7 +2493,9 @@
    "parent": "grp:jews",
    "keys": [
     "גרים"
-   ]
+   ],
+   "qid_auto": "Q2086136",
+   "qid": null
   },
   {
    "id": "grp:diaspora-jews",
@@ -2120,7 +2508,9 @@
     "יהודי הגולה",
     "יהודי הגלות",
     "יהודי חוץ לארץ"
-   ]
+   ],
+   "qid_auto": "Q1412733",
+   "qid": "Q1412733"
   },
   {
    "id": "grp:shtetl-jews",
@@ -2132,7 +2522,9 @@
    "keys": [
     "יהודי העיירות",
     "יהודי הפרובינציה"
-   ]
+   ],
+   "qid_auto": "Q609042",
+   "qid": null
   },
   {
    "id": "grp:austrian-jews",
@@ -2144,7 +2536,9 @@
    "keys": [
     "יהודי אוסטריה",
     "יהודי אוסטריה הונגריה"
-   ]
+   ],
+   "qid_auto": "Q527934",
+   "qid": "Q527934"
   },
   {
    "id": "grp:hungarian-jews",
@@ -2157,7 +2551,9 @@
     "יהודי הונגריה",
     "יהודים הונגרים",
     "יהודים הונגרים בניו יורק"
-   ]
+   ],
+   "qid_auto": "Q469544",
+   "qid": "Q469544"
   },
   {
    "id": "grp:polish-jews",
@@ -2169,7 +2565,9 @@
    "keys": [
     "יהודי פולין",
     "יהודים פולנים"
-   ]
+   ],
+   "qid_auto": "Q1516823",
+   "qid": "Q1516823"
   },
   {
    "id": "grp:australian-jews",
@@ -2180,7 +2578,9 @@
    "parent": "grp:jews",
    "keys": [
     "יהודי אוסטרליה"
-   ]
+   ],
+   "qid_auto": "Q2909157",
+   "qid": "Q2909157"
   },
   {
    "id": "grp:swiss-jews",
@@ -2192,7 +2592,9 @@
    "keys": [
     "יהודי שווייץ",
     "יהודים שווייצריים"
-   ]
+   ],
+   "qid_auto": "Q692021",
+   "qid": "Q692021"
   },
   {
    "id": "grp:bosnian-jews",
@@ -2203,7 +2605,9 @@
    "parent": "grp:sephardi-jews",
    "keys": [
     "יהודי בוסניה"
-   ]
+   ],
+   "qid_auto": "Q662535",
+   "qid": "Q662535"
   },
   {
    "id": "grp:bukovinian-jews",
@@ -2214,7 +2618,9 @@
    "parent": "grp:austrian-jews",
    "keys": [
     "יהודי בוקובינה"
-   ]
+   ],
+   "qid_auto": "Q3137419",
+   "qid": "Q3137419"
   },
   {
    "id": "grp:bavarian-jews",
@@ -2225,7 +2631,9 @@
    "parent": "grp:german-jews",
    "keys": [
     "יהודי בווריה"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": null
   },
   {
    "id": "grp:mountain-jews",
@@ -2239,7 +2647,9 @@
     "יהודי ההרים בקווקז",
     "יהודי הקווקז",
     "יהודי קווקז"
-   ]
+   ],
+   "qid_auto": "Q628490",
+   "qid": "Q628490"
   },
   {
    "id": "grp:beta-israel",
@@ -2251,7 +2661,9 @@
    "keys": [
     "פלאשים",
     "פלשים"
-   ]
+   ],
+   "qid_auto": "Q202812",
+   "qid": "Q202812"
   },
   {
    "id": "grp:courland-jews",
@@ -2262,7 +2674,9 @@
    "parent": "grp:russian-jews",
    "keys": [
     "יהודי קורלנד"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": null
   },
   {
    "id": "grp:samogitian-jews",
@@ -2273,7 +2687,9 @@
    "parent": "grp:litvaks",
    "keys": [
     "יהודי זמוט"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": null
   },
   {
    "id": "grp:podolian-jews",
@@ -2284,7 +2700,9 @@
    "parent": "grp:russian-jews",
    "keys": [
     "יהודי פודוליה"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": null
   },
   {
    "id": "grp:volhynian-jews",
@@ -2295,7 +2713,9 @@
    "parent": "grp:russian-jews",
    "keys": [
     "יהודי וולין"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": null
   },
   {
    "id": "grp:jews-of-vienna",
@@ -2306,7 +2726,9 @@
    "parent": "grp:austrian-jews",
    "keys": [
     "יהודי וינה"
-   ]
+   ],
+   "qid_auto": "Q311558",
+   "qid": "Q311558"
   },
   {
    "id": "grp:jews-of-lviv",
@@ -2317,7 +2739,9 @@
    "parent": "grp:galician-jews",
    "keys": [
     "יהודי למברג"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": null
   },
   {
    "id": "grp:jews-of-berlin",
@@ -2328,7 +2752,9 @@
    "parent": "grp:german-jews",
    "keys": [
     "יהודי ברלין"
-   ]
+   ],
+   "qid_auto": "Q115683018",
+   "qid": "Q115683018"
   },
   {
    "id": "grp:jews-of-amsterdam",
@@ -2339,7 +2765,9 @@
    "parent": "grp:dutch-jews",
    "keys": [
     "יהודי אמסטרדם"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": null
   },
   {
    "id": "grp:jews-of-paris",
@@ -2350,7 +2778,9 @@
    "parent": "grp:french-jews",
    "keys": [
     "יהודי פריז"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": null
   },
   {
    "id": "grp:jews-of-london",
@@ -2362,7 +2792,9 @@
    "keys": [
     "יהודי לונדון",
     "יהודי מזרח לונדון"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": null
   },
   {
    "id": "grp:jews-of-new-york",
@@ -2373,7 +2805,9 @@
    "parent": "grp:american-jews",
    "keys": [
     "יהודי ניו יורק"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": "Q5869724"
   },
   {
    "id": "grp:jews-of-new-britain",
@@ -2384,7 +2818,9 @@
    "parent": "grp:american-jews",
    "keys": [
     "יהודי ניו בריטן"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": null
   },
   {
    "id": "grp:jews-of-tripoli",
@@ -2395,7 +2831,9 @@
    "parent": "grp:maghrebi-jews",
    "keys": [
     "יהודי טריפולי"
-   ]
+   ],
+   "qid_auto": "Q1276856",
+   "qid": null
   },
   {
    "id": "grp:jews-of-warsaw",
@@ -2407,7 +2845,9 @@
    "keys": [
     "יהודי ווארשה",
     "יהודי ורשה"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": null
   },
   {
    "id": "grp:jews-of-vilnius",
@@ -2420,7 +2860,9 @@
     "יהודי ווילנה",
     "יהודי וילנא",
     "יהודי וילנה"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": null
   },
   {
    "id": "grp:jews-of-kaunas",
@@ -2431,7 +2873,9 @@
    "parent": "grp:litvaks",
    "keys": [
     "יהודי קובנה"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": null
   },
   {
    "id": "grp:jews-of-brest",
@@ -2442,7 +2886,9 @@
    "parent": "grp:russian-jews",
    "keys": [
     "יהודי בריסק"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": null
   },
   {
    "id": "grp:jews-of-gomel",
@@ -2453,7 +2899,9 @@
    "parent": "grp:russian-jews",
    "keys": [
     "יהודי הומל"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": null
   },
   {
    "id": "grp:jews-of-chisinau",
@@ -2465,7 +2913,9 @@
    "keys": [
     "יהודי קישינב",
     "יהודי פלך קישינב"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": null
   },
   {
    "id": "grp:jews-of-rivne",
@@ -2476,7 +2926,9 @@
    "parent": "grp:volhynian-jews",
    "keys": [
     "יהודי רובנו"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": null
   },
   {
    "id": "grp:jews-of-zgierz",
@@ -2487,7 +2939,9 @@
    "parent": "grp:polish-jews",
    "keys": [
     "יהודי זגרז"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": null
   },
   {
    "id": "grp:jews-of-dunaivtsi",
@@ -2498,7 +2952,9 @@
    "parent": "grp:podolian-jews",
    "keys": [
     "יהודי דונאייעוצי"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": null
   },
   {
    "id": "grp:jews-of-zlavkritz",
@@ -2509,7 +2965,8 @@
    "parent": "grp:shtetl-jews",
    "keys": [
     "יהודי זלבקריץ"
-   ]
+   ],
+   "qid": null
   },
   {
    "id": "grp:maccabees",
@@ -2521,7 +2978,9 @@
    "keys": [
     "מכבים",
     "חשמונאים"
-   ]
+   ],
+   "qid_auto": "Q400019",
+   "qid": "Q400019"
   },
   {
    "id": "grp:hebrews",
@@ -2532,7 +2991,9 @@
    "parent": "grp:jews",
    "keys": [
     "עברים"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": "Q570868"
   },
   {
    "id": "grp:amorites",
@@ -2542,7 +3003,9 @@
    "kind": "ancient people",
    "keys": [
     "אמורים"
-   ]
+   ],
+   "qid_auto": "Q203507",
+   "qid": "Q203507"
   },
   {
    "id": "grp:tribes-of-israel",
@@ -2553,7 +3016,9 @@
    "parent": "grp:jews",
    "keys": [
     "שבטי ישראל"
-   ]
+   ],
+   "qid_auto": "Q2605404",
+   "qid": "Q2605404"
   },
   {
    "id": "grp:ten-lost-tribes",
@@ -2564,7 +3029,9 @@
    "parent": "grp:tribes-of-israel",
    "keys": [
     "עשרת השבטים"
-   ]
+   ],
+   "qid_auto": "Q1125226",
+   "qid": "Q1125226"
   },
   {
    "id": "grp:reubenites-and-gadites",
@@ -2576,7 +3043,9 @@
    "keys": [
     "בני גד ובני ראובן",
     "בני ראובן ובני גד"
-   ]
+   ],
+   "qid_auto": "Q783246",
+   "qid": null
   },
   {
    "id": "grp:bnei-moshe-legend",
@@ -2587,7 +3056,9 @@
    "parent": "grp:ten-lost-tribes",
    "keys": [
     "בני משה"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": "Q112247700"
   },
   {
    "id": "grp:ishmaelites",
@@ -2597,7 +3068,9 @@
    "kind": "ancient people",
    "keys": [
     "ישמעאלים"
-   ]
+   ],
+   "qid_auto": "Q2597041",
+   "qid": "Q2597041"
   },
   {
    "id": "grp:samaritans",
@@ -2607,7 +3080,9 @@
    "kind": "religious group",
    "keys": [
     "שומרונים"
-   ]
+   ],
+   "qid_auto": "Q182651",
+   "qid": "Q182651"
   },
   {
    "id": "grp:medes",
@@ -2617,7 +3092,9 @@
    "kind": "ancient people",
    "keys": [
     "מדים ופרסים"
-   ]
+   ],
+   "qid_auto": "Q8735",
+   "qid": "Q8735"
   },
   {
    "id": "grp:spartans",
@@ -2627,7 +3104,9 @@
    "kind": "ancient people",
    "keys": [
     "ספרטנים"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": null
   },
   {
    "id": "grp:helots",
@@ -2637,7 +3116,9 @@
    "kind": "ancient group",
    "keys": [
     "ילוטים"
-   ]
+   ],
+   "qid_auto": "Q462484",
+   "qid": "Q462484"
   },
   {
    "id": "grp:east-african-natives",
@@ -2654,7 +3135,9 @@
     "תושבים ילידים",
     "ילידים אפריקאים",
     "שבטים אפריקאים"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": null
   },
   {
    "id": "grp:maasai-people",
@@ -2667,7 +3150,9 @@
     "מסאי",
     "שבט וואקואפי",
     "שבט נייואשא"
-   ]
+   ],
+   "qid_auto": "Q163022",
+   "qid": "Q163022"
   },
   {
    "id": "grp:nandi-people",
@@ -2678,7 +3163,9 @@
    "parent": "grp:east-african-natives",
    "keys": [
     "שבט הנאנדי"
-   ]
+   ],
+   "qid_auto": "Q1424902",
+   "qid": "Q1424902"
   },
   {
    "id": "grp:ogiek-people",
@@ -2689,7 +3176,9 @@
    "parent": "grp:east-african-natives",
    "keys": [
     "וואנדרובו"
-   ]
+   ],
+   "qid_auto": "Q517860",
+   "qid": "Q517860"
   },
   {
    "id": "grp:kamba-people",
@@ -2700,7 +3189,9 @@
    "parent": "grp:east-african-natives",
    "keys": [
     "וואקמבה"
-   ]
+   ],
+   "qid_auto": "Q1143929",
+   "qid": "Q1143929"
   },
   {
    "id": "grp:baganda",
@@ -2711,7 +3202,9 @@
    "parent": "grp:east-african-natives",
    "keys": [
     "וואגנדי"
-   ]
+   ],
+   "qid_auto": "Q403656",
+   "qid": "Q403656"
   },
   {
    "id": "grp:keiyo-people",
@@ -2722,7 +3215,9 @@
    "parent": "grp:east-african-natives",
    "keys": [
     "שבט עלגייאא"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": null
   },
   {
    "id": "grp:marakwet-people",
@@ -2733,7 +3228,9 @@
    "parent": "grp:east-african-natives",
    "keys": [
     "שבט מארנוועטי"
-   ]
+   ],
+   "qid_auto": "Q6754703",
+   "qid": "Q6754703"
   },
   {
    "id": "grp:ashanti-people",
@@ -2744,7 +3241,9 @@
    "parent": "grp:africans",
    "keys": [
     "אשנטי"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": "Q457341"
   },
   {
    "id": "grp:british-settlers-in-east-africa",
@@ -2757,7 +3256,9 @@
     "מתיישבים (פלנטרים) באפריקה",
     "מתיישבים אירופאים",
     "מתיישבים אנגליים"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": null
   },
   {
    "id": "grp:asians",
@@ -2767,7 +3268,9 @@
    "kind": "ethnic group",
    "keys": [
     "אסייתים"
-   ]
+   ],
+   "qid_auto": "Q4058325",
+   "qid": "Q4058325"
   },
   {
    "id": "grp:white-people",
@@ -2778,7 +3281,9 @@
    "keys": [
     "לבנים",
     "גזע הלבן"
-   ]
+   ],
+   "qid_auto": "Q235155",
+   "qid": "Q235155"
   },
   {
    "id": "grp:east-asians",
@@ -2788,7 +3293,9 @@
    "kind": "racial category",
    "keys": [
     "גזע הצהוב"
-   ]
+   ],
+   "qid_auto": "Q26764649",
+   "qid": "Q26764649"
   },
   {
    "id": "grp:afghans",
@@ -2798,7 +3305,9 @@
    "kind": "ethnic group",
    "keys": [
     "אפגאנים"
-   ]
+   ],
+   "qid_auto": "Q2556103",
+   "qid": "Q16007968"
   },
   {
    "id": "grp:doukhobors",
@@ -2809,7 +3318,9 @@
    "parent": "grp:christians",
    "keys": [
     "דוכוברים"
-   ]
+   ],
+   "qid_auto": "Q1144579",
+   "qid": "Q1144579"
   },
   {
    "id": "grp:moldavians",
@@ -2820,7 +3331,9 @@
    "parent": "grp:romanians",
    "keys": [
     "מולדבנים"
-   ]
+   ],
+   "qid_auto": "Q487796",
+   "qid": "Q487796"
   },
   {
    "id": "grp:south-slavs",
@@ -2831,7 +3344,9 @@
    "parent": "grp:slavs",
    "keys": [
     "סרבו קרואטים"
-   ]
+   ],
+   "qid_auto": "Q273824",
+   "qid": "Q273824"
   },
   {
    "id": "grp:scots",
@@ -2842,7 +3357,9 @@
    "parent": "grp:british",
    "keys": [
     "סקוטים"
-   ]
+   ],
+   "qid_auto": "Q181634",
+   "qid": "Q181634"
   },
   {
    "id": "grp:romani-people",
@@ -2852,7 +3369,9 @@
    "kind": "ethnic group",
    "keys": [
     "צוענים"
-   ]
+   ],
+   "qid_auto": "Q8060",
+   "qid": "Q8060"
   },
   {
    "id": "grp:balkan-peoples",
@@ -2862,7 +3381,9 @@
    "kind": "ethnic group",
    "keys": [
     "עמי הבלקן"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": null
   },
   {
    "id": "grp:people-of-basel",
@@ -2873,7 +3394,9 @@
    "parent": "grp:swiss",
    "keys": [
     "תושבי בזל"
-   ]
+   ],
+   "qid_auto": "Q78",
+   "qid": null
   },
   {
    "id": "grp:senussi",
@@ -2884,7 +3407,9 @@
    "parent": "grp:muslims",
    "keys": [
     "סנוסים"
-   ]
+   ],
+   "qid_auto": "Q171296",
+   "qid": "Q171296"
   }
  ],
  "contextual": [

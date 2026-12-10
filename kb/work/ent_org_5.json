@@ -6,7 +6,9 @@
    "en": "Young Turks",
    "keys": [
     "ליגה של הטורקים הצעירים"
-   ]
+   ],
+   "qid_auto": "Q83896",
+   "qid": "Q83896"
   },
   {
    "id": "org:linat-tzedek",
@@ -14,7 +16,9 @@
    "en": "Linat Tzedek",
    "keys": [
     "לינת הצדק"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": null
   },
   {
    "id": "org:linat-holim",
@@ -22,7 +26,9 @@
    "en": "Linat Holim",
    "keys": [
     "לינת חולים"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": null
   },
   {
    "id": "org:zionistische-vereinigung-fur-deutschland",
@@ -30,7 +36,9 @@
    "en": "Zionistische Vereinigung für Deutschland",
    "keys": [
     "לנדסמנשאפט הגרמנית"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": "Q205369"
   },
   {
    "id": "org:board-of-trade",
@@ -38,7 +46,9 @@
    "en": "Board of Trade",
    "keys": [
     "לשכת המסחר הבריטית (Board of Trade)"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": "Q887543"
   },
   {
    "id": "org:posen-magistrate",
@@ -46,7 +56,9 @@
    "en": "Posen city magistrate",
    "keys": [
     "מגיסטרט פוזנן"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": null
   },
   {
    "id": "org:russian-theatrical-society",
@@ -54,7 +66,9 @@
    "en": "Russian Theatrical Society",
    "keys": [
     "מועצת החברה התיאטרלית"
-   ]
+   ],
+   "qid_auto": "Q28155489",
+   "qid": "Q28155489"
   },
   {
    "id": "org:jewish-colonization-association",
@@ -62,7 +76,9 @@
    "en": "Jewish Colonization Association",
    "keys": [
     "מועצת המנהלים של יקא"
-   ]
+   ],
+   "qid_auto": "Q1364798",
+   "qid": "Q1364798"
   },
   {
    "id": "org:zionist-actions-committee",
@@ -74,7 +90,9 @@
     "נהגה ציונית",
     "קונגרס הציוני הקטן",
     "קונגרס הקטן"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": "Q2906291"
   },
   {
    "id": "org:herzliya-hebrew-gymnasium",
@@ -82,7 +100,9 @@
    "en": "Herzliya Hebrew Gymnasium",
    "keys": [
     "מועצת הפיקוח של הגימנסיה"
-   ]
+   ],
+   "qid_auto": "Q113641601",
+   "qid": null
   },
   {
    "id": "org:jerusalem-municipality",
@@ -90,7 +110,9 @@
    "en": "Jerusalem municipality",
    "keys": [
     "מועצת עיריית ירושלים"
-   ]
+   ],
+   "qid_auto": "Q2974831",
+   "qid": null
   },
   {
    "id": "org:department-of-spiritual-affairs-of-foreign-confessions",
@@ -98,7 +120,9 @@
    "en": "Department of Spiritual Affairs of Foreign Confessions",
    "keys": [
     "מחלקה לענייני דת"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": null
   },
   {
    "id": "org:government-of-the-united-kingdom",
@@ -107,7 +131,9 @@
    "keys": [
     "מינהל הבריטי",
     "ממשל הבריטי"
-   ]
+   ],
+   "qid_auto": "Q6063",
+   "qid": "Q6063"
   },
   {
    "id": "org:foreign-office",
@@ -115,7 +141,9 @@
    "en": "Foreign Office",
    "keys": [
     "ממשלה הבריטית / משרד החוץ"
-   ]
+   ],
+   "qid_auto": "Q358834",
+   "qid": "Q58211956"
   },
   {
    "id": "org:government-of-the-ottoman-empire",
@@ -124,7 +152,9 @@
    "keys": [
     "ממשל הטורקי בפלשתינה",
     "ממשלה המקומית"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": "Q18871"
   },
   {
    "id": "org:government-of-egypt",
@@ -133,7 +163,9 @@
    "keys": [
     "ממשלה האנגלית מצרית",
     "ממשלת מצרים"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": "Q4206677"
   },
   {
    "id": "org:government-of-portugal",
@@ -141,7 +173,9 @@
    "en": "Government of Portugal",
    "keys": [
     "ממשלה הפורטוגלית"
-   ]
+   ],
+   "qid_auto": "Q740205",
+   "qid": "Q740205"
   },
   {
    "id": "org:government-of-canada",
@@ -149,7 +183,9 @@
    "en": "Government of Canada",
    "keys": [
     "ממשלת קנדה"
-   ]
+   ],
+   "qid_auto": "Q422404",
+   "qid": "Q422404"
   },
   {
    "id": "org:government-of-romania",
@@ -157,7 +193,9 @@
    "en": "Government of Romania",
    "keys": [
     "ממשלת רומניה"
-   ]
+   ],
+   "qid_auto": "Q2528718",
+   "qid": "Q2528718"
   },
   {
    "id": "org:chinese-eastern-railway",
@@ -165,7 +203,9 @@
    "en": "Chinese Eastern Railway",
    "keys": [
     "מסילת הברזל המנצורית"
-   ]
+   ],
+   "qid_auto": "Q39158",
+   "qid": "Q39158"
   },
   {
    "id": "org:der-fraynd",
@@ -180,7 +220,9 @@
     "פרייַנד",
     "פריינד",
     "פרײַנד"
-   ]
+   ],
+   "qid_auto": "Q12405872",
+   "qid": "Q12405872"
   },
   {
    "id": "org:die-welt-zionist-weekly",
@@ -189,7 +231,9 @@
    "keys": [
     "מערכת הזורנאל וועלט",
     "עיתון די וועלט"
-   ]
+   ],
+   "qid_auto": "Q29872",
+   "qid": "Q876140"
   },
   {
    "id": "org:society-for-the-promotion-of-culture-among-the-jews-of-russia",
@@ -197,7 +241,9 @@
    "en": "Society for the Promotion of Culture among the Jews of Russia",
    "keys": [
     "מפיצי השכלה"
-   ]
+   ],
+   "qid_auto": "Q7552306",
+   "qid": "Q7552306"
   },
   {
    "id": "org:jewish-territorial-organization",
@@ -205,7 +251,9 @@
    "en": "Jewish Territorial Organization",
    "keys": [
     "מפלגה הטריטוריאליסטית"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": null
   },
   {
    "id": "org:catholic-peoples-party-hungary",
@@ -213,7 +261,9 @@
    "en": "Catholic People's Party (Hungary)",
    "keys": [
     "מפלגה העממית הקתולית"
-   ]
+   ],
+   "qid_auto": "Q1105551",
+   "qid": "Q1105551"
   },
   {
    "id": "org:world-zionist-organization",
@@ -224,7 +274,9 @@
     "מפלגה הציונית / ההסתדרות הציונית",
     "סתדרות הציונית (תוכנית באזל)",
     "ציונים (ארגון)"
-   ]
+   ],
+   "qid_auto": "Q205386",
+   "qid": "Q205386"
   },
   {
    "id": "org:constitutional-democratic-party",
@@ -235,7 +287,9 @@
     "סיעת החירות העממית",
     "סיעת הקדטים",
     "קדטים (מפלגת קדט)"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": "Q155820"
   },
   {
    "id": "org:black-hundreds",
@@ -243,7 +297,9 @@
    "en": "Black Hundreds",
    "keys": [
     "מפלגה הרוסית האמיתית (ארגון ימני קיצוני)"
-   ]
+   ],
+   "qid_auto": "Q940855",
+   "qid": "Q940855"
   },
   {
    "id": "org:mechveret",
@@ -251,7 +307,9 @@
    "en": "Mechveret",
    "keys": [
     "משוורת"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": null
   },
   {
    "id": "org:okhrana",
@@ -262,7 +320,9 @@
     "משטרה החשאית של פטרבורג",
     "משטרה החשאית של קייב",
     "נצחות (המשטרה) של וילנה"
-   ]
+   ],
+   "qid_auto": "Q138503",
+   "qid": "Q138503"
   },
   {
    "id": "org:ministry-of-finance-russian-empire",
@@ -270,7 +330,9 @@
    "en": "Ministry of Finance (Russian Empire)",
    "keys": [
     "משרד האוצר הרוסי"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": null
   },
   {
    "id": "org:ministry-of-war-russian-empire",
@@ -278,7 +340,9 @@
    "en": "Ministry of War (Russian Empire)",
    "keys": [
     "משרד המלחמה הרוסי"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": null
   },
   {
    "id": "org:ministry-of-national-education-russian-empire",
@@ -289,7 +353,9 @@
     "משרד החינוך הלאומי",
     "משרד החינוך הממלכתי",
     "משרד החינוך הרוסי"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": null
   },
   {
    "id": "org:ministry-of-ways-of-communication",
@@ -297,7 +363,9 @@
    "en": "Ministry of Ways of Communication",
    "keys": [
     "משרד הרכבות"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": null
   },
   {
    "id": "org:nasha-zhizn",
@@ -305,7 +373,9 @@
    "en": "Nasha Zhizn",
    "keys": [
     "נאשא זיזן"
-   ]
+   ],
+   "qid_auto": "Q16910332",
+   "qid": "Q16910332"
   },
   {
    "id": "org:jewish-community-of-vilna",
@@ -316,7 +386,9 @@
     "נהלת הקהילה",
     "נהלת קהילת וילנה היהודית",
     "קהילת וילנה"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": null
   },
   {
    "id": "org:jewish-colonial-trust",
@@ -328,7 +400,9 @@
     "קולוניאל באנק היהודי",
     "קולוניאל בנק",
     "קולוניאל בנק היהודי"
-   ]
+   ],
+   "qid_auto": "Q2911482",
+   "qid": "Q2911482"
   },
   {
    "id": "org:jewish-community-of-warsaw",
@@ -338,7 +412,9 @@
     "נהלת הקהילה היהודית בוורשה",
     "קהילה (גמינה)",
     "קהילה היהודית בוורשה"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": null
   },
   {
    "id": "org:novoye-vremya",
@@ -346,7 +422,9 @@
    "en": "Novoye Vremya",
    "keys": [
     "נובוי וורמיה"
-   ]
+   ],
+   "qid_auto": "Q2598596",
+   "qid": "Q2598596"
   },
   {
    "id": "org:novosti-newspaper",
@@ -354,7 +432,9 @@
    "en": "Novosti (newspaper)",
    "keys": [
     "נובוסטי"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": null
   },
   {
    "id": "org:neue-freie-presse",
@@ -365,7 +445,9 @@
     "נויע פרייע פרעסה",
     "נייע פרייע פרעסע",
     "נייע פריע פרעסע"
-   ]
+   ],
+   "qid_auto": "Q2919142",
+   "qid": "Q2919142"
   },
   {
    "id": "org:knights-of-zion",
@@ -373,7 +455,9 @@
    "en": "Knights of Zion",
    "keys": [
     "נייטס אוו ציון"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": null
   },
   {
    "id": "org:severo-zapadny-krai",
@@ -383,7 +467,9 @@
     "סבירו זאפדני קראי",
     "סברו זפדני קראי",
     "סייבר זאפאדני קראי (עיתון)"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": null
   },
   {
    "id": "org:state-council-russian-empire",
@@ -391,7 +477,9 @@
    "en": "State Council (Russian Empire)",
    "keys": [
     "סובייט"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": null
   },
   {
    "id": "org:union-of-the-russian-people",
@@ -399,7 +487,9 @@
    "en": "Union of the Russian People",
    "keys": [
     "סויוזניקים (איחוד העם הרוסי)"
-   ]
+   ],
+   "qid_auto": "Q580690",
+   "qid": "Q580690"
   },
   {
    "id": "org:st-petersburg-telegraph-agency",
@@ -407,7 +497,9 @@
    "en": "Saint Petersburg Telegraph Agency",
    "keys": [
     "סוכנות הטלגרף של סנקט פטרבורג"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": "Q4461015"
   },
   {
    "id": "org:russkoye-znamya",
@@ -416,7 +508,9 @@
    "keys": [
     "סוכנות רוסקאיה זנמיה",
     "עיתון רוסקאיה זנמיה"
-   ]
+   ],
+   "qid_auto": "Q16932733",
+   "qid": "Q16932733"
   },
   {
    "id": "org:reuters",
@@ -424,7 +518,9 @@
    "en": "Reuters",
    "keys": [
     "סוכנות ריטר"
-   ]
+   ],
+   "qid_auto": "Q130879",
+   "qid": "Q130879"
   },
   {
    "id": "ppl:abdul-hamid-ii",
@@ -432,7 +528,9 @@
    "en": "Abdul Hamid II",
    "keys": [
     "סולטאן העותמאני"
-   ]
+   ],
+   "qid_auto": "Q134817",
+   "qid": "Q134817"
   },
   {
    "id": "org:general-jewish-labour-bund",
@@ -440,7 +538,9 @@
    "en": "General Jewish Labour Bund",
    "keys": [
     "סוציאל דמוקרטיה היהודית"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": "Q647460"
   },
   {
    "id": "org:russian-social-democratic-labour-party",
@@ -450,7 +550,9 @@
     "סיעת הסוציאל דמוקרטים",
     "פראקציה הסוציאל דמוקרטית",
     "פרקציה הסוציאל דמוקרטית"
-   ]
+   ],
+   "qid_auto": "Q204911",
+   "qid": "Q204911"
   },
   {
    "id": "org:governing-senate",
@@ -458,7 +560,9 @@
    "en": "Governing Senate",
    "keys": [
     "סנאט (המחלקה הראשונה)"
-   ]
+   ],
+   "qid_auto": "Q1788871",
+   "qid": "Q1788871"
   },
   {
    "id": "org:senate-of-finland",
@@ -466,7 +570,9 @@
    "en": "Senate of Finland",
    "keys": [
     "סנאט הקיסרי של פינלנד"
-   ]
+   ],
+   "qid_auto": "Q1881775",
+   "qid": "Q1881775"
   },
   {
    "id": "org:diet-of-finland",
@@ -474,7 +580,9 @@
    "en": "Diet of Finland",
    "keys": [
     "סיימים הפינלנדיים"
-   ]
+   ],
+   "qid_auto": "Q4348725",
+   "qid": "Q4348725"
   },
   {
    "id": "org:national-library-of-israel",
@@ -485,7 +593,9 @@
     "ספרייה הלאומית בירושלים",
     "ספרייה הלאומית היהודית",
     "ספרייה הלאומית היהודית בבזל"
-   ]
+   ],
+   "qid_auto": "Q188915",
+   "qid": "Q188915"
   },
   {
    "id": "org:ivria",
@@ -495,7 +605,9 @@
     "סתדרות העברית",
     "עבריה",
     "עברית"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": null
   },
   {
    "id": "org:sephardic-community-of-jerusalem",
@@ -503,7 +615,9 @@
    "en": "Sephardic community of Jerusalem",
    "keys": [
     "עדה הפרנקית"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": null
   },
   {
    "id": "org:hilfsverein-der-deutschen-juden",
@@ -511,7 +625,9 @@
    "en": "Hilfsverein der deutschen Juden",
    "keys": [
     "עזרה"
-   ]
+   ],
+   "qid_auto": "Q11322497",
+   "qid": "Q11322497"
   },
   {
    "id": "org:odessa-city-administration",
@@ -519,7 +635,9 @@
    "en": "Odessa City Administration",
    "keys": [
     "עיריית אודסה"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": null
   },
   {
    "id": "org:le-temps",
@@ -527,7 +645,9 @@
    "en": "Le Temps",
    "keys": [
     "עיתון טאן"
-   ]
+   ],
+   "qid_auto": "Q639137",
+   "qid": "Q639137"
   },
   {
    "id": "org:tanin",
@@ -535,7 +655,9 @@
    "en": "Tanin",
    "keys": [
     "עיתון טאנין"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": null
   },
   {
    "id": "org:unzer-leben",
@@ -543,7 +665,9 @@
    "en": "Unzer Leben",
    "keys": [
     "עיתון „אונזער לעבען"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": null
   },
   {
    "id": "org:polish-socialist-party",
@@ -551,7 +675,9 @@
    "en": "Polish Socialist Party",
    "keys": [
     "פ.פ.ס. (המפלגה הסוציאליסטית הפולנית)"
-   ]
+   ],
+   "qid_auto": "Q210431",
+   "qid": "Q210431"
   },
   {
    "id": "org:english-zionist-federation",
@@ -560,7 +686,9 @@
    "keys": [
     "פדרציה הציונית באנגליה",
     "פדרציה הציונית האנגלית"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": null
   },
   {
    "id": "org:politische-correspondenz",
@@ -568,7 +696,9 @@
    "en": "Politische Correspondenz",
    "keys": [
     "פוליטישע קורספונדנץ"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": null
   },
   {
    "id": "org:judicial-chamber-russian-empire",
@@ -576,7 +706,9 @@
    "en": "Judicial Chamber (Russian Empire)",
    "keys": [
     "פלטה המשפטית (פלטה סודית)"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": null
   },
   {
    "id": "org:freeminded-peoples-party",
@@ -584,7 +716,9 @@
    "en": "Free-minded People's Party",
    "keys": [
     "פרייזיניגע (המפלגה הליברלית החופשית)"
-   ]
+   ],
+   "qid_auto": "Q319457",
+   "qid": "Q319457"
   },
   {
    "id": "org:parliament-of-the-united-kingdom",
@@ -592,7 +726,9 @@
    "en": "Parliament of the United Kingdom",
    "keys": [
     "פרלמנט (בריטניה)"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": "Q11010"
   },
   {
    "id": "org:imperial-council-austria",
@@ -600,7 +736,9 @@
    "en": "Imperial Council (Austria)",
    "keys": [
     "פרלמנט האוסטרי בווינה"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": "Q697775"
   },
   {
    "id": "org:persian-army",
@@ -608,7 +746,9 @@
    "en": "Military of Qajar Persia",
    "keys": [
     "צבא הלאומי הפרסי"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": null
   },
   {
    "id": "org:hatzefirah",
@@ -616,7 +756,9 @@
    "en": "HaTzfira",
    "keys": [
     "צפירה (חנות ספרים)"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": "Q2906544"
   },
   {
    "id": "grp:zionists",
@@ -628,7 +770,9 @@
     "ציונים הרוסים בניו יורק",
     "ציונים של פטרבורג",
     "ציוניסטי ברדיצב"
-   ]
+   ],
+   "qid_auto": "Q42388",
+   "qid": "Q42388"
   },
   {
    "id": "grp:german-zionists",
@@ -636,7 +780,9 @@
    "en": "Zionism in Germany",
    "keys": [
     "ציונים הגרמנים"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": null
   },
   {
    "id": "grp:territorialists",
@@ -644,7 +790,9 @@
    "en": "Jewish Territorialism",
    "keys": [
     "קבוצה הטריטוריאליסטית"
-   ]
+   ],
+   "qid_auto": "Q6189967",
+   "qid": "Q6189967"
   },
   {
    "id": "org:jewish-community-of-berlin",
@@ -653,7 +801,9 @@
    "keys": [
     "קהילה הברלינאית",
     "קהילת ברלין"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": "Q1716815"
   },
   {
    "id": "org:jewish-community-of-london",
@@ -662,7 +812,9 @@
    "keys": [
     "קהילה היהודית האנגלית",
     "קהילה היהודית הרשמית של לונדון"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": null
   },
   {
    "id": "org:jewish-community-of-odessa",
@@ -670,7 +822,9 @@
    "en": "Jewish community of Odessa",
    "keys": [
     "קהילת אודסה"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": null
   },
   {
    "id": "org:cunard-line",
@@ -678,7 +832,9 @@
    "en": "Cunard Line",
    "keys": [
     "קו קונארד"
-   ]
+   ],
+   "qid_auto": "Q730587",
+   "qid": "Q730587"
   },
   {
    "id": "org:jewish-teachers-seminary-jerusalem",
@@ -687,7 +843,9 @@
    "keys": [
     "סמינר המורים",
     "סמינר המורים בירושלים"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": null
   },
   {
    "id": "ev:sixth-zionist-congress",
@@ -696,7 +854,9 @@
    "keys": [
     "קונגרס הציוני (הקונגרס השישי)",
     "קונגרס הציוני הששי"
-   ]
+   ],
+   "qid_auto": "Q16129975",
+   "qid": "Q16129975"
   },
   {
    "id": "org:helios-company-warsaw",
@@ -707,7 +867,9 @@
    "country": "pl:russian-empire",
    "keys": [
     "ליוס"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": null
   },
   {
    "id": "org:progress-technical-office",
@@ -718,7 +880,9 @@
    "country": "pl:russian-empire",
    "keys": [
     "לשכה הטכנית פרוגרס"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": null
   },
   {
    "id": "org:russian-zionist-financial-center",
@@ -731,7 +895,9 @@
    "keys": [
     "לשכה הכספית",
     "מרכז הכספי הציוני"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": null
   },
   {
    "id": "org:odessa-committee-information-bureau",
@@ -745,7 +911,9 @@
     "לשכה המודיעה של הוועד באודסה",
     "לשכת המידע",
     "לשכת המידע של הוועד הפלשתינאי באודסה"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": null
   },
   {
    "id": "org:zionist-central-office",
@@ -761,7 +929,9 @@
    "keys": [
     "לשכה המרכזית",
     "משרד הציוני המרכזי בקלן"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": null
   },
   {
    "id": "org:central-bureau-of-the-zionist-organization-in-russia",
@@ -773,7 +943,9 @@
    "country": "pl:russian-empire",
    "keys": [
     "לשכה המרכזית של הארגון הציוני ברוסיה"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": null
   },
   {
    "id": "org:jewish-statistical-bureau",
@@ -784,7 +956,9 @@
    "country": "pl:germany",
    "keys": [
     "לשכה הסטטיסטית"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": null
   },
   {
    "id": "org:austrian-zionist-central-office",
@@ -796,7 +970,9 @@
    "country": "pl:austria-hungary",
    "keys": [
     "לשכה הציונית המרכזית באוסטריה"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": null
   },
   {
    "id": "org:zionist-central-office-kingdom-of-poland",
@@ -808,7 +984,9 @@
    "country": "pl:russian-empire",
    "keys": [
     "לשכה הציונית המרכזית של ממלכת פולין"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": null
   },
   {
    "id": "org:kovno-black-office",
@@ -824,7 +1002,9 @@
     "לשכה השחורה",
     "לשכה שחורה / מחזיקי הדת",
     "קבינט השחור (קובנה)"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": null
   },
   {
    "id": "org:bureau-for-a-jewish-university",
@@ -836,7 +1016,9 @@
    "keys": [
     "לשכה להקמת אקדמיה יהודית",
     "משרד היהודי להשכלה גבוהה"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": null
   },
   {
    "id": "org:transvaal-chamber-of-mines",
@@ -847,7 +1029,9 @@
    "country": "pl:south-africa",
    "keys": [
     "לשכות המכרות"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": null
   },
   {
    "id": "org:zionist-congress",
@@ -861,7 +1045,9 @@
     "קונגרס הציוני (בזל)",
     "קונגרס הציוני בבזל",
     "קונגרסים היהודיים בבאזל"
-   ]
+   ],
+   "qid_auto": "Q694415",
+   "qid": "Q694415"
   },
   {
    "id": "org:zionist-congress-bureau",
@@ -876,7 +1062,9 @@
     "לשכת הקונגרס",
     "משרד הקונגרס",
     "נהלת הקונגרס"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": null
   },
   {
    "id": "org:jewish-immigrants-information-bureau",
@@ -890,7 +1078,9 @@
    "country": "pl:united-states",
    "keys": [
     "לשכת ההגירה היהודית"
-   ]
+   ],
+   "qid_auto": "Q5519425",
+   "qid": null
   },
   {
    "id": "org:odessa-emigrants-information-bureau",
@@ -901,7 +1091,9 @@
    "country": "pl:russian-empire",
    "keys": [
     "לשכת מידע למהגרים"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": null
   },
   {
    "id": "org:lodz-advertising-bureau",
@@ -912,7 +1104,9 @@
    "country": "pl:russian-empire",
    "keys": [
     "לשכת המודעות הלודזית"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": null
   },
   {
    "id": "org:czernowitz-chamber-of-commerce",
@@ -923,7 +1117,9 @@
    "country": "pl:austria-hungary",
    "keys": [
     "לשכת המסחר"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": null
   },
   {
    "id": "org:johannesburg-chamber-of-commerce",
@@ -934,7 +1130,9 @@
    "country": "pl:south-africa",
    "keys": [
     "לשכת המסחר (ציימבר אוף קומרס)"
-   ]
+   ],
+   "qid_auto": "Q133449337",
+   "qid": "Q133449337"
   },
   {
    "id": "org:johannesburg-chamber-of-trade",
@@ -945,7 +1143,9 @@
    "country": "pl:south-africa",
    "keys": [
     "לשכת המסחר והתעשייה (ציימבר אוף טרייד)"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": null
   },
   {
    "id": "org:nuremberg-chamber-of-commerce",
@@ -956,7 +1156,9 @@
    "country": "pl:germany",
    "keys": [
     "לשכת המסחר בנירנברג"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": null
   },
   {
    "id": "org:austrian-labour-statistics-office",
@@ -967,7 +1169,9 @@
    "country": "pl:austria-hungary",
    "keys": [
     "לשכת העבודה האוסטרית"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": null
   },
   {
    "id": "org:kiev-judicial-chamber",
@@ -979,7 +1183,9 @@
    "country": "pl:russian-empire",
    "keys": [
     "לשכת קייב (בית המשפט)"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": null
   },
   {
    "id": "org:der-moment",
@@ -990,7 +1196,9 @@
    "country": "pl:russian-empire",
    "keys": [
     "מאמענט"
-   ]
+   ],
+   "qid_auto": "Q16131084",
+   "qid": "Q16131084"
   },
   {
    "id": "org:manbi-halle-vienna",
@@ -1001,7 +1209,9 @@
    "country": "pl:austria-hungary",
    "keys": [
     "מאנבי האלע"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": null
   },
   {
    "id": "org:morgen-zhurnal",
@@ -1017,7 +1227,9 @@
     "מארגען זשורנאל",
     "מורגן זשורנאל",
     "ניו יורקער מארגען זשורנאל"
-   ]
+   ],
+   "qid_auto": "Q6189884",
+   "qid": "Q6189884"
   },
   {
    "id": "org:gehlig-brothers-brewery",
@@ -1028,7 +1240,9 @@
    "country": "pl:russian-empire",
    "keys": [
     "מבשלת האחים גהליג"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": null
   },
   {
    "id": "org:hamagid",
@@ -1039,7 +1253,9 @@
    "country": "pl:germany",
    "keys": [
     "מגיד"
-   ]
+   ],
+   "qid_auto": "Q6976108",
+   "qid": "Q6976108"
   },
   {
    "id": "org:warsaw-magistrate",
@@ -1052,7 +1268,9 @@
     "מגיסטרט",
     "מגיסטרט ורשה",
     "מועצת העיר ורשה (המגיסטרט)"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": null
   },
   {
    "id": "org:vienna-magistrate",
@@ -1063,7 +1281,9 @@
    "country": "pl:austria-hungary",
    "keys": [
     "מגיסטרט וינה"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": null
   },
   {
    "id": "org:lodz-magistrate",
@@ -1074,7 +1294,9 @@
    "country": "pl:russian-empire",
    "keys": [
     "מגיסטרט לודז"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": null
   },
   {
    "id": "org:imperial-court-museum-vienna",
@@ -1085,7 +1307,9 @@
    "country": "pl:austria-hungary",
    "keys": [
     "מוזיאון החצר הקיסרי בווינה"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": null
   },
   {
    "id": "org:warsaw-museum-of-industry-and-agriculture",
@@ -1096,7 +1320,9 @@
    "country": "pl:russian-empire",
    "keys": [
     "מוזיאון התעשייה"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": null
   },
   {
    "id": "org:somech-noflim",
@@ -1107,7 +1333,9 @@
    "country": "pl:russian-empire",
    "keys": [
     "מוכך נופלים"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": null
   },
   {
    "id": "org:baron-de-hirsch-institute-montreal",
@@ -1118,7 +1346,9 @@
    "country": "pl:canada",
    "keys": [
     "מוסד הברון הירש"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": null
   },
   {
    "id": "org:jewish-club-austrian-parliament",
@@ -1132,7 +1362,9 @@
     "מועדון היהודי (בפרלמנט)",
     "מועדון היהודי בפרלמנט האוסטרי",
     "מועדון צירים יהודי"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": null
   },
   {
    "id": "org:polish-club-austrian-reichsrat",
@@ -1144,7 +1376,9 @@
    "country": "pl:austria-hungary",
    "keys": [
     "מועדון הפולני"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": null
   },
   {
    "id": "org:jewish-workers-club-london",
@@ -1155,7 +1389,9 @@
    "country": "pl:united-kingdom",
    "keys": [
     "מועדון הפועלים היהודי"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": null
   },
   {
    "id": "org:officers-club-vilna",
@@ -1166,7 +1402,9 @@
    "country": "pl:russian-empire",
    "keys": [
     "מועדון הקצינים"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": null
   },
   {
    "id": "org:jewish-colonial-trust-share-clubs",
@@ -1178,7 +1416,9 @@
    "country": "pl:united-kingdom",
    "keys": [
     "מועדוני המניות"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": null
   },
   {
    "id": "org:jaffa-administrative-council",
@@ -1189,7 +1429,9 @@
    "country": "pl:ottoman-empire",
    "keys": [
     "מועצה החוקית (יפו)"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": null
   },
   {
    "id": "org:ito-international-council",
@@ -1200,7 +1442,9 @@
    "parent": "org:jewish-territorial-organization",
    "keys": [
     "מועצה הטריטוריאליסטית הבינלאומית"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": null
   },
   {
    "id": "org:polish-national-council-galicia",
@@ -1211,7 +1455,9 @@
    "country": "pl:austria-hungary",
    "keys": [
     "מועצה הלאומית הפולנית"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": null
   },
   {
    "id": "org:jewish-board-of-guardians",
@@ -1222,7 +1468,9 @@
    "country": "pl:united-kingdom",
    "keys": [
     "מועצת האפוטרופוסים היהודית"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": "Q19874671"
   },
   {
    "id": "org:poltava-zemstvo-board",
@@ -1234,7 +1482,9 @@
    "country": "pl:russian-empire",
    "keys": [
     "מועצת הזמסטבו של פולטבה"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": null
   },
   {
    "id": "org:government-of-basel-stadt",
@@ -1247,7 +1497,9 @@
     "מועצת הממשלה של קנטון באזל",
     "מועצת העיר באזל",
     "ממשלת בזל"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": null
   },
   {
    "id": "org:johannesburg-city-council",
@@ -1258,7 +1510,9 @@
    "country": "pl:south-africa",
    "keys": [
     "מועצת העיר (טאון קאונסיל) של יוהנסבורג"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": null
   },
   {
    "id": "org:monasterzyska-town-council",
@@ -1271,7 +1525,9 @@
     "מועצת העיר מנסטרוזיסקה",
     "מועצת העיר מנסטרזיסקה",
     "מועצת העיר מנסטריסקה"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": null
   },
   {
    "id": "org:potsdam-magistrate",
@@ -1282,7 +1538,9 @@
    "country": "pl:germany",
    "keys": [
     "מועצת העיר פוטסדאם"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": null
   },
   {
    "id": "org:jewish-colonial-trust-supervisory-council",
@@ -1294,7 +1552,9 @@
    "country": "pl:united-kingdom",
    "keys": [
     "מועצת הפיקוח"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": null
   },
   {
    "id": "org:bessarabia-governorate-board",
@@ -1305,7 +1565,9 @@
    "country": "pl:russian-empire",
    "keys": [
     "מועצת הפלך של בסרביה"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": null
   },
   {
    "id": "org:vilna-governorate-board",
@@ -1316,7 +1578,9 @@
    "country": "pl:russian-empire",
    "keys": [
     "מועצת הפלך של וילנה"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": null
   },
   {
    "id": "org:kherson-governorate-board",
@@ -1328,7 +1592,9 @@
    "keys": [
     "מועצת פלך חרסון",
     "נהלת פלך חרסון"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": null
   },
   {
    "id": "org:poltava-governorate-board",
@@ -1339,7 +1605,9 @@
    "country": "pl:russian-empire",
    "keys": [
     "נהלת פולטבה הגוברנאלית"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": null
   },
   {
    "id": "org:vitebsk-governorate-board",
@@ -1350,7 +1618,9 @@
    "country": "pl:russian-empire",
    "keys": [
     "נהלת פלך ויטבסק"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": null
   },
   {
    "id": "org:minsk-governorate-board-for-societies",
@@ -1361,7 +1631,9 @@
    "country": "pl:russian-empire",
    "keys": [
     "נציגות הגוברנית במינסק לענייני אגודות"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": null
   },
   {
    "id": "org:london-county-council",
@@ -1372,7 +1644,9 @@
    "country": "pl:united-kingdom",
    "keys": [
     "מועצת מחוז לונדון"
-   ]
+   ],
+   "qid_auto": "Q739384",
+   "qid": "Q739384"
   },
   {
    "id": "org:kovno-council-of-sworn-attorneys",
@@ -1384,7 +1658,9 @@
    "country": "pl:russian-empire",
    "keys": [
     "מועצת עורכי הדין המושבעים בקובנה"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": null
   },
   {
    "id": "org:st-petersburg-council-of-sworn-attorneys",
@@ -1396,7 +1672,9 @@
    "country": "pl:russian-empire",
    "keys": [
     "מועצת עורכי הדין של פטרבורג"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": null
   },
   {
    "id": "org:moriah-publishing-house",
@@ -1407,7 +1685,9 @@
    "country": "pl:russian-empire",
    "keys": [
     "מוריה"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": null
   },
   {
    "id": "org:morning-leader",
@@ -1419,7 +1699,9 @@
    "keys": [
     "מורנינג לידר",
     "מורנינג ליידר"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": null
   },
   {
    "id": "pl:jewish-agricultural-colonies-kherson",
@@ -1430,7 +1712,9 @@
    "parent": "pl:kherson-governorate",
    "keys": [
     "מושבות היהודיות במחוז חרסון"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": null
   },
   {
    "id": "org:mizrachi",
@@ -1446,7 +1730,9 @@
     "מזרחי בפרנקפורט",
     "מזרחיסטים",
     "ציונים מזרחיסטים"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": "Q1938856"
   },
   {
    "id": "org:odessa-educational-district",
@@ -1458,7 +1744,9 @@
    "country": "pl:russian-empire",
    "keys": [
     "מחוז החינוך באודסה"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": null
   },
   {
    "id": "org:vilna-educational-district",
@@ -1470,7 +1758,9 @@
    "country": "pl:russian-empire",
    "keys": [
     "מחוז החינוך של וילנה"
-   ]
+   ],
+   "qid_auto": "Q4111175",
+   "qid": "Q4111175"
   },
   {
    "id": "org:machzikei-hadas",
@@ -1480,7 +1770,9 @@
    "kind": "association",
    "keys": [
     "מחזיקי הדת"
-   ]
+   ],
+   "qid_auto": "Q118342456",
+   "qid": "Q97358358"
   },
   {
    "id": "org:german-committee-against-white-slavery-jewish-section",
@@ -1491,7 +1783,9 @@
    "country": "pl:germany",
    "keys": [
     "מחלקה היהודית של האגודה הגרמנית נגד סחר בנשים"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": null
   },
   {
    "id": "org:palestine-office",
@@ -1504,7 +1798,9 @@
    "keys": [
     "מחלקה הפלשתינאית של ועד האקציות הציוני",
     "משרד הארץ ישראלי"
-   ]
+   ],
+   "qid_auto": "Q137362523",
+   "qid": "Q137362523"
   },
   {
    "id": "org:rothschild-ward-london-hospital",
@@ -1515,7 +1811,9 @@
    "country": "pl:united-kingdom",
    "keys": [
     "מחלקת רוטשילד"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": null
   },
   {
    "id": "org:grozovsky-brothers-watch-store",
@@ -1526,7 +1824,9 @@
    "country": "pl:russian-empire",
    "keys": [
     "מחסן השעונים של האחים גרוזובסקי"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": null
   },
   {
    "id": "org:goldwasser-watch-store",
@@ -1537,7 +1837,9 @@
    "country": "pl:russian-empire",
    "keys": [
     "מחסן שעונים צרפתי של מ. גולדוואסר"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": null
   },
   {
    "id": "org:general-staff-of-the-russian-empire",
@@ -1546,7 +1848,9 @@
    "desc": "general staff of the Russian imperial army",
    "kind": "military staff",
    "country": "pl:russian-empire",
-   "keys": []
+   "keys": [],
+   "qid_auto": null,
+   "qid": null
   },
   {
    "id": "org:austro-hungarian-general-staff",
@@ -1557,7 +1861,9 @@
    "country": "pl:austria-hungary",
    "keys": [
     "מטה הכללי האוסטרי"
-   ]
+   ],
+   "qid_auto": "Q1718290",
+   "qid": "Q1718290"
   },
   {
    "id": "org:order-of-ancient-maccabeans",
@@ -1570,7 +1876,9 @@
     "מכבים",
     "מסדר המכבים (Order of Maccabeans)",
     "מקבים הזקנים"
-   ]
+   ],
+   "qid_auto": "Q6588811",
+   "qid": null
   },
   {
    "id": "org:warsaw-veterinary-institute",
@@ -1581,7 +1889,9 @@
    "country": "pl:russian-empire",
    "keys": [
     "מכון הווטרינרי של ורשה"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": null
   },
   {
    "id": "org:kharkov-technological-institute",
@@ -1592,7 +1902,9 @@
    "country": "pl:russian-empire",
    "keys": [
     "מכון הטכנולוגי בחארקוב"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": null
   },
   {
    "id": "org:malbish-arumim",
@@ -1603,7 +1915,9 @@
    "country": "pl:russian-empire",
    "keys": [
     "מלביש ערומים"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": null
   },
   {
    "id": "org:male-novine",
@@ -1614,7 +1928,9 @@
    "country": "pl:serbia",
    "keys": [
     "מלה נובינה"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": null
   },
   {
    "id": "org:hotel-bristol-warsaw",
@@ -1625,7 +1941,9 @@
    "country": "pl:russian-empire",
    "keys": [
     "מלון בריסטול"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": null
   },
   {
    "id": "org:hotel-st-georg-vilna",
@@ -1636,7 +1954,9 @@
    "country": "pl:russian-empire",
    "keys": [
     "מלון סט. גאורג"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": null
   },
   {
    "id": "org:hotel-kaiserhof-berlin",
@@ -1647,7 +1967,9 @@
    "country": "pl:germany",
    "keys": [
     "מלון קייזרהוף"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": null
   },
   {
    "id": "org:moscow-administration",
@@ -1658,7 +1980,9 @@
    "country": "pl:russian-empire",
    "keys": [
     "ממשל המוסקבאי"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": null
   },
   {
    "id": "org:kremenchug-city-board",
@@ -1669,7 +1993,9 @@
    "country": "pl:russian-empire",
    "keys": [
     "ממשל המקומי (אופראווה)"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": null
   },
   {
    "id": "org:government-of-venezuela",
@@ -1680,7 +2006,9 @@
    "country": "pl:venezuela",
    "keys": [
     "ממשלה הוונצואלית"
-   ]
+   ],
+   "qid_auto": "Q5589332",
+   "qid": "Q5589332"
   },
   {
    "id": "org:government-of-bosnia-and-herzegovina",
@@ -1691,7 +2019,9 @@
    "country": "pl:austria-hungary",
    "keys": [
     "ממשלת בוסניה הרצגובינה"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": null
   },
   {
    "id": "org:russian-minyan-synagogue-riga",
@@ -1702,7 +2032,9 @@
    "country": "pl:russian-empire",
    "keys": [
     "מניין הרוסי"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": null
   },
   {
    "id": "org:uganda-railway",
@@ -1714,7 +2046,9 @@
    "keys": [
     "מסילת הברזל של אוגנדה",
     "מסילת הרכבת של אוגנדה"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": "Q500115"
   },
   {
    "id": "org:axelman-restaurant-warsaw",
@@ -1725,7 +2059,9 @@
    "country": "pl:russian-empire",
    "keys": [
     "מסעדת אקסלמן בוורשה"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": null
   },
   {
    "id": "org:yevreyskaya-shkola",
@@ -1736,7 +2072,9 @@
    "country": "pl:russian-empire",
    "keys": [
     "מערכת בית הספר היהודי"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": null
   },
   {
    "id": "org:yidishes-tageblat-warsaw",
@@ -1747,7 +2085,9 @@
    "country": "pl:russian-empire",
    "keys": [
     "מערכת טאגעבלאט"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": null
   },
   {
    "id": "org:centre-party-finland",
@@ -1758,7 +2098,9 @@
    "country": "pl:finland",
    "keys": [
     "מפלגה האגררית"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": null
   },
   {
    "id": "org:german-social-party",
@@ -1769,7 +2111,9 @@
    "country": "pl:germany",
    "keys": [
     "מפלגה הגרמנית חברתית"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": null
   },
   {
    "id": "org:latvian-constitutional-democratic-party",
@@ -1780,7 +2124,9 @@
    "country": "pl:russian-empire",
    "keys": [
     "מפלגה החוקתית הלטבית"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": null
   },
   {
    "id": "org:latvian-national-party",
@@ -1791,7 +2137,9 @@
    "country": "pl:russian-empire",
    "keys": [
     "מפלגה הלאומית הלטבית"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": null
   },
   {
    "id": "org:jewish-national-party-austria",
@@ -1802,7 +2150,9 @@
    "country": "pl:austria-hungary",
    "keys": [
     "מפלגה הלאומית יהודית"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": null
   },
   {
    "id": "org:political-zionists-faction-1903",
@@ -1818,7 +2168,9 @@
     "ציונים המדיניים",
     "ציונים הפוליטיים הטהורים (מפלגה)",
     "קבוצה הפוליטית (הציונים הפוליטיים)"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": null
   },
   {
    "id": "org:young-finnish-party",
@@ -1829,7 +2181,9 @@
    "country": "pl:finland",
    "keys": [
     "מפלגה הפינית הצעירה"
-   ]
+   ],
+   "qid_auto": "Q1713433",
+   "qid": "Q1713433"
   },
   {
    "id": "org:progressive-group-state-council",
@@ -1841,7 +2195,9 @@
    "country": "pl:russian-empire",
    "keys": [
     "מפלגה הפרוגרסיבית של מועצת המדינה"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": null
   },
   {
    "id": "org:austrian-zionist-organization",
@@ -1853,7 +2209,9 @@
    "country": "pl:austria-hungary",
    "keys": [
     "מפלגה הציונית באוסטריה"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": null
   },
   {
    "id": "org:democratic-fraction",
@@ -1875,7 +2233,9 @@
     "פרקציה הדמוקרטית",
     "פרקציה הדמוקרטית / מפלגת העם הציונית",
     "פרקציה הציונית הדמוקרטית"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": "Q1186113"
   },
   {
    "id": "org:swedish-peoples-party-of-finland",
@@ -1886,7 +2246,9 @@
    "country": "pl:finland",
    "keys": [
     "מפלגה השוודית"
-   ]
+   ],
+   "qid_auto": "Q845537",
+   "qid": "Q845537"
   },
   {
    "id": "org:party-of-legal-order",
@@ -1897,7 +2259,9 @@
    "country": "pl:russian-empire",
    "keys": [
     "מפלגת הימין"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": null
   },
   {
    "id": "org:folkspartei",
@@ -1913,7 +2277,9 @@
     "מפלגת העם",
     "מפלגת העם (פאלקס פארטיי)",
     "פולקספארטיי"
-   ]
+   ],
+   "qid_auto": "Q3075060",
+   "qid": "Q3075060"
   },
   {
    "id": "org:socialist-labor-party-of-america",
@@ -1924,7 +2290,9 @@
    "country": "pl:united-states",
    "keys": [
     "מפלגת הפועלים הסוציאליסטית"
-   ]
+   ],
+   "qid_auto": "Q2982544",
+   "qid": "Q2982544"
   },
   {
    "id": "org:socialist-party-of-america",
@@ -1933,7 +2301,9 @@
    "desc": "American socialist party (1901)",
    "kind": "party",
    "country": "pl:united-states",
-   "keys": []
+   "keys": [],
+   "qid_auto": "Q1353232",
+   "qid": "Q1353232"
   },
   {
    "id": "org:jewish-socialist-workers-party",
@@ -1950,7 +2320,9 @@
     "מפלגת הפועלים הסוציאליסטית היהודית",
     "ס.ר.פ. (המפלגה הסוציאליסטית היהודית)",
     "סיימיסטים"
-   ]
+   ],
+   "qid_auto": "Q3366576",
+   "qid": "Q3366576"
   },
   {
    "id": "org:zionist-socialist-workers-party",
@@ -1963,7 +2335,9 @@
     "מפלגת הפועלים הציונית סוציאליסטית",
     "סוציאליסטים טריטוריאליסטים (ס.ס.)",
     "ציונים סוציאליסטים"
-   ]
+   ],
+   "qid_auto": "Q4353023",
+   "qid": "Q4353023"
   },
   {
    "id": "org:kilo-factory",
@@ -1974,7 +2348,9 @@
    "country": "pl:russian-empire",
    "keys": [
     "מפעל KILO"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": null
   },
   {
    "id": "org:d-lipski-and-sons-vilna",
@@ -1985,7 +2361,9 @@
    "country": "pl:russian-empire",
    "keys": [
     "מפעל ד. ליפסקי ובניו בווילנה"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": null
   },
   {
    "id": "org:noblesse-tobacco-factory",
@@ -1996,7 +2374,9 @@
    "country": "pl:russian-empire",
    "keys": [
     "מפעל הטבק נובלס"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": null
   },
   {
    "id": "org:notkin-soap-factory",
@@ -2007,7 +2387,9 @@
    "country": "pl:russian-empire",
    "keys": [
     "מפעל הסבון נוטקין"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": null
   },
   {
    "id": "org:e-roland-carpet-factory",
@@ -2018,7 +2400,9 @@
    "country": "pl:russian-empire",
    "keys": [
     "מפעל השטיחים של א. רולנד"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": null
   },
   {
    "id": "org:motor-electrical-works-warsaw",
@@ -2029,7 +2413,9 @@
    "country": "pl:russian-empire",
    "keys": [
     "מפעל חשמל מוטור"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": null
   },
   {
    "id": "org:jakor-factory",
@@ -2040,7 +2426,9 @@
    "country": "pl:russian-empire",
    "keys": [
     "מפעל יאקור"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": null
   },
   {
    "id": "org:malinets-factory",
@@ -2051,7 +2439,9 @@
    "country": "pl:russian-empire",
    "keys": [
     "מפעל מלינץ"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": null
   },
   {
    "id": "org:s-k-levin-factory",
@@ -2062,7 +2452,9 @@
    "country": "pl:russian-empire",
    "keys": [
     "מפעל ס. ק. לוין"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": null
   },
   {
    "id": "org:slavianin-factory",
@@ -2073,7 +2465,9 @@
    "country": "pl:russian-empire",
    "keys": [
     "מפעל סלאוויאנין"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": null
   },
   {
    "id": "org:ender-factory",
@@ -2084,7 +2478,9 @@
    "country": "pl:russian-empire",
    "keys": [
     "מפעל ענדער"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": null
   },
   {
    "id": "org:warszawianka-chocolate-factory",
@@ -2095,7 +2491,9 @@
    "country": "pl:russian-empire",
    "keys": [
     "מפעל שוקולד ורשבינקה"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": null
   },
   {
    "id": "org:hamitzpeh",
@@ -2106,7 +2504,9 @@
    "country": "pl:austria-hungary",
    "keys": [
     "מצפה"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": "Q12406753"
   },
   {
    "id": "org:vilna-city-cantor-choir",
@@ -2117,7 +2517,9 @@
    "country": "pl:russian-empire",
    "keys": [
     "מקהלה של החזן העירוני"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": null
   },
   {
    "id": "org:muranowska-clinic-warsaw",
@@ -2131,7 +2533,9 @@
     "מרפאה במורנובסקה 3",
     "מרפאת מורנובסקה",
     "מרפאת מורנובסקה בוורשה"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": null
   },
   {
    "id": "org:berlin-police",
@@ -2143,7 +2547,9 @@
    "country": "pl:germany",
    "keys": [
     "משטרת ברלין"
-   ]
+   ],
+   "qid_auto": "Q328480",
+   "qid": "Q328480"
   },
   {
    "id": "org:kishinev-police",
@@ -2155,7 +2561,9 @@
    "country": "pl:russian-empire",
    "keys": [
     "משטרת קישינב"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": null
   },
   {
    "id": "org:zionist-east-africa-expedition",
@@ -2167,7 +2575,9 @@
    "keys": [
     "משלחת אוגנדה",
     "משלחת ציונית"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": null
   },
   {
    "id": "org:el-arish-expedition",
@@ -2179,7 +2589,9 @@
    "keys": [
     "משלחת אל עריש",
     "משלחת לאל עריש"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": null
   },
   {
    "id": "org:kharkov-conference-delegation",
@@ -2191,7 +2603,9 @@
    "keys": [
     "משלחת המורשים",
     "משלחת הנאמנים"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": null
   },
   {
    "id": "org:russian-zionist-delegation",
@@ -2203,7 +2617,9 @@
    "country": "pl:russian-empire",
    "keys": [
     "משלחת הרוסית"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": null
   },
   {
    "id": "org:gazeta-losowan-banking-office",
@@ -2215,7 +2631,9 @@
    "keys": [
     "משרד בנקאי גזטי לוסוואן",
     "משרד הבנקאות גזטה לוסוואן"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": null
   },
   {
    "id": "org:shavli-estate-office",
@@ -2226,7 +2644,9 @@
    "country": "pl:russian-empire",
    "keys": [
     "משרד האחוזה של שאוולי"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": null
   },
   {
    "id": "org:ministry-of-agriculture-russian-empire",
@@ -2237,7 +2657,9 @@
    "country": "pl:russian-empire",
    "keys": [
     "משרד החקלאות"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": null
   },
   {
    "id": "org:garkavi-zaidenbaitel-engineering-office",
@@ -2248,7 +2670,9 @@
    "country": "pl:russian-empire",
    "keys": [
     "משרד הטכני של המהנדסים הרקבי וזיידנבייטל"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": null
   },
   {
    "id": "org:colonial-office",
@@ -2260,7 +2684,9 @@
    "keys": [
     "משרד המושבות",
     "משרד המושבות הבריטי"
-   ]
+   ],
+   "qid_auto": "Q1110907",
+   "qid": "Q1110907"
   },
   {
    "id": "org:ministry-of-commerce-ottoman-empire",
@@ -2271,7 +2697,9 @@
    "country": "pl:ottoman-empire",
    "keys": [
     "משרד המסחר הטורקי"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": null
   },
   {
    "id": "org:central-bureau-for-jewish-emigration-berlin",
@@ -2282,7 +2710,9 @@
    "country": "pl:germany",
    "keys": [
     "משרד המרכזי"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": null
   },
   {
    "id": "org:ministry-of-the-navy-italy",
@@ -2293,7 +2723,9 @@
    "country": "pl:italy",
    "keys": [
     "משרד הצי (איטליה)"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": null
   },
   {
    "id": "org:vygoda-warsaw",
@@ -2304,7 +2736,9 @@
    "country": "pl:russian-empire",
    "keys": [
     "משרד ורשה וויגודה"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": null
   },
   {
    "id": "org:hayot-office",
@@ -2315,7 +2749,9 @@
    "country": "pl:russian-empire",
    "keys": [
     "משרד חיות"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": null
   },
   {
    "id": "org:spravochno-posrednicheskoe-byuro",
@@ -2326,7 +2762,9 @@
    "country": "pl:russian-empire",
    "keys": [
     "משרד מידע ותיווך"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": null
   },
   {
    "id": "org:ito-emigration-bureaus",
@@ -2338,7 +2776,9 @@
    "country": "pl:russian-empire",
    "keys": [
     "משרדי ההגירה של הארגון הטריטוריאליסטי"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": null
   },
   {
    "id": "org:national-zeitung-basel",
@@ -2350,7 +2790,9 @@
    "keys": [
     "נאציונאל צייטונג (בזל)",
     "נציונל צייטונג (באזל)"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": null
   },
   {
    "id": "org:nasz-lwow",
@@ -2361,7 +2803,9 @@
    "country": "pl:austria-hungary",
    "keys": [
     "נאש לבובסקי (Nasz Lwowska)"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": null
   },
   {
    "id": "org:algemeen-handelsblad",
@@ -2372,7 +2816,9 @@
    "country": "pl:netherlands",
    "keys": [
     "נדלסבלאט (אמסטרדם)"
-   ]
+   ],
+   "qid_auto": "Q837919",
+   "qid": "Q837919"
   },
   {
    "id": "org:board-of-trustees-jewish-girls-school",
@@ -2383,7 +2829,9 @@
    "country": "pl:russian-empire",
    "keys": [
     "נהגת הנשים (פופציטלסטבו) לבנות יהודיות"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": null
   },
   {
    "id": "org:main-administration-of-merchant-shipping-and-ports",
@@ -2394,7 +2842,9 @@
    "country": "pl:russian-empire",
    "keys": [
     "נהלת הראשית לסחר ולספנות"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": null
   },
   {
    "id": "org:kherson-state-domains-administration",
@@ -2405,7 +2855,9 @@
    "country": "pl:russian-empire",
    "keys": [
     "נהלת נכסי המדינה בחרסון"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": null
   },
   {
    "id": "org:novaya-biblioteka",
@@ -2416,7 +2868,9 @@
    "country": "pl:russian-empire",
    "keys": [
     "נובאיה ביבליאטקה"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": null
   },
   {
    "id": "org:novosti-dnya",
@@ -2427,7 +2881,9 @@
    "country": "pl:russian-empire",
    "keys": [
     "נובוסטי דניא"
-   ]
+   ],
+   "qid_auto": "Q19915512",
+   "qid": "Q19915512"
   },
   {
    "id": "org:posledniye-novosti",
@@ -2438,7 +2894,9 @@
    "country": "pl:russian-empire",
    "keys": [
     "פוסלדניה נובוסטי"
-   ]
+   ],
+   "qid_auto": "Q7233334",
+   "qid": null
   },
   {
    "id": "org:neue-national-zeitung",
@@ -2449,7 +2907,9 @@
    "country": "pl:austria-hungary",
    "keys": [
     "נויע יודישע נאציונאל צייטונג"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": null
   },
   {
    "id": "org:neues-wiener-tagblatt",
@@ -2460,7 +2920,9 @@
    "country": "pl:austria-hungary",
    "keys": [
     "נויעס ווינר טאגבלאט"
-   ]
+   ],
+   "qid_auto": "Q1654066",
+   "qid": "Q1654066"
   },
   {
    "id": "org:niva-magazine",
@@ -2471,7 +2933,9 @@
    "country": "pl:russian-empire",
    "keys": [
     "ניבה"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": null
   },
   {
    "id": "org:the-new-york-times",
@@ -2482,7 +2946,9 @@
    "country": "pl:united-states",
    "keys": [
     "ניו יורק טיימס"
-   ]
+   ],
+   "qid_auto": "Q9684",
+   "qid": "Q9684"
   },
   {
    "id": "org:neue-lodzer-zeitung",
@@ -2493,7 +2959,9 @@
    "country": "pl:russian-empire",
    "keys": [
     "נייע לודזער צייטונג"
-   ]
+   ],
+   "qid_auto": "Q120378544",
+   "qid": "Q120378544"
   },
   {
    "id": "org:berliner-neueste-nachrichten",
@@ -2504,7 +2972,9 @@
    "country": "pl:germany",
    "keys": [
     "נייעסטע נאכריכטען"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": null
   },
   {
    "id": "org:nippon-yusen",
@@ -2515,7 +2985,9 @@
    "country": "pl:japan",
    "keys": [
     "ניפון יוסן קייסה"
-   ]
+   ],
+   "qid_auto": "Q1478918",
+   "qid": "Q1478918"
   },
   {
    "id": "org:nestle",
@@ -2526,7 +2998,9 @@
    "country": "pl:switzerland",
    "keys": [
     "נסטלה"
-   ]
+   ],
+   "qid_auto": "Q160746",
+   "qid": "Q160746"
   },
   {
    "id": "org:nefutzot-yehuda",
@@ -2537,7 +3011,9 @@
    "country": "pl:ottoman-empire",
    "keys": [
     "נפוצות יהודה"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": null
   },
   {
    "id": "org:national-democracy",
@@ -2552,7 +3028,9 @@
    "country": "pl:russian-empire",
    "keys": [
     "נרודובצים"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": "Q210355"
   },
   {
    "id": "org:presidium-of-the-zionist-congress",
@@ -2564,7 +3042,9 @@
    "keys": [
     "נשיאות",
     "נשיאות הקונגרס"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": null
   },
   {
    "id": "org:severo-zapadnoye-slovo",
@@ -2576,7 +3056,9 @@
    "keys": [
     "סֶבֶרני זאפאדני סלובו (העיתון)",
     "סעווערא זאפארנאיע סלאווא"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": null
   },
   {
    "id": "org:segalovich-and-co",
@@ -2587,7 +3069,9 @@
    "country": "pl:russian-empire",
    "keys": [
     "סגלוביץ ושות"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": null
   },
   {
    "id": "org:sudebnoye-obozreniye",
@@ -2598,7 +3082,9 @@
    "country": "pl:russian-empire",
    "keys": [
     "סודבנאיה אובוזרניה"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": null
   },
   {
    "id": "org:jacob-rosen-gramophone-agency",
@@ -2609,7 +3095,9 @@
    "country": "pl:russian-empire",
    "keys": [
     "סוכנות הגרמופונים של יעקב רוזן"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": null
   },
   {
    "id": "org:zuckerstein-gramophone-agency",
@@ -2620,7 +3108,9 @@
    "country": "pl:russian-empire",
    "keys": [
     "סוכנות הגרמופונים של צוקרשטיין"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": null
   },
   {
    "id": "org:persian-legation-st-petersburg",
@@ -2631,7 +3121,9 @@
    "country": "pl:persia",
    "keys": [
     "סוכנות הפרסית (הצירות הפרסית)"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": null
   },
   {
    "id": "org:sund-and-peters",
@@ -2641,7 +3133,8 @@
    "kind": "company",
    "keys": [
     "סונד ופטרס"
-   ]
+   ],
+   "qid": null
   },
   {
    "id": "grp:hebrew-writers",
@@ -2652,7 +3145,9 @@
    "parent": "grp:jews",
    "keys": [
     "סופרים העבריים"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": null
   },
   {
    "id": "org:italian-socialist-party",
@@ -2663,7 +3158,9 @@
    "country": "pl:italy",
    "keys": [
     "סוציאליסטים (באיטליה)"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": "Q590750"
   },
   {
    "id": "org:zionist-students-austria",
@@ -2676,7 +3173,9 @@
     "סטודנטים הציוניים בווינה",
     "סטודנטים הציונים באוסטריה",
     "סטודנטים הציונים האוסטרים"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": null
   },
   {
    "id": "org:diet-of-bukovina",
@@ -2687,7 +3186,9 @@
    "country": "pl:austria-hungary",
    "keys": [
     "סיים של בוקובינה"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": null
   },
   {
    "id": "org:carmel-winery",
@@ -2698,7 +3199,9 @@
    "country": "pl:ottoman-palestine",
    "keys": [
     "סינדיקט היין"
-   ]
+   ],
+   "qid_auto": "Q1043519",
+   "qid": "Q1043519"
   },
   {
    "id": "org:palestine-commercial-syndicate",
@@ -2709,7 +3212,9 @@
    "country": "pl:ottoman-palestine",
    "keys": [
     "סינדיקט המסחרי הפלשתינאי"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": null
   },
   {
    "id": "org:prodamet",
@@ -2720,7 +3225,9 @@
    "country": "pl:russian-empire",
    "keys": [
     "סינדיקט יצרני הברזל"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": null
   },
   {
    "id": "org:sich-society",
@@ -2731,7 +3238,9 @@
    "country": "pl:austria-hungary",
    "keys": [
     "סיץ (אגודה אנטישמית)"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": null
   },
   {
    "id": "org:slowo-polskie",
@@ -2742,7 +3251,9 @@
    "country": "pl:austria-hungary",
    "keys": [
     "סלובו פולסקי"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": "Q9353479"
   },
   {
    "id": "org:jewish-theological-seminary-of-breslau",
@@ -2753,7 +3264,9 @@
    "country": "pl:germany",
    "keys": [
     "סמינר הרבני"
-   ]
+   ],
+   "qid_auto": "Q321692",
+   "qid": "Q321692"
   },
   {
    "id": "org:israelitisch-theologische-lehranstalt",
@@ -2764,7 +3277,9 @@
    "country": "pl:austria-hungary",
    "keys": [
     "סמינר הרבנים בווינה"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": "Q20502385"
   },
   {
    "id": "org:hebrew-union-college",
@@ -2775,7 +3290,9 @@
    "country": "pl:united-states",
    "keys": [
     "סמינר יהודי"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": "Q1526305"
   },
   {
    "id": "org:senate-of-hamburg",
@@ -2786,7 +3303,9 @@
    "country": "pl:germany",
    "keys": [
     "סנאט של האמבורג"
-   ]
+   ],
+   "qid_auto": "Q477155",
+   "qid": "Q477155"
   },
   {
    "id": "ev:zikhron-yaakov-assembly-1903",
@@ -2799,7 +3318,9 @@
     "סנהדרין",
     "קונגרס היהודי הראשון בארץ ישראל"
    ],
-   "broader": "top:yishuv-settlement"
+   "broader": "top:yishuv-settlement",
+   "qid_auto": null,
+   "qid": null
   },
   {
    "id": "ev:grand-sanhedrin",
@@ -2811,7 +3332,9 @@
    "keys": [
     "סנהדרין (של נפוליאון)"
    ],
-   "broader": "top:jewish-history-memory"
+   "broader": "top:jewish-history-memory",
+   "qid_auto": "Q2738933",
+   "qid": "Q2738933"
   },
   {
    "id": "org:severo-zapadny-golos",
@@ -2822,7 +3345,9 @@
    "country": "pl:russian-empire",
    "keys": [
     "סנקט פטרבורגסקיה וודומוסטי (סענ. זאפ. גאלאס)"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": null
   },
   {
    "id": "org:golden-book-jnf",
@@ -2833,7 +3358,9 @@
    "parent": "org:jewish-national-fund",
    "keys": [
     "ספר הזהב"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": null
   },
   {
    "id": "org:poltava-jewish-library",
@@ -2844,7 +3371,9 @@
    "country": "pl:russian-empire",
    "keys": [
     "ספרייה היהודית בפולטבה"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": null
   },
   {
    "id": "org:kharkov-public-library",
@@ -2855,7 +3384,9 @@
    "country": "pl:russian-empire",
    "keys": [
     "ספרייה הכללית בחרקוב"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": null
   },
   {
    "id": "org:yevreyskaya-semeinaya-biblioteka",
@@ -2866,7 +3397,9 @@
    "country": "pl:russian-empire",
    "keys": [
     "ספרייה המשפחתית היהודית (כתב עת)"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": null
   },
   {
    "id": "org:hasifriya-haivrit",
@@ -2877,7 +3410,9 @@
    "country": "pl:russian-empire",
    "keys": [
     "ספרייה העברית"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": null
   },
   {
    "id": "org:schimin-world-library",
@@ -2888,7 +3423,9 @@
    "country": "pl:russian-empire",
    "keys": [
     "ספרייה העולמית של שימין"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": null
   },
   {
    "id": "org:a-kaufman-library",
@@ -2899,7 +3436,9 @@
    "country": "pl:russian-empire",
    "keys": [
     "ספרייה של א. קאופמן"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": null
   },
   {
    "id": "org:shaashuim-library",
@@ -2910,7 +3449,9 @@
    "country": "pl:russian-empire",
    "keys": [
     "ספרייה שעשועים"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": null
   },
   {
    "id": "org:libau-jewish-reading-library",
@@ -2921,7 +3462,9 @@
    "country": "pl:russian-empire",
    "keys": [
     "ספריית הקריאה היהודית"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": null
   },
   {
    "id": "org:haolam",
@@ -2929,7 +3472,9 @@
    "en": "HaOlam",
    "desc": "Hebrew weekly of the Zionist Organization (1907–1950)",
    "kind": "periodical",
-   "keys": []
+   "keys": [],
+   "qid_auto": null,
+   "qid": null
   },
   {
    "id": "org:olam-katan",
@@ -2940,7 +3485,9 @@
    "country": "pl:austria-hungary",
    "keys": [
     "עולם קטן"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": "Q12410255"
   },
   {
    "id": "org:ezra-for-poor-women-in-childbirth",
@@ -2951,7 +3498,9 @@
    "country": "pl:russian-empire",
    "keys": [
     "עזרה ליולדות עניות"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": null
   },
   {
    "id": "org:ezrat-israel-balta",
@@ -2963,7 +3512,9 @@
    "country": "pl:russian-empire",
    "keys": [
     "עזרת ישראל"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": null
   },
   {
    "id": "org:ezrat-yetomim-warsaw",
@@ -2974,7 +3525,9 @@
    "country": "pl:russian-empire",
    "keys": [
     "עזרת יתומים"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": null
   },
   {
    "id": "org:utro",
@@ -2985,7 +3538,9 @@
    "country": "pl:russian-empire",
    "keys": [
     "עיתון אוטרא"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": null
   },
   {
    "id": "org:arar-newspaper",
@@ -2996,7 +3551,9 @@
    "country": "pl:ottoman-empire",
    "keys": [
     "עיתון אראר"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": null
   },
   {
    "id": "org:belostoksky-vestnik",
@@ -3007,7 +3564,9 @@
    "country": "pl:russian-empire",
    "keys": [
     "עיתון בלוסטוקסקי וסטניק"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": null
   },
   {
    "id": "org:gagiets-newspaper",
@@ -3018,7 +3577,8 @@
    "country": "pl:russian-empire",
    "keys": [
     "עיתון גגייץ"
-   ]
+   ],
+   "qid": null
   },
   {
    "id": "org:deba-newspaper",
@@ -3028,7 +3588,8 @@
    "kind": "newspaper",
    "keys": [
     "עיתון דבא"
-   ]
+   ],
+   "qid": null
   },
   {
    "id": "org:volyn-newspaper",
@@ -3039,7 +3600,9 @@
    "country": "pl:russian-empire",
    "keys": [
     "עיתון וואהלין"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": null
   },
   {
    "id": "org:voskhod",
@@ -3050,7 +3613,9 @@
    "country": "pl:russian-empire",
    "keys": [
     "עיתון ווסחוד"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": "Q7942009"
   },
   {
    "id": "org:deutsch-israelitische-zeitung",
@@ -3061,7 +3626,9 @@
    "country": "pl:germany",
    "keys": [
     "עיתון יהודי גרמני"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": null
   },
   {
    "id": "org:yuzhny-krai",
@@ -3072,7 +3639,9 @@
    "country": "pl:russian-empire",
    "keys": [
     "עיתון יושני קריי"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": null
   },
   {
    "id": "org:promyshlenny-mir",
@@ -3083,7 +3652,9 @@
    "country": "pl:russian-empire",
    "keys": [
     "עיתון עולם התעשייה"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": null
   },
   {
    "id": "org:kolokol-newspaper",
@@ -3094,7 +3665,9 @@
    "country": "pl:russian-empire",
    "keys": [
     "עיתון קולוקול"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": null
   },
   {
    "id": "org:rola",
@@ -3105,7 +3678,9 @@
    "country": "pl:russian-empire",
    "keys": [
     "עיתון רולה"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": null
   },
   {
    "id": "org:rus-newspaper",
@@ -3113,7 +3688,9 @@
    "en": "Rus' (newspaper)",
    "keys": [
     "עיתון רום"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": null
   },
   {
    "id": "org:di-yudishe-fraye-prese",
@@ -3123,7 +3700,9 @@
    "kind": "newspaper",
    "keys": [
     "עיתון היהודי החופשי"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": null
   },
   {
    "id": "org:judische-volksstimme",
@@ -3134,7 +3713,9 @@
    "country": "pl:austria-hungary",
    "keys": [
     "פולקסשטימה"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": "Q1539424"
   },
   {
    "id": "org:haatid",
@@ -3144,7 +3725,9 @@
    "kind": "periodical",
    "keys": [
     "עתיד"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": "Q12406860"
   },
   {
    "id": "org:die-zukunft",
@@ -3155,7 +3738,9 @@
    "country": "pl:germany",
    "keys": [
     "עתיד (דיה צוקונפט)"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": "Q5274468"
   },
   {
    "id": "org:di-yudishe-tsukunft",
@@ -3165,7 +3750,9 @@
    "kind": "periodical",
    "keys": [
     "עתיד היהודי (ירחון)"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": null
   },
   {
    "id": "org:yudishe-folkstsaytung",
@@ -3177,7 +3764,9 @@
    "keys": [
     "פאלקס ציטונג",
     "פולקסצייטונג"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": null
   },
   {
    "id": "org:folksbildung-publishing",
@@ -3188,7 +3777,9 @@
    "country": "pl:austria-hungary",
    "keys": [
     "פאלקסבילדונג"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": null
   },
   {
    "id": "org:dos-folksblat",
@@ -3199,7 +3790,9 @@
    "country": "pl:russian-empire",
    "keys": [
     "פאלקסבלאט"
-   ]
+   ],
+   "qid_auto": "Q17003133",
+   "qid": null
   },
   {
    "id": "org:forverts",
@@ -3214,7 +3807,9 @@
    "keys": [
     "פארווערטס (פורוורטס)",
     "פורווערטס (עיתון)"
-   ]
+   ],
+   "qid_auto": "Q154301",
+   "qid": "Q154301"
   },
   {
    "id": "org:park-sanatorium",
@@ -3225,7 +3820,9 @@
    "country": "pl:russian-empire",
    "keys": [
     "פארק סנטוריום"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": null
   },
   {
    "id": "org:federation-of-american-zionists",
@@ -3242,7 +3839,9 @@
     "פדרציה של הציונים האמריקאנים",
     "פדרציה של הציונים האמריקנים",
     "פדרציות הציוניות באמריקה"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": null
   },
   {
    "id": "org:south-african-zionist-federation",
@@ -3256,7 +3855,9 @@
     "פדרציה הציונית בדרום אפריקה",
     "פדרציה הציונית הדרום אפריקנית",
     "פדרציה הציונית של דרום אפריקה"
-   ]
+   ],
+   "qid_auto": "Q28196055",
+   "qid": "Q28196055"
   },
   {
    "id": "org:zionist-federation-of-france",
@@ -3269,7 +3870,9 @@
    "keys": [
     "פדרציה הציונית של צרפת",
     "פדרציות הציוניות של צרפת"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": null
   },
   {
    "id": "org:pod-blacha-bathhouse",
@@ -3280,7 +3883,9 @@
    "country": "pl:russian-empire",
    "keys": [
     "פוד בלאחה (בית מרחץ)"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": null
   },
   {
    "id": "org:posener-zeitung",
@@ -3291,7 +3896,9 @@
    "country": "pl:germany",
    "keys": [
     "פוזנר צייטונג"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": "Q60861390"
   },
   {
    "id": "org:hakochav-johannesburg",
@@ -3302,7 +3909,9 @@
    "country": "pl:south-africa",
    "keys": [
     "פוכב (עיתון יהודי)"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": null
   },
   {
    "id": "org:brno-university-of-technology",
@@ -3313,7 +3922,9 @@
    "country": "pl:austria-hungary",
    "keys": [
     "פוליטכניון בברנו"
-   ]
+   ],
+   "qid_auto": "Q1204248",
+   "qid": "Q1204248"
   },
   {
    "id": "org:warsaw-polytechnic-institute",
@@ -3324,7 +3935,9 @@
    "country": "pl:russian-empire",
    "keys": [
     "פוליטכניקום של ורשה"
-   ]
+   ],
+   "qid_auto": "Q58228883",
+   "qid": "Q58228883"
   },
   {
    "id": "org:taubhaendler-polyclinic",
@@ -3335,7 +3948,9 @@
    "country": "pl:russian-empire",
    "keys": [
     "פוליקליניקה של דר טובנדלר"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": null
   },
   {
    "id": "org:jewish-peoples-group",
@@ -3351,7 +3966,9 @@
     "פולקסגרופע",
     "קבוצת העם",
     "קבוצת העם (פאלקס גרופע)"
-   ]
+   ],
+   "qid_auto": "Q733114",
+   "qid": "Q110961272"
   },
   {
    "id": "org:jewish-democratic-group",
@@ -3362,7 +3979,9 @@
    "country": "pl:russian-empire",
    "keys": [
     "קבוצה הדמוקרטית"
-   ]
+   ],
+   "qid_auto": "Q110960811",
+   "qid": "Q110960811"
   },
   {
    "id": "org:hapoel-hatzair",
@@ -3373,7 +3992,9 @@
    "country": "pl:ottoman-palestine",
    "keys": [
     "פועל הצעיר"
-   ]
+   ],
+   "qid_auto": "Q6967971",
+   "qid": "Q1566229"
   },
   {
    "id": "org:poale-zion",
@@ -3383,7 +4004,9 @@
    "kind": "party",
    "keys": [
     "פועלי ציון"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": "Q1471943"
   },
   {
    "id": "org:poale-zion-palestine",
@@ -3395,7 +4018,9 @@
    "country": "pl:ottoman-palestine",
    "keys": [
     "פועלי ציון הפלשתינאים"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": null
   },
   {
    "id": "org:peterburgsky-herald",
@@ -3406,7 +4031,9 @@
    "country": "pl:russian-empire",
    "keys": [
     "פטרבורגסקי הרלד"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": null
   },
   {
    "id": "org:peterburgsky-listok",
@@ -3417,7 +4044,9 @@
    "country": "pl:russian-empire",
    "keys": [
     "פטרבורגסקי ליסטוק"
-   ]
+   ],
+   "qid_auto": "Q4360219",
+   "qid": "Q4360219"
   },
   {
    "id": "org:sankt-peterburgskiye-vedomosti",
@@ -3430,7 +4059,9 @@
     "פטרבורגסקיה וֵדוֹמוֹסטי",
     "פטרבורגסקיה ודומוסטי",
     "פטרבורגסקיה וידומוסטי"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": "Q1981332"
   },
   {
    "id": "org:warsaw-philharmonic",
@@ -3442,7 +4073,9 @@
    "keys": [
     "פילהרמוניה",
     "פילהרמונית"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": null
   },
   {
    "id": "org:julian-meisel-firm",
@@ -3453,7 +4086,9 @@
    "country": "pl:russian-empire",
    "keys": [
     "פירמה יוליאן מייזל"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": null
   },
   {
    "id": "org:boberman-firm",
@@ -3464,7 +4099,9 @@
    "country": "pl:russian-empire",
    "keys": [
     "פירמת בוברמן"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": null
   },
   {
    "id": "org:w-m-termilch-firm",
@@ -3475,7 +4112,9 @@
    "country": "pl:russian-empire",
    "keys": [
     "פירמת ו. מ. טרמילך"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": null
   },
   {
    "id": "org:hapeles",
@@ -3486,7 +4125,9 @@
    "country": "pl:russian-empire",
    "keys": [
     "פלס"
-   ]
+   ],
+   "qid_auto": "Q6974634",
+   "qid": null
   },
   {
    "id": "org:palastina-journal",
@@ -3499,7 +4140,9 @@
     "פלשתינה",
     "פלשתינה (כתב עת כלכלי)",
     "פלשתינה (כתב עת)"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": null
   },
   {
    "id": "org:pram-yavne-boarding-school",
@@ -3510,7 +4153,9 @@
    "country": "pl:russian-empire",
    "keys": [
     "פנימיית פרם יבנה"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": null
   },
   {
    "id": "org:prager-tagblatt",
@@ -3521,7 +4166,9 @@
    "country": "pl:austria-hungary",
    "keys": [
     "פראגער טאגעבלאט"
-   ]
+   ],
+   "qid_auto": "Q187343",
+   "qid": "Q187343"
   },
   {
    "id": "org:polish-progressive-party",
@@ -3532,7 +4179,9 @@
    "country": "pl:russian-empire",
    "keys": [
     "פרוגרסיסטים הפולנים"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": null
   },
   {
    "id": "org:pirchei-zion",
@@ -3543,7 +4192,9 @@
    "country": "pl:united-states",
    "keys": [
     "פרחי ציון"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": null
   },
   {
    "id": "org:jfs",
@@ -3557,7 +4208,9 @@
    "country": "pl:united-kingdom",
    "keys": [
     "פרי סקול (בית הספר החופשי)"
-   ]
+   ],
+   "qid_auto": "Q6108147",
+   "qid": "Q6108147"
   },
   {
    "id": "org:imperial-diet-japan",
@@ -3568,7 +4221,9 @@
    "country": "pl:japan",
    "keys": [
     "פרלמנט היפני"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": null
   },
   {
    "id": "org:przeglad-tygodniowy",
@@ -3579,7 +4234,9 @@
    "country": "pl:russian-empire",
    "keys": [
     "פשגלונד טיגודניובי"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": "Q11828510"
   },
   {
    "id": "org:boer-army",
@@ -3590,7 +4247,9 @@
    "country": "pl:south-africa",
    "keys": [
     "צבא הבורי"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": null
   },
   {
    "id": "org:the-salvation-army",
@@ -3601,7 +4260,9 @@
    "country": "pl:united-kingdom",
    "keys": [
     "צבא הישועה"
-   ]
+   ],
+   "qid_auto": "Q188307",
+   "qid": "Q188307"
   },
   {
    "id": "org:hatzvi",
@@ -3612,7 +4273,9 @@
    "country": "pl:ottoman-palestine",
    "keys": [
     "צבי"
-   ]
+   ],
+   "qid_auto": "Q1513432",
+   "qid": "Q1513432"
   },
   {
    "id": "org:tzedakah-gedolah-vilna",
@@ -3623,7 +4286,9 @@
    "country": "pl:russian-empire",
    "keys": [
     "צדקה גדולה בווילנה"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": null
   },
   {
    "id": "org:hatzofe-warsaw",
@@ -3635,7 +4300,9 @@
    "keys": [
     "צופה",
     "צפה"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": null
   },
   {
    "id": "org:zurcher-post",
@@ -3646,7 +4313,9 @@
    "country": "pl:switzerland",
    "keys": [
     "צוריכר פוסט"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": null
   },
   {
    "id": "org:russian-volunteer-fleet",
@@ -3657,7 +4326,9 @@
    "country": "pl:russian-empire",
    "keys": [
     "צי המתנדב"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": null
   },
   {
    "id": "org:zion-monthly",
@@ -3667,7 +4338,9 @@
    "kind": "periodical",
    "keys": [
     "ציון (ירחון)"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": null
   },
   {
    "id": "org:tziyonei-zion",
@@ -3679,7 +4352,9 @@
    "country": "pl:russian-empire",
    "keys": [
     "ציוני ציון"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": "Q12410885"
   },
   {
    "id": "org:independent-zionists-1903",
@@ -3690,7 +4365,9 @@
    "parent": "org:world-zionist-organization",
    "keys": [
     "ציונים הלא תלויים"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": null
   },
   {
    "id": "grp:practical-zionists",
@@ -3701,7 +4378,9 @@
    "parent": "grp:zionists",
    "keys": [
     "ציונים המעשיים"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": null
   },
   {
    "id": "grp:ugandists",
@@ -3713,7 +4392,9 @@
    "keys": [
     "ציונים המדיניים הרוסים",
     "קבוצת האוגנדיסטים"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": null
   },
   {
    "id": "org:russian-embassy-london",
@@ -3724,7 +4405,9 @@
    "country": "pl:russian-empire",
    "keys": [
     "צירות הרוסית"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": null
   },
   {
    "id": "org:tsaresky-listok",
@@ -3735,7 +4418,9 @@
    "country": "pl:russian-empire",
    "keys": [
     "צרסקי ליסטוק"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": null
   },
   {
    "id": "org:kalischer-zeitung",
@@ -3746,7 +4431,9 @@
    "country": "pl:russian-empire",
    "keys": [
     "קאליש צייטונג"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": null
   },
   {
    "id": "org:zionist-group-hamburg",
@@ -3757,7 +4444,9 @@
    "country": "pl:germany",
    "keys": [
     "קבוצה הציונית בהמבורג"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": null
   },
   {
    "id": "org:carlsberg-spiro-and-co",
@@ -3768,7 +4457,9 @@
    "country": "pl:russian-empire",
    "keys": [
     "קבוצת קרלסבד שפירו ושות"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": null
   },
   {
    "id": "org:jewish-community-of-dvinsk",
@@ -3780,7 +4471,9 @@
    "keys": [
     "קהילה בדווינסק",
     "קהילה היהודית (דווינסק)"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": null
   },
   {
    "id": "org:jewish-community-of-vienna",
@@ -3795,7 +4488,9 @@
     "קהילה היהודית של וינה",
     "קהילת וינה",
     "קהילת וינה היהודית"
-   ]
+   ],
+   "qid_auto": "Q1674726",
+   "qid": "Q1674726"
   },
   {
    "id": "org:jewish-community-of-basel",
@@ -3806,7 +4501,9 @@
    "country": "pl:switzerland",
    "keys": [
     "קהילה היהודית בבזל"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": null
   },
   {
    "id": "org:jewish-community-of-bialystok",
@@ -3817,7 +4514,9 @@
    "country": "pl:russian-empire",
    "keys": [
     "קהילה היהודית בביאליסטוק"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": null
   },
   {
    "id": "org:jewish-community-of-brussels",
@@ -3828,7 +4527,9 @@
    "country": "pl:belgium",
    "keys": [
     "קהילה היהודית בבריסל"
-   ]
+   ],
+   "qid_auto": "Q116693559",
+   "qid": "Q116693559"
   },
   {
    "id": "org:jewish-community-of-harbin",
@@ -3839,7 +4540,9 @@
    "country": "pl:china",
    "keys": [
     "קהילה היהודית בחרבין"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": null
   },
   {
    "id": "org:jewish-community-of-lodz",
@@ -3850,7 +4553,9 @@
    "country": "pl:russian-empire",
    "keys": [
     "קהילה היהודית בלודז"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": null
   },
   {
    "id": "org:jewish-community-of-lemberg",
@@ -3862,7 +4567,9 @@
    "keys": [
     "קהילה היהודית בלמברג",
     "קהילת למברג"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": null
   },
   {
    "id": "org:jewish-community-of-melitopol",
@@ -3873,7 +4580,9 @@
    "country": "pl:russian-empire",
    "keys": [
     "קהילה היהודית במליטופול"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": null
   },
   {
    "id": "org:jewish-community-of-st-petersburg",
@@ -3885,7 +4594,9 @@
    "keys": [
     "קהילה היהודית בפטרבורג",
     "קהילה היהודית של פטרבורג"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": null
   },
   {
    "id": "org:jewish-community-of-pisa",
@@ -3896,7 +4607,9 @@
    "country": "pl:italy",
    "keys": [
     "קהילה היהודית בפיזה"
-   ]
+   ],
+   "qid_auto": "Q124299529",
+   "qid": "Q124299529"
   },
   {
    "id": "org:jewish-community-of-frankfurt",
@@ -3907,7 +4620,9 @@
    "country": "pl:germany",
    "keys": [
     "קהילה היהודית בפרנקפורט"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": null
   },
   {
    "id": "org:jewish-community-of-czernowitz",
@@ -3918,7 +4633,9 @@
    "country": "pl:austria-hungary",
    "keys": [
     "קהילה היהודית בצרנוביץ"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": null
   },
   {
    "id": "org:jewish-community-of-kazan",
@@ -3929,7 +4646,9 @@
    "country": "pl:russian-empire",
    "keys": [
     "קהילה היהודית בקאזאן"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": null
   },
   {
    "id": "org:jewish-community-of-constantinople",
@@ -3940,7 +4659,9 @@
    "country": "pl:ottoman-empire",
    "keys": [
     "קהילה היהודית בקונסטנטינופול"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": null
   },
   {
    "id": "org:jewish-community-of-the-hague",
@@ -3951,7 +4672,9 @@
    "country": "pl:netherlands",
    "keys": [
     "קהילה היהודית של האג"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": null
   },
   {
    "id": "org:jewish-community-of-hamburg",
@@ -3962,7 +4685,9 @@
    "country": "pl:germany",
    "keys": [
     "קהילה היהודית של המבורג"
-   ]
+   ],
+   "qid_auto": "Q1586557",
+   "qid": "Q1586557"
   },
   {
    "id": "org:jewish-community-of-new-britain",
@@ -3973,7 +4698,9 @@
    "country": "pl:united-states",
    "keys": [
     "קהילה היהודית של ניו בריטן"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": null
   },
   {
    "id": "org:new-york-kehillah",
@@ -3984,7 +4711,9 @@
    "country": "pl:united-states",
    "keys": [
     "קהילה היהודית של ניו יורק"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": null
   },
   {
    "id": "org:spanish-and-portuguese-jews-congregation-london",
@@ -3996,7 +4725,9 @@
    "keys": [
     "קהילה הספרדית בלונדון",
     "קהילה הספרדית פורטוגזית"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": null
   },
   {
    "id": "org:congregation-emanu-el-of-new-york",
@@ -4007,7 +4738,9 @@
    "country": "pl:united-states",
    "keys": [
     "קהילה הרפורמית עמנואל"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": "Q56316084"
   },
   {
    "id": "org:or-torah-constantinople",
@@ -4018,7 +4751,9 @@
    "country": "pl:ottoman-empire",
    "keys": [
     "קהילת אור תורה"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": null
   },
   {
    "id": "org:jewish-community-of-smolensk",
@@ -4029,7 +4764,9 @@
    "country": "pl:russian-empire",
    "keys": [
     "קהילת סמולנסק היהודית"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": null
   },
   {
    "id": "org:jewish-community-of-copenhagen",
@@ -4040,7 +4777,9 @@
    "country": "pl:denmark",
    "keys": [
     "קהילת קופנהגן"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": null
   },
   {
    "id": "org:deutsche-ost-afrika-linie",
@@ -4051,7 +4790,9 @@
    "country": "pl:germany",
    "keys": [
     "קו מזרח אפריקה הגרמני"
-   ]
+   ],
+   "qid_auto": "Q1203644",
+   "qid": "Q1203644"
   },
   {
    "id": "org:kol-mevaser",
@@ -4062,7 +4803,9 @@
    "country": "pl:russian-empire",
    "keys": [
     "קול מבשר"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": null
   },
   {
    "id": "org:french-jesuit-college-turkey",
@@ -4074,7 +4817,9 @@
    "country": "pl:ottoman-empire",
    "keys": [
     "קולג הישועים הצרפתי"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": null
   },
   {
    "id": "org:catholic-college-pressburg",
@@ -4085,7 +4830,9 @@
    "country": "pl:austria-hungary",
    "keys": [
     "קולגיה הקתולית בפרסבורג"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": null
   },
   {
    "id": "org:phenomen-cinema-warsaw",
@@ -4096,7 +4843,9 @@
    "country": "pl:russian-empire",
    "keys": [
     "קולנוע הפנומן"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": null
   },
   {
    "id": "ev:1904-democratic-national-convention",
@@ -4108,7 +4857,9 @@
    "keys": [
     "קונבנט הדמוקרטי"
    ],
-   "broader": "top:americas-politics"
+   "broader": "top:americas-politics",
+   "qid_auto": "Q4558213",
+   "qid": "Q4558213"
   },
   {
    "id": "ev:botanical-congress-1909",
@@ -4119,7 +4870,9 @@
    "keys": [
     "קונגרס הבוטני"
    ],
-   "broader": "top:science-archaeology"
+   "broader": "top:science-archaeology",
+   "qid_auto": null,
+   "qid": null
   },
   {
    "id": "org:universal-peace-congress",
@@ -4130,7 +4883,9 @@
    "keys": [
     "קונגרס העולמי לשלום",
     "קונגרס השלום"
-   ]
+   ],
+   "qid_auto": "Q60964164",
+   "qid": "Q60964164"
   },
   {
    "id": "ev:fourth-zionist-congress",
@@ -4142,7 +4897,9 @@
    "keys": [
     "קונגרס הציוני בלונדון"
    ],
-   "broader": "top:zionist-congresses"
+   "broader": "top:zionist-congresses",
+   "qid_auto": "Q16130136",
+   "qid": "Q16130136"
   },
   {
    "id": "ev:german-zionist-delegates-conference-1910",
@@ -4154,7 +4911,9 @@
    "keys": [
     "קונגרס הציוני הגרמני (ועידת הדלגטים הגרמנית)"
    ],
-   "broader": "top:zionist-local-activity"
+   "broader": "top:zionist-local-activity",
+   "qid_auto": null,
+   "qid": null
   },
   {
    "id": "ev:fifth-zionist-congress",
@@ -4165,7 +4924,9 @@
    "country": "pl:switzerland",
    "keys": [
     "קונגרס הציוני החמישי"
-   ]
+   ],
+   "qid_auto": "Q16129956",
+   "qid": "Q16129956"
   },
   {
    "id": "ev:first-zionist-congress",
@@ -4177,7 +4938,9 @@
    "keys": [
     "קונגרס הציוני הראשון",
     "קונגרס הציוני הראשון (באזל)"
-   ]
+   ],
+   "qid_auto": "Q2470656",
+   "qid": "Q2470656"
   },
   {
    "id": "ev:seventh-zionist-congress",
@@ -4188,7 +4951,9 @@
    "country": "pl:switzerland",
    "keys": [
     "קונגרס הציוני השביעי"
-   ]
+   ],
+   "qid_auto": "Q108321762",
+   "qid": "Q108321762"
   },
   {
    "id": "ev:third-zionist-congress",
@@ -4200,7 +4965,9 @@
    "keys": [
     "קונגרס הציוני השלישי"
    ],
-   "broader": "top:zionist-congresses"
+   "broader": "top:zionist-congresses",
+   "qid_auto": "Q16130158",
+   "qid": "Q16130158"
   },
   {
    "id": "ev:eighth-zionist-congress",
@@ -4211,7 +4978,9 @@
    "country": "pl:netherlands",
    "keys": [
     "קונגרס הציוני השמיני"
-   ]
+   ],
+   "qid_auto": "Q108324374",
+   "qid": "Q108324374"
   },
   {
    "id": "ev:second-zionist-congress",
@@ -4223,7 +4992,9 @@
    "keys": [
     "קונגרס הציוני השני"
    ],
-   "broader": "top:zionist-congresses"
+   "broader": "top:zionist-congresses",
+   "qid_auto": "Q16129989",
+   "qid": "Q16129989"
   },
   {
    "id": "ev:ninth-zionist-congress",
@@ -4234,7 +5005,9 @@
    "country": "pl:germany",
    "keys": [
     "קונגרס הציוני התשיעי"
-   ]
+   ],
+   "qid_auto": "Q108324395",
+   "qid": "Q108324395"
   },
   {
    "id": "ev:medical-congress-brussels-1903",
@@ -4246,7 +5019,9 @@
    "keys": [
     "קונגרס הרפואי בבריסל"
    ],
-   "broader": "top:medicine-public-health"
+   "broader": "top:medicine-public-health",
+   "qid_auto": null,
+   "qid": null
   },
   {
    "id": "ev:international-medical-congress-1910",
@@ -4257,7 +5032,9 @@
    "keys": [
     "קונגרס הרפואי הבינלאומי"
    ],
-   "broader": "top:medicine-public-health"
+   "broader": "top:medicine-public-health",
+   "qid_auto": null,
+   "qid": null
   },
   {
    "id": "ev:ninth-pirogov-congress-1904",
@@ -4269,7 +5046,9 @@
    "keys": [
     "קונגרס הרפואי על שם פירוגוב"
    ],
-   "broader": "top:medicine-public-health"
+   "broader": "top:medicine-public-health",
+   "qid_auto": null,
+   "qid": null
   },
   {
    "id": "ev:international-congress-of-hygiene-1903",
@@ -4281,7 +5060,9 @@
    "keys": [
     "קונגרס לבריאות הציבור"
    ],
-   "broader": "top:medicine-public-health"
+   "broader": "top:medicine-public-health",
+   "qid_auto": null,
+   "qid": null
   },
   {
    "id": "ev:catholic-congress-budapest-1910",
@@ -4293,7 +5074,9 @@
    "keys": [
     "קונגרס קתולי"
    ],
-   "broader": "top:catholic-church-papacy"
+   "broader": "top:catholic-church-papacy",
+   "qid_auto": null,
+   "qid": null
   },
   {
    "id": "ev:congress-of-all-religions-1903",
@@ -4304,7 +5087,9 @@
    "keys": [
     "קונגרס של כל הדתות"
    ],
-   "broader": "top:jewish-religion-culture"
+   "broader": "top:jewish-religion-culture",
+   "qid_auto": null,
+   "qid": null
   },
   {
    "id": "ev:ito-conference-1909",
@@ -4315,7 +5100,9 @@
    "country": "pl:united-kingdom",
    "keys": [
     "קונגרס/התנועה הטריטוריאליסטית"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": null
   }
  ],
  "contextual": [

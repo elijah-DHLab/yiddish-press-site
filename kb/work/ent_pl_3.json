@@ -6,7 +6,9 @@
    "en": "Turku",
    "keys": [
     "אבו (פינלנד)"
-   ]
+   ],
+   "qid_auto": "Q38511",
+   "qid": "Q38511"
   },
   {
    "id": "pl:lake-victoria",
@@ -20,7 +22,9 @@
     "ויקטוריה",
     "אגם ויקטוריה ניאנזה",
     "אגם ניאנזה"
-   ]
+   ],
+   "qid_auto": "Q5505",
+   "qid": "Q5505"
   },
   {
    "id": "pl:lake-turkana",
@@ -31,7 +35,9 @@
    "parent": "pl:east-africa",
    "keys": [
     "אגם רודולף"
-   ]
+   ],
+   "qid_auto": "Q182719",
+   "qid": "Q182719"
   },
   {
    "id": "pl:edlach",
@@ -42,7 +48,9 @@
    "parent": "pl:austria-hungary",
    "keys": [
     "אדלאך"
-   ]
+   ],
+   "qid_auto": "Q106938523",
+   "qid": "Q106938523"
   },
   {
    "id": "pl:bohumin",
@@ -53,7 +61,9 @@
    "parent": "pl:austria-hungary",
    "keys": [
     "אדרברג"
-   ]
+   ],
+   "qid_auto": "Q890949",
+   "qid": "Q890949"
   },
   {
    "id": "pl:odesa",
@@ -61,7 +71,9 @@
    "en": "Odesa",
    "keys": [
     "אודיסה"
-   ]
+   ],
+   "qid_auto": "Q1874",
+   "qid": "Q1874"
   },
   {
    "id": "pl:ohio",
@@ -72,7 +84,9 @@
    "parent": "pl:united-states",
    "keys": [
     "אוהיו"
-   ]
+   ],
+   "qid_auto": "Q1397",
+   "qid": "Q1397"
   },
   {
    "id": "pl:ozorkow",
@@ -83,7 +97,9 @@
    "parent": "pl:poland",
    "keys": [
     "אוזקוב"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": "Q628460"
   },
   {
    "id": "pl:otwock",
@@ -96,7 +112,9 @@
     "אוטבוצק",
     "אוטוואצק",
     "אוטווצק"
-   ]
+   ],
+   "qid_auto": "Q745059",
+   "qid": "Q745059"
   },
   {
    "id": "pl:harmonia-hall-warsaw",
@@ -107,7 +125,9 @@
    "parent": "pl:warsaw",
    "keys": [
     "אולם הרמוניה"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": null
   },
   {
    "id": "pl:uman",
@@ -115,7 +135,9 @@
    "en": "Uman",
    "keys": [
     "אומן"
-   ]
+   ],
+   "qid_auto": "Q842",
+   "qid": "Q208499"
   },
   {
    "id": "pl:uhersky-brod",
@@ -126,7 +148,9 @@
    "parent": "pl:austria-hungary",
    "keys": [
     "אונגוואר"
-   ]
+   ],
+   "qid_auto": "Q664895",
+   "qid": "Q664895"
   },
   {
    "id": "org:humboldt-university-of-berlin",
@@ -134,7 +158,9 @@
    "en": "Humboldt University of Berlin",
    "keys": [
     "אוניברסיטת ברלין"
-   ]
+   ],
+   "qid_auto": "Q152087",
+   "qid": "Q152087"
   },
   {
    "id": "pl:ostroleka",
@@ -145,7 +171,9 @@
    "parent": "pl:poland",
    "keys": [
     "אוסטרולנקה"
-   ]
+   ],
+   "qid_auto": "Q461287",
+   "qid": "Q461287"
   },
   {
    "id": "pl:lower-austria",
@@ -156,7 +184,9 @@
    "parent": "pl:austria-hungary",
    "keys": [
     "אוסטריה התחתית"
-   ]
+   ],
+   "qid_auto": "Q42497",
+   "qid": "Q42497"
   },
   {
    "id": "pl:offenburg",
@@ -167,7 +197,9 @@
    "parent": "pl:germany",
    "keys": [
     "אופנבורג"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": "Q4044"
   },
   {
    "id": "pl:opatsk",
@@ -178,7 +210,8 @@
    "parent": "pl:russian-empire",
    "keys": [
     "אופצק"
-   ]
+   ],
+   "qid": null
   },
   {
    "id": "pl:indian-ocean",
@@ -188,7 +221,9 @@
    "kind": "ocean",
    "keys": [
     "אוקיינוס ההודי"
-   ]
+   ],
+   "qid_auto": "Q1239",
+   "qid": "Q1239"
   },
   {
    "id": "pl:oxbow-saskatchewan",
@@ -199,7 +234,9 @@
    "parent": "pl:canada",
    "keys": [
     "אוקסבו"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": null
   },
   {
    "id": "pl:armavir-russia",
@@ -210,7 +247,9 @@
    "parent": "pl:russian-empire",
    "keys": [
     "אורטוביר"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": "Q15767"
   },
   {
    "id": "pl:oryol",
@@ -221,7 +260,9 @@
    "parent": "pl:russian-empire",
    "keys": [
     "אוריול"
-   ]
+   ],
+   "qid_auto": "Q3118",
+   "qid": "Q3118"
   },
   {
    "id": "pl:ural-region",
@@ -232,7 +273,9 @@
    "parent": "pl:russian-empire",
    "keys": [
     "אורל"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": "Q1322976"
   },
   {
    "id": "pl:orleans",
@@ -243,7 +286,9 @@
    "parent": "pl:france",
    "keys": [
     "אורלאן"
-   ]
+   ],
+   "qid_auto": "Q6548",
+   "qid": "Q6548"
   },
   {
    "id": "pl:orange-free-state",
@@ -251,7 +296,9 @@
    "en": "Orange Free State",
    "keys": [
     "אורנג"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": "Q218023"
   },
   {
    "id": "pl:orsova",
@@ -262,7 +309,9 @@
    "parent": "pl:austria-hungary",
    "keys": [
     "אורשובה"
-   ]
+   ],
+   "qid_auto": "Q750243",
+   "qid": "Q750243"
   },
   {
    "id": "pl:azar-russia",
@@ -273,7 +322,8 @@
    "parent": "pl:russian-empire",
    "keys": [
     "אזאר"
-   ]
+   ],
+   "qid": null
   },
   {
    "id": "pl:barysaw",
@@ -281,7 +331,9 @@
    "en": "Barysaw",
    "keys": [
     "אזור בוריסוב"
-   ]
+   ],
+   "qid_auto": "Q19313",
+   "qid": "Q19313"
   },
   {
    "id": "pl:tana-river-kenya",
@@ -292,7 +344,9 @@
    "parent": "pl:east-africa",
    "keys": [
     "אזור טאנה"
-   ]
+   ],
+   "qid_auto": "Q331162",
+   "qid": "Q331162"
   },
   {
    "id": "pl:terek-oblast",
@@ -300,7 +354,9 @@
    "en": "Terek Oblast",
    "keys": [
     "אזור טרסק"
-   ]
+   ],
+   "qid_auto": "Q1205547",
+   "qid": "Q1205547"
   },
   {
    "id": "pl:lodz",
@@ -308,7 +364,9 @@
    "en": "Łódź",
    "keys": [
     "אזור לודז"
-   ]
+   ],
+   "qid_auto": "Q580",
+   "qid": "Q580"
   },
   {
    "id": "pl:sapotskin",
@@ -323,7 +381,9 @@
     "מחוז סאפאטקין",
     "סוואלק",
     "סופוצקין"
-   ]
+   ],
+   "qid_auto": "Q2596984",
+   "qid": "Q2596984"
   },
   {
    "id": "pl:attica",
@@ -334,7 +394,9 @@
    "parent": "pl:greece",
    "keys": [
     "אטיקה"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": "Q122443"
   },
   {
    "id": "pl:atkarsk",
@@ -345,7 +407,9 @@
    "parent": "pl:russian-empire",
    "keys": [
     "אטקארסק"
-   ]
+   ],
+   "qid_auto": "Q104143",
+   "qid": "Q104143"
   },
   {
    "id": "pl:devils-island",
@@ -356,7 +420,9 @@
    "parent": "pl:france",
    "keys": [
     "אי השדים"
-   ]
+   ],
+   "qid_auto": "Q220385",
+   "qid": "Q220385"
   },
   {
    "id": "pl:vasilyevsky-island",
@@ -368,7 +434,9 @@
    "keys": [
     "אי ואסילייבסקי",
     "אי וסילייבסקי"
-   ]
+   ],
+   "qid_auto": "Q27600",
+   "qid": "Q27600"
   },
   {
    "id": "pl:samos",
@@ -376,7 +444,9 @@
    "en": "Samos",
    "keys": [
     "אי סאמוס"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": "Q156882"
   },
   {
    "id": "pl:ilukste",
@@ -387,7 +457,9 @@
    "parent": "pl:latvia",
    "keys": [
     "אילוקסט"
-   ]
+   ],
+   "qid_auto": "Q580373",
+   "qid": "Q580373"
   },
   {
    "id": "pl:inhulets",
@@ -398,7 +470,9 @@
    "parent": "pl:ukraine",
    "keys": [
     "אינגולעץ"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": null
   },
   {
    "id": "pl:innsbruck",
@@ -409,7 +483,9 @@
    "parent": "pl:austria-hungary",
    "keys": [
     "אינסברוק"
-   ]
+   ],
+   "qid_auto": "Q1735",
+   "qid": "Q1735"
   },
   {
    "id": "pl:chernyakhovsk",
@@ -420,7 +496,9 @@
    "parent": "pl:east-prussia",
    "keys": [
     "אינסטרבורג"
-   ]
+   ],
+   "qid_auto": "Q5655",
+   "qid": "Q5655"
   },
   {
    "id": "pl:east-end-of-london",
@@ -429,7 +507,9 @@
    "keys": [
     "איסט אנד (לונדון)",
     "מזרח לונדון"
-   ]
+   ],
+   "qid_auto": "Q739700",
+   "qid": "Q739700"
   },
   {
    "id": "pl:ispas",
@@ -439,7 +519,8 @@
    "kind": "town",
    "keys": [
     "איספאס"
-   ]
+   ],
+   "qid": null
   },
   {
    "id": "pl:ariogala",
@@ -450,7 +531,9 @@
    "parent": "pl:lithuania",
    "keys": [
     "אירגלה (פלך קובנה)"
-   ]
+   ],
+   "qid_auto": "Q1004320",
+   "qid": "Q1004320"
   },
   {
    "id": "pl:eisiskes",
@@ -462,7 +545,9 @@
    "keys": [
     "אישישאק",
     "אישישוק"
-   ]
+   ],
+   "qid_auto": "Q58880",
+   "qid": "Q58880"
   },
   {
    "id": "pl:aqaba",
@@ -473,7 +558,9 @@
    "parent": "pl:hejaz",
    "keys": [
     "אל עקבה"
-   ]
+   ],
+   "qid_auto": "Q180522",
+   "qid": "Q180522"
   },
   {
    "id": "pl:arish",
@@ -484,7 +571,9 @@
    "parent": "pl:sinai-peninsula",
    "keys": [
     "אל עריש"
-   ]
+   ],
+   "qid_auto": "Q238452",
+   "qid": "Q238452"
   },
   {
    "id": "pl:algarini",
@@ -495,7 +584,8 @@
    "parent": "pl:east-africa",
    "keys": [
     "אלגריני"
-   ]
+   ],
+   "qid": null
   },
   {
    "id": "pl:alushta",
@@ -506,7 +596,9 @@
    "parent": "pl:crimea",
    "keys": [
     "אלושטה"
-   ]
+   ],
+   "qid_auto": "Q46001",
+   "qid": "Q46001"
   },
   {
    "id": "pl:starokostiantyniv",
@@ -518,7 +610,9 @@
    "keys": [
     "אלט קונסטנטין",
     "סטארו קונסטנטינוב"
-   ]
+   ],
+   "qid_auto": "Q997429",
+   "qid": "Q997429"
   },
   {
    "id": "pl:altona-hamburg",
@@ -529,7 +623,9 @@
    "parent": "pl:germany",
    "keys": [
     "אלטונה"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": "Q1630"
   },
   {
    "id": "pl:ottoman-palestine",
@@ -539,7 +635,9 @@
     "אלטנוילנד",
     "ארץ הקדושה",
     "ארץ הקודש"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": "Q23792"
   },
   {
    "id": "pl:kropyvnytskyi",
@@ -554,7 +652,9 @@
     "ייליסבטגרד",
     "יליזבטגרד",
     "יליסבטגרד"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": null
   },
   {
    "id": "pl:ellis-island",
@@ -565,7 +665,9 @@
    "parent": "pl:new-york-city",
    "keys": [
     "אליס איילנד"
-   ]
+   ],
+   "qid_auto": "Q202175",
+   "qid": "Q202175"
   },
   {
    "id": "pl:olyka",
@@ -576,7 +678,9 @@
    "parent": "pl:ukraine",
    "keys": [
     "אליקה"
-   ]
+   ],
+   "qid_auto": "Q1050383",
+   "qid": "Q1050383"
   },
   {
    "id": "pl:amende",
@@ -586,7 +690,8 @@
    "kind": "place",
    "keys": [
     "אמנדה"
-   ]
+   ],
+   "qid": null
   },
   {
    "id": "pl:ananiv",
@@ -597,7 +702,9 @@
    "parent": "pl:ukraine",
    "keys": [
     "אנאניייב (גוברנית חרסון)"
-   ]
+   ],
+   "qid_auto": "Q485891",
+   "qid": "Q485891"
   },
   {
    "id": "pl:andruszow",
@@ -608,7 +715,8 @@
    "parent": "pl:russian-empire",
    "keys": [
     "אנדרוזיוב"
-   ]
+   ],
+   "qid": null
   },
   {
    "id": "pl:andreaowitz",
@@ -619,7 +727,8 @@
    "parent": "pl:poland",
    "keys": [
     "אנדריאוביץ"
-   ]
+   ],
+   "qid": null
   },
   {
    "id": "pl:jedrzejow",
@@ -630,7 +739,9 @@
    "parent": "pl:poland",
    "keys": [
     "אנדרייבו"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": "Q249259"
   },
   {
    "id": "pl:entre-rios-province",
@@ -641,7 +752,9 @@
    "parent": "pl:argentina",
    "keys": [
     "אנטרה ריוס"
-   ]
+   ],
+   "qid_auto": "Q44762",
+   "qid": "Q44762"
   },
   {
    "id": "pl:governorate-of-estonia",
@@ -649,7 +762,9 @@
    "en": "Governorate of Estonia",
    "keys": [
     "אסטלנד (גוברניה)"
-   ]
+   ],
+   "qid_auto": "Q720496",
+   "qid": "Q720496"
   },
   {
    "id": "pl:great-assembly-hall",
@@ -661,7 +776,9 @@
    "keys": [
     "אסמבלי הול",
     "גרייט אסמבלי הול"
-   ]
+   ],
+   "qid_auto": "Q42202255",
+   "qid": "Q42202255"
   },
   {
    "id": "pl:afghanistan",
@@ -669,7 +786,9 @@
    "en": "Afghanistan",
    "keys": [
     "אפגניסטאן"
-   ]
+   ],
+   "qid_auto": "Q889",
+   "qid": "Q889"
   },
   {
    "id": "pl:east-africa",
@@ -677,7 +796,9 @@
    "en": "East Africa",
    "keys": [
     "אפריקה המזרחית"
-   ]
+   ],
+   "qid_auto": "Q27407",
+   "qid": "Q27407"
   },
   {
    "id": "pl:dnipro",
@@ -685,7 +806,9 @@
    "en": "Dnipro",
    "keys": [
     "אקטרינוסלב"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": "Q48256"
   },
   {
    "id": "pl:orhei",
@@ -697,7 +820,9 @@
    "keys": [
     "ארגייב",
     "אריגייב"
-   ]
+   ],
+   "qid_auto": "Q423258",
+   "qid": "Q423258"
   },
   {
    "id": "pl:ariel-jerusalem",
@@ -708,7 +833,8 @@
    "parent": "pl:ottoman-palestine",
    "keys": [
     "אריאל"
-   ]
+   ],
+   "qid": null
   },
   {
    "id": "pl:aram-naharaim",
@@ -720,7 +846,9 @@
    "keys": [
     "ארם נהריים",
     "ארם נהרים"
-   ]
+   ],
+   "qid_auto": "Q625636",
+   "qid": "Q625636"
   },
   {
    "id": "pl:choszczno",
@@ -731,7 +859,9 @@
    "parent": "pl:germany",
    "keys": [
     "ארנסוולדה"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": "Q640223"
   },
   {
    "id": "pl:cape-colony",
@@ -744,7 +874,9 @@
     "ארץ הכף",
     "כף",
     "מושבת הכף"
-   ]
+   ],
+   "qid_auto": "Q370736",
+   "qid": "Q370736"
   },
   {
    "id": "pl:philistia",
@@ -755,7 +887,9 @@
    "parent": "pl:ottoman-palestine",
    "keys": [
     "ארץ פלשתים"
-   ]
+   ],
+   "qid_auto": "Q7185566",
+   "qid": "Q7185566"
   },
   {
    "id": "pl:balkans",
@@ -763,7 +897,9 @@
    "en": "Balkans",
    "keys": [
     "ארצות הבלקן"
-   ]
+   ],
+   "qid_auto": "Q23522",
+   "qid": "Q23522"
   },
   {
    "id": "pl:erzincan",
@@ -771,7 +907,9 @@
    "en": "Erzincan",
    "keys": [
     "ארצינגן"
-   ]
+   ],
+   "qid_auto": "Q136217",
+   "qid": "Q136217"
   },
   {
    "id": "pl:harki",
@@ -782,7 +920,8 @@
    "parent": "pl:russian-empire",
    "keys": [
     "ארקי"
-   ]
+   ],
+   "qid": null
   },
   {
    "id": "pl:ashmyany",
@@ -793,7 +932,9 @@
    "parent": "pl:belarus",
    "keys": [
     "אשמיאנה"
-   ]
+   ],
+   "qid_auto": "Q722836",
+   "qid": "Q722836"
   },
   {
    "id": "pl:brody",
@@ -801,7 +942,9 @@
    "en": "Brody",
    "keys": [
     "בְּרֹודי"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": "Q465104"
   },
   {
    "id": "pl:bibrka",
@@ -813,7 +956,9 @@
    "keys": [
     "באברקה",
     "בוברקה"
-   ]
+   ],
+   "qid_auto": "Q156808",
+   "qid": "Q156808"
   },
   {
    "id": "pl:decin",
@@ -824,7 +969,9 @@
    "parent": "pl:austria-hungary",
    "keys": [
     "באדנבאך"
-   ]
+   ],
+   "qid_auto": "Q146307",
+   "qid": "Q146307"
   },
   {
    "id": "pl:beer-yaakov",
@@ -835,7 +982,9 @@
    "parent": "pl:ottoman-palestine",
    "keys": [
     "באר יעקב"
-   ]
+   ],
+   "qid_auto": "Q2640170",
+   "qid": "Q2640170"
   },
   {
    "id": "pl:baranavichy",
@@ -844,7 +993,9 @@
    "keys": [
     "בארנוביץ",
     "ברנוביץ"
-   ]
+   ],
+   "qid_auto": "Q237655",
+   "qid": "Q237655"
   },
   {
    "id": "pl:babylon",
@@ -855,7 +1006,9 @@
    "parent": "pl:mesopotamia",
    "keys": [
     "בבל"
-   ]
+   ],
+   "qid_auto": "Q5684",
+   "qid": "Q5684"
   },
   {
    "id": "pl:babruysk",
@@ -870,7 +1023,9 @@
     "בובריסק",
     "ברויסק",
     "ובריסוק"
-   ]
+   ],
+   "qid_auto": "Q207294",
+   "qid": "Q207294"
   },
   {
    "id": "pl:baden-bei-wien",
@@ -881,7 +1036,9 @@
    "parent": "pl:austria-hungary",
    "keys": [
     "בדן ליד וינה"
-   ]
+   ],
+   "qid_auto": "Q486450",
+   "qid": "Q486450"
   },
   {
    "id": "pl:badenweiler",
@@ -892,7 +1049,9 @@
    "parent": "pl:germany",
    "keys": [
     "בדנווילר"
-   ]
+   ],
+   "qid_auto": "Q25430",
+   "qid": "Q25430"
   },
   {
    "id": "pl:bohuslav",
@@ -903,7 +1062,9 @@
    "parent": "pl:ukraine",
    "keys": [
     "בהוסלב"
-   ]
+   ],
+   "qid_auto": "Q1936339",
+   "qid": "Q1936339"
   },
   {
    "id": "pl:buganda",
@@ -914,7 +1075,9 @@
    "parent": "pl:uganda",
    "keys": [
     "בוגנדה"
-   ]
+   ],
+   "qid_auto": "Q473748",
+   "qid": "Q473748"
   },
   {
    "id": "pl:boiany",
@@ -925,7 +1088,9 @@
    "parent": "pl:bukovina",
    "keys": [
     "בויאן"
-   ]
+   ],
+   "qid_auto": "Q2662063",
+   "qid": "Q2662063"
   },
   {
    "id": "pl:bonn",
@@ -936,7 +1101,9 @@
    "parent": "pl:germany",
    "keys": [
     "בון"
-   ]
+   ],
+   "qid_auto": "Q586",
+   "qid": "Q586"
   },
   {
    "id": "pl:bosnia-and-herzegovina",
@@ -944,7 +1111,9 @@
    "en": "Bosnia and Herzegovina",
    "keys": [
     "בוסניה הרצגובינה"
-   ]
+   ],
+   "qid_auto": "Q225",
+   "qid": "Q225"
   },
   {
    "id": "pl:buchach",
@@ -955,7 +1124,9 @@
    "parent": "pl:galicia-eastern-europe",
    "keys": [
     "בוצאץ"
-   ]
+   ],
+   "qid_auto": "Q849109",
+   "qid": "Q849109"
   },
   {
    "id": "pl:barden",
@@ -965,7 +1136,8 @@
    "kind": "place",
    "keys": [
     "בורדיאן"
-   ]
+   ],
+   "qid": null
   },
   {
    "id": "pl:bakhmach",
@@ -976,7 +1148,9 @@
    "parent": "pl:ukraine",
    "keys": [
     "בחמוט"
-   ]
+   ],
+   "qid_auto": "Q149144",
+   "qid": "Q149144"
   },
   {
    "id": "pl:bialobrzegi",
@@ -987,7 +1161,9 @@
    "parent": "pl:poland",
    "keys": [
     "ביאלוברזגי"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": "Q855976"
   },
   {
    "id": "pl:balti",
@@ -999,7 +1175,9 @@
    "keys": [
     "ביילץ",
     "בלץ"
-   ]
+   ],
+   "qid_auto": "Q37801",
+   "qid": "Q37801"
   },
   {
    "id": "pl:bila-tserkva",
@@ -1011,7 +1189,9 @@
    "keys": [
     "בילה צרקוב",
     "בלאיא צרקוב"
-   ]
+   ],
+   "qid_auto": "Q33342",
+   "qid": "Q33342"
   },
   {
    "id": "pl:bialystok",
@@ -1021,7 +1201,9 @@
     "בילוסטוק",
     "בלוסטוק",
     "בלסטוק"
-   ]
+   ],
+   "qid_auto": "Q761",
+   "qid": "Q761"
   },
   {
    "id": "pl:bielsk-podlaski",
@@ -1032,7 +1214,9 @@
    "parent": "pl:belarus",
    "keys": [
     "בילסק"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": "Q850714"
   },
   {
    "id": "pl:bielsko-biala",
@@ -1040,7 +1224,9 @@
    "en": "Bielsko-Biała",
    "keys": [
     "בילסקו ביאלה"
-   ]
+   ],
+   "qid_auto": "Q106583",
+   "qid": "Q106583"
   },
   {
    "id": "pl:bershad",
@@ -1051,7 +1237,9 @@
    "parent": "pl:ukraine",
    "keys": [
     "בירשד"
-   ]
+   ],
+   "qid_auto": "Q827229",
+   "qid": "Q827229"
   },
   {
    "id": "pl:bethel",
@@ -1062,7 +1250,9 @@
    "parent": "pl:ottoman-palestine",
    "keys": [
     "בית אל"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": null
   },
   {
    "id": "pl:basel-synagogue",
@@ -1073,7 +1263,9 @@
    "parent": "pl:basel",
    "keys": [
     "בית הכנסת הגדול של באזל"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": null
   },
   {
    "id": "pl:temple-in-jerusalem",
@@ -1084,7 +1276,9 @@
    "parent": "pl:jerusalem",
    "keys": [
     "בית המקדש"
-   ]
+   ],
+   "qid_auto": "Q3906600",
+   "qid": "Q3906600"
   },
   {
    "id": "pl:beit-yisrael-jerusalem",
@@ -1095,7 +1289,9 @@
    "parent": "pl:jerusalem",
    "keys": [
     "בית ישראל"
-   ]
+   ],
+   "qid_auto": "Q2916609",
+   "qid": "Q2916609"
   },
   {
    "id": "pl:betar-fortress",
@@ -1106,7 +1302,9 @@
    "parent": "pl:judea",
    "keys": [
     "ביתר"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": "Q637954"
   },
   {
    "id": "pl:blagoveshchensk",
@@ -1114,7 +1312,9 @@
    "en": "Blagoveshchensk",
    "keys": [
     "בלגוובשצנסק"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": "Q6934"
   },
   {
    "id": "pl:bloemfontein",
@@ -1125,7 +1325,9 @@
    "parent": "pl:south-africa",
    "keys": [
     "בלומפונטיין"
-   ]
+   ],
+   "qid_auto": "Q37701",
+   "qid": "Q37701"
   },
   {
    "id": "pl:belz",
@@ -1136,7 +1338,9 @@
    "parent": "pl:galicia-eastern-europe",
    "keys": [
     "בלז"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": "Q156565"
   },
   {
    "id": "ppl:zvi-belkowsky",
@@ -1147,7 +1351,9 @@
    "role": "מנהיג ציוני ומשפטן",
    "keys": [
     "בלקובסקי"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": "Q1545041"
   },
   {
    "id": "pl:balaklava",
@@ -1158,7 +1364,9 @@
    "parent": "pl:crimea",
    "keys": [
     "בלקלבה"
-   ]
+   ],
+   "qid_auto": "Q748363",
+   "qid": "Q748363"
   },
   {
    "id": "pl:bender-moldova",
@@ -1170,7 +1378,9 @@
    "keys": [
     "בנדר",
     "בנדרי"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": "Q192176"
   },
   {
    "id": "pl:sosnowiec",
@@ -1178,7 +1388,9 @@
    "en": "Sosnowiec",
    "keys": [
     "בסנוביץ"
-   ]
+   ],
+   "qid_auto": "Q105060",
+   "qid": "Q105060"
   },
   {
    "id": "pl:novaya-bessarabia",
@@ -1189,7 +1401,8 @@
    "parent": "pl:russian-empire",
    "keys": [
     "בסרביה החדשה"
-   ]
+   ],
+   "qid": null
   },
   {
    "id": "pl:berlin",
@@ -1197,7 +1410,9 @@
    "en": "Berlin",
    "keys": [
     "בערלין"
-   ]
+   ],
+   "qid_auto": "Q64",
+   "qid": "Q64"
   },
   {
    "id": "pl:bradford",
@@ -1209,7 +1424,9 @@
    "keys": [
     "בראדפורד",
     "ברדפורד"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": "Q22905"
   },
   {
    "id": "pl:brovary",
@@ -1220,7 +1437,9 @@
    "parent": "pl:ukraine",
    "keys": [
     "בראווארוב"
-   ]
+   ],
+   "qid_auto": "Q841026",
+   "qid": "Q841026"
   },
   {
    "id": "pl:braila",
@@ -1228,7 +1447,9 @@
    "en": "Brăila",
    "keys": [
     "בראילה"
-   ]
+   ],
+   "qid_auto": "Q188478",
+   "qid": "Q188478"
   },
   {
    "id": "pl:berdyansk",
@@ -1239,7 +1460,9 @@
    "parent": "pl:ukraine",
    "keys": [
     "ברדיאנסק"
-   ]
+   ],
+   "qid_auto": "Q33292",
+   "qid": "Q33292"
   },
   {
    "id": "pl:berdychiv",
@@ -1247,7 +1470,9 @@
    "en": "Berdychiv",
    "keys": [
     "ברדיצוב"
-   ]
+   ],
+   "qid_auto": "Q158799",
+   "qid": "Q158799"
   },
   {
    "id": "pl:brazil",
@@ -1255,7 +1480,9 @@
    "en": "Brazil",
    "keys": [
     "ברזיל"
-   ]
+   ],
+   "qid_auto": "Q155",
+   "qid": null
   },
   {
    "id": "pl:brighton",
@@ -1266,7 +1493,9 @@
    "parent": "pl:united-kingdom",
    "keys": [
     "בריטון"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": "Q131491"
   },
   {
    "id": "pl:wroclaw",
@@ -1277,7 +1506,9 @@
    "parent": "pl:germany",
    "keys": [
     "ברסלאו"
-   ]
+   ],
+   "qid_auto": "Q1799",
+   "qid": "Q1799"
   },
   {
    "id": "pl:beshankovichy",
@@ -1288,7 +1519,9 @@
    "parent": "pl:belarus",
    "keys": [
     "בשנקוביץ"
-   ]
+   ],
+   "qid_auto": "Q1033593",
+   "qid": "Q1033593"
   },
   {
    "id": "pl:bat-shlomo",
@@ -1299,7 +1532,9 @@
    "parent": "pl:ottoman-palestine",
    "keys": [
     "בת שלמה"
-   ]
+   ],
+   "qid_auto": "Q2889218",
+   "qid": "Q2889218"
   },
   {
    "id": "pl:galati",
@@ -1307,7 +1542,9 @@
    "en": "Galați",
    "keys": [
     "גאלאץ"
-   ]
+   ],
+   "qid_auto": "Q170996",
+   "qid": "Q170996"
   },
   {
    "id": "pl:gatchina",
@@ -1318,7 +1555,9 @@
    "parent": "pl:russian-empire",
    "keys": [
     "גאצינה"
-   ]
+   ],
+   "qid_auto": "Q7436",
+   "qid": "Q7436"
   },
   {
    "id": "pl:austria-russia-border",
@@ -1328,7 +1567,9 @@
    "kind": "border",
    "keys": [
     "גבול רוסיה אוסטריה"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": null
   },
   {
    "id": "pl:gedera",
@@ -1339,7 +1580,9 @@
    "parent": "pl:ottoman-palestine",
    "keys": [
     "גדרה"
-   ]
+   ],
+   "qid_auto": "Q921505",
+   "qid": "Q921505"
   },
   {
    "id": "pl:taurida-governorate",
@@ -1352,7 +1595,9 @@
     "גובאורניית טאבריה",
     "גוברניית טאורידה",
     "טאורידה"
-   ]
+   ],
+   "qid_auto": "Q1540321",
+   "qid": "Q1540321"
   },
   {
    "id": "pl:minsk-governorate",
@@ -1362,7 +1607,9 @@
     "גובאורניית מינסק",
     "גוברניית מינסק",
     "גפלן מינסק"
-   ]
+   ],
+   "qid_auto": "Q593230",
+   "qid": "Q593230"
   },
   {
    "id": "pl:vyatka-governorate",
@@ -1373,7 +1620,9 @@
    "parent": "pl:russian-empire",
    "keys": [
     "גובמיה ויאטקה"
-   ]
+   ],
+   "qid_auto": "Q1540335",
+   "qid": "Q1540335"
   },
   {
    "id": "pl:suwalki-governorate",
@@ -1384,7 +1633,9 @@
    "parent": "pl:poland",
    "keys": [
     "גובמיה סובלקי"
-   ]
+   ],
+   "qid_auto": "Q1525048",
+   "qid": "Q1525048"
   },
   {
    "id": "pl:kiev-governorate",
@@ -1398,7 +1649,9 @@
     "גליל קייב",
     "גפיברניית קייב",
     "נפת קייב"
-   ]
+   ],
+   "qid_auto": "Q1437277",
+   "qid": "Q1437277"
   },
   {
    "id": "pl:voronezh-governorate",
@@ -1409,7 +1662,9 @@
    "parent": "pl:russian-empire",
    "keys": [
     "גובמניית וורונז"
-   ]
+   ],
+   "qid_auto": "Q956083",
+   "qid": "Q956083"
   },
   {
    "id": "pl:volhynia",
@@ -1420,7 +1675,9 @@
     "גפרניית וולין",
     "וולהין",
     "מחוז וולהין"
-   ]
+   ],
+   "qid_auto": "Q7530",
+   "qid": "Q1333965"
   },
   {
    "id": "pl:vilna-governorate",
@@ -1430,7 +1687,9 @@
     "גובמרניית וילנה",
     "גוברניית וילנה",
     "גפניה וילנה"
-   ]
+   ],
+   "qid_auto": "Q279583",
+   "qid": "Q279583"
   },
   {
    "id": "pl:chernigov-governorate",
@@ -1443,7 +1702,9 @@
     "גובמרניית צרניגוב",
     "גפיברניית צרניגוב",
     "נפת צרניגוב"
-   ]
+   ],
+   "qid_auto": "Q545958",
+   "qid": "Q545958"
   },
   {
    "id": "pl:kielce-governorate",
@@ -1454,7 +1715,9 @@
    "parent": "pl:poland",
    "keys": [
     "גובערניית קלץ"
-   ]
+   ],
+   "qid_auto": "Q2532702",
+   "qid": "Q2532702"
   },
   {
    "id": "pl:oryol-governorate",
@@ -1465,7 +1728,9 @@
    "parent": "pl:russian-empire",
    "keys": [
     "גוברניית אוריול"
-   ]
+   ],
+   "qid_auto": "Q348785",
+   "qid": "Q348785"
   },
   {
    "id": "pl:bessarabia",
@@ -1473,7 +1738,9 @@
    "en": "Bessarabia",
    "keys": [
     "גוברניית בסרביה"
-   ]
+   ],
+   "qid_auto": "Q174994",
+   "qid": "Q174994"
   },
   {
    "id": "pl:grodno-governorate",
@@ -1482,7 +1749,9 @@
    "keys": [
     "גוברניית גרודנו",
     "גפיברניית גרודנו"
-   ]
+   ],
+   "qid_auto": "Q2294422",
+   "qid": "Q2294422"
   },
   {
    "id": "pl:vologda-governorate",
@@ -1493,7 +1762,9 @@
    "parent": "pl:russian-empire",
    "keys": [
     "גוברניית וולוגדה"
-   ]
+   ],
+   "qid_auto": "Q86761",
+   "qid": "Q86761"
   },
   {
    "id": "pl:vitebsk-governorate",
@@ -1505,7 +1776,9 @@
    "keys": [
     "גוברניית ויטבסק",
     "גפרניית ויטבסק"
-   ]
+   ],
+   "qid_auto": "Q1435411",
+   "qid": "Q1435411"
   },
   {
    "id": "pl:elisabethpol-governorate",
@@ -1516,7 +1789,9 @@
    "parent": "pl:caucasus",
    "keys": [
     "גוברניית ילִיסבטגרד"
-   ]
+   ],
+   "qid_auto": "Q596063",
+   "qid": "Q596063"
   },
   {
    "id": "pl:radom-governorate",
@@ -1527,7 +1802,9 @@
    "parent": "pl:poland",
    "keys": [
     "גוברניית רדום"
-   ]
+   ],
+   "qid_auto": "Q2532795",
+   "qid": "Q2532795"
   },
   {
    "id": "pl:uasin-gishu-plateau",
@@ -1538,7 +1815,9 @@
    "parent": "pl:east-africa",
    "keys": [
     "גוואס נגישו"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": null
   },
   {
    "id": "pl:land-of-goshen",
@@ -1549,7 +1828,9 @@
    "parent": "pl:egypt",
    "keys": [
     "גושן"
-   ]
+   ],
+   "qid_auto": "Q1261081",
+   "qid": "Q1261081"
   },
   {
    "id": "pl:grzybowska-street",
@@ -1560,7 +1841,9 @@
    "parent": "pl:warsaw",
    "keys": [
     "גזיבובסקה 26"
-   ]
+   ],
+   "qid_auto": "Q9365228",
+   "qid": "Q9365228"
   },
   {
    "id": "pl:vienna",
@@ -1569,7 +1852,9 @@
    "keys": [
     "גיבען (מקום כינוס ועדת הפעולה)",
     "ווינה"
-   ]
+   ],
+   "qid_auto": "Q1741",
+   "qid": "Q1741"
   },
   {
    "id": "pl:gilan-province",
@@ -1580,7 +1865,9 @@
    "parent": "pl:persia",
    "keys": [
     "גילאן"
-   ]
+   ],
+   "qid_auto": "Q928828",
+   "qid": "Q928828"
   },
   {
    "id": "pl:new-guinea",
@@ -1590,7 +1877,9 @@
    "kind": "island",
    "keys": [
     "גינאה החדשה"
-   ]
+   ],
+   "qid_auto": "Q40285",
+   "qid": "Q40285"
   },
   {
    "id": "pl:glanim",
@@ -1601,7 +1890,8 @@
    "parent": "pl:russian-empire",
    "keys": [
     "גלאנים"
-   ]
+   ],
+   "qid": null
   },
   {
    "id": "pl:hlukhiv",
@@ -1609,7 +1899,9 @@
    "en": "Hlukhiv",
    "keys": [
     "גלוחוב"
-   ]
+   ],
+   "qid_auto": "Q864827",
+   "qid": "Q864827"
   },
   {
    "id": "pl:galveston",
@@ -1617,7 +1909,9 @@
    "en": "Galveston, Texas",
    "keys": [
     "גלוינסטון"
-   ]
+   ],
+   "qid_auto": "Q135744",
+   "qid": "Q135744"
   },
   {
    "id": "pl:hlusk",
@@ -1628,7 +1922,9 @@
    "parent": "pl:belarus",
    "keys": [
     "גלוסק"
-   ]
+   ],
+   "qid_auto": "Q2995174",
+   "qid": "Q2995174"
   },
   {
    "id": "pl:glupsk",
@@ -1638,7 +1934,8 @@
    "kind": "fictional town",
    "keys": [
     "גלופסק"
-   ]
+   ],
+   "qid": null
   },
   {
    "id": "pl:kherson-governorate",
@@ -1648,7 +1945,9 @@
     "גליל חרסון",
     "גפירניה של חרסון",
     "מחוז חרסון"
-   ]
+   ],
+   "qid_auto": "Q1540289",
+   "qid": "Q1540289"
   },
   {
    "id": "pl:mogilev-governorate",
@@ -1661,7 +1960,9 @@
     "גליל מוהילב",
     "גפלט",
     "מוהילב (מחוז)"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": "Q586369"
   },
   {
    "id": "pl:siedlce-governorate",
@@ -1669,7 +1970,9 @@
    "en": "Siedlce Governorate",
    "keys": [
     "גליל סידלצה"
-   ]
+   ],
+   "qid_auto": "Q2473698",
+   "qid": "Q2473698"
   },
   {
    "id": "pl:galernaya-gavan",
@@ -1680,7 +1983,9 @@
    "parent": "pl:saint-petersburg",
    "keys": [
     "גלרנאיה גבן"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": "Q4132376"
   },
   {
    "id": "pl:saxon-garden",
@@ -1691,7 +1996,9 @@
    "parent": "pl:warsaw",
    "keys": [
     "גן הסקסוני"
-   ]
+   ],
+   "qid_auto": "Q2304363",
+   "qid": "Q2304363"
   },
   {
    "id": "pl:tsarsky-garden",
@@ -1702,7 +2009,9 @@
    "parent": "pl:russian-empire",
    "keys": [
     "גן צאר (צארסקי גארטען)"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": null
   },
   {
    "id": "pl:krasinski-garden",
@@ -1713,7 +2022,9 @@
    "parent": "pl:warsaw",
    "keys": [
     "גן קרשינסקי"
-   ]
+   ],
+   "qid_auto": "Q11796756",
+   "qid": "Q11796756"
   },
   {
    "id": "pl:hostomel",
@@ -1724,7 +2035,9 @@
    "parent": "pl:ukraine",
    "keys": [
     "גסטומליה"
-   ]
+   ],
+   "qid_auto": "Q357038",
+   "qid": "Q357038"
   },
   {
    "id": "pl:podolia-governorate",
@@ -1733,7 +2046,9 @@
    "keys": [
     "גפיברניית פודוליה",
     "מחוז פודוליה"
-   ]
+   ],
+   "qid_auto": "Q277861",
+   "qid": "Q277861"
   },
   {
    "id": "pl:smolensk-governorate",
@@ -1744,7 +2059,9 @@
    "parent": "pl:russian-empire",
    "keys": [
     "גפרניית סמולנסק"
-   ]
+   ],
+   "qid_auto": "Q1540313",
+   "qid": "Q1540313"
   },
   {
    "id": "pl:kovno-governorate",
@@ -1755,7 +2072,9 @@
    "parent": "pl:lithuania",
    "keys": [
     "גפרניית קובנה"
-   ]
+   ],
+   "qid_auto": "Q1540300",
+   "qid": "Q1540300"
   },
   {
    "id": "pl:grodzisk-mazowiecki",
@@ -1767,7 +2086,9 @@
    "keys": [
     "גראדזיסק",
     "גרודזיסק"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": "Q924078"
   },
   {
    "id": "pl:maczki",
@@ -1778,7 +2099,9 @@
    "parent": "pl:poland",
    "keys": [
     "גראניצה"
-   ]
+   ],
+   "qid_auto": "Q11765827",
+   "qid": "Q11765827"
   },
   {
    "id": "pl:grodno",
@@ -1787,7 +2110,9 @@
    "keys": [
     "גרודנה",
     "ורודנה"
-   ]
+   ],
+   "qid_auto": "Q181376",
+   "qid": "Q181376"
   },
   {
    "id": "pl:garvolin",
@@ -1798,7 +2123,9 @@
    "parent": "pl:poland",
    "keys": [
     "גרוולין"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": "Q583896"
   },
   {
    "id": "pl:griva",
@@ -1809,7 +2136,9 @@
    "parent": "pl:latvia",
    "keys": [
     "גריווה (גפרניה דווינסק)"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": null
   },
   {
    "id": "pl:grajewo",
@@ -1820,7 +2149,9 @@
    "parent": "pl:poland",
    "keys": [
     "גרייבו"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": "Q336204"
   },
   {
    "id": "pl:essex-hall",
@@ -1831,7 +2162,9 @@
    "parent": "pl:london",
    "keys": [
     "גרייט אסקס הול"
-   ]
+   ],
+   "qid_auto": "Q5399801",
+   "qid": null
   },
   {
    "id": "pl:germiston",
@@ -1842,7 +2175,9 @@
    "parent": "pl:transvaal",
    "keys": [
     "גרמיסטון"
-   ]
+   ],
+   "qid_auto": "Q993721",
+   "qid": "Q993721"
   },
   {
    "id": "pl:cisleithania",
@@ -1853,7 +2188,9 @@
    "parent": "pl:austria-hungary",
    "keys": [
     "גרמניה אוסטריה"
-   ]
+   ],
+   "qid_auto": "Q533534",
+   "qid": "Q533534"
   },
   {
    "id": "pl:granada",
@@ -1864,7 +2201,9 @@
    "parent": "pl:spain",
    "keys": [
     "גרנדה"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": "Q8810"
   },
   {
    "id": "pl:dobling",
@@ -1875,7 +2214,9 @@
    "parent": "pl:vienna",
    "keys": [
     "דבלינג"
-   ]
+   ],
+   "qid_auto": "Q267360",
+   "qid": "Q267360"
   },
   {
    "id": "pl:hirsch-saskatchewan",
@@ -1886,7 +2227,9 @@
    "parent": "pl:canada",
    "keys": [
     "דה הירש"
-   ]
+   ],
+   "qid_auto": "Q104847802",
+   "qid": "Q104847802"
   },
   {
    "id": "pl:dobele",
@@ -1897,7 +2240,9 @@
    "parent": "pl:latvia",
    "keys": [
     "דובלן"
-   ]
+   ],
+   "qid_auto": "Q729447",
+   "qid": "Q729447"
   },
   {
    "id": "pl:dubno",
@@ -1908,7 +2253,9 @@
    "parent": "pl:ukraine",
    "keys": [
     "דובנא"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": "Q932184"
   },
   {
    "id": "ppl:alexander-dubrovin",
@@ -1916,7 +2263,9 @@
    "en": "Alexander Dubrovin",
    "keys": [
     "דוברובין"
-   ]
+   ],
+   "qid_auto": "Q572790",
+   "qid": "Q572790"
   },
   {
    "id": "pl:dabrowa-gornicza",
@@ -1927,7 +2276,9 @@
    "parent": "pl:poland",
    "keys": [
     "דומברובה"
-   ]
+   ],
+   "qid_auto": "Q108672",
+   "qid": "Q108672"
   },
   {
    "id": "pl:damachava",
@@ -1938,7 +2289,9 @@
    "parent": "pl:belarus",
    "keys": [
     "דומצבה"
-   ]
+   ],
+   "qid_auto": "Q28380106",
+   "qid": "Q550040"
   },
   {
    "id": "pl:don-river",
@@ -1949,7 +2302,9 @@
    "parent": "pl:russian-empire",
    "keys": [
     "דון"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": null
   },
   {
    "id": "pl:dunaivtsi",
@@ -1961,7 +2316,9 @@
    "keys": [
     "דונאייבצי",
     "דונאייעוצי"
-   ]
+   ],
+   "qid_auto": "Q219767",
+   "qid": "Q219767"
   },
   {
    "id": "pl:diyarbakir",
@@ -1969,7 +2326,9 @@
    "en": "Diyarbakır",
    "keys": [
     "דיארבקיר"
-   ]
+   ],
+   "qid_auto": "Q83387",
+   "qid": "Q83387"
   },
   {
    "id": "pl:dmitriyev",
@@ -1980,7 +2339,9 @@
    "parent": "pl:russian-empire",
    "keys": [
     "דמיטריאב (פלך קורסק)"
-   ]
+   ],
+   "qid_auto": "Q72360",
+   "qid": "Q72360"
   },
   {
    "id": "pl:demitz",
@@ -1990,7 +2351,8 @@
    "kind": "place",
    "keys": [
     "דמיץ"
-   ]
+   ],
+   "qid": null
   },
   {
    "id": "pl:denver",
@@ -1998,7 +2360,9 @@
    "en": "Denver",
    "keys": [
     "דנוור"
-   ]
+   ],
+   "qid_auto": "Q16554",
+   "qid": "Q16554"
   },
   {
    "id": "pl:derbent",
@@ -2009,7 +2373,9 @@
    "parent": "pl:caucasus",
    "keys": [
     "דרבנט"
-   ]
+   ],
+   "qid_auto": "Q131416",
+   "qid": "Q131416"
   },
   {
    "id": "pl:drazhna",
@@ -2021,7 +2387,9 @@
    "keys": [
     "דרוזנה",
     "דרוזנה (גוברניה פודולית)"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": null
   },
   {
    "id": "pl:south-australia",
@@ -2032,7 +2400,9 @@
    "parent": "pl:australia",
    "keys": [
     "דרום אוסטרליה"
-   ]
+   ],
+   "qid_auto": "Q35715",
+   "qid": "Q35715"
   },
   {
    "id": "pl:judea",
@@ -2040,7 +2410,9 @@
    "en": "Judea",
    "keys": [
     "דרום יהודה"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": "Q104028"
   },
   {
    "id": "pl:southwestern-krai",
@@ -2051,7 +2423,9 @@
    "parent": "pl:ukraine",
    "keys": [
     "דרום מערב"
-   ]
+   ],
+   "qid_auto": "Q2376603",
+   "qid": "Q2376603"
   },
   {
    "id": "pl:southern-syria",
@@ -2062,7 +2436,9 @@
    "parent": "pl:syria",
    "keys": [
     "דרום סוריה"
-   ]
+   ],
+   "qid_auto": "Q7570534",
+   "qid": "Q7570534"
   },
   {
    "id": "pl:south-arabia",
@@ -2073,7 +2449,9 @@
    "parent": "pl:arabian-peninsula",
    "keys": [
     "דרום ערב"
-   ]
+   ],
+   "qid_auto": "Q1429935",
+   "qid": "Q1429935"
   },
   {
    "id": "pl:druskininkai",
@@ -2084,7 +2462,9 @@
    "parent": "pl:lithuania",
    "keys": [
     "דרוסקניק"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": "Q1261509"
   },
   {
    "id": "pl:druya",
@@ -2095,7 +2475,9 @@
    "parent": "pl:belarus",
    "keys": [
     "דריאן"
-   ]
+   ],
+   "qid_auto": "Q2621918",
+   "qid": "Q2621918"
   },
   {
    "id": "pl:dryzhkal",
@@ -2106,7 +2488,8 @@
    "parent": "pl:russian-empire",
    "keys": [
     "דריזקל"
-   ]
+   ],
+   "qid": null
   },
   {
    "id": "pl:vyborg",
@@ -2115,7 +2498,9 @@
    "keys": [
     "וִיבורג",
     "וייבארג (ויבורג)"
-   ]
+   ],
+   "qid_auto": "Q14657",
+   "qid": "Q14657"
   },
   {
    "id": "pl:vathy-samos",
@@ -2126,7 +2511,9 @@
    "parent": "pl:samos",
    "keys": [
     "וַתי (ואטי)"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": "Q853527"
   },
   {
    "id": "pl:wadi-al-arish",
@@ -2140,7 +2527,9 @@
     "וואדי אל עריש",
     "ועד אל עריש (אל עריש)",
     "נחל מצרים (ואדי אל עריש)"
-   ]
+   ],
+   "qid_auto": "Q10719024",
+   "qid": "Q10719024"
   },
   {
    "id": "pl:vac",
@@ -2151,7 +2540,9 @@
    "parent": "pl:austria-hungary",
    "keys": [
     "וויטצן"
-   ]
+   ],
+   "qid_auto": "Q207408",
+   "qid": "Q207408"
   },
   {
    "id": "pl:whitechapel",
@@ -2166,7 +2557,9 @@
     "ווייטשאפל",
     "וייטצאפל",
     "וייטשאפל"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": "Q124539"
   },
   {
    "id": "pl:wales",
@@ -2177,7 +2570,9 @@
    "parent": "pl:united-kingdom",
    "keys": [
     "וויילס"
-   ]
+   ],
+   "qid_auto": "Q25",
+   "qid": "Q25"
   },
   {
    "id": "pl:wylie-avenue",
@@ -2188,7 +2583,9 @@
    "parent": "pl:pittsburgh",
    "keys": [
     "ווילי אבניו"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": null
   },
   {
    "id": "pl:vilnius",
@@ -2197,7 +2594,9 @@
    "keys": [
     "ווילנא",
     "ירושלים דליטא"
-   ]
+   ],
+   "qid_auto": "Q216",
+   "qid": "Q216"
   },
   {
    "id": "pl:winnipeg",
@@ -2208,7 +2607,9 @@
    "parent": "pl:canada",
    "keys": [
     "וויניפג"
-   ]
+   ],
+   "qid_auto": "Q2135",
+   "qid": "Q2135"
   },
   {
    "id": "pl:wolomin",
@@ -2219,7 +2620,9 @@
    "parent": "pl:poland",
    "keys": [
     "וולומין"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": "Q930149"
   },
   {
    "id": "pl:wloclawek",
@@ -2231,7 +2634,9 @@
    "keys": [
     "וולוצלבסק",
     "ולוצלבק"
-   ]
+   ],
+   "qid_auto": "Q106681",
+   "qid": "Q106681"
   },
   {
    "id": "pl:valmiera",
@@ -2242,7 +2647,9 @@
    "parent": "pl:latvia",
    "keys": [
     "וולמר"
-   ]
+   ],
+   "qid_auto": "Q108037",
+   "qid": "Q108037"
   },
   {
    "id": "pl:valka",
@@ -2253,7 +2660,9 @@
    "parent": "pl:latvia",
    "keys": [
     "וולק"
-   ]
+   ],
+   "qid_auto": "Q323774",
+   "qid": "Q323774"
   },
   {
    "id": "pl:vawkavysk",
@@ -2264,7 +2673,9 @@
    "parent": "pl:belarus",
    "keys": [
     "וולקוביסק"
-   ]
+   ],
+   "qid_auto": "Q739491",
+   "qid": "Q739491"
   },
   {
    "id": "pl:westphalia",
@@ -2272,7 +2683,9 @@
    "en": "Westphalia",
    "keys": [
     "ווסטפאליה"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": "Q8614"
   },
   {
    "id": "pl:waterloo-belgium",
@@ -2283,7 +2696,9 @@
    "parent": "pl:belgium",
    "keys": [
     "וורטרלו"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": "Q179034"
   },
   {
    "id": "pl:voznesensk",
@@ -2294,7 +2709,9 @@
    "parent": "pl:ukraine",
    "keys": [
     "וזנסנסק"
-   ]
+   ],
+   "qid_auto": "Q615451",
+   "qid": "Q615451"
   },
   {
    "id": "pl:vyazovok",
@@ -2305,7 +2722,8 @@
    "parent": "pl:russian-empire",
    "keys": [
     "ויאזובק"
-   ]
+   ],
+   "qid": null
   },
   {
    "id": "pl:wilhelmstrasse",
@@ -2316,7 +2734,9 @@
    "parent": "pl:berlin",
    "keys": [
     "וילהלמשטראסה"
-   ]
+   ],
+   "qid_auto": "Q677808",
+   "qid": "Q677808"
   },
   {
    "id": "pl:vileyka",
@@ -2327,7 +2747,9 @@
    "parent": "pl:belarus",
    "keys": [
     "וילייקה"
-   ]
+   ],
+   "qid_auto": "Q181632",
+   "qid": "Q181632"
   },
   {
    "id": "pl:wilczynski-lodz",
@@ -2338,7 +2760,9 @@
    "parent": "pl:lodz",
    "keys": [
     "וילצינסקי (לודז)"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": null
   },
   {
    "id": "pl:windhoek",
@@ -2349,7 +2773,9 @@
    "parent": "pl:german-south-west-africa",
    "keys": [
     "וינדהוק"
-   ]
+   ],
+   "qid_auto": "Q3935",
+   "qid": "Q3935"
   },
   {
    "id": "pl:vinnytsia",
@@ -2357,7 +2783,9 @@
    "en": "Vinnytsia",
    "keys": [
     "וינניץ"
-   ]
+   ],
+   "qid_auto": "Q157144",
+   "qid": "Q157144"
   },
   {
    "id": "pl:wislowitz",
@@ -2368,7 +2796,8 @@
    "parent": "pl:russian-empire",
    "keys": [
     "ויסלוביץ"
-   ]
+   ],
+   "qid": null
   },
   {
    "id": "pl:virbalis",
@@ -2379,7 +2808,9 @@
    "parent": "pl:lithuania",
    "keys": [
     "וירבאלן"
-   ]
+   ],
+   "qid_auto": "Q1024673",
+   "qid": "Q1024673"
   },
   {
    "id": "pl:wyszogrod",
@@ -2390,7 +2821,9 @@
    "parent": "pl:poland",
    "keys": [
     "וישגרוד"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": "Q569804"
   },
   {
    "id": "pl:vishnyeva",
@@ -2401,7 +2834,9 @@
    "parent": "pl:belarus",
    "keys": [
     "וישנבה"
-   ]
+   ],
+   "qid_auto": "Q1022491",
+   "qid": "Q1022491"
   },
   {
    "id": "pl:vladivostok",
@@ -2409,7 +2844,9 @@
    "en": "Vladivostok",
    "keys": [
     "ולדיבוסטוק"
-   ]
+   ],
+   "qid_auto": "Q959",
+   "qid": "Q959"
   },
   {
    "id": "pl:veliky-ustyug",
@@ -2420,7 +2857,9 @@
    "parent": "pl:russian-empire",
    "keys": [
     "וליקי אוסטיוג"
-   ]
+   ],
+   "qid_auto": "Q111048",
+   "qid": "Q111048"
   },
   {
    "id": "pl:russian-empire",
@@ -2428,7 +2867,9 @@
    "en": "Russian Empire",
    "keys": [
     "ולנד (כנראה רוסיה לפי הקשר)"
-   ]
+   ],
+   "qid_auto": "Q34266",
+   "qid": "Q34266"
   },
   {
    "id": "pl:vasylkiv",
@@ -2440,7 +2881,9 @@
    "keys": [
     "וסילקוב",
     "נפת וסילקוב"
-   ]
+   ],
+   "qid_auto": "Q997421",
+   "qid": "Q997421"
   },
   {
    "id": "pl:verblyushka",
@@ -2451,7 +2894,9 @@
    "parent": "pl:ukraine",
    "keys": [
     "ורבליושקה"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": null
   },
   {
    "id": "pl:grodek-podlaskie",
@@ -2462,7 +2907,9 @@
    "parent": "pl:poland",
    "keys": [
     "ורודוק"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": "Q3692486"
   },
   {
    "id": "pl:hadiach",
@@ -2473,7 +2920,9 @@
    "parent": "pl:ukraine",
    "keys": [
     "ורודיישה (גורודישצה)"
-   ]
+   ],
+   "qid_auto": "Q268638",
+   "qid": "Q268638"
   },
   {
    "id": "pl:horodenka",
@@ -2484,7 +2933,9 @@
    "parent": "pl:galicia-eastern-europe",
    "keys": [
     "ורודנקה"
-   ]
+   ],
+   "qid_auto": "Q157520",
+   "qid": "Q157520"
   },
   {
    "id": "pl:verkhneuralsk",
@@ -2495,7 +2946,9 @@
    "parent": "pl:russian-empire",
    "keys": [
     "ורחנאורלסק"
-   ]
+   ],
+   "qid_auto": "Q133010",
+   "qid": "Q133010"
   },
   {
    "id": "pl:zawiercie",
@@ -2506,7 +2959,9 @@
    "parent": "pl:poland",
    "keys": [
     "זאווירצה"
-   ]
+   ],
+   "qid_auto": "Q148827",
+   "qid": "Q148827"
   },
   {
    "id": "pl:zaslawye",
@@ -2517,7 +2972,9 @@
    "parent": "pl:belarus",
    "keys": [
     "זאסלי"
-   ]
+   ],
+   "qid_auto": "Q200917",
+   "qid": "Q200917"
   },
   {
    "id": "pl:zabolotiv",
@@ -2528,7 +2985,9 @@
    "parent": "pl:galicia-eastern-europe",
    "keys": [
     "זבלוטוב"
-   ]
+   ],
+   "qid_auto": "Q520110",
+   "qid": "Q520110"
   },
   {
    "id": "pl:zakroczym",
@@ -2540,7 +2999,9 @@
    "keys": [
     "זגרוזים",
     "זקרוצים"
-   ]
+   ],
+   "qid_auto": "Q144773",
+   "qid": "Q144773"
   },
   {
    "id": "pl:zgierz",
@@ -2548,7 +3009,9 @@
    "en": "Zgierz",
    "keys": [
     "זגרז"
-   ]
+   ],
+   "qid_auto": "Q104407",
+   "qid": "Q104407"
   },
   {
    "id": "pl:zhvanets",
@@ -2559,7 +3022,9 @@
    "parent": "pl:ukraine",
    "keys": [
     "זובנץ"
-   ]
+   ],
+   "qid_auto": "Q4178401",
+   "qid": "Q4178401"
   },
   {
    "id": "pl:zvanitsa",
@@ -2570,7 +3035,8 @@
    "parent": "pl:russian-empire",
    "keys": [
     "זוואניצה"
-   ]
+   ],
+   "qid": null
   },
   {
    "id": "pl:zvenyhorodka",
@@ -2582,7 +3048,9 @@
    "keys": [
     "זווניגורודקה",
     "זוינגורודקה"
-   ]
+   ],
+   "qid_auto": "Q219836",
+   "qid": "Q219836"
   },
   {
    "id": "pl:zezmer",
@@ -2593,7 +3061,9 @@
    "parent": "pl:lithuania",
    "keys": [
     "זזמר"
-   ]
+   ],
+   "qid_auto": "Q4178675",
+   "qid": "Q4178675"
   },
   {
    "id": "pl:zakharivka",
@@ -2604,7 +3074,9 @@
    "parent": "pl:ukraine",
    "keys": [
     "זכריובקה"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": null
   },
   {
    "id": "pl:zlobokrich",
@@ -2614,7 +3086,8 @@
    "kind": "fictional town",
    "keys": [
     "זלבקריץ"
-   ]
+   ],
+   "qid": null
   },
   {
    "id": "pl:zelenka",
@@ -2625,7 +3098,8 @@
    "parent": "pl:russian-empire",
    "keys": [
     "זלינקה"
-   ]
+   ],
+   "qid": null
   },
   {
    "id": "pl:samogitia",
@@ -2636,7 +3110,9 @@
    "parent": "pl:lithuania",
    "keys": [
     "זמוט (סמוגיטיה)"
-   ]
+   ],
+   "qid_auto": "Q111362",
+   "qid": "Q111362"
   },
   {
    "id": "pl:zamosc",
@@ -2647,7 +3123,9 @@
    "parent": "pl:poland",
    "keys": [
     "זמושץ"
-   ]
+   ],
+   "qid_auto": "Q145972",
+   "qid": "Q145972"
   },
   {
    "id": "pl:zemun",
@@ -2658,7 +3136,9 @@
    "parent": "pl:austria-hungary",
    "keys": [
     "זמלין"
-   ]
+   ],
+   "qid_auto": "Q189419",
+   "qid": "Q189419"
   },
   {
    "id": "pl:geneva",
@@ -2669,7 +3149,9 @@
    "parent": "pl:switzerland",
    "keys": [
     "זנבה"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": "Q71"
   },
   {
    "id": "pl:zinkiv",
@@ -2680,7 +3162,9 @@
    "parent": "pl:ukraine",
    "keys": [
     "זנקוב (פלך פולטבה)"
-   ]
+   ],
+   "qid_auto": "Q269547",
+   "qid": "Q269547"
   },
   {
    "id": "pl:khotyn",
@@ -2691,7 +3175,9 @@
    "parent": "pl:bessarabia",
    "keys": [
     "חאטין"
-   ]
+   ],
+   "qid_auto": "Q45883",
+   "qid": "Q45883"
   },
   {
    "id": "pl:aleppo",
@@ -2699,7 +3185,9 @@
    "en": "Aleppo",
    "keys": [
     "חאלב"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": "Q41183"
   },
   {
    "id": "pl:hola-prystan",
@@ -2710,7 +3198,9 @@
    "parent": "pl:ukraine",
    "keys": [
     "חאלע פריסטן"
-   ]
+   ],
+   "qid_auto": "Q760224",
+   "qid": "Q760224"
   },
   {
    "id": "pl:ethiopia",
@@ -2718,7 +3208,9 @@
    "en": "Ethiopian Empire",
    "keys": [
     "חבש"
-   ]
+   ],
+   "qid_auto": "Q207521",
+   "qid": "Q207521"
   },
   {
    "id": "pl:khorasan",
@@ -2729,7 +3221,9 @@
    "parent": "pl:persia",
    "keys": [
     "חוראסאן"
-   ]
+   ],
+   "qid_auto": "Q2352322",
+   "qid": "Q6178890"
   },
   {
    "id": "pl:khorol",
@@ -2740,7 +3234,9 @@
    "parent": "pl:ukraine",
    "keys": [
     "חורול"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": "Q269530"
   },
   {
    "id": "pl:khmalensk",
@@ -2751,7 +3247,8 @@
    "parent": "pl:russian-empire",
    "keys": [
     "חמלנסק"
-   ]
+   ],
+   "qid": null
   },
   {
    "id": "pl:haskoy",
@@ -2762,7 +3259,9 @@
    "parent": "pl:istanbul",
    "keys": [
     "חסקיוי"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": null
   },
   {
    "id": "pl:chelm",
@@ -2773,7 +3272,9 @@
    "parent": "pl:poland",
    "keys": [
     "חעלם"
-   ]
+   ],
+   "qid_auto": "Q234184",
+   "qid": "Q234184"
   },
   {
    "id": "pl:ezion-geber",
@@ -2783,7 +3284,9 @@
    "kind": "site",
    "keys": [
     "חציון גבר"
-   ]
+   ],
+   "qid_auto": "Q1386052",
+   "qid": "Q1386052"
   },
   {
    "id": "pl:hameenlinna",
@@ -2794,7 +3297,9 @@
    "parent": "pl:finland",
    "keys": [
     "טבסטהוס"
-   ]
+   ],
+   "qid_auto": "Q202158",
+   "qid": "Q202158"
   },
   {
    "id": "pl:nizhny-tagil",
@@ -2805,7 +3310,9 @@
    "parent": "pl:russian-empire",
    "keys": [
     "טגיל (פרובינציית פרם)"
-   ]
+   ],
+   "qid_auto": "Q98967",
+   "qid": "Q98967"
   },
   {
    "id": "pl:tobolsk-governorate",
@@ -2814,7 +3321,9 @@
    "keys": [
     "טובולסק",
     "נפת טובולסק"
-   ]
+   ],
+   "qid_auto": "Q1540322",
+   "qid": "Q1540322"
   },
   {
    "id": "pl:talachyn",
@@ -2825,7 +3334,9 @@
    "parent": "pl:belarus",
    "keys": [
     "טולוצין"
-   ]
+   ],
+   "qid_auto": "Q954343",
+   "qid": "Q954343"
   },
   {
    "id": "pl:tulchyn",
@@ -2836,7 +3347,9 @@
    "parent": "pl:ukraine",
    "keys": [
     "טולצין"
-   ]
+   ],
+   "qid_auto": "Q997568",
+   "qid": "Q997568"
   },
   {
    "id": "pl:tomaszow-mazowiecki",
@@ -2845,7 +3358,9 @@
    "keys": [
     "טומשוב רבסקי",
     "טמשוב"
-   ]
+   ],
+   "qid_auto": "Q157994",
+   "qid": "Q157994"
   },
   {
    "id": "pl:tur-malka",
@@ -2856,7 +3371,9 @@
    "parent": "pl:judea",
    "keys": [
     "טור מלכא"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": "Q6669133"
   },
   {
    "id": "pl:tortorintsi",
@@ -2866,7 +3383,8 @@
    "kind": "place",
    "keys": [
     "טורטורינצי"
-   ]
+   ],
+   "qid": null
   },
   {
    "id": "pl:tetiiv",
@@ -2877,7 +3395,9 @@
    "parent": "pl:ukraine",
    "keys": [
     "טטייב"
-   ]
+   ],
+   "qid_auto": "Q70602",
+   "qid": "Q70602"
   },
   {
    "id": "pl:tianjin",
@@ -2885,7 +3405,9 @@
    "en": "Tianjin",
    "keys": [
     "טיינטסין"
-   ]
+   ],
+   "qid_auto": "Q11736",
+   "qid": "Q11736"
   },
   {
    "id": "pl:sovetsk-kaliningrad-oblast",
@@ -2896,7 +3418,9 @@
    "parent": "pl:east-prussia",
    "keys": [
     "טילזית"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": "Q5647"
   },
   {
    "id": "pl:tykocin",
@@ -2907,7 +3431,9 @@
    "parent": "pl:poland",
    "keys": [
     "טיקאצין"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": "Q941451"
   },
   {
    "id": "pl:tiurantschen",
@@ -2917,7 +3443,8 @@
    "kind": "place",
    "keys": [
     "טיראנצן"
-   ]
+   ],
+   "qid": null
   },
   {
    "id": "pl:tiraspol",
@@ -2930,7 +3457,9 @@
     "טיראספול",
     "טירספול",
     "מחוז טיראספול"
-   ]
+   ],
+   "qid_auto": "Q132572",
+   "qid": "Q132572"
   },
   {
    "id": "pl:tyrol",
@@ -2941,7 +3470,9 @@
    "parent": "pl:austria-hungary",
    "keys": [
     "טירול"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": "Q153809"
   },
   {
    "id": "pl:telsiai",
@@ -2952,7 +3483,9 @@
    "parent": "pl:lithuania",
    "keys": [
     "טלז"
-   ]
+   ],
+   "qid_auto": "Q2222616",
+   "qid": "Q2222616"
   },
   {
    "id": "pl:timisoara",
@@ -2963,7 +3496,9 @@
    "parent": "pl:austria-hungary",
    "keys": [
     "טמשוואר"
-   ]
+   ],
+   "qid_auto": "Q83404",
+   "qid": "Q83404"
   },
   {
    "id": "pl:lake-tanganyika",
@@ -2974,7 +3509,9 @@
    "parent": "pl:east-africa",
    "keys": [
     "טנגנייקה"
-   ]
+   ],
+   "qid_auto": "Q5511",
+   "qid": "Q5511"
   },
   {
    "id": "pl:texas",
@@ -2985,7 +3522,9 @@
    "parent": "pl:united-states",
    "keys": [
     "טקסס"
-   ]
+   ],
+   "qid_auto": "Q1439",
+   "qid": "Q1439"
   },
   {
    "id": "pl:trakai",
@@ -2996,7 +3535,9 @@
    "parent": "pl:lithuania",
    "keys": [
     "טרוק"
-   ]
+   ],
+   "qid_auto": "Q191015",
+   "qid": "Q191015"
   },
   {
    "id": "pl:tring",
@@ -3007,7 +3548,9 @@
    "parent": "pl:united-kingdom",
    "keys": [
     "טרינג"
-   ]
+   ],
+   "qid_auto": "Q10999",
+   "qid": "Q10999"
   },
   {
    "id": "pl:terva",
@@ -3018,7 +3561,8 @@
    "parent": "pl:russian-empire",
    "keys": [
     "טרמז"
-   ]
+   ],
+   "qid": null
   },
   {
    "id": "pl:yelets",
@@ -3030,7 +3574,9 @@
    "keys": [
     "יֶלֶץ",
     "ילץ"
-   ]
+   ],
+   "qid_auto": "Q102346",
+   "qid": "Q102346"
   },
   {
    "id": "pl:kingisepp",
@@ -3041,7 +3587,9 @@
    "parent": "pl:russian-empire",
    "keys": [
     "יאמבורג"
-   ]
+   ],
+   "qid_auto": "Q15270",
+   "qid": "Q15270"
   },
   {
    "id": "pl:ivanava",
@@ -3052,7 +3600,9 @@
    "parent": "pl:belarus",
    "keys": [
     "יאנובה"
-   ]
+   ],
+   "qid_auto": "Q956207",
+   "qid": "Q956207"
   },
   {
    "id": "pl:yasnaya-polyana",
@@ -3066,7 +3616,9 @@
     "יאסנאיה פוליאנה",
     "יאסנאיה פולינה",
     "יאסניה פוליאנה"
-   ]
+   ],
+   "qid_auto": "Q749556",
+   "qid": "Q749556"
   },
   {
    "id": "pl:yasenki",
@@ -3077,7 +3629,9 @@
    "parent": "pl:russian-empire",
    "keys": [
     "יאסנקי"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": null
   },
   {
    "id": "pl:yehupetz",
@@ -3086,7 +3640,8 @@
    "keys": [
     "יהופיץ",
     "יהופעץ"
-   ]
+   ],
+   "qid": null
   },
   {
    "id": "pl:tartu",
@@ -3095,7 +3650,9 @@
    "keys": [
     "יוריֶיב (דורפט)",
     "יורייב"
-   ]
+   ],
+   "qid_auto": "Q13972",
+   "qid": "Q13972"
   },
   {
    "id": "pl:haisyn",
@@ -3106,7 +3663,9 @@
    "parent": "pl:ukraine",
    "keys": [
     "ייסין"
-   ]
+   ],
+   "qid_auto": "Q574553",
+   "qid": "Q574553"
   },
   {
    "id": "pl:edinet",
@@ -3117,7 +3676,9 @@
    "parent": "pl:bessarabia",
    "keys": [
     "יעדינץ"
-   ]
+   ],
+   "qid_auto": "Q1150271",
+   "qid": "Q1150271"
   },
   {
    "id": "pl:herzl-forest",
@@ -3128,7 +3689,9 @@
    "parent": "pl:ottoman-palestine",
    "keys": [
     "יער הרצל"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": null
   },
   {
    "id": "pl:black-forest",
@@ -3139,7 +3702,9 @@
    "parent": "pl:germany",
    "keys": [
     "יער השחור"
-   ]
+   ],
+   "qid_auto": "Q4204",
+   "qid": "Q4204"
   },
   {
    "id": "pl:yekaterinburg",
@@ -3150,7 +3715,9 @@
    "parent": "pl:russian-empire",
    "keys": [
     "יקטרינבורג"
-   ]
+   ],
+   "qid_auto": "Q887",
+   "qid": "Q887"
   },
   {
    "id": "pl:jordan-river",
@@ -3162,7 +3729,9 @@
    "keys": [
     "ירדן",
     "נהר הירדן"
-   ]
+   ],
+   "qid_auto": "Q40059",
+   "qid": "Q40059"
   },
   {
    "id": "pl:yaroslavl",
@@ -3173,7 +3742,9 @@
    "parent": "pl:russian-empire",
    "keys": [
     "ירוסלב"
-   ]
+   ],
+   "qid_auto": "Q2423",
+   "qid": "Q2423"
   },
   {
    "id": "pl:kingdom-of-kush",
@@ -3183,7 +3754,9 @@
    "kind": "region",
    "keys": [
     "כוש"
-   ]
+   ],
+   "qid_auto": "Q241790",
+   "qid": "Q241790"
   },
   {
    "id": "pl:alexanderplatz",
@@ -3194,7 +3767,9 @@
    "parent": "pl:berlin",
    "keys": [
     "כיכר אלכסנדר"
-   ]
+   ],
+   "qid_auto": "Q152783",
+   "qid": "Q152783"
   },
   {
    "id": "pl:place-de-la-concorde",
@@ -3205,7 +3780,9 @@
    "parent": "pl:paris",
    "keys": [
     "כיכר הקונקורד"
-   ]
+   ],
+   "qid_auto": "Q189503",
+   "qid": "Q189503"
   },
   {
    "id": "pl:rutgers-square",
@@ -3216,7 +3793,9 @@
    "parent": "pl:new-york-city",
    "keys": [
     "כיכר רטגרס"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": null
   },
   {
    "id": "pl:chmielnik",
@@ -3227,7 +3806,9 @@
    "parent": "pl:poland",
    "keys": [
     "כמעליצק"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": "Q991973"
   },
   {
    "id": "pl:canaan",
@@ -3238,7 +3819,9 @@
    "parent": "pl:ottoman-palestine",
    "keys": [
     "כנען"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": null
   },
   {
    "id": "pl:weinhartz",
@@ -3248,7 +3831,8 @@
    "kind": "village",
    "keys": [
     "כפר וינהארץ"
-   ]
+   ],
+   "qid": null
   },
   {
    "id": "pl:yazhov",
@@ -3259,7 +3843,8 @@
    "parent": "pl:russian-empire",
    "keys": [
     "כפר יזוב"
-   ]
+   ],
+   "qid": null
   },
   {
    "id": "pl:mount-carmel",
@@ -3270,7 +3855,9 @@
    "parent": "pl:ottoman-palestine",
    "keys": [
     "כרמל"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": "Q185318"
   },
   {
    "id": "pl:leova",
@@ -3281,7 +3868,9 @@
    "parent": "pl:bessarabia",
    "keys": [
     "לאובה (בסרביה)"
-   ]
+   ],
+   "qid_auto": "Q2199004",
+   "qid": "Q2199004"
   },
   {
    "id": "pl:laive",
@@ -3292,7 +3881,8 @@
    "parent": "pl:russian-empire",
    "keys": [
     "לאיווע"
-   ]
+   ],
+   "qid": null
   },
   {
    "id": "pl:louisville-kentucky",
@@ -3303,7 +3893,9 @@
    "parent": "pl:united-states",
    "keys": [
     "לואיוויל"
-   ]
+   ],
+   "qid_auto": "Q43668",
+   "qid": "Q43668"
   },
   {
    "id": "pl:louisiana",
@@ -3314,7 +3906,9 @@
    "parent": "pl:united-states",
    "keys": [
     "לואיזיאנה"
-   ]
+   ],
+   "qid_auto": "Q1588",
+   "qid": "Q1588"
   },
   {
    "id": "pl:lower-east-side",
@@ -3325,7 +3919,9 @@
    "parent": "pl:new-york-city",
    "keys": [
     "לואר איסט סייד"
-   ]
+   ],
+   "qid_auto": "Q1511813",
+   "qid": "Q1511813"
   },
   {
    "id": "pl:lubny",
@@ -3336,7 +3932,9 @@
    "parent": "pl:ukraine",
    "keys": [
     "לובני"
-   ]
+   ],
+   "qid_auto": "Q269517",
+   "qid": "Q269517"
   },
   {
    "id": "pl:lubeck",
@@ -3347,7 +3945,9 @@
    "parent": "pl:germany",
    "keys": [
     "לובק"
-   ]
+   ],
+   "qid_auto": "Q2843",
+   "qid": "Q2843"
   },
   {
    "id": "pl:luga",
@@ -3358,7 +3958,9 @@
    "parent": "pl:russian-empire",
    "keys": [
     "לוגה"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": "Q15322"
   },
   {
    "id": "pl:luhansk",
@@ -3369,7 +3971,9 @@
    "parent": "pl:ukraine",
    "keys": [
     "לוגנסק"
-   ]
+   ],
+   "qid_auto": "Q134279",
+   "qid": "Q134279"
   },
   {
    "id": "pl:lod",
@@ -3380,7 +3984,9 @@
    "parent": "pl:ottoman-palestine",
    "keys": [
     "לוד"
-   ]
+   ],
+   "qid_auto": "Q6666182",
+   "qid": null
   },
   {
    "id": "pl:lausanne",
@@ -3391,7 +3997,9 @@
    "parent": "pl:switzerland",
    "keys": [
     "לוזאן"
-   ]
+   ],
+   "qid_auto": "Q807",
+   "qid": "Q807"
   },
   {
    "id": "pl:lomza",
@@ -3402,7 +4010,9 @@
    "parent": "pl:poland",
    "keys": [
     "לומזה"
-   ]
+   ],
+   "qid_auto": "Q215633",
+   "qid": "Q215633"
   },
   {
    "id": "pl:lucienville",
@@ -3414,7 +4024,9 @@
    "keys": [
     "לוסיינוויל (מושבה)",
     "מושבת לוסיינוויל"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": null
   },
   {
    "id": "pl:lupolovo",
@@ -3425,7 +4037,9 @@
    "parent": "pl:mogilev",
    "keys": [
     "לופלאבה"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": null
   },
   {
    "id": "pl:ludza",
@@ -3436,7 +4050,9 @@
    "parent": "pl:latvia",
    "keys": [
     "לוצין (פלך ויטבסק)"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": "Q744259"
   },
   {
    "id": "pl:lukiskes",
@@ -3447,7 +4063,9 @@
    "parent": "pl:vilnius",
    "keys": [
     "לוקישקי"
-   ]
+   ],
+   "qid_auto": "Q18130939",
+   "qid": "Q18130939"
   },
   {
    "id": "pl:liege",
@@ -3458,7 +4076,9 @@
    "parent": "pl:belgium",
    "keys": [
     "ליאז"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": "Q3992"
   },
   {
    "id": "pl:lyakhavichy",
@@ -3469,7 +4089,9 @@
    "parent": "pl:belarus",
    "keys": [
     "ליאכוב"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": null
   },
   {
    "id": "pl:liepaja",
@@ -3478,7 +4100,9 @@
    "keys": [
     "ליבאבה",
     "ליבוי (ליבאו)"
-   ]
+   ],
+   "qid_auto": "Q167668",
+   "qid": "Q167668"
   },
   {
    "id": "pl:liebenberg",
@@ -3489,7 +4113,9 @@
    "parent": "pl:germany",
    "keys": [
     "ליבנברג"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": "Q1823769"
   },
   {
    "id": "pl:lida",
@@ -3500,7 +4126,9 @@
    "parent": "pl:belarus",
    "keys": [
     "לידה"
-   ]
+   ],
+   "qid_auto": "Q241475",
+   "qid": "Q241475"
   },
   {
    "id": "pl:lydenburg",
@@ -3512,7 +4140,9 @@
    "keys": [
     "לידנבורג",
     "ליידנבורג"
-   ]
+   ],
+   "qid_auto": "Q1836921",
+   "qid": "Q1836921"
   },
   {
    "id": "pl:leeds",
@@ -3524,7 +4154,9 @@
    "keys": [
     "לידס",
     "ליידס"
-   ]
+   ],
+   "qid_auto": "Q39121",
+   "qid": "Q39121"
   },
   {
    "id": "pl:lyubavichi",
@@ -3535,7 +4167,9 @@
    "parent": "pl:russian-empire",
    "keys": [
     "ליובאוויטש"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": "Q898212"
   },
   {
    "id": "pl:lubartow",
@@ -3546,7 +4180,9 @@
    "parent": "pl:poland",
    "keys": [
     "ליובארטוב"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": "Q283885"
   },
   {
    "id": "pl:livingstone-zambia",
@@ -3556,7 +4192,9 @@
    "kind": "town",
    "keys": [
     "ליווינגסטון"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": "Q1866604"
   },
   {
    "id": "pl:liezen",
@@ -3566,7 +4204,8 @@
    "kind": "place",
    "keys": [
     "ליזן"
-   ]
+   ],
+   "qid": null
   },
   {
    "id": "pl:laizuva",
@@ -3577,7 +4216,9 @@
    "parent": "pl:lithuania",
    "keys": [
     "לייזבה"
-   ]
+   ],
+   "qid_auto": "Q3500119",
+   "qid": "Q3500119"
   },
   {
    "id": "pl:limerick",
@@ -3588,7 +4229,9 @@
    "parent": "pl:ireland",
    "keys": [
     "לימריק"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": "Q133315"
   },
   {
    "id": "pl:leszno",
@@ -3599,7 +4242,9 @@
    "parent": "pl:germany",
    "keys": [
     "ליסא (פוזנן)"
-   ]
+   ],
+   "qid_auto": "Q52892",
+   "qid": "Q52892"
   },
   {
    "id": "pl:governorate-of-livonia",
@@ -3607,7 +4252,9 @@
    "en": "Governorate of Livonia",
    "keys": [
     "ליפלנד"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": "Q1419584"
   },
   {
    "id": "pl:lipetsk",
@@ -3618,7 +4265,9 @@
    "parent": "pl:russian-empire",
    "keys": [
     "ליפצק"
-   ]
+   ],
+   "qid_auto": "Q3490",
+   "qid": "Q3490"
   },
   {
    "id": "pl:lipcani",
@@ -3629,7 +4278,9 @@
    "parent": "pl:bessarabia",
    "keys": [
     "ליפקאן"
-   ]
+   ],
+   "qid_auto": "Q1827367",
+   "qid": "Q1827367"
   },
   {
    "id": "pl:lisbon",
@@ -3637,7 +4288,9 @@
    "en": "Lisbon",
    "keys": [
     "לישבון"
-   ]
+   ],
+   "qid_auto": "Q597",
+   "qid": "Q597"
   },
   {
    "id": "pl:lachish",
@@ -3648,7 +4301,9 @@
    "parent": "pl:ottoman-palestine",
    "keys": [
     "לכיש"
-   ]
+   ],
+   "qid_auto": "Q848509",
+   "qid": "Q848509"
   },
   {
    "id": "pl:londiani",
@@ -3659,7 +4314,9 @@
    "parent": "pl:east-africa",
    "keys": [
     "לנדיאני"
-   ]
+   ],
+   "qid_auto": "Q6669717",
+   "qid": "Q6669717"
   },
   {
    "id": "pl:helfer-finland",
@@ -3670,7 +4327,8 @@
    "parent": "pl:finland",
    "keys": [
     "לפר"
-   ]
+   ],
+   "qid": null
   },
   {
    "id": "pl:leszno-street-warsaw",
@@ -3681,7 +4339,9 @@
    "parent": "pl:warsaw",
    "keys": [
     "לשנו (רחוב בוורשה)"
-   ]
+   ],
+   "qid_auto": "Q9365568",
+   "qid": "Q9365568"
   },
   {
    "id": "pl:mea-shearim",
@@ -3692,7 +4352,9 @@
    "parent": "pl:jerusalem",
    "keys": [
     "מאה שערים"
-   ]
+   ],
+   "qid_auto": "Q1025293",
+   "qid": "Q1025293"
   },
   {
    "id": "pl:mau-escarpment",
@@ -3703,7 +4365,9 @@
    "parent": "pl:east-africa",
    "keys": [
     "מאו"
-   ]
+   ],
+   "qid_auto": "Q6792164",
+   "qid": "Q6792164"
   },
   {
    "id": "pl:maly-prospekt",
@@ -3714,7 +4378,9 @@
    "parent": "pl:saint-petersburg",
    "keys": [
     "מאלי פרוספקט"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": null
   },
   {
    "id": "pl:malmo",
@@ -3725,7 +4391,9 @@
    "parent": "pl:sweden",
    "keys": [
     "מאלמה"
-   ]
+   ],
+   "qid_auto": "Q2211",
+   "qid": "Q2211"
   },
   {
    "id": "pl:malech",
@@ -3736,7 +4404,9 @@
    "parent": "pl:belarus",
    "keys": [
     "מאלץ"
-   ]
+   ],
+   "qid_auto": "Q3917705",
+   "qid": "Q3917705"
   },
   {
    "id": "pl:makindu",
@@ -3747,7 +4417,9 @@
    "parent": "pl:east-africa",
    "keys": [
     "מאקינדו"
-   ]
+   ],
+   "qid_auto": "Q6739546",
+   "qid": "Q6739546"
   },
   {
    "id": "pl:congo-free-state",
@@ -3755,7 +4427,9 @@
    "en": "Congo Free State",
    "keys": [
     "מדבר בין קונגו"
-   ]
+   ],
+   "qid_auto": "Q76048",
+   "qid": "Q76048"
   },
   {
    "id": "pl:media-region",
@@ -3766,7 +4440,9 @@
    "parent": "pl:persia",
    "keys": [
     "מדי"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": "Q20437507"
   },
   {
    "id": "pl:mobalsk",
@@ -3777,7 +4453,8 @@
    "parent": "pl:russian-empire",
    "keys": [
     "מובלסק"
-   ]
+   ],
+   "qid": null
   },
   {
    "id": "pl:modiin-ancient",
@@ -3788,7 +4465,9 @@
    "parent": "pl:judea",
    "keys": [
     "מודיעין"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": "Q49004108"
   },
   {
    "id": "pl:mohyliv-podilskyi",
@@ -3800,7 +4479,9 @@
    "keys": [
     "מוהילב (פודוליה)",
     "מוהילב פודולסק"
-   ]
+   ],
+   "qid_auto": "Q997469",
+   "qid": "Q997469"
   },
   {
    "id": "pl:mogilev",
@@ -3808,7 +4489,9 @@
    "en": "Mogilev",
    "keys": [
     "מוהילב על נהר דנייפר"
-   ]
+   ],
+   "qid_auto": "Q154835",
+   "qid": "Q154835"
   },
   {
    "id": "pl:mazyr",
@@ -3819,7 +4502,9 @@
    "parent": "pl:belarus",
    "keys": [
     "מוזיר"
-   ]
+   ],
+   "qid_auto": "Q386487",
+   "qid": "Q386487"
   },
   {
    "id": "pl:mombasa",
@@ -3831,7 +4516,9 @@
    "keys": [
     "מומבאסה",
     "מומבסה"
-   ]
+   ],
+   "qid_auto": "Q225641",
+   "qid": "Q225641"
   },
   {
    "id": "pl:montpellier",
@@ -3842,7 +4529,9 @@
    "parent": "pl:france",
    "keys": [
     "מונפליה"
-   ]
+   ],
+   "qid_auto": "Q6441",
+   "qid": "Q6441"
   },
   {
    "id": "pl:moosomin",
@@ -3853,7 +4542,9 @@
    "parent": "pl:canada",
    "keys": [
     "מוסמן"
-   ]
+   ],
+   "qid_auto": "Q1893562",
+   "qid": "Q1893562"
   },
   {
    "id": "pl:motza",
@@ -3864,7 +4555,9 @@
    "parent": "pl:ottoman-palestine",
    "keys": [
     "מוצא"
-   ]
+   ],
+   "qid_auto": "Q2916387",
+   "qid": "Q2916387"
   },
   {
    "id": "pl:moravia",
@@ -3872,7 +4565,9 @@
    "en": "Moravia",
    "keys": [
     "מורביה"
-   ]
+   ],
+   "qid_auto": "Q43266",
+   "qid": "Q43266"
   },
   {
    "id": "pl:colonia-mauricio",
@@ -3883,7 +4578,9 @@
    "parent": "pl:argentina",
    "keys": [
     "מושבה מאוריציו (ארגנטינה)"
-   ]
+   ],
+   "qid_auto": "Q5777799",
+   "qid": "Q5777799"
   },
   {
    "id": "pl:novyi-buh",
@@ -3894,7 +4591,9 @@
    "parent": "pl:ukraine",
    "keys": [
     "מושבת נאוואבוג"
-   ]
+   ],
+   "qid_auto": "Q889563",
+   "qid": "Q889563"
   },
   {
    "id": "pl:colonia-clara",
@@ -3905,7 +4604,9 @@
    "parent": "pl:argentina",
    "keys": [
     "מושבת קלרה"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": "Q30041111"
   },
   {
    "id": "pl:mezhyrich",
@@ -3916,7 +4617,9 @@
    "parent": "pl:ukraine",
    "keys": [
     "מזיטש"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": null
   },
   {
    "id": "pl:mazepovka",
@@ -3927,7 +4630,8 @@
    "parent": "pl:ukraine",
    "keys": [
     "מזפובקה"
-   ]
+   ],
+   "qid": null
   },
   {
    "id": "pl:east-anglia",
@@ -3938,7 +4642,9 @@
    "parent": "pl:united-kingdom",
    "keys": [
     "מזרח אנגליה"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": "Q580631"
   },
   {
    "id": "pl:east-africa-protectorate",
@@ -3949,7 +4655,9 @@
    "parent": "pl:east-africa",
    "keys": [
     "מזרח אפריקה הבריטית"
-   ]
+   ],
+   "qid_auto": "Q876185",
+   "qid": "Q876185"
   },
   {
    "id": "pl:german-east-africa",
@@ -3960,7 +4668,9 @@
    "parent": "pl:east-africa",
    "keys": [
     "מזרח אפריקה הגרמנית"
-   ]
+   ],
+   "qid_auto": "Q153963",
+   "qid": "Q153963"
   },
   {
    "id": "pl:eastern-germany",
@@ -3971,7 +4681,9 @@
    "parent": "pl:germany",
    "keys": [
     "מזרח גרמניה"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": "Q919721"
   },
   {
    "id": "pl:mount-lebanon-mutasarrifate",
@@ -3982,7 +4694,9 @@
    "parent": "pl:lebanon",
    "keys": [
     "מחוז הלבנון"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": "Q3326429"
   },
   {
    "id": "pl:parma",
@@ -3990,7 +4704,9 @@
    "en": "Parma",
    "keys": [
     "מחוז פארמה"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": "Q2683"
   },
   {
    "id": "pl:poltava-governorate",
@@ -4001,7 +4717,9 @@
    "parent": "pl:ukraine",
    "keys": [
     "מחוז פולטבה"
-   ]
+   ],
+   "qid_auto": "Q1271216",
+   "qid": "Q1271216"
   },
   {
    "id": "pl:kuban-oblast",
@@ -4012,7 +4730,9 @@
    "parent": "pl:caucasus",
    "keys": [
     "מחוז קובאן"
-   ]
+   ],
+   "qid_auto": "Q1786286",
+   "qid": "Q1786286"
   },
   {
    "id": "pl:kutno",
@@ -4023,7 +4743,9 @@
    "parent": "pl:poland",
    "keys": [
     "מחוז קוטנו"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": "Q202160"
   },
   {
    "id": "pl:kenya",
@@ -4034,7 +4756,9 @@
    "parent": "pl:east-africa",
    "keys": [
     "מחוז קניה"
-   ]
+   ],
+   "qid_auto": "Q114",
+   "qid": "Q114"
   },
   {
    "id": "pl:myslowice",
@@ -4045,7 +4769,9 @@
    "parent": "pl:germany",
    "keys": [
     "מיסלוביץ"
-   ]
+   ],
+   "qid_auto": "Q11787691",
+   "qid": "Q161595"
   },
   {
    "id": "pl:mielin",
@@ -4056,7 +4782,8 @@
    "parent": "pl:galicia-eastern-europe",
    "keys": [
     "מיעלין"
-   ]
+   ],
+   "qid": null
   },
   {
    "id": "pl:mir-belarus",
@@ -4067,7 +4794,9 @@
    "parent": "pl:belarus",
    "keys": [
     "מיר"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": "Q922668"
   },
   {
    "id": "pl:meron",
@@ -4078,7 +4807,9 @@
    "parent": "pl:ottoman-palestine",
    "keys": [
     "מירון"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": null
   },
   {
    "id": "pl:mishkov",
@@ -4089,7 +4820,8 @@
    "parent": "pl:russian-empire",
    "keys": [
     "מישקוב"
-   ]
+   ],
+   "qid": null
   },
   {
    "id": "pl:mikveh-israel",
@@ -4097,7 +4829,9 @@
    "en": "Mikveh Israel",
    "keys": [
     "מכוה ישראל"
-   ]
+   ],
+   "qid_auto": "Q181856",
+   "qid": "Q181856"
   },
   {
    "id": "pl:great-central-hotel",
@@ -4108,7 +4842,9 @@
    "parent": "pl:london",
    "keys": [
     "מלון גרייט סנטרל"
-   ]
+   ],
+   "qid_auto": "Q7745419",
+   "qid": "Q7745419"
   },
   {
    "id": "pl:melitopol",
@@ -4119,7 +4855,9 @@
    "parent": "pl:ukraine",
    "keys": [
     "מליטופול"
-   ]
+   ],
+   "qid_auto": "Q33349",
+   "qid": "Q33349"
   },
   {
    "id": "pl:malisht",
@@ -4130,7 +4868,8 @@
    "parent": "pl:russian-empire",
    "keys": [
     "מלישט"
-   ]
+   ],
+   "qid": null
   },
   {
    "id": "pl:malchad",
@@ -4141,7 +4880,8 @@
    "parent": "pl:russian-empire",
    "keys": [
     "מלצד"
-   ]
+   ],
+   "qid": null
   },
   {
    "id": "pl:maltsov",
@@ -4152,7 +4892,8 @@
    "parent": "pl:russian-empire",
    "keys": [
     "מלצוב"
-   ]
+   ],
+   "qid": null
   },
   {
    "id": "pl:malkin",
@@ -4163,7 +4904,8 @@
    "parent": "pl:poland",
    "keys": [
     "מלקין"
-   ]
+   ],
+   "qid": null
   },
   {
    "id": "pl:congress-poland",
@@ -4174,7 +4916,9 @@
    "parent": "pl:russian-empire",
    "keys": [
     "ממלכת פולין"
-   ]
+   ],
+   "qid_auto": "Q221457",
+   "qid": "Q221457"
   },
   {
    "id": "pl:mannheim",
@@ -4185,7 +4929,9 @@
    "parent": "pl:germany",
    "keys": [
     "מנהיים"
-   ]
+   ],
+   "qid_auto": "Q2119",
+   "qid": "Q2119"
   },
   {
    "id": "pl:monastyryska",
@@ -4198,7 +4944,9 @@
     "מנסטרוזיסקה",
     "מנסטרזיסקה",
     "מנסטריסקה"
-   ]
+   ],
+   "qid_auto": "Q1022503",
+   "qid": "Q1022503"
   },
   {
    "id": "pl:western-australia",
@@ -4209,7 +4957,9 @@
    "parent": "pl:australia",
    "keys": [
     "מערב אוסטרליה"
-   ]
+   ],
+   "qid_auto": "Q3206",
+   "qid": "Q3206"
   },
   {
    "id": "pl:west-london",
@@ -4220,7 +4970,9 @@
    "parent": "pl:london",
    "keys": [
     "מערב לונדון"
-   ]
+   ],
+   "qid_auto": "Q2734390",
+   "qid": "Q2734390"
   },
   {
    "id": "pl:cave-of-the-patriarchs",
@@ -4231,7 +4983,9 @@
    "parent": "pl:hebron",
    "keys": [
     "מערת המכפלה"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": "Q204200"
   },
   {
    "id": "pl:merano",
@@ -4242,7 +4996,9 @@
    "parent": "pl:tyrol",
    "keys": [
     "מראן"
-   ]
+   ],
+   "qid_auto": "Q131605",
+   "qid": "Q131605"
   },
   {
    "id": "pl:margavar",
@@ -4250,7 +5006,9 @@
    "en": "Margavar",
    "keys": [
     "מרגברה"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": "Q3678415"
   },
   {
    "id": "pl:mariagrad",
@@ -4261,7 +5019,8 @@
    "parent": "pl:russian-empire",
    "keys": [
     "מריינגראד"
-   ]
+   ],
+   "qid": null
   },
   {
    "id": "pl:malbork",
@@ -4272,7 +5031,9 @@
    "parent": "pl:germany",
    "keys": [
     "מרינבורג"
-   ]
+   ],
+   "qid_auto": "Q146820",
+   "qid": "Q146820"
   },
   {
    "id": "pl:central-america",
@@ -4282,7 +5043,9 @@
    "kind": "region",
    "keys": [
     "מרכז אמריקה"
-   ]
+   ],
+   "qid_auto": "Q27611",
+   "qid": "Q27611"
   },
   {
    "id": "pl:mremesen",
@@ -4292,7 +5055,8 @@
    "kind": "place",
    "keys": [
     "מרמסן"
-   ]
+   ],
+   "qid": null
   },
   {
    "id": "pl:mszczonow",
@@ -4303,7 +5067,9 @@
    "parent": "pl:poland",
    "keys": [
     "משצאנוב"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": "Q477955"
   },
   {
    "id": "pl:kaunas",
@@ -4311,7 +5077,9 @@
    "en": "Kaunas",
    "keys": [
     "נאבקובנה (נֵי קובנה)"
-   ]
+   ],
+   "qid_auto": "Q4115712",
+   "qid": "Q4115712"
   },
   {
    "id": "pl:nairobi",
@@ -4323,7 +5091,9 @@
    "keys": [
     "נאירובי",
     "ניירובי"
-   ]
+   ],
+   "qid_auto": "Q3870",
+   "qid": "Q3870"
   },
   {
    "id": "pl:nandi-hills",
@@ -4334,7 +5104,9 @@
    "parent": "pl:east-africa",
    "keys": [
     "נאנדי"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": "Q17110670"
   },
   {
    "id": "pl:naroshki",
@@ -4345,7 +5117,8 @@
    "parent": "pl:russian-empire",
    "keys": [
     "נארושקי"
-   ]
+   ],
+   "qid": null
   },
   {
    "id": "pl:belaya-river",
@@ -4356,7 +5129,9 @@
    "parent": "pl:russian-empire",
    "keys": [
     "נהר בלאיה"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": null
   },
   {
    "id": "pl:jubba-river",
@@ -4367,7 +5142,9 @@
    "parent": "pl:east-africa",
    "keys": [
     "נהר גובה"
-   ]
+   ],
+   "qid_auto": "Q138491",
+   "qid": "Q138491"
   },
   {
    "id": "pl:volga",
@@ -4375,7 +5152,9 @@
    "en": "Volga",
    "keys": [
     "נהר הוולגה"
-   ]
+   ],
+   "qid_auto": "Q626",
+   "qid": "Q626"
   },
   {
    "id": "pl:leaza-river",
@@ -4386,7 +5165,9 @@
    "parent": "pl:east-africa",
    "keys": [
     "נהר לאוזה"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": null
   },
   {
    "id": "pl:nzoia-river",
@@ -4397,7 +5178,9 @@
    "parent": "pl:east-africa",
    "keys": [
     "נהר נצאיא"
-   ]
+   ],
+   "qid_auto": "Q2915185",
+   "qid": "Q2915185"
   },
   {
    "id": "pl:songhua-river",
@@ -4408,7 +5191,9 @@
    "parent": "pl:manchuria",
    "keys": [
     "נהר סונגרי"
-   ]
+   ],
+   "qid_auto": "Q210326",
+   "qid": "Q210326"
   },
   {
    "id": "pl:euphrates",
@@ -4419,7 +5204,9 @@
    "parent": "pl:mesopotamia",
    "keys": [
     "נהר פרת"
-   ]
+   ],
+   "qid_auto": "Q34589",
+   "qid": "Q34589"
   },
   {
    "id": "pl:kama-river",
@@ -4430,7 +5217,9 @@
    "parent": "pl:russian-empire",
    "keys": [
     "נהר קמה"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": null
   },
   {
    "id": "pl:navahrudak",
@@ -4442,7 +5231,9 @@
    "keys": [
     "נובהרודוק",
     "נובורדוק"
-   ]
+   ],
+   "qid_auto": "Q278743",
+   "qid": "Q278743"
   },
   {
    "id": "pl:pulawy",
@@ -4453,7 +5244,9 @@
    "parent": "pl:poland",
    "keys": [
     "נובו אלכסנדריה"
-   ]
+   ],
+   "qid_auto": "Q320007",
+   "qid": "Q320007"
   },
   {
    "id": "pl:novovorontsovka",
@@ -4464,7 +5257,9 @@
    "parent": "pl:ukraine",
    "keys": [
     "נובואוורונצובקה"
-   ]
+   ],
+   "qid_auto": "Q2010524",
+   "qid": "Q2010524"
   },
   {
    "id": "pl:zviahel",
@@ -4475,7 +5270,9 @@
    "parent": "pl:ukraine",
    "keys": [
     "נובוגרד וולינסק"
-   ]
+   ],
+   "qid_auto": "Q149024",
+   "qid": "Q149024"
   },
   {
    "id": "pl:novomyrhorod",
@@ -4486,7 +5283,9 @@
    "parent": "pl:ukraine",
    "keys": [
     "נובומירגורד"
-   ]
+   ],
+   "qid_auto": "Q997478",
+   "qid": "Q997478"
   },
   {
    "id": "pl:novopoltavka",
@@ -4497,7 +5296,9 @@
    "parent": "pl:ukraine",
    "keys": [
     "נובופולטבקה"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": "Q4325023"
   },
   {
    "id": "pl:nowy-sacz",
@@ -4508,7 +5309,9 @@
    "parent": "pl:galicia-eastern-europe",
    "keys": [
     "נוי סנדץ"
-   ]
+   ],
+   "qid_auto": "Q802",
+   "qid": "Q802"
   },
   {
    "id": "pl:nordhausen",
@@ -4519,7 +5322,9 @@
    "parent": "pl:germany",
    "keys": [
     "נורדהאוזן"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": "Q7033"
   },
   {
    "id": "pl:norderney",
@@ -4530,7 +5335,9 @@
    "parent": "pl:germany",
    "keys": [
     "נורדרנאי"
-   ]
+   ],
+   "qid_auto": "Q23968",
+   "qid": "Q23968"
   },
   {
    "id": "pl:colony-of-natal",
@@ -4541,7 +5348,9 @@
    "parent": "pl:south-africa",
    "keys": [
     "נטאל"
-   ]
+   ],
+   "qid_auto": "Q1301901",
+   "qid": "Q1301901"
   },
   {
    "id": "pl:lake-malawi",
@@ -4552,7 +5361,9 @@
    "parent": "pl:east-africa",
    "keys": [
     "ניאסה"
-   ]
+   ],
+   "qid_auto": "Q5532",
+   "qid": "Q5532"
   },
   {
    "id": "pl:niger-river",
@@ -4563,7 +5374,9 @@
    "parent": "pl:west-africa",
    "keys": [
     "ניגר"
-   ]
+   ],
+   "qid_auto": "Q3542",
+   "qid": "Q3542"
   },
   {
    "id": "pl:new-orleans",
@@ -4574,7 +5387,9 @@
    "parent": "pl:united-states",
    "keys": [
     "ניו אורלינס"
-   ]
+   ],
+   "qid_auto": "Q34404",
+   "qid": "Q34404"
   },
   {
    "id": "pl:new-britain",
@@ -4584,7 +5399,9 @@
    "kind": "place",
    "keys": [
     "ניו בריטן"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": null
   },
   {
    "id": "pl:new-zealand",
@@ -4594,7 +5411,9 @@
    "kind": "country",
    "keys": [
     "ניו זילנד"
-   ]
+   ],
+   "qid_auto": "Q664",
+   "qid": "Q664"
   },
   {
    "id": "pl:yingkou",
@@ -4605,7 +5424,9 @@
    "parent": "pl:manchuria",
    "keys": [
     "ניו צואנג"
-   ]
+   ],
+   "qid_auto": "Q75150",
+   "qid": "Q75150"
   },
   {
    "id": "pl:new-court-london",
@@ -4616,7 +5437,9 @@
    "parent": "pl:london",
    "keys": [
     "ניו קורט"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": "Q77242291"
   },
   {
    "id": "pl:nile",
@@ -4627,7 +5450,9 @@
    "parent": "pl:egypt",
    "keys": [
     "נילוס"
-   ]
+   ],
+   "qid_auto": "Q3392",
+   "qid": "Q3392"
   },
   {
    "id": "pl:ussuriysk",
@@ -4638,7 +5463,9 @@
    "parent": "pl:russian-empire",
    "keys": [
     "ניקולסק"
-   ]
+   ],
+   "qid_auto": "Q196934",
+   "qid": "Q196934"
   },
   {
    "id": "pl:nuremberg",
@@ -4649,7 +5476,9 @@
    "parent": "pl:bavaria",
    "keys": [
     "נירנברג"
-   ]
+   ],
+   "qid_auto": "Q2090",
+   "qid": "Q2090"
   },
   {
    "id": "pl:nalewki-street",
@@ -4657,7 +5486,9 @@
    "en": "Nalewki Street",
    "keys": [
     "נלבקי (ורשה)"
-   ]
+   ],
+   "qid_auto": "Q9365699",
+   "qid": "Q9365699"
   },
   {
    "id": "pl:henley-on-thames",
@@ -4668,7 +5499,9 @@
    "parent": "pl:united-kingdom",
    "keys": [
     "נלי"
-   ]
+   ],
+   "qid_auto": "Q990253",
+   "qid": "Q990253"
   },
   {
    "id": "pl:nemyriv",
@@ -4679,7 +5512,9 @@
    "parent": "pl:ukraine",
    "keys": [
     "נמירוב"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": "Q997335"
   },
   {
    "id": "pl:new-york-city",
@@ -4687,7 +5522,9 @@
    "en": "New York City",
    "keys": [
     "נמל ניו יורק"
-   ]
+   ],
+   "qid_auto": "Q60",
+   "qid": "Q60"
   },
   {
    "id": "pl:nerevia",
@@ -4697,7 +5534,8 @@
    "kind": "place",
    "keys": [
     "נרביה"
-   ]
+   ],
+   "qid": null
   },
   {
    "id": "pl:narva",
@@ -4708,7 +5546,9 @@
    "parent": "pl:estonia",
    "keys": [
     "נרווה"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": "Q102158"
   },
   {
    "id": "pl:sao-paulo",
@@ -4719,7 +5559,9 @@
    "parent": "pl:brazil",
    "keys": [
     "סאן פאולו"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": "Q174"
   },
   {
    "id": "pl:saraki",
@@ -4729,7 +5571,8 @@
    "kind": "place",
    "keys": [
     "סאראקי"
-   ]
+   ],
+   "qid": null
   },
   {
    "id": "pl:sventejurskaya",
@@ -4740,7 +5583,8 @@
    "parent": "pl:russian-empire",
    "keys": [
     "סבנטויורסקה"
-   ]
+   ],
+   "qid": null
   },
   {
    "id": "pl:svencionys",
@@ -4752,7 +5596,9 @@
    "keys": [
     "סבנציאן",
     "סווינציאני"
-   ]
+   ],
+   "qid_auto": "Q137863",
+   "qid": "Q137863"
   },
   {
    "id": "pl:siedlce",
@@ -4761,7 +5607,9 @@
    "keys": [
     "סדלץ",
     "סדלצה"
-   ]
+   ],
+   "qid_auto": "Q319813",
+   "qid": "Q319813"
   },
   {
    "id": "pl:suez",
@@ -4772,7 +5620,9 @@
    "parent": "pl:egypt",
    "keys": [
     "סואץ"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": "Q134514"
   },
   {
    "id": "pl:suwalki",
@@ -4780,7 +5630,9 @@
    "en": "Suwałki",
    "keys": [
     "סובאלק"
-   ]
+   ],
+   "qid_auto": "Q236083",
+   "qid": "Q236083"
   },
   {
    "id": "pl:svislach",
@@ -4792,7 +5644,9 @@
    "keys": [
     "סוויסלוץ",
     "סויסלאץ"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": "Q1076109"
   },
   {
    "id": "pl:suchowola",
@@ -4803,7 +5657,9 @@
    "parent": "pl:poland",
    "keys": [
     "סוחובולי"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": "Q547381"
   },
   {
    "id": "pl:sochaczew",
@@ -4814,7 +5670,9 @@
    "parent": "pl:poland",
    "keys": [
     "סוחצוב"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": "Q250485"
   },
   {
    "id": "pl:sumatra",
@@ -4825,7 +5683,9 @@
    "parent": "pl:dutch-east-indies",
    "keys": [
     "סומטרה"
-   ]
+   ],
+   "qid_auto": "Q3492",
+   "qid": "Q3492"
   },
   {
    "id": "pl:somel",
@@ -4835,7 +5695,8 @@
    "kind": "place",
    "keys": [
     "סומל"
-   ]
+   ],
+   "qid": null
   },
   {
    "id": "pl:somerset-west",
@@ -4846,7 +5707,9 @@
    "parent": "pl:south-africa",
    "keys": [
     "סומרסט ווסט"
-   ]
+   ],
+   "qid_auto": "Q1290313",
+   "qid": "Q1290313"
   },
   {
    "id": "pl:sestroretsk",
@@ -4858,7 +5721,9 @@
    "keys": [
     "סוסטרורצק",
     "סיסטרורצק"
-   ]
+   ],
+   "qid_auto": "Q194084",
+   "qid": "Q194084"
   },
   {
    "id": "pl:suceava",
@@ -4869,7 +5734,9 @@
    "parent": "pl:bukovina",
    "keys": [
     "סוצאבה"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": "Q46400"
   },
   {
    "id": "pl:sokolow-podlaski",
@@ -4880,7 +5747,9 @@
    "parent": "pl:poland",
    "keys": [
     "סוקולוב"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": "Q1613105"
   },
   {
    "id": "pl:sokolivka",
@@ -4891,7 +5760,9 @@
    "parent": "pl:ukraine",
    "keys": [
     "סוקולובקה (גוברניית קייב)"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": null
   },
   {
    "id": "pl:sokolka",
@@ -4902,7 +5773,9 @@
    "parent": "pl:poland",
    "keys": [
     "סוקולקה"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": "Q818403"
   },
   {
    "id": "pl:suriname",
@@ -4912,7 +5785,9 @@
    "kind": "colony",
    "keys": [
     "סורינאם"
-   ]
+   ],
+   "qid_auto": "Q730",
+   "qid": "Q7646305"
   },
   {
    "id": "pl:stavropol",
@@ -4923,7 +5798,9 @@
    "parent": "pl:caucasus",
    "keys": [
     "סטברופול"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": "Q5206"
   },
   {
    "id": "pl:stepney",
@@ -4934,7 +5811,9 @@
    "parent": "pl:london",
    "keys": [
     "סטפני"
-   ]
+   ],
+   "qid_auto": "Q123627",
+   "qid": "Q123627"
   },
   {
    "id": "pl:starobin",
@@ -4945,7 +5824,9 @@
    "parent": "pl:belarus",
    "keys": [
     "סטרבין"
-   ]
+   ],
+   "qid_auto": "Q2471143",
+   "qid": "Q2471143"
   },
   {
    "id": "pl:sterlitamak",
@@ -4956,7 +5837,9 @@
    "parent": "pl:russian-empire",
    "keys": [
     "סטרליטמק"
-   ]
+   ],
+   "qid_auto": "Q196489",
+   "qid": "Q196489"
   },
   {
    "id": "pl:strelna",
@@ -4967,7 +5850,9 @@
    "parent": "pl:saint-petersburg",
    "keys": [
     "סטרלנא"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": "Q258138"
   },
   {
    "id": "pl:siberia",
@@ -4975,7 +5860,9 @@
    "en": "Siberia",
    "keys": [
     "סיביריה"
-   ]
+   ],
+   "qid_auto": "Q5428",
+   "qid": "Q5428"
   },
   {
    "id": "pl:sinai-peninsula",
@@ -4983,7 +5870,9 @@
    "en": "Sinai Peninsula",
    "keys": [
     "סיני"
-   ]
+   ],
+   "qid_auto": "Q36755",
+   "qid": "Q36755"
   },
   {
    "id": "pl:cincinnati",
@@ -4994,7 +5883,9 @@
    "parent": "pl:united-states",
    "keys": [
     "סינסינטי"
-   ]
+   ],
+   "qid_auto": "Q43196",
+   "qid": "Q43196"
   },
   {
    "id": "pl:slavuta",
@@ -5005,7 +5896,9 @@
    "parent": "pl:ukraine",
    "keys": [
     "סלאבוטה"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": "Q856018"
   },
   {
    "id": "pl:vilijampole",
@@ -5016,7 +5909,9 @@
    "parent": "pl:kaunas",
    "keys": [
     "סלבודקה"
-   ]
+   ],
+   "qid_auto": "Q7052783",
+   "qid": "Q7052783"
   },
   {
    "id": "pl:slonim",
@@ -5028,7 +5923,9 @@
    "keys": [
     "סלונים",
     "סלונים (גוברנית גרודנה)"
-   ]
+   ],
+   "qid_auto": "Q863576",
+   "qid": "Q863576"
   },
   {
    "id": "pl:salamis",
@@ -5039,7 +5936,9 @@
    "parent": "pl:greece",
    "keys": [
     "סלמיס"
-   ]
+   ],
+   "qid_auto": "Q202422",
+   "qid": "Q202422"
   },
   {
    "id": "pl:smashov",
@@ -5049,7 +5948,8 @@
    "kind": "place",
    "keys": [
     "סמאשוב"
-   ]
+   ],
+   "qid": null
   },
   {
    "id": "pl:ilyinsky-lane",
@@ -5060,7 +5960,9 @@
    "parent": "pl:russian-empire",
    "keys": [
     "סמטת איליינסקי"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": null
   },
   {
    "id": "pl:samsun",
@@ -5071,7 +5973,9 @@
    "parent": "pl:ottoman-empire",
    "keys": [
     "סמסון"
-   ]
+   ],
+   "qid_auto": "Q160450",
+   "qid": "Q160450"
   },
   {
    "id": "pl:samara-governorate",
@@ -5082,7 +5986,9 @@
    "parent": "pl:russian-empire",
    "keys": [
     "סמרה"
-   ]
+   ],
+   "qid_auto": "Q1746",
+   "qid": "Q1746"
   },
   {
    "id": "pl:grand-duchy-of-hesse",
@@ -5093,7 +5999,9 @@
    "parent": "pl:germany",
    "keys": [
     "סן דארמשטאדט"
-   ]
+   ],
+   "qid_auto": "Q20135",
+   "qid": "Q20135"
   },
   {
    "id": "pl:san-carlos",
@@ -5103,7 +6011,8 @@
    "kind": "place",
    "keys": [
     "סן קרלוס"
-   ]
+   ],
+   "qid": null
   },
   {
    "id": "pl:san-rossore",
@@ -5114,7 +6023,9 @@
    "parent": "pl:italy",
    "keys": [
     "סן רוסורה"
-   ]
+   ],
+   "qid_auto": "Q3947920",
+   "qid": "Q3947920"
   },
   {
    "id": "pl:senegal",
@@ -5125,7 +6036,9 @@
    "parent": "pl:west-africa",
    "keys": [
     "סנגל"
-   ]
+   ],
+   "qid_auto": "Q1041",
+   "qid": "Q1041"
   },
   {
    "id": "pl:st-georgen",
@@ -5135,7 +6048,8 @@
    "kind": "place",
    "keys": [
     "סנט גאורגן"
-   ]
+   ],
+   "qid": null
   },
   {
    "id": "pl:saint-louis-haut-rhin",
@@ -5146,7 +6060,9 @@
    "parent": "pl:germany",
    "keys": [
     "סנט לודוויג"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": null
   },
   {
    "id": "pl:st-swithins-lane",
@@ -5157,7 +6073,9 @@
    "parent": "pl:london",
    "keys": [
     "סנט סוויתיןס ליין"
-   ]
+   ],
+   "qid_auto": "Q65704422",
+   "qid": "Q65704422"
   },
   {
    "id": "pl:center-avenue-pittsburgh",
@@ -5168,7 +6086,9 @@
    "parent": "pl:pittsburgh",
    "keys": [
     "סנטר אבניו"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": "Q5062230"
   },
   {
    "id": "pl:skala-podilska",
@@ -5179,7 +6099,9 @@
    "parent": "pl:galicia-eastern-europe",
    "keys": [
     "סקאלה"
-   ]
+   ],
+   "qid_auto": "Q969475",
+   "qid": "Q969475"
   },
   {
    "id": "pl:scotland",
@@ -5190,7 +6112,9 @@
    "parent": "pl:united-kingdom",
    "keys": [
     "סקוטלנד"
-   ]
+   ],
+   "qid_auto": "Q22",
+   "qid": "Q22"
   },
   {
    "id": "pl:saxony",
@@ -5198,7 +6122,9 @@
    "en": "Saxony",
    "keys": [
     "סקסוניה"
-   ]
+   ],
+   "qid_auto": "Q1202",
+   "qid": "Q153015"
   },
   {
    "id": "pl:skierniewice",
@@ -5209,7 +6135,9 @@
    "parent": "pl:poland",
    "keys": [
     "סקרנייביצה"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": "Q2734"
   }
  ],
  "contextual": [

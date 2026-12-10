@@ -1,0 +1,9336 @@
+{
+ "ppl:jacob-gordin": [
+  {
+   "qid": "Q983254",
+   "en": "Jacob Gordin",
+   "he": "יעקב גורדין",
+   "desc": "Yiddish playwright (1853–1909)",
+   "types": [
+    "human"
+   ],
+   "born": 1853,
+   "died": 1909,
+   "start": null,
+   "end": null,
+   "sitelinks": 16,
+   "name_match": true,
+   "type_ok": true
+  },
+  {
+   "qid": "Q3157543",
+   "en": "Jacob Gordin",
+   "he": "יעקב גורדין",
+   "desc": "20th c. Russian Jewish philosopher and scholar",
+   "types": [
+    "human"
+   ],
+   "born": 1896,
+   "died": 1947,
+   "start": null,
+   "end": null,
+   "sitelinks": 3,
+   "name_match": true,
+   "type_ok": true
+  },
+  {
+   "qid": "Q5764766",
+   "en": "Jakob Gordin",
+   "he": "",
+   "desc": "",
+   "types": [
+    "human"
+   ],
+   "born": 1966,
+   "died": 2017,
+   "start": null,
+   "end": null,
+   "sitelinks": 1,
+   "name_match": true,
+   "type_ok": false
+  },
+  {
+   "qid": "Q134739430",
+   "en": "Gordin Kaplan",
+   "he": "",
+   "desc": "Canadian physician and educator (1922–1988)",
+   "types": [
+    "human"
+   ],
+   "born": 1922,
+   "died": 1988,
+   "start": null,
+   "end": null,
+   "sitelinks": 0,
+   "name_match": false,
+   "type_ok": false
+  }
+ ],
+ "ppl:h-s-gurevich-composer": [],
+ "ppl:josephus": [
+  {
+   "qid": "Q20631450",
+   "en": "Josephus",
+   "he": "",
+   "desc": "male given name",
+   "types": [
+    "male given name"
+   ],
+   "born": null,
+   "died": null,
+   "start": null,
+   "end": null,
+   "sitelinks": 3,
+   "name_match": true,
+   "type_ok": false
+  },
+  {
+   "qid": "Q134461",
+   "en": "Josephus",
+   "he": "יוסף בן מתתיהו",
+   "desc": "Roman–Jewish historian and military leader (c. 37–c. 100)",
+   "types": [
+    "human"
+   ],
+   "born": 37,
+   "died": 100,
+   "start": null,
+   "end": null,
+   "sitelinks": 94,
+   "name_match": true,
+   "type_ok": false
+  },
+  {
+   "qid": "Q6281178",
+   "en": "Joseph August Knip",
+   "he": "",
+   "desc": "Dutch painter (1777–1847)",
+   "types": [
+    "human"
+   ],
+   "born": 1777,
+   "died": 1847,
+   "start": null,
+   "end": null,
+   "sitelinks": 6,
+   "name_match": false,
+   "type_ok": true
+  },
+  {
+   "qid": "Q2490381",
+   "en": "Jef Last",
+   "he": "",
+   "desc": "Dutch writer (1898-1972)",
+   "types": [
+    "human"
+   ],
+   "born": 1898,
+   "died": 1972,
+   "start": null,
+   "end": null,
+   "sitelinks": 7,
+   "name_match": false,
+   "type_ok": true
+  },
+  {
+   "qid": "Q10308667",
+   "en": "Joseph",
+   "he": "יוסף",
+   "desc": "brother of Herod the Great",
+   "types": [
+    "human"
+   ],
+   "born": -50,
+   "died": -37,
+   "start": null,
+   "end": null,
+   "sitelinks": 3,
+   "name_match": true,
+   "type_ok": false
+  },
+  {
+   "qid": "Q1609520",
+   "en": "Jos van Kemenade",
+   "he": "",
+   "desc": "Dutch politician (1937-2020)",
+   "types": [
+    "human"
+   ],
+   "born": 1937,
+   "died": 2020,
+   "start": null,
+   "end": null,
+   "sitelinks": 9,
+   "name_match": false,
+   "type_ok": false
+  }
+ ],
+ "ppl:nikolai-garin": [
+  {
+   "qid": "Q2367098",
+   "en": "Nikolai Garin-Mikhailovsky",
+   "he": "ניקולאי גארין-מיכאילובסקי",
+   "desc": "Russian writer and engineer (1852–1906)",
+   "types": [
+    "human"
+   ],
+   "born": 1852,
+   "died": 1906,
+   "start": null,
+   "end": null,
+   "sitelinks": 21,
+   "name_match": false,
+   "type_ok": true
+  },
+  {
+   "qid": "Q119090420",
+   "en": "Nikolai Garin-Mikhailovsky Grave",
+   "he": "",
+   "desc": "",
+   "types": [
+    "historic site"
+   ],
+   "born": null,
+   "died": null,
+   "start": 1912,
+   "end": null,
+   "sitelinks": 1,
+   "name_match": false,
+   "type_ok": false
+  },
+  {
+   "qid": "Q137795067",
+   "en": "Nikolai Garin",
+   "he": "",
+   "desc": "Wikimedia disambiguation page",
+   "types": [
+    "Wikimedia human name disambiguation page",
+    "Wikimedia disambiguation page"
+   ],
+   "born": null,
+   "died": null,
+   "start": null,
+   "end": null,
+   "sitelinks": 1,
+   "name_match": true,
+   "type_ok": false
+  }
+ ],
+ "ppl:shmarya-gorelik": [
+  {
+   "qid": "Q19240628",
+   "en": "Sch. Gorelik",
+   "he": "שמריהו גורליק",
+   "desc": "Yiddish and Hebrew journalist and writer",
+   "types": [
+    "human"
+   ],
+   "born": 1877,
+   "died": 1942,
+   "start": null,
+   "end": null,
+   "sitelinks": 5,
+   "name_match": false,
+   "type_ok": true
+  }
+ ],
+ "ppl:prof-gornikel": [],
+ "ppl:lev-gorfunkel": [],
+ "ppl:vladimir-gurko": [
+  {
+   "qid": "Q4152419",
+   "en": "Vladimir Gurko",
+   "he": "ולדימיר גורקו",
+   "desc": "Russian politician (1862–1927)",
+   "types": [
+    "human"
+   ],
+   "born": 1862,
+   "died": 1927,
+   "start": null,
+   "end": null,
+   "sitelinks": 3,
+   "name_match": true,
+   "type_ok": true
+  },
+  {
+   "qid": "Q4152412",
+   "en": "Vladimir Gurko",
+   "he": "ולדימיר גורקו",
+   "desc": "Russian general (1795–1852)",
+   "types": [
+    "human"
+   ],
+   "born": 1795,
+   "died": 1852,
+   "start": null,
+   "end": null,
+   "sitelinks": 2,
+   "name_match": true,
+   "type_ok": true
+  },
+  {
+   "qid": "Q21683869",
+   "en": "Volodymyr Hurko",
+   "he": "",
+   "desc": "",
+   "types": [
+    "human"
+   ],
+   "born": 1940,
+   "died": null,
+   "start": null,
+   "end": null,
+   "sitelinks": 1,
+   "name_match": true,
+   "type_ok": false
+  },
+  {
+   "qid": "Q16640879",
+   "en": "Vladimir Gurko-Kryazhin",
+   "he": "",
+   "desc": "",
+   "types": [
+    "human"
+   ],
+   "born": 1887,
+   "died": 1931,
+   "start": null,
+   "end": null,
+   "sitelinks": 2,
+   "name_match": false,
+   "type_ok": true
+  },
+  {
+   "qid": "Q136774076",
+   "en": "Uladzimir Hurkoŭ",
+   "he": "",
+   "desc": "",
+   "types": [
+    "human"
+   ],
+   "born": 1931,
+   "died": 2007,
+   "start": null,
+   "end": null,
+   "sitelinks": 1,
+   "name_match": false,
+   "type_ok": false
+  },
+  {
+   "qid": "Q21446085",
+   "en": "Vladimir O. Gurko",
+   "he": "",
+   "desc": "entomologist",
+   "types": [
+    "human"
+   ],
+   "born": null,
+   "died": null,
+   "start": null,
+   "end": null,
+   "sitelinks": 1,
+   "name_match": false,
+   "type_ok": true
+  }
+ ],
+ "ppl:maxim-gorky": [
+  {
+   "qid": "Q2031760",
+   "en": "Maxim Gorky",
+   "he": "",
+   "desc": "1938 Maxim Gorky-class cruiser",
+   "types": [
+    "light cruiser"
+   ],
+   "born": null,
+   "died": null,
+   "start": null,
+   "end": null,
+   "sitelinks": 11,
+   "name_match": true,
+   "type_ok": false
+  },
+  {
+   "qid": "Q12706",
+   "en": "Maxim Gorky",
+   "he": "מקסים גורקי",
+   "desc": "Russian and Soviet writer (1868–1936)",
+   "types": [
+    "human"
+   ],
+   "born": 1868,
+   "died": 1936,
+   "start": null,
+   "end": null,
+   "sitelinks": 182,
+   "name_match": true,
+   "type_ok": true
+  },
+  {
+   "qid": "Q1250779",
+   "en": "Maxim Gorky Literature Institute",
+   "he": "מכון גורקי לספרות",
+   "desc": "institution of higher education in Moscow",
+   "types": [
+    "higher education institution"
+   ],
+   "born": null,
+   "died": null,
+   "start": 1933,
+   "end": null,
+   "sitelinks": 32,
+   "name_match": false,
+   "type_ok": false
+  },
+  {
+   "qid": "Q1050574",
+   "en": "Maxim Gorky",
+   "he": "",
+   "desc": "human settlement in Arkhangelsky District, Republic of Bashkortostan, Russia",
+   "types": [
+    "hamlet"
+   ],
+   "born": null,
+   "died": null,
+   "start": null,
+   "end": null,
+   "sitelinks": 16,
+   "name_match": true,
+   "type_ok": false
+  },
+  {
+   "qid": "Q14554282",
+   "en": "Maxim-Gorkovsky selsoviet",
+   "he": "",
+   "desc": "human settlement in Belebeyevsky District, Republic of Bashkortostan, Russia",
+   "types": [
+    "rural settlement in Russia"
+   ],
+   "born": null,
+   "died": null,
+   "start": null,
+   "end": null,
+   "sitelinks": 3,
+   "name_match": true,
+   "type_ok": false
+  },
+  {
+   "qid": "Q18346888",
+   "en": "Maxim Gorky",
+   "he": "",
+   "desc": "painting by Akseli Gallen-Kallela",
+   "types": [
+    "painting"
+   ],
+   "born": null,
+   "died": null,
+   "start": 1906,
+   "end": null,
+   "sitelinks": 1,
+   "name_match": true,
+   "type_ok": false
+  }
+ ],
+ "ppl:richard-gottheil": [
+  {
+   "qid": "Q372586",
+   "en": "Richard James Horatio Gottheil",
+   "he": "ריצ'רד גוטהייל",
+   "desc": "American Semitic scholar and Zionist (1862–1936)",
+   "types": [
+    "human"
+   ],
+   "born": 1862,
+   "died": 1936,
+   "start": null,
+   "end": null,
+   "sitelinks": 14,
+   "name_match": true,
+   "type_ok": true
+  }
+ ],
+ "ppl:alfred-st-hill-gibbons": [],
+ "ppl:giselevich-1906": [],
+ "ppl:d-gitelson": [],
+ "ppl:senator-geidhart": [],
+ "ppl:joseph-jacobs": [
+  {
+   "qid": "Q981949",
+   "en": "Joseph Jacobs",
+   "he": "ג'וזף ג'ייקובס",
+   "desc": "Australian folklorist, historian and writer (1854–1916)",
+   "types": [
+    "human"
+   ],
+   "born": 1854,
+   "died": 1916,
+   "start": null,
+   "end": null,
+   "sitelinks": 24,
+   "name_match": true,
+   "type_ok": true
+  },
+  {
+   "qid": "Q107138332",
+   "en": "Joseph Jacobs",
+   "he": "",
+   "desc": "1808-1891",
+   "types": [
+    "human"
+   ],
+   "born": 1808,
+   "died": 1891,
+   "start": null,
+   "end": null,
+   "sitelinks": 2,
+   "name_match": true,
+   "type_ok": true
+  },
+  {
+   "qid": "Q128806194",
+   "en": "Joseph Jacobs",
+   "he": "",
+   "desc": "American rower, Syracuse (1934–1935)",
+   "types": [
+    "human"
+   ],
+   "born": null,
+   "died": null,
+   "start": null,
+   "end": null,
+   "sitelinks": 0,
+   "name_match": true,
+   "type_ok": true
+  },
+  {
+   "qid": "Q68040095",
+   "en": "Joseph Jacobs",
+   "he": "",
+   "desc": "researcher",
+   "types": [
+    "human"
+   ],
+   "born": null,
+   "died": null,
+   "start": null,
+   "end": null,
+   "sitelinks": 0,
+   "name_match": true,
+   "type_ok": true
+  },
+  {
+   "qid": "Q23304612",
+   "en": "Joey Jacobs",
+   "he": "",
+   "desc": "boxer",
+   "types": [
+    "human"
+   ],
+   "born": 1960,
+   "died": null,
+   "start": null,
+   "end": null,
+   "sitelinks": 1,
+   "name_match": true,
+   "type_ok": false
+  },
+  {
+   "qid": "Q75857287",
+   "en": "Joseph Henry Jacobs",
+   "he": "",
+   "desc": "(died 1949)",
+   "types": [
+    "human"
+   ],
+   "born": null,
+   "died": 1949,
+   "start": null,
+   "end": null,
+   "sitelinks": 0,
+   "name_match": true,
+   "type_ok": true
+  }
+ ],
+ "ppl:vladimir-gilyarovsky": [
+  {
+   "qid": "Q521170",
+   "en": "Vladimir Gilyarovsky",
+   "he": "",
+   "desc": "Russian journalist and writer (1855-1935)",
+   "types": [
+    "human"
+   ],
+   "born": 1855,
+   "died": 1935,
+   "start": null,
+   "end": null,
+   "sitelinks": 26,
+   "name_match": true,
+   "type_ok": true
+  }
+ ],
+ "ppl:horace-gunzburg": [
+  {
+   "qid": "Q1530083",
+   "en": "Horace Günzburg",
+   "he": "הוראצי גינצבורג",
+   "desc": "Russian-Jewish financier (1833-1909)",
+   "types": [
+    "human"
+   ],
+   "born": 1833,
+   "died": 1909,
+   "start": null,
+   "end": null,
+   "sitelinks": 9,
+   "name_match": true,
+   "type_ok": true
+  }
+ ],
+ "ppl:i-ginzburg-der-fraynd": [],
+ "ppl:saul-ginsburg": [
+  {
+   "qid": "Q7060171",
+   "en": "Saul Ginsburg",
+   "he": "שאול גינזבורג",
+   "desc": "Russian historian",
+   "types": [
+    "human"
+   ],
+   "born": 1866,
+   "died": 1940,
+   "start": null,
+   "end": null,
+   "sitelinks": 6,
+   "name_match": true,
+   "type_ok": true
+  }
+ ],
+ "ppl:ahad-haam": [
+  {
+   "qid": "Q380425",
+   "en": "Ahad Ha'am",
+   "he": "אחד העם",
+   "desc": "Russian Hebrew essayist and thinker (1856–1927)",
+   "types": [
+    "human"
+   ],
+   "born": 1856,
+   "died": 1927,
+   "start": null,
+   "end": null,
+   "sitelinks": 34,
+   "name_match": false,
+   "type_ok": true
+  },
+  {
+   "qid": "Q42185359",
+   "en": "Ahad Ha'am: Pirqe zikhronot we-iggerot",
+   "he": "אחד העם: פרקי זכרונות ואגרות",
+   "desc": "",
+   "types": [
+    "creative work"
+   ],
+   "born": null,
+   "died": null,
+   "start": null,
+   "end": null,
+   "sitelinks": 0,
+   "name_match": false,
+   "type_ok": false
+  },
+  {
+   "qid": "Q135942415",
+   "en": "Ahad Ha'am Archive",
+   "he": "ארכיון אחד העם",
+   "desc": "archive in Israel",
+   "types": [
+    "historical archive"
+   ],
+   "born": null,
+   "died": null,
+   "start": null,
+   "end": null,
+   "sitelinks": 0,
+   "name_match": false,
+   "type_ok": false
+  },
+  {
+   "qid": "Q119006619",
+   "en": "",
+   "he": "",
+   "desc": "",
+   "types": [],
+   "born": null,
+   "died": null,
+   "start": null,
+   "end": null,
+   "sitelinks": 0,
+   "name_match": false,
+   "type_ok": false
+  },
+  {
+   "qid": "Q5332356",
+   "en": "Echad Ha'am 101",
+   "he": "אחד העם 101",
+   "desc": "television series",
+   "types": [
+    "television series"
+   ],
+   "born": null,
+   "died": null,
+   "start": 2010,
+   "end": 2010,
+   "sitelinks": 3,
+   "name_match": false,
+   "type_ok": false
+  },
+  {
+   "qid": "Q12403670",
+   "en": "Echad Ha'am 1",
+   "he": "אחד העם 1",
+   "desc": "television series",
+   "types": [
+    "television series"
+   ],
+   "born": null,
+   "died": null,
+   "start": 2003,
+   "end": 2003,
+   "sitelinks": 1,
+   "name_match": false,
+   "type_ok": false
+  }
+ ],
+ "ppl:david-gunzburg": [
+  {
+   "qid": "Q5234499",
+   "en": "David Günzburg",
+   "he": "דוד גינצבורג",
+   "desc": "Russian Hebraist",
+   "types": [
+    "human"
+   ],
+   "born": 1857,
+   "died": 1910,
+   "start": null,
+   "end": null,
+   "sitelinks": 7,
+   "name_match": true,
+   "type_ok": true
+  }
+ ],
+ "ppl:ilya-ginzburg": [
+  {
+   "qid": "Q126372051",
+   "en": "Ilya Ginzburg",
+   "he": "",
+   "desc": "Soviet physicist",
+   "types": [
+    "human"
+   ],
+   "born": 1934,
+   "died": 2024,
+   "start": null,
+   "end": null,
+   "sitelinks": 1,
+   "name_match": true,
+   "type_ok": false
+  }
+ ],
+ "ppl:gissin-1903": [
+  {
+   "qid": "Q2211434",
+   "en": "Gissing",
+   "he": "",
+   "desc": "village and civil parish in Norfolk, UK",
+   "types": [
+    "village",
+    "civil parish"
+   ],
+   "born": null,
+   "died": null,
+   "start": null,
+   "end": null,
+   "sitelinks": 13,
+   "name_match": false,
+   "type_ok": false
+  },
+  {
+   "qid": "Q5564989",
+   "en": "Gissing",
+   "he": "",
+   "desc": "family name",
+   "types": [
+    "family name"
+   ],
+   "born": null,
+   "died": null,
+   "start": null,
+   "end": null,
+   "sitelinks": 3,
+   "name_match": false,
+   "type_ok": false
+  },
+  {
+   "qid": "Q19048699",
+   "en": "Gissing, George Robert",
+   "he": "",
+   "desc": "entry in Dictionary of National Biography",
+   "types": [
+    "biographical article"
+   ],
+   "born": null,
+   "died": null,
+   "start": null,
+   "end": null,
+   "sitelinks": 1,
+   "name_match": false,
+   "type_ok": false
+  },
+  {
+   "qid": "Q63139191",
+   "en": "Gissinger",
+   "he": "",
+   "desc": "family name",
+   "types": [
+    "family name"
+   ],
+   "born": null,
+   "died": null,
+   "start": null,
+   "end": null,
+   "sitelinks": 1,
+   "name_match": false,
+   "type_ok": false
+  },
+  {
+   "qid": "Q24668698",
+   "en": "Gissing",
+   "he": "",
+   "desc": "Wikimedia duplicated page",
+   "types": [
+    "Wikimedia duplicated page"
+   ],
+   "born": null,
+   "died": null,
+   "start": null,
+   "end": null,
+   "sitelinks": 2,
+   "name_match": false,
+   "type_ok": false
+  },
+  {
+   "qid": "Q26549919",
+   "en": "2 And 4, Thompson's Yard",
+   "he": "",
+   "desc": "building in Wakefield, West Yorkshire, UK, birthplace of Victorian novelist George Gissing; now museum",
+   "types": [
+    "building"
+   ],
+   "born": null,
+   "died": null,
+   "start": null,
+   "end": null,
+   "sitelinks": 0,
+   "name_match": false,
+   "type_ok": false
+  },
+  {
+   "qid": "Q4138986",
+   "en": "",
+   "he": "גיסין",
+   "desc": "Wikimedia disambiguation page",
+   "types": [
+    "Wikimedia disambiguation page"
+   ],
+   "born": null,
+   "died": null,
+   "start": null,
+   "end": null,
+   "sitelinks": 2,
+   "name_match": false,
+   "type_ok": false
+  }
+ ],
+ "ppl:yitzhak-nissenbaum": [
+  {
+   "qid": "Q12408268",
+   "en": "Yitshak Nisenboim",
+   "he": "יצחק ניסנבוים",
+   "desc": "maggid (Jewish preacher)",
+   "types": [
+    "human"
+   ],
+   "born": 1868,
+   "died": 1942,
+   "start": null,
+   "end": null,
+   "sitelinks": 3,
+   "name_match": false,
+   "type_ok": true
+  }
+ ],
+ "ppl:moshe-gelberg": [],
+ "ppl:dr-glazer-harbin": [
+  {
+   "qid": "Q45104479",
+   "en": "Dr. Glazera",
+   "he": "",
+   "desc": "street in Horní Suchá, Czech Republic",
+   "types": [
+    "street"
+   ],
+   "born": null,
+   "died": null,
+   "start": null,
+   "end": null,
+   "sitelinks": 0,
+   "name_match": false,
+   "type_ok": false
+  }
+ ],
+ "ppl:lena-glazer": [],
+ "ppl:rabbi-glicksberg": [],
+ "ppl:amir-bahadur": [],
+ "ppl:genusov-johannesburg": [],
+ "ppl:a-m-ganzer": [],
+ "ppl:moses-gaster": [
+  {
+   "qid": "Q631006",
+   "en": "Moses Gaster",
+   "he": "משה גסטר",
+   "desc": "British-Romanian academic and rabbi",
+   "types": [
+    "human"
+   ],
+   "born": 1856,
+   "died": 1939,
+   "start": null,
+   "end": null,
+   "sitelinks": 17,
+   "name_match": true,
+   "type_ok": true
+  }
+ ],
+ "ppl:herbert-jessel-1st-baron-jessel": [
+  {
+   "qid": "Q5734691",
+   "en": "Herbert Jessel, 1st Baron Jessel",
+   "he": "",
+   "desc": "British politician (1866-1950)",
+   "types": [
+    "human"
+   ],
+   "born": 1866,
+   "died": 1950,
+   "start": null,
+   "end": null,
+   "sitelinks": 3,
+   "name_match": true,
+   "type_ok": true
+  }
+ ],
+ "ppl:iosif-hessen": [
+  {
+   "qid": "Q4137672",
+   "en": "Iosif Gessen",
+   "he": "יוסף גסן",
+   "desc": "Russian lawyer (1865-1943)",
+   "types": [
+    "human"
+   ],
+   "born": 1865,
+   "died": 1943,
+   "start": null,
+   "end": null,
+   "sitelinks": 3,
+   "name_match": false,
+   "type_ok": true
+  }
+ ],
+ "ppl:rabbi-getzel-bialystok": [],
+ "ppl:andrew-jackson": [
+  {
+   "qid": "Q11817",
+   "en": "Andrew Jackson",
+   "he": "אנדרו ג'קסון",
+   "desc": "president of the United States from 1829 to 1837",
+   "types": [
+    "human"
+   ],
+   "born": 1767,
+   "died": 1845,
+   "start": null,
+   "end": null,
+   "sitelinks": 166,
+   "name_match": true,
+   "type_ok": true
+  },
+  {
+   "qid": "Q20187258",
+   "en": "Andrew Jackson",
+   "he": "",
+   "desc": "painting by Thomas Sully (NGA, 2014.79.33)",
+   "types": [
+    "painting"
+   ],
+   "born": null,
+   "died": null,
+   "start": 1845,
+   "end": null,
+   "sitelinks": 0,
+   "name_match": true,
+   "type_ok": false
+  },
+  {
+   "qid": "Q22076700",
+   "en": "Andrew Jackson",
+   "he": "",
+   "desc": "Australian special effects artist",
+   "types": [
+    "human"
+   ],
+   "born": 1950,
+   "died": null,
+   "start": null,
+   "end": null,
+   "sitelinks": 9,
+   "name_match": true,
+   "type_ok": false
+  },
+  {
+   "qid": "Q20187236",
+   "en": "Andrew Jackson",
+   "he": "",
+   "desc": "painting by Thomas Sully (NGA)",
+   "types": [
+    "painting"
+   ],
+   "born": null,
+   "died": null,
+   "start": 1845,
+   "end": null,
+   "sitelinks": 0,
+   "name_match": true,
+   "type_ok": false
+  },
+  {
+   "qid": "Q46627307",
+   "en": "Andrew Jackson",
+   "he": "",
+   "desc": "painting by Thomas Sully (NGA 2015.19.190)",
+   "types": [
+    "painting"
+   ],
+   "born": null,
+   "died": null,
+   "start": 1845,
+   "end": null,
+   "sitelinks": 0,
+   "name_match": true,
+   "type_ok": false
+  },
+  {
+   "qid": "Q108051663",
+   "en": "Andrew Jackson",
+   "he": "",
+   "desc": "football player (born 1988)",
+   "types": [
+    "human"
+   ],
+   "born": 1988,
+   "died": null,
+   "start": null,
+   "end": null,
+   "sitelinks": 0,
+   "name_match": true,
+   "type_ok": false
+  }
+ ],
+ "ppl:m-gradzensky": [],
+ "ppl:gram-warsaw-1907": [
+  {
+   "qid": "Q41803",
+   "en": "gram",
+   "he": "גרם",
+   "desc": "unit of mass equal to 1/1000th of a kilogram",
+   "types": [
+    "SI derived unit",
+    "UCUM base unit",
+    "unit of mass"
+   ],
+   "born": null,
+   "died": null,
+   "start": null,
+   "end": null,
+   "sitelinks": 111,
+   "name_match": true,
+   "type_ok": false
+  },
+  {
+   "qid": "Q857288",
+   "en": "gram-positive bacteria",
+   "he": "חיידקים גראם-חיוביים",
+   "desc": "bacteria that give a positive result in the Gram stain test, which is traditionally used to quickly classify bacteria into two broad categories according to their cell wall",
+   "types": [],
+   "born": null,
+   "died": null,
+   "start": null,
+   "end": null,
+   "sitelinks": 51,
+   "name_match": false,
+   "type_ok": false
+  },
+  {
+   "qid": "Q1025378",
+   "en": "Gram",
+   "he": "",
+   "desc": "town in Denmark",
+   "types": [
+    "town"
+   ],
+   "born": null,
+   "died": null,
+   "start": null,
+   "end": null,
+   "sitelinks": 12,
+   "name_match": true,
+   "type_ok": false
+  },
+  {
+   "qid": "Q112933653",
+   "en": "Gram",
+   "he": "",
+   "desc": "male given name",
+   "types": [
+    "male given name"
+   ],
+   "born": null,
+   "died": null,
+   "start": null,
+   "end": null,
+   "sitelinks": 1,
+   "name_match": true,
+   "type_ok": false
+  },
+  {
+   "qid": "Q41254",
+   "en": "Grammy Awards",
+   "he": "פרס גראמי",
+   "desc": "American award for achievements in music",
+   "types": [
+    "group of awards",
+    "annual music awards ceremony"
+   ],
+   "born": null,
+   "died": null,
+   "start": 1958,
+   "end": null,
+   "sitelinks": 113,
+   "name_match": false,
+   "type_ok": false
+  },
+  {
+   "qid": "Q3004113",
+   "en": "Grammitis",
+   "he": "",
+   "desc": "genus of plants",
+   "types": [
+    "taxon"
+   ],
+   "born": null,
+   "died": null,
+   "start": null,
+   "end": null,
+   "sitelinks": 10,
+   "name_match": false,
+   "type_ok": false
+  }
+ ],
+ "ppl:dr-gram-galicia-1907": [],
+ "ppl:nathan-gross": [
+  {
+   "qid": "Q104678397",
+   "en": "Nathan Gross",
+   "he": "",
+   "desc": "Holocaust victim (born 1865)",
+   "types": [
+    "human"
+   ],
+   "born": 1865,
+   "died": 1940,
+   "start": null,
+   "end": null,
+   "sitelinks": 0,
+   "name_match": true,
+   "type_ok": true
+  },
+  {
+   "qid": "Q99341137",
+   "en": "Nathan Grossman",
+   "he": "",
+   "desc": "Swedish film director",
+   "types": [
+    "human"
+   ],
+   "born": 1990,
+   "died": null,
+   "start": null,
+   "end": null,
+   "sitelinks": 1,
+   "name_match": false,
+   "type_ok": false
+  },
+  {
+   "qid": "Q43228774",
+   "en": "",
+   "he": "",
+   "desc": "American gynecologist",
+   "types": [
+    "human"
+   ],
+   "born": 1856,
+   "died": 1916,
+   "start": null,
+   "end": null,
+   "sitelinks": 1,
+   "name_match": false,
+   "type_ok": true
+  },
+  {
+   "qid": "Q11790046",
+   "en": "Natan Gross",
+   "he": "נתן גרוס",
+   "desc": "writer, film producer and director (1919–2005)",
+   "types": [
+    "human"
+   ],
+   "born": 1919,
+   "died": 2005,
+   "start": null,
+   "end": null,
+   "sitelinks": 7,
+   "name_match": false,
+   "type_ok": false
+  }
+ ],
+ "ppl:adolf-gross": [
+  {
+   "qid": "Q16526532",
+   "en": "Adolf Gross",
+   "he": "אדולף גרוס",
+   "desc": "Polish lawyer (1862-1936)",
+   "types": [
+    "human"
+   ],
+   "born": 1862,
+   "died": 1936,
+   "start": null,
+   "end": null,
+   "sitelinks": 4,
+   "name_match": true,
+   "type_ok": true
+  },
+  {
+   "qid": "Q116171938",
+   "en": "Adolf Gross",
+   "he": "",
+   "desc": "",
+   "types": [
+    "human"
+   ],
+   "born": 1885,
+   "died": 1942,
+   "start": null,
+   "end": null,
+   "sitelinks": 0,
+   "name_match": true,
+   "type_ok": true
+  },
+  {
+   "qid": "Q112548840",
+   "en": "Adolf Gross",
+   "he": "",
+   "desc": "",
+   "types": [
+    "human"
+   ],
+   "born": 1868,
+   "died": null,
+   "start": null,
+   "end": null,
+   "sitelinks": 0,
+   "name_match": true,
+   "type_ok": true
+  },
+  {
+   "qid": "Q18611776",
+   "en": "Adi Gross",
+   "he": "",
+   "desc": "Austrian politician",
+   "types": [
+    "human"
+   ],
+   "born": 1961,
+   "died": null,
+   "start": null,
+   "end": null,
+   "sitelinks": 2,
+   "name_match": false,
+   "type_ok": false
+  },
+  {
+   "qid": "Q39565528",
+   "en": "Adolf Gross",
+   "he": "",
+   "desc": "Austrian painter (1873-1937)",
+   "types": [
+    "human"
+   ],
+   "born": 1873,
+   "died": 1937,
+   "start": null,
+   "end": null,
+   "sitelinks": 1,
+   "name_match": true,
+   "type_ok": true
+  },
+  {
+   "qid": "Q94759641",
+   "en": "Adolf Groß",
+   "he": "",
+   "desc": "German engineer (1835-1904)",
+   "types": [
+    "human"
+   ],
+   "born": 1835,
+   "died": 1904,
+   "start": null,
+   "end": null,
+   "sitelinks": 1,
+   "name_match": false,
+   "type_ok": true
+  }
+ ],
+ "ppl:nikolai-gerard": [
+  {
+   "qid": "Q1990943",
+   "en": "Nikolai Gerard",
+   "he": "",
+   "desc": "Russian civil servant (1838-1929)",
+   "types": [
+    "human"
+   ],
+   "born": 1838,
+   "died": 1929,
+   "start": null,
+   "end": null,
+   "sitelinks": 11,
+   "name_match": true,
+   "type_ok": true
+  }
+ ],
+ "ppl:oscar-gruzenberg": [
+  {
+   "qid": "Q2906730",
+   "en": "Oscar Gruzenberg",
+   "he": "ישראל גרוזנברג",
+   "desc": "Russian lawyer (1866-1940)",
+   "types": [
+    "human"
+   ],
+   "born": 1866,
+   "died": 1940,
+   "start": null,
+   "end": null,
+   "sitelinks": 8,
+   "name_match": true,
+   "type_ok": true
+  }
+ ],
+ "ppl:granemann-1905": [
+  {
+   "qid": "Q95731480",
+   "en": "Sérgio Ronaldo Granemann",
+   "he": "",
+   "desc": "researcher at the University of Brasilia",
+   "types": [
+    "human"
+   ],
+   "born": null,
+   "died": null,
+   "start": null,
+   "end": null,
+   "sitelinks": 0,
+   "name_match": false,
+   "type_ok": true
+  }
+ ],
+ "ppl:grossglik-satire": [],
+ "ppl:dr-grossman-harbin": [],
+ "ppl:a-a-green-rabbi": [],
+ "ppl:yitzhak-gruenbaum": [
+  {
+   "qid": "Q2661879",
+   "en": "Isaac Gruenbaum",
+   "he": "יצחק גרינבוים",
+   "desc": "Israeli politician (1879–1970)",
+   "types": [
+    "human"
+   ],
+   "born": 1879,
+   "died": 1970,
+   "start": null,
+   "end": null,
+   "sitelinks": 19,
+   "name_match": false,
+   "type_ok": true
+  },
+  {
+   "qid": "Q113672004",
+   "en": "Yitzhak Gruenbaum Named Honorary Resident of Tel Aviv",
+   "he": "יצחק גרינבוים מקבל תושבות כבוד מעיריית תל אביב",
+   "desc": "newsreel",
+   "types": [
+    "short film"
+   ],
+   "born": null,
+   "died": null,
+   "start": null,
+   "end": null,
+   "sitelinks": 0,
+   "name_match": false,
+   "type_ok": false
+  }
+ ],
+ "ppl:leopold-greenberg": [
+  {
+   "qid": "Q106156458",
+   "en": "Leopold Greenberg",
+   "he": "",
+   "desc": "South African judge",
+   "types": [
+    "human"
+   ],
+   "born": 1885,
+   "died": 1964,
+   "start": null,
+   "end": null,
+   "sitelinks": 1,
+   "name_match": true,
+   "type_ok": true
+  }
+ ],
+ "ppl:baldwin-graller": [],
+ "ppl:wilhelm-ii-german-emperor": [
+  {
+   "qid": "Q2677",
+   "en": "Wilhelm II",
+   "he": "וילהלם השני, קיסר גרמניה",
+   "desc": "as King of Prussia last German Emperor from 1888 to 1918 (1859–1941)",
+   "types": [
+    "human"
+   ],
+   "born": 1859,
+   "died": 1941,
+   "start": null,
+   "end": null,
+   "sitelinks": 130,
+   "name_match": true,
+   "type_ok": true
+  },
+  {
+   "qid": "Q57263",
+   "en": "Wilhelm II of Württemberg",
+   "he": "וילהלם השני, מלך וירטמברג",
+   "desc": "King of Württemberg (1891-1918)",
+   "types": [
+    "human"
+   ],
+   "born": 1848,
+   "died": 1921,
+   "start": null,
+   "end": null,
+   "sitelinks": 35,
+   "name_match": true,
+   "type_ok": true
+  },
+  {
+   "qid": "Q11247922",
+   "en": "Wilhelm II",
+   "he": "",
+   "desc": "Wikimedia disambiguation page",
+   "types": [
+    "Wikimedia human name disambiguation page"
+   ],
+   "born": null,
+   "died": null,
+   "start": null,
+   "end": null,
+   "sitelinks": 7,
+   "name_match": true,
+   "type_ok": false
+  },
+  {
+   "qid": "Q210569",
+   "en": "Wilhelm II, Landgrave of Thuringia",
+   "he": "וילהלם השלישי, רוזן תורינגיה",
+   "desc": "Landgrave of Thuringia and Duke of Luxembourg",
+   "types": [
+    "human"
+   ],
+   "born": 1425,
+   "died": 1482,
+   "start": null,
+   "end": null,
+   "sitelinks": 22,
+   "name_match": false,
+   "type_ok": false
+  },
+  {
+   "qid": "Q105850",
+   "en": "William II of Jülich",
+   "he": "",
+   "desc": "German aristocrat",
+   "types": [
+    "human"
+   ],
+   "born": 1200,
+   "died": 1207,
+   "start": null,
+   "end": null,
+   "sitelinks": 7,
+   "name_match": false,
+   "type_ok": false
+  },
+  {
+   "qid": "Q174985",
+   "en": "William II, Princely count of Henneberg-Schleusingen",
+   "he": "",
+   "desc": "Princely count of Henneberg-Schleusingen",
+   "types": [
+    "human"
+   ],
+   "born": 1415,
+   "died": 1444,
+   "start": null,
+   "end": null,
+   "sitelinks": 4,
+   "name_match": false,
+   "type_ok": false
+  }
+ ],
+ "ppl:granov-odessa": [
+  {
+   "qid": "Q105083217",
+   "en": "Granovskaia",
+   "he": "",
+   "desc": "family name",
+   "types": [
+    "family name"
+   ],
+   "born": null,
+   "died": null,
+   "start": null,
+   "end": null,
+   "sitelinks": 0,
+   "name_match": false,
+   "type_ok": false
+  },
+  {
+   "qid": "Q555693",
+   "en": "Timofey Granovsky",
+   "he": "טימופי גרנובסקי",
+   "desc": "Russian historian (1813-1855)",
+   "types": [
+    "human"
+   ],
+   "born": 1813,
+   "died": 1855,
+   "start": null,
+   "end": null,
+   "sitelinks": 22,
+   "name_match": false,
+   "type_ok": true
+  },
+  {
+   "qid": "Q118963666",
+   "en": "Granov",
+   "he": "",
+   "desc": "",
+   "types": [
+    "family name"
+   ],
+   "born": null,
+   "died": null,
+   "start": null,
+   "end": null,
+   "sitelinks": 2,
+   "name_match": true,
+   "type_ok": false
+  },
+  {
+   "qid": "Q1650618",
+   "en": "Alexis Granowsky",
+   "he": "אלכסיי גרנובסקי",
+   "desc": "Russian writer, film and theatre director, and producer (1890–1937)",
+   "types": [
+    "human"
+   ],
+   "born": 1890,
+   "died": 1937,
+   "start": null,
+   "end": null,
+   "sitelinks": 16,
+   "name_match": false,
+   "type_ok": true
+  },
+  {
+   "qid": "Q37064871",
+   "en": "Granovsky",
+   "he": "",
+   "desc": "family name (Грановский)",
+   "types": [
+    "family name"
+   ],
+   "born": null,
+   "died": null,
+   "start": null,
+   "end": null,
+   "sitelinks": 1,
+   "name_match": false,
+   "type_ok": false
+  },
+  {
+   "qid": "Q12043580",
+   "en": "Granovský Palace",
+   "he": "",
+   "desc": "building in Prague",
+   "types": [
+    "palace"
+   ],
+   "born": null,
+   "died": null,
+   "start": 1558,
+   "end": null,
+   "sitelinks": 4,
+   "name_match": false,
+   "type_ok": false
+  }
+ ],
+ "ppl:gernovish-composer": [],
+ "ppl:prof-garfinkel-composer": [],
+ "ppl:heinrich-graetz": [
+  {
+   "qid": "Q63762",
+   "en": "Heinrich Graetz",
+   "he": "צבי גרץ",
+   "desc": "Prussian Jewish historian (1817 – 1891)",
+   "types": [
+    "human"
+   ],
+   "born": 1817,
+   "died": 1891,
+   "start": null,
+   "end": null,
+   "sitelinks": 21,
+   "name_match": true,
+   "type_ok": true
+  },
+  {
+   "qid": "Q127444686",
+   "en": "",
+   "he": "",
+   "desc": "",
+   "types": [],
+   "born": null,
+   "died": null,
+   "start": null,
+   "end": null,
+   "sitelinks": 0,
+   "name_match": false,
+   "type_ok": false
+  }
+ ],
+ "ppl:johann-wolfgang-von-goethe": [
+  {
+   "qid": "Q5879",
+   "en": "Johann Wolfgang von Goethe",
+   "he": "יוהאן וולפגנג פון גתה",
+   "desc": "German writer, artist, natural scientist and politician (1749–1832)",
+   "types": [
+    "human"
+   ],
+   "born": 1749,
+   "died": 1832,
+   "start": null,
+   "end": null,
+   "sitelinks": 281,
+   "name_match": true,
+   "type_ok": false
+  },
+  {
+   "qid": "Q64787123",
+   "en": "Johann Wolfgang von Goethe",
+   "he": "",
+   "desc": "screen print by Andy Warhol at the Städel Museum, Frankfurt, Germany",
+   "types": [
+    "screen print"
+   ],
+   "born": null,
+   "died": null,
+   "start": 1982,
+   "end": null,
+   "sitelinks": 0,
+   "name_match": true,
+   "type_ok": false
+  },
+  {
+   "qid": "Q18148576",
+   "en": "Johann Wolfgang von Goethe",
+   "he": "",
+   "desc": "sculpture of Johann Wolfgang von Goethe by Karl Fischer in New York City, U.S.",
+   "types": [
+    "sculpture"
+   ],
+   "born": null,
+   "died": null,
+   "start": 1832,
+   "end": null,
+   "sitelinks": 1,
+   "name_match": true,
+   "type_ok": false
+  },
+  {
+   "qid": "Q29919202",
+   "en": "Johann Wolfgang von Goethe",
+   "he": "",
+   "desc": "painting by Joseph Karl Stieler, 1828",
+   "types": [
+    "painting"
+   ],
+   "born": null,
+   "died": null,
+   "start": 1828,
+   "end": null,
+   "sitelinks": 1,
+   "name_match": true,
+   "type_ok": false
+  },
+  {
+   "qid": "Q29478",
+   "en": "Faust",
+   "he": "פאוסט",
+   "desc": "play by Johann Wolfgang von Goethe",
+   "types": [
+    "series of creative works",
+    "literary work"
+   ],
+   "born": null,
+   "died": null,
+   "start": 1774,
+   "end": null,
+   "sitelinks": 85,
+   "name_match": false,
+   "type_ok": false
+  },
+  {
+   "qid": "Q83668495",
+   "en": "Rosa 'Johann Wolfgang von Goethe'",
+   "he": "",
+   "desc": "rose cultivar",
+   "types": [
+    "rose cultivar"
+   ],
+   "born": null,
+   "died": null,
+   "start": 2010,
+   "end": null,
+   "sitelinks": 2,
+   "name_match": true,
+   "type_ok": false
+  }
+ ],
+ "ppl:aretas-akers-douglas-1st-viscount-chilston": [
+  {
+   "qid": "Q13426124",
+   "en": "Aretas Akers-Douglas, 1st Viscount Chilston",
+   "he": "",
+   "desc": "British politician",
+   "types": [
+    "human"
+   ],
+   "born": 1851,
+   "died": 1926,
+   "start": null,
+   "end": null,
+   "sitelinks": 6,
+   "name_match": true,
+   "type_ok": true
+  }
+ ],
+ "ppl:yitzhak-dam-vilna": [
+  {
+   "qid": "Q61125718",
+   "en": "Yitzhak Demiel",
+   "he": "יצחק דמיאל",
+   "desc": "Israeli writer (1892–1972)",
+   "types": [
+    "human"
+   ],
+   "born": 1892,
+   "died": 1972,
+   "start": null,
+   "end": null,
+   "sitelinks": 2,
+   "name_match": false,
+   "type_ok": true
+  }
+ ],
+ "ppl:charles-darwin": [
+  {
+   "qid": "Q1035",
+   "en": "Charles Darwin",
+   "he": "צ'ארלס דרווין",
+   "desc": "English naturalist and biologist (1809–1882)",
+   "types": [
+    "human"
+   ],
+   "born": 1809,
+   "died": 1882,
+   "start": null,
+   "end": null,
+   "sitelinks": 281,
+   "name_match": true,
+   "type_ok": true
+  },
+  {
+   "qid": "Q5076728",
+   "en": "Charles Darwin",
+   "he": "",
+   "desc": "British flying ace",
+   "types": [
+    "human"
+   ],
+   "born": 1894,
+   "died": 1941,
+   "start": null,
+   "end": null,
+   "sitelinks": 1,
+   "name_match": true,
+   "type_ok": true
+  },
+  {
+   "qid": "Q15873833",
+   "en": "Charles Darwin",
+   "he": "",
+   "desc": "album by XII Alfonso",
+   "types": [
+    "album"
+   ],
+   "born": null,
+   "died": null,
+   "start": null,
+   "end": null,
+   "sitelinks": 1,
+   "name_match": true,
+   "type_ok": false
+  },
+  {
+   "qid": "Q136158133",
+   "en": "Charles Darwin",
+   "he": "",
+   "desc": "book 2008",
+   "types": [
+    "version, edition or translation"
+   ],
+   "born": null,
+   "died": null,
+   "start": null,
+   "end": null,
+   "sitelinks": 0,
+   "name_match": true,
+   "type_ok": false
+  },
+  {
+   "qid": "Q1064506",
+   "en": "Charles Galton Darwin",
+   "he": "",
+   "desc": "British physicist (1887–1962)",
+   "types": [
+    "human"
+   ],
+   "born": 1887,
+   "died": 1962,
+   "start": null,
+   "end": null,
+   "sitelinks": 23,
+   "name_match": true,
+   "type_ok": true
+  },
+  {
+   "qid": "Q18005116",
+   "en": "Charles Darwin",
+   "he": "צ'ארלס רוברט דרווין",
+   "desc": "painting replica by John Collier",
+   "types": [
+    "painting"
+   ],
+   "born": null,
+   "died": null,
+   "start": 1883,
+   "end": null,
+   "sitelinks": 1,
+   "name_match": true,
+   "type_ok": false
+  }
+ ],
+ "ppl:ernst-ludwig-grand-duke-of-hesse": [
+  {
+   "qid": "Q57507",
+   "en": "Ernest Louis, Grand Duke of Hesse and by Rhine",
+   "he": "ארנסט לודוויג, הדוכס הגדול של הסן",
+   "desc": "German aristocrat (1868-1937)",
+   "types": [
+    "human"
+   ],
+   "born": 1868,
+   "died": 1937,
+   "start": null,
+   "end": null,
+   "sitelinks": 33,
+   "name_match": false,
+   "type_ok": true
+  }
+ ],
+ "ppl:sergey-degayev": [
+  {
+   "qid": "Q4156564",
+   "en": "Sergey Degayev",
+   "he": "",
+   "desc": "Russian double agent and American mathematician (1857–1921)",
+   "types": [
+    "human"
+   ],
+   "born": 1857,
+   "died": 1921,
+   "start": null,
+   "end": null,
+   "sitelinks": 7,
+   "name_match": true,
+   "type_ok": true
+  }
+ ],
+ "ppl:fyodor-dubasov": [
+  {
+   "qid": "Q3072685",
+   "en": "Fyodor Dubasov",
+   "he": "",
+   "desc": "Russian admiral",
+   "types": [
+    "human"
+   ],
+   "born": 1845,
+   "died": 1912,
+   "start": null,
+   "end": null,
+   "sitelinks": 5,
+   "name_match": true,
+   "type_ok": true
+  }
+ ],
+ "ppl:s-dubinsky-kishinev": [],
+ "ppl:simon-dubnow": [
+  {
+   "qid": "Q213693",
+   "en": "Simon Dubnow",
+   "he": "שמעון דובנוב",
+   "desc": "Russian historian, writer, activist",
+   "types": [
+    "human"
+   ],
+   "born": 1860,
+   "died": 1941,
+   "start": null,
+   "end": null,
+   "sitelinks": 21,
+   "name_match": true,
+   "type_ok": true
+  },
+  {
+   "qid": "Q1470119",
+   "en": "Leibniz-Institut für jüdische Geschichte und Kultur – Simon Dubnow",
+   "he": "",
+   "desc": "research institute at the University of Leipzig, Germany",
+   "types": [
+    "nonprofit organization",
+    "research institute"
+   ],
+   "born": null,
+   "died": null,
+   "start": 1995,
+   "end": null,
+   "sitelinks": 1,
+   "name_match": false,
+   "type_ok": false
+  },
+  {
+   "qid": "Q28738939",
+   "en": "",
+   "he": "",
+   "desc": "library in Germany",
+   "types": [
+    "scientific library"
+   ],
+   "born": null,
+   "died": null,
+   "start": null,
+   "end": null,
+   "sitelinks": 0,
+   "name_match": false,
+   "type_ok": false
+  },
+  {
+   "qid": "Q58343105",
+   "en": "",
+   "he": "",
+   "desc": "",
+   "types": [],
+   "born": null,
+   "died": null,
+   "start": null,
+   "end": null,
+   "sitelinks": 0,
+   "name_match": false,
+   "type_ok": false
+  }
+ ],
+ "ppl:dobrynin-satire": [
+  {
+   "qid": "Q1226607",
+   "en": "Dobryinin",
+   "he": "דוברינין",
+   "desc": "family name (Добрынин)",
+   "types": [
+    "masculine family name"
+   ],
+   "born": null,
+   "died": null,
+   "start": null,
+   "end": null,
+   "sitelinks": 10,
+   "name_match": false,
+   "type_ok": false
+  },
+  {
+   "qid": "Q5286894",
+   "en": "Dobrynin",
+   "he": "",
+   "desc": "village in Subcarpathian, Poland",
+   "types": [
+    "village of Poland"
+   ],
+   "born": null,
+   "died": null,
+   "start": null,
+   "end": null,
+   "sitelinks": 8,
+   "name_match": true,
+   "type_ok": false
+  },
+  {
+   "qid": "Q1233589",
+   "en": "Dobryninskaya",
+   "he": "",
+   "desc": "Moscow Metro station",
+   "types": [
+    "metro station",
+    "underground station",
+    "architectural landmark"
+   ],
+   "born": null,
+   "died": null,
+   "start": 1950,
+   "end": null,
+   "sitelinks": 24,
+   "name_match": false,
+   "type_ok": false
+  },
+  {
+   "qid": "Q19884480",
+   "en": "Dobrynino",
+   "he": "",
+   "desc": "human settlement in Vladimir Oblast, Russia",
+   "types": [
+    "hamlet"
+   ],
+   "born": null,
+   "died": null,
+   "start": null,
+   "end": null,
+   "sitelinks": 8,
+   "name_match": false,
+   "type_ok": false
+  },
+  {
+   "qid": "Q19364864",
+   "en": "Dobrynin RD-7",
+   "he": "",
+   "desc": "turbojet aircraft engine",
+   "types": [
+    "aircraft engine"
+   ],
+   "born": null,
+   "died": null,
+   "start": null,
+   "end": null,
+   "sitelinks": 5,
+   "name_match": false,
+   "type_ok": false
+  },
+  {
+   "qid": "Q6920454",
+   "en": "Mount Dobrynin",
+   "he": "",
+   "desc": "",
+   "types": [
+    "mountain"
+   ],
+   "born": null,
+   "died": null,
+   "start": null,
+   "end": null,
+   "sitelinks": 8,
+   "name_match": false,
+   "type_ok": false
+  }
+ ],
+ "ppl:david": [
+  {
+   "qid": "Q18057751",
+   "en": "David",
+   "he": "דייוויד",
+   "desc": "male given name",
+   "types": [
+    "male given name"
+   ],
+   "born": null,
+   "died": null,
+   "start": null,
+   "end": null,
+   "sitelinks": 28,
+   "name_match": true,
+   "type_ok": false
+  },
+  {
+   "qid": "Q12652673",
+   "en": "David",
+   "he": "דייוויד",
+   "desc": "family name",
+   "types": [
+    "family name"
+   ],
+   "born": null,
+   "died": null,
+   "start": null,
+   "end": null,
+   "sitelinks": 6,
+   "name_match": true,
+   "type_ok": false
+  },
+  {
+   "qid": "Q4926663",
+   "en": "Dávid",
+   "he": "דוד",
+   "desc": "male given name",
+   "types": [
+    "male given name"
+   ],
+   "born": null,
+   "died": null,
+   "start": null,
+   "end": null,
+   "sitelinks": 7,
+   "name_match": false,
+   "type_ok": false
+  },
+  {
+   "qid": "Q159907",
+   "en": "David Hockney",
+   "he": "דייוויד הוקני",
+   "desc": "British painter, printmaker, set designer, photographer (1937–2026)",
+   "types": [
+    "human"
+   ],
+   "born": 1937,
+   "died": 2026,
+   "start": null,
+   "end": null,
+   "sitelinks": 64,
+   "name_match": false,
+   "type_ok": false
+  },
+  {
+   "qid": "Q83155",
+   "en": "Jacques-Louis David",
+   "he": "ז'אק-לואי דויד",
+   "desc": "French painter (1748–1825)",
+   "types": [
+    "human"
+   ],
+   "born": 1748,
+   "died": 1825,
+   "start": null,
+   "end": null,
+   "sitelinks": 95,
+   "name_match": true,
+   "type_ok": false
+  },
+  {
+   "qid": "Q41370",
+   "en": "David",
+   "he": "דוד",
+   "desc": "king of Israel and Judah",
+   "types": [
+    "human biblical figure"
+   ],
+   "born": -1038,
+   "died": -968,
+   "start": null,
+   "end": null,
+   "sitelinks": 133,
+   "name_match": true,
+   "type_ok": false
+  }
+ ],
+ "ppl:edward-dutlinger": [],
+ "ppl:auguste-frederic-dutroulau": [
+  {
+   "qid": "Q139089170",
+   "en": "",
+   "he": "",
+   "desc": "",
+   "types": [
+    "human"
+   ],
+   "born": 1808,
+   "died": 1872,
+   "start": null,
+   "end": null,
+   "sitelinks": 0,
+   "name_match": false,
+   "type_ok": true
+  }
+ ],
+ "ppl:dr-davidson-warsaw": [
+  {
+   "qid": "Q94211510",
+   "en": "",
+   "he": "",
+   "desc": "",
+   "types": [],
+   "born": null,
+   "died": null,
+   "start": null,
+   "end": null,
+   "sitelinks": 0,
+   "name_match": false,
+   "type_ok": false
+  }
+ ],
+ "ppl:ivan-dumbadze": [
+  {
+   "qid": "Q3648531",
+   "en": "Ivan Dumbadze",
+   "he": "",
+   "desc": "Russian general (1851-1916)",
+   "types": [
+    "human"
+   ],
+   "born": 1851,
+   "died": 1916,
+   "start": null,
+   "end": null,
+   "sitelinks": 5,
+   "name_match": true,
+   "type_ok": true
+  }
+ ],
+ "ppl:henry-dunant": [
+  {
+   "qid": "Q12091",
+   "en": "Henry Dunant",
+   "he": "ז'אן אנרי דינן",
+   "desc": "Swiss businessman and co-founder of the Red Cross (1828-1910)",
+   "types": [
+    "human"
+   ],
+   "born": 1828,
+   "died": 1910,
+   "start": null,
+   "end": null,
+   "sitelinks": 107,
+   "name_match": true,
+   "type_ok": true
+  },
+  {
+   "qid": "Q109697838",
+   "en": "Henry Dunant",
+   "he": "",
+   "desc": "Indonesian political candidate",
+   "types": [
+    "human"
+   ],
+   "born": null,
+   "died": null,
+   "start": null,
+   "end": null,
+   "sitelinks": 0,
+   "name_match": true,
+   "type_ok": true
+  },
+  {
+   "qid": "Q19248998",
+   "en": "Henry Dunantlaan",
+   "he": "",
+   "desc": "street in Delft, the Netherlands",
+   "types": [
+    "street"
+   ],
+   "born": null,
+   "died": null,
+   "start": null,
+   "end": null,
+   "sitelinks": 1,
+   "name_match": false,
+   "type_ok": false
+  },
+  {
+   "qid": "Q131034569",
+   "en": "Henry Dunantpark",
+   "he": "",
+   "desc": "park in Delft, the Netherlands",
+   "types": [
+    "park"
+   ],
+   "born": null,
+   "died": null,
+   "start": null,
+   "end": null,
+   "sitelinks": 1,
+   "name_match": false,
+   "type_ok": false
+  },
+  {
+   "qid": "Q21626568",
+   "en": "Henry Dunant Hospital Center",
+   "he": "",
+   "desc": "hospital in Athens, Greece",
+   "types": [
+    "hospital",
+    "medical organization"
+   ],
+   "born": null,
+   "died": null,
+   "start": 2000,
+   "end": null,
+   "sitelinks": 0,
+   "name_match": false,
+   "type_ok": false
+  },
+  {
+   "qid": "Q19249020",
+   "en": "Henry Dunantstraat",
+   "he": "",
+   "desc": "street in Amersfoort, the Netherlands",
+   "types": [
+    "street"
+   ],
+   "born": null,
+   "died": null,
+   "start": null,
+   "end": null,
+   "sitelinks": 0,
+   "name_match": false,
+   "type_ok": false
+  }
+ ],
+ "ppl:fyodor-dostoevsky": [
+  {
+   "qid": "Q991",
+   "en": "Fyodor Dostoyevsky",
+   "he": "פיודור דוסטויבסקי",
+   "desc": "Russian novelist and philosopher (1821–1881)",
+   "types": [
+    "human"
+   ],
+   "born": 1821,
+   "died": 1881,
+   "start": null,
+   "end": null,
+   "sitelinks": 258,
+   "name_match": true,
+   "type_ok": true
+  },
+  {
+   "qid": "Q142437826",
+   "en": "Fyodor Dostoevsky",
+   "he": "",
+   "desc": "fictional character from Bungo Stray Dogs",
+   "types": [
+    "manga character",
+    "anime character"
+   ],
+   "born": null,
+   "died": null,
+   "start": null,
+   "end": null,
+   "sitelinks": 0,
+   "name_match": true,
+   "type_ok": false
+  },
+  {
+   "qid": "Q135028377",
+   "en": "Fyodor Dostoevsky: Handwritings and Notes",
+   "he": "",
+   "desc": "Memory of the World international register inscription, added 2023",
+   "types": [
+    "Nachlass"
+   ],
+   "born": null,
+   "died": null,
+   "start": null,
+   "end": null,
+   "sitelinks": 0,
+   "name_match": false,
+   "type_ok": false
+  },
+  {
+   "qid": "Q136199557",
+   "en": "",
+   "he": "",
+   "desc": "book 2024",
+   "types": [
+    "version, edition or translation"
+   ],
+   "born": null,
+   "died": null,
+   "start": null,
+   "end": null,
+   "sitelinks": 0,
+   "name_match": false,
+   "type_ok": false
+  },
+  {
+   "qid": "Q136154222",
+   "en": "",
+   "he": "",
+   "desc": "book 2019",
+   "types": [
+    "version, edition or translation"
+   ],
+   "born": null,
+   "died": null,
+   "start": null,
+   "end": null,
+   "sitelinks": 0,
+   "name_match": false,
+   "type_ok": false
+  },
+  {
+   "qid": "Q136197299",
+   "en": "",
+   "he": "",
+   "desc": "book 2016",
+   "types": [
+    "version, edition or translation"
+   ],
+   "born": null,
+   "died": null,
+   "start": null,
+   "end": null,
+   "sitelinks": 0,
+   "name_match": false,
+   "type_ok": false
+  }
+ ],
+ "ppl:arthur-ruppin": [
+  {
+   "qid": "Q215779",
+   "en": "Arthur Ruppin",
+   "he": "ארתור רופין",
+   "desc": "Zionist activist (1876-1943)",
+   "types": [
+    "human"
+   ],
+   "born": 1876,
+   "died": 1943,
+   "start": null,
+   "end": null,
+   "sitelinks": 18,
+   "name_match": true,
+   "type_ok": true
+  },
+  {
+   "qid": "Q6690108",
+   "en": "Arthur Ruppin House",
+   "he": "בית ארתור רופין",
+   "desc": "house in Jerusalem, Israel",
+   "types": [
+    "house"
+   ],
+   "born": null,
+   "died": null,
+   "start": 1925,
+   "end": null,
+   "sitelinks": 2,
+   "name_match": false,
+   "type_ok": false
+  },
+  {
+   "qid": "Q100479217",
+   "en": "Arthur-Ruppin-Straße",
+   "he": "",
+   "desc": "street in Magdeburg, Saxony-Anhalt, Germany",
+   "types": [
+    "street"
+   ],
+   "born": null,
+   "died": null,
+   "start": null,
+   "end": null,
+   "sitelinks": 1,
+   "name_match": false,
+   "type_ok": false
+  }
+ ],
+ "ppl:eleazar-ben-durdaya": [
+  {
+   "qid": "Q6704944",
+   "en": "",
+   "he": "רבי אלעזר בן דורדיא",
+   "desc": "",
+   "types": [
+    "human"
+   ],
+   "born": null,
+   "died": null,
+   "start": null,
+   "end": null,
+   "sitelinks": 1,
+   "name_match": false,
+   "type_ok": true
+  }
+ ],
+ "ppl:vlas-doroshevich": [
+  {
+   "qid": "Q3202584",
+   "en": "Vlas Doroshevich",
+   "he": "ואלס דורושעוויץ'",
+   "desc": "Russian journalist, novelist, and essayist (1865–1922)",
+   "types": [
+    "human"
+   ],
+   "born": 1865,
+   "died": 1922,
+   "start": null,
+   "end": null,
+   "sitelinks": 10,
+   "name_match": true,
+   "type_ok": true
+  }
+ ],
+ "ppl:durand-transvaal-1904": [
+  {
+   "qid": "Q3041504",
+   "en": "Durand",
+   "he": "",
+   "desc": "family name",
+   "types": [
+    "family name"
+   ],
+   "born": null,
+   "died": null,
+   "start": null,
+   "end": null,
+   "sitelinks": 9,
+   "name_match": true,
+   "type_ok": false
+  },
+  {
+   "qid": "Q1013684",
+   "en": "Durand",
+   "he": "",
+   "desc": "city in and county seat of Pepin County, Wisconsin, United States",
+   "types": [
+    "county seat",
+    "fourth-class city"
+   ],
+   "born": null,
+   "died": null,
+   "start": 1856,
+   "end": null,
+   "sitelinks": 35,
+   "name_match": true,
+   "type_ok": false
+  },
+  {
+   "qid": "Q16275588",
+   "en": "Durand",
+   "he": "",
+   "desc": "male given name",
+   "types": [
+    "male given name"
+   ],
+   "born": null,
+   "died": null,
+   "start": null,
+   "end": null,
+   "sitelinks": 3,
+   "name_match": true,
+   "type_ok": false
+  },
+  {
+   "qid": "Q2172232",
+   "en": "Durand",
+   "he": "",
+   "desc": "city in Shiawassee County, Michigan, United States of America",
+   "types": [
+    "city in the United States"
+   ],
+   "born": null,
+   "died": null,
+   "start": null,
+   "end": null,
+   "sitelinks": 33,
+   "name_match": true,
+   "type_ok": false
+  },
+  {
+   "qid": "Q569966",
+   "en": "Durand",
+   "he": "",
+   "desc": "village in Winnebago County, Illinois, United States",
+   "types": [
+    "village of Illinois"
+   ],
+   "born": null,
+   "died": null,
+   "start": null,
+   "end": null,
+   "sitelinks": 26,
+   "name_match": true,
+   "type_ok": false
+  },
+  {
+   "qid": "Q108451695",
+   "en": "Durand",
+   "he": "",
+   "desc": "Roman Catholic bishop",
+   "types": [
+    "human"
+   ],
+   "born": null,
+   "died": 1291,
+   "start": null,
+   "end": null,
+   "sitelinks": 0,
+   "name_match": true,
+   "type_ok": false
+  }
+ ],
+ "ppl:s-dzhaparidze": [],
+ "ppl:herman-diamand": [
+  {
+   "qid": "Q9291494",
+   "en": "Herman Diamand",
+   "he": "",
+   "desc": "Polish lawyer and socialist politician",
+   "types": [
+    "human"
+   ],
+   "born": 1860,
+   "died": 1931,
+   "start": null,
+   "end": null,
+   "sitelinks": 6,
+   "name_match": true,
+   "type_ok": true
+  }
+ ],
+ "ppl:georges-dieulafoy": [
+  {
+   "qid": "Q138791",
+   "en": "Paul Georges Dieulafoy",
+   "he": "",
+   "desc": "French physician and surgeon (1839-1911)",
+   "types": [
+    "human"
+   ],
+   "born": 1839,
+   "died": 1911,
+   "start": null,
+   "end": null,
+   "sitelinks": 12,
+   "name_match": false,
+   "type_ok": true
+  },
+  {
+   "qid": "Q41818371",
+   "en": "",
+   "he": "",
+   "desc": "",
+   "types": [],
+   "born": null,
+   "died": null,
+   "start": null,
+   "end": null,
+   "sitelinks": 0,
+   "name_match": false,
+   "type_ok": false
+  },
+  {
+   "qid": "Q52759891",
+   "en": "",
+   "he": "",
+   "desc": "",
+   "types": [],
+   "born": null,
+   "died": null,
+   "start": null,
+   "end": null,
+   "sitelinks": 0,
+   "name_match": false,
+   "type_ok": false
+  },
+  {
+   "qid": "Q52390638",
+   "en": "",
+   "he": "",
+   "desc": "",
+   "types": [],
+   "born": null,
+   "died": null,
+   "start": null,
+   "end": null,
+   "sitelinks": 0,
+   "name_match": false,
+   "type_ok": false
+  }
+ ],
+ "ppl:chaim-dainem-leeds": [],
+ "ppl:sir-charles-dilke-2nd-baronet": [
+  {
+   "qid": "Q338114",
+   "en": "Sir Charles Dilke, 2nd Baronet",
+   "he": "",
+   "desc": "British politician (1843-1911)",
+   "types": [
+    "human"
+   ],
+   "born": 1843,
+   "died": 1911,
+   "start": null,
+   "end": null,
+   "sitelinks": 15,
+   "name_match": true,
+   "type_ok": true
+  }
+ ],
+ "ppl:jacob-dinesohn": [
+  {
+   "qid": "Q439220",
+   "en": "Jakob Dinesohn",
+   "he": "יעקב דינזון",
+   "desc": "Russian Jewish novelist (1851–1919)",
+   "types": [
+    "human"
+   ],
+   "born": 1851,
+   "died": 1919,
+   "start": null,
+   "end": null,
+   "sitelinks": 12,
+   "name_match": false,
+   "type_ok": true
+  }
+ ],
+ "ppl:franz-delitzsch": [
+  {
+   "qid": "Q65153",
+   "en": "Franz Delitzsch",
+   "he": "פרנץ דליטש",
+   "desc": "German Lutheran theologian and hebraist (1813-1890)",
+   "types": [
+    "human"
+   ],
+   "born": 1813,
+   "died": 1890,
+   "start": null,
+   "end": null,
+   "sitelinks": 24,
+   "name_match": true,
+   "type_ok": true
+  },
+  {
+   "qid": "Q106565566",
+   "en": "Franz Delitzsch D.D",
+   "he": "",
+   "desc": "photomechanical print",
+   "types": [
+    "photomechanical printing"
+   ],
+   "born": null,
+   "died": null,
+   "start": 1900,
+   "end": null,
+   "sitelinks": 0,
+   "name_match": false,
+   "type_ok": false
+  },
+  {
+   "qid": "Q121996078",
+   "en": "",
+   "he": "",
+   "desc": "book edition published in 1881",
+   "types": [
+    "version, edition or translation"
+   ],
+   "born": null,
+   "died": null,
+   "start": null,
+   "end": null,
+   "sitelinks": 0,
+   "name_match": false,
+   "type_ok": false
+  }
+ ],
+ "ppl:friedrich-delitzsch": [
+  {
+   "qid": "Q72141",
+   "en": "Friedrich Delitzsch",
+   "he": "פרידריך דליטש",
+   "desc": "German Assyriologist (1850–1922)",
+   "types": [
+    "human"
+   ],
+   "born": 1850,
+   "died": 1922,
+   "start": null,
+   "end": null,
+   "sitelinks": 17,
+   "name_match": true,
+   "type_ok": true
+  }
+ ],
+ "ppl:hugh-cholmondeley-3rd-baron-delamere": [
+  {
+   "qid": "Q5930315",
+   "en": "Hugh Cholmondeley, 3rd Baron Delamere",
+   "he": "",
+   "desc": "British Baron (1870–1931)",
+   "types": [
+    "human"
+   ],
+   "born": 1870,
+   "died": 1931,
+   "start": null,
+   "end": null,
+   "sitelinks": 5,
+   "name_match": true,
+   "type_ok": true
+  }
+ ],
+ "ppl:roman-dmowski": [
+  {
+   "qid": "Q9312237",
+   "en": "Roman Dmowski",
+   "he": "",
+   "desc": "Polish computer scientist",
+   "types": [
+    "human"
+   ],
+   "born": 1969,
+   "died": null,
+   "start": null,
+   "end": null,
+   "sitelinks": 2,
+   "name_match": true,
+   "type_ok": false
+  },
+  {
+   "qid": "Q161590",
+   "en": "",
+   "he": "רומן דמובסקי",
+   "desc": "Polish politician (1864–1939)",
+   "types": [
+    "human"
+   ],
+   "born": 1864,
+   "died": 1939,
+   "start": null,
+   "end": null,
+   "sitelinks": 43,
+   "name_match": false,
+   "type_ok": true
+  },
+  {
+   "qid": "Q11823429",
+   "en": "Roman Dmowski Monument in Warsaw",
+   "he": "",
+   "desc": "monument in Warsaw, Poland",
+   "types": [
+    "sculpture"
+   ],
+   "born": null,
+   "died": null,
+   "start": 2006,
+   "end": null,
+   "sitelinks": 5,
+   "name_match": false,
+   "type_ok": false
+  },
+  {
+   "qid": "Q139854791",
+   "en": "Roman Dmowski's National Party",
+   "he": "",
+   "desc": "political party in Poland",
+   "types": [
+    "political party"
+   ],
+   "born": null,
+   "died": null,
+   "start": null,
+   "end": null,
+   "sitelinks": 1,
+   "name_match": false,
+   "type_ok": false
+  },
+  {
+   "qid": "Q141730485",
+   "en": "",
+   "he": "",
+   "desc": "",
+   "types": [],
+   "born": null,
+   "died": null,
+   "start": null,
+   "end": null,
+   "sitelinks": 0,
+   "name_match": false,
+   "type_ok": false
+  }
+ ],
+ "ppl:dan-son-of-jacob": [],
+ "ppl:jacob-lorberbaum": [],
+ "ppl:mikhail-dragomirov": [
+  {
+   "qid": "Q571420",
+   "en": "Mikhail Dragomirov",
+   "he": "",
+   "desc": "Russian general (1830-1905)",
+   "types": [
+    "human"
+   ],
+   "born": 1830,
+   "died": 1905,
+   "start": null,
+   "end": null,
+   "sitelinks": 17,
+   "name_match": true,
+   "type_ok": true
+  },
+  {
+   "qid": "Q117712393",
+   "en": "Mikhail Dragomirov",
+   "he": "",
+   "desc": "1889 portrait painting by Ilya Repin",
+   "types": [
+    "painting"
+   ],
+   "born": null,
+   "died": null,
+   "start": 1889,
+   "end": null,
+   "sitelinks": 0,
+   "name_match": true,
+   "type_ok": false
+  }
+ ],
+ "ppl:alter-druyanow": [
+  {
+   "qid": "Q437809",
+   "en": "Alter Drujanow",
+   "he": "אלתר דרויאנוב",
+   "desc": "Russian Jewish author (1870–1938)",
+   "types": [
+    "human"
+   ],
+   "born": 1870,
+   "died": 1938,
+   "start": null,
+   "end": null,
+   "sitelinks": 9,
+   "name_match": false,
+   "type_ok": true
+  }
+ ],
+ "ppl:edouard-drumont": [
+  {
+   "qid": "Q274297",
+   "en": "Édouard Drumont",
+   "he": "אדואר דרימון",
+   "desc": "French journalist and writer (1844–1917)",
+   "types": [
+    "human"
+   ],
+   "born": 1844,
+   "died": 1917,
+   "start": null,
+   "end": null,
+   "sitelinks": 25,
+   "name_match": true,
+   "type_ok": true
+  }
+ ],
+ "ppl:alfred-dreyfus": [
+  {
+   "qid": "Q171826",
+   "en": "Alfred Dreyfus",
+   "he": "אלפרד דרייפוס",
+   "desc": "French artillery officer (1859–1935)",
+   "types": [
+    "human"
+   ],
+   "born": 1859,
+   "died": 1935,
+   "start": null,
+   "end": null,
+   "sitelinks": 72,
+   "name_match": true,
+   "type_ok": true
+  },
+  {
+   "qid": "Q139851169",
+   "en": "Alfred Dreyfus",
+   "he": "",
+   "desc": "Holocaust survivor and electrical engineer who founded ECPI University",
+   "types": [
+    "human"
+   ],
+   "born": null,
+   "died": null,
+   "start": null,
+   "end": null,
+   "sitelinks": 0,
+   "name_match": true,
+   "type_ok": true
+  },
+  {
+   "qid": "Q136182580",
+   "en": "",
+   "he": "",
+   "desc": "book 2024",
+   "types": [
+    "version, edition or translation"
+   ],
+   "born": null,
+   "died": null,
+   "start": null,
+   "end": null,
+   "sitelinks": 0,
+   "name_match": false,
+   "type_ok": false
+  },
+  {
+   "qid": "Q136138516",
+   "en": "",
+   "he": "",
+   "desc": "book 2012",
+   "types": [
+    "version, edition or translation"
+   ],
+   "born": null,
+   "died": null,
+   "start": null,
+   "end": null,
+   "sitelinks": 0,
+   "name_match": false,
+   "type_ok": false
+  },
+  {
+   "qid": "Q7839951",
+   "en": "trial and conviction of Alfred Dreyfus",
+   "he": "",
+   "desc": "initial trial of Alfred Dreyfus in the Dreyfus affair",
+   "types": [
+    "trial",
+    "miscarriage of justice"
+   ],
+   "born": null,
+   "died": null,
+   "start": null,
+   "end": null,
+   "sitelinks": 2,
+   "name_match": false,
+   "type_ok": false
+  },
+  {
+   "qid": "Q6060666",
+   "en": "investigation and arrest of Alfred Dreyfus",
+   "he": "",
+   "desc": "anti-espionage investigation that began the Dreyfus affair",
+   "types": [
+    "criminal investigation"
+   ],
+   "born": null,
+   "died": null,
+   "start": null,
+   "end": null,
+   "sitelinks": 2,
+   "name_match": false,
+   "type_ok": false
+  }
+ ],
+ "ppl:charles-dreyfus": [
+  {
+   "qid": "Q2958937",
+   "en": "Charles Dreyfus",
+   "he": "",
+   "desc": "",
+   "types": [
+    "human"
+   ],
+   "born": 1947,
+   "died": null,
+   "start": null,
+   "end": null,
+   "sitelinks": 0,
+   "name_match": true,
+   "type_ok": false
+  },
+  {
+   "qid": "Q5076973",
+   "en": "Charles Dreyfus",
+   "he": "",
+   "desc": "British zionist and businessman",
+   "types": [
+    "human"
+   ],
+   "born": 1848,
+   "died": 1935,
+   "start": null,
+   "end": null,
+   "sitelinks": 2,
+   "name_match": true,
+   "type_ok": true
+  },
+  {
+   "qid": "Q116197880",
+   "en": "Charles Dreyfus Pechkoff",
+   "he": "",
+   "desc": "",
+   "types": [
+    "human"
+   ],
+   "born": 1947,
+   "died": null,
+   "start": null,
+   "end": null,
+   "sitelinks": 1,
+   "name_match": false,
+   "type_ok": false
+  }
+ ],
+ "ppl:s-hochberg-odessa": [],
+ "ppl:nachman-haberman": [],
+ "ppl:mayor-of-the-hague-1907": [],
+ "ppl:reinhold-von-sydow": [
+  {
+   "qid": "Q1589719",
+   "en": "Reinhold Sydow",
+   "he": "",
+   "desc": "German jurist, politician and civil servant (1851-1943)",
+   "types": [
+    "human"
+   ],
+   "born": 1851,
+   "died": 1943,
+   "start": null,
+   "end": null,
+   "sitelinks": 3,
+   "name_match": false,
+   "type_ok": true
+  }
+ ],
+ "ppl:jacob-de-haas": [
+  {
+   "qid": "Q1677683",
+   "en": "Jacob de Haas",
+   "he": "יעקב דה האז",
+   "desc": "British journalist (1872-1937)",
+   "types": [
+    "human"
+   ],
+   "born": 1872,
+   "died": 1937,
+   "start": null,
+   "end": null,
+   "sitelinks": 7,
+   "name_match": true,
+   "type_ok": true
+  }
+ ],
+ "ppl:john-hay": [
+  {
+   "qid": "Q117101",
+   "en": "John Hay",
+   "he": "ג'ון היי",
+   "desc": "American statesman (1838–1905)",
+   "types": [
+    "human"
+   ],
+   "born": 1838,
+   "died": 1905,
+   "start": null,
+   "end": null,
+   "sitelinks": 38,
+   "name_match": true,
+   "type_ok": true
+  },
+  {
+   "qid": "Q6679443",
+   "en": "John Hay",
+   "he": "",
+   "desc": "British navy officer and politician (1827-1916)",
+   "types": [
+    "human"
+   ],
+   "born": 1827,
+   "died": 1916,
+   "start": null,
+   "end": null,
+   "sitelinks": 9,
+   "name_match": true,
+   "type_ok": true
+  },
+  {
+   "qid": "Q6679447",
+   "en": "John Hay",
+   "he": "",
+   "desc": "British navy officer and politician (1793-1851)",
+   "types": [
+    "human"
+   ],
+   "born": 1793,
+   "died": 1851,
+   "start": null,
+   "end": null,
+   "sitelinks": 2,
+   "name_match": true,
+   "type_ok": true
+  },
+  {
+   "qid": "Q66427842",
+   "en": "John Hay",
+   "he": "",
+   "desc": "Australian author and farmer (born 1928)",
+   "types": [
+    "human"
+   ],
+   "born": 1928,
+   "died": null,
+   "start": null,
+   "end": null,
+   "sitelinks": 0,
+   "name_match": true,
+   "type_ok": false
+  },
+  {
+   "qid": "Q6238337",
+   "en": "John Hay",
+   "he": "",
+   "desc": "British politician, born 1919",
+   "types": [
+    "human"
+   ],
+   "born": 1919,
+   "died": 1998,
+   "start": null,
+   "end": null,
+   "sitelinks": 3,
+   "name_match": true,
+   "type_ok": false
+  },
+  {
+   "qid": "Q110378913",
+   "en": "John Hay",
+   "he": "",
+   "desc": "",
+   "types": [
+    "human"
+   ],
+   "born": null,
+   "died": null,
+   "start": null,
+   "end": null,
+   "sitelinks": 0,
+   "name_match": true,
+   "type_ok": true
+  }
+ ],
+ "ppl:william-holman-hunt": [
+  {
+   "qid": "Q211763",
+   "en": "William Holman Hunt",
+   "he": "ויליאם הולמן האנט",
+   "desc": "Pre-Raphaelite artist (1827-1910)",
+   "types": [
+    "human"
+   ],
+   "born": 1827,
+   "died": 1910,
+   "start": null,
+   "end": null,
+   "sitelinks": 53,
+   "name_match": true,
+   "type_ok": true
+  },
+  {
+   "qid": "Q28050320",
+   "en": "William Holman Hunt",
+   "he": "",
+   "desc": "painting by Sir William Blake Richmond",
+   "types": [
+    "painting"
+   ],
+   "born": null,
+   "died": null,
+   "start": 1879,
+   "end": null,
+   "sitelinks": 0,
+   "name_match": true,
+   "type_ok": false
+  },
+  {
+   "qid": "Q28050221",
+   "en": "William Holman Hunt",
+   "he": "",
+   "desc": "painting by John Ballantyne",
+   "types": [
+    "painting"
+   ],
+   "born": null,
+   "died": null,
+   "start": 1865,
+   "end": null,
+   "sitelinks": 0,
+   "name_match": true,
+   "type_ok": false
+  },
+  {
+   "qid": "Q28050842",
+   "en": "William Holman Hunt",
+   "he": "",
+   "desc": "painting by Sir William Blake Richmond (NPG NPG 2803)",
+   "types": [
+    "painting"
+   ],
+   "born": null,
+   "died": null,
+   "start": 1900,
+   "end": null,
+   "sitelinks": 0,
+   "name_match": true,
+   "type_ok": false
+  },
+  {
+   "qid": "Q64156138",
+   "en": "William Holman Hunt",
+   "he": "",
+   "desc": "photograph in the National Gallery of Art (NGA 137727)",
+   "types": [
+    "photograph"
+   ],
+   "born": null,
+   "died": null,
+   "start": 1864,
+   "end": null,
+   "sitelinks": 0,
+   "name_match": true,
+   "type_ok": false
+  },
+  {
+   "qid": "Q110684969",
+   "en": "William Holman Hunt (1827-1910)",
+   "he": "",
+   "desc": "painting by Sir George Reid",
+   "types": [
+    "painting"
+   ],
+   "born": null,
+   "died": null,
+   "start": null,
+   "end": null,
+   "sitelinks": 0,
+   "name_match": false,
+   "type_ok": false
+  }
+ ],
+ "ppl:arthur-hantke": [
+  {
+   "qid": "Q139155473",
+   "en": "",
+   "he": "",
+   "desc": "",
+   "types": [
+    "human"
+   ],
+   "born": 1846,
+   "died": 1870,
+   "start": null,
+   "end": null,
+   "sitelinks": 0,
+   "name_match": false,
+   "type_ok": true
+  },
+  {
+   "qid": "Q6968704",
+   "en": "Arthur Menachem Hantke",
+   "he": "ארתור מנחם הנטקה",
+   "desc": "Israeli jurist",
+   "types": [
+    "human"
+   ],
+   "born": 1874,
+   "died": 1955,
+   "start": null,
+   "end": null,
+   "sitelinks": 6,
+   "name_match": false,
+   "type_ok": true
+  }
+ ],
+ "ppl:dr-hoppe-konigsberg": [
+  {
+   "qid": "Q117268698",
+   "en": "Hopperus Reijnalda",
+   "he": "",
+   "desc": "",
+   "types": [
+    "human"
+   ],
+   "born": null,
+   "died": null,
+   "start": null,
+   "end": null,
+   "sitelinks": 0,
+   "name_match": false,
+   "type_ok": true
+  },
+  {
+   "qid": "Q107449747",
+   "en": "",
+   "he": "",
+   "desc": "painting by Carl Lohse",
+   "types": [
+    "painting"
+   ],
+   "born": null,
+   "died": null,
+   "start": 1920,
+   "end": null,
+   "sitelinks": 0,
+   "name_match": false,
+   "type_ok": false
+  }
+ ],
+ "ppl:yudele-hartzvetig": [],
+ "ppl:a-t-reviewer-1904": [
+  {
+   "qid": "Q387082",
+   "en": "ataxia telangiectasia",
+   "he": "תסמונת אטקסיה טלנגיאקטזיה",
+   "desc": "a rare, neurodegenerative, autosomal recessive human disease causing severe disability",
+   "types": [
+    "rare disease",
+    "type of disease"
+   ],
+   "born": null,
+   "died": null,
+   "start": null,
+   "end": null,
+   "sitelinks": 20,
+   "name_match": false,
+   "type_ok": false
+  },
+  {
+   "qid": "Q277976",
+   "en": "A-Trak",
+   "he": "",
+   "desc": "Canadian DJ and record producer",
+   "types": [
+    "human"
+   ],
+   "born": 1982,
+   "died": null,
+   "start": null,
+   "end": null,
+   "sitelinks": 14,
+   "name_match": false,
+   "type_ok": false
+  },
+  {
+   "qid": "Q141149353",
+   "en": "a‐tisket",
+   "he": "",
+   "desc": "atj’s “mirror” instance",
+   "types": [
+    "web application"
+   ],
+   "born": null,
+   "died": null,
+   "start": null,
+   "end": null,
+   "sitelinks": 0,
+   "name_match": false,
+   "type_ok": false
+  },
+  {
+   "qid": "Q5715501",
+   "en": "A–Tirador Láser",
+   "he": "",
+   "desc": "rockband from Argentina",
+   "types": [
+    "rock band"
+   ],
+   "born": null,
+   "died": null,
+   "start": 1994,
+   "end": 2004,
+   "sitelinks": 1,
+   "name_match": false,
+   "type_ok": false
+  },
+  {
+   "qid": "Q67895297",
+   "en": "a‐tisket",
+   "he": "",
+   "desc": "multi‐source seeder for digital releases for MusicBrainz",
+   "types": [
+    "web application"
+   ],
+   "born": null,
+   "died": null,
+   "start": 2019,
+   "end": null,
+   "sitelinks": 0,
+   "name_match": false,
+   "type_ok": false
+  },
+  {
+   "qid": "Q85744293",
+   "en": "Autism—Tics, AD/HD, and other Comorbities",
+   "he": "",
+   "desc": "psychological measure",
+   "types": [
+    "psychological test"
+   ],
+   "born": null,
+   "died": null,
+   "start": null,
+   "end": null,
+   "sitelinks": 1,
+   "name_match": false,
+   "type_ok": false
+  }
+ ],
+ "ppl:beki-reviewer-1903": [
+  {
+   "qid": "Q336286",
+   "en": "defender",
+   "he": "מגן",
+   "desc": "association football position",
+   "types": [
+    "association football position"
+   ],
+   "born": null,
+   "died": null,
+   "start": null,
+   "end": null,
+   "sitelinks": 82,
+   "name_match": false,
+   "type_ok": false
+  },
+  {
+   "qid": "Q815022",
+   "en": "Bekir",
+   "he": "",
+   "desc": "male given name",
+   "types": [
+    "male given name"
+   ],
+   "born": null,
+   "died": null,
+   "start": null,
+   "end": null,
+   "sitelinks": 5,
+   "name_match": false,
+   "type_ok": false
+  },
+  {
+   "qid": "Q51739594",
+   "en": "Bekir Kuru",
+   "he": "",
+   "desc": "Turkish researcher",
+   "types": [
+    "human"
+   ],
+   "born": null,
+   "died": null,
+   "start": null,
+   "end": null,
+   "sitelinks": 0,
+   "name_match": false,
+   "type_ok": true
+  },
+  {
+   "qid": "Q42125412",
+   "en": "Bekir Çetinkaya",
+   "he": "",
+   "desc": "Turkish researcher (born 2000)",
+   "types": [
+    "human"
+   ],
+   "born": 2000,
+   "died": null,
+   "start": null,
+   "end": null,
+   "sitelinks": 0,
+   "name_match": false,
+   "type_ok": false
+  },
+  {
+   "qid": "Q63721284",
+   "en": "Bekir Çelebi",
+   "he": "",
+   "desc": "Turkish researcher",
+   "types": [
+    "human"
+   ],
+   "born": null,
+   "died": null,
+   "start": null,
+   "end": null,
+   "sitelinks": 0,
+   "name_match": false,
+   "type_ok": true
+  },
+  {
+   "qid": "Q3031002",
+   "en": "Bekily District",
+   "he": "",
+   "desc": "place in Androy, Madagascar",
+   "types": [
+    "district of Madagascar"
+   ],
+   "born": null,
+   "died": null,
+   "start": null,
+   "end": null,
+   "sitelinks": 13,
+   "name_match": false,
+   "type_ok": false
+  },
+  {
+   "qid": "Q19828984",
+   "en": "Becky",
+   "he": "בקי",
+   "desc": "female given name",
+   "types": [
+    "female given name"
+   ],
+   "born": null,
+   "died": null,
+   "start": null,
+   "end": null,
+   "sitelinks": 5,
+   "name_match": false,
+   "type_ok": false
+  },
+  {
+   "qid": "Q456604",
+   "en": "Becky",
+   "he": "בקי",
+   "desc": "Japanese television personality",
+   "types": [
+    "human"
+   ],
+   "born": 1984,
+   "died": null,
+   "start": null,
+   "end": null,
+   "sitelinks": 12,
+   "name_match": false,
+   "type_ok": false
+  },
+  {
+   "qid": "Q93972936",
+   "en": "Becky",
+   "he": "בקי",
+   "desc": "2020 film directed by Jonathan Milott and Cary Murnion",
+   "types": [
+    "film"
+   ],
+   "born": null,
+   "died": null,
+   "start": null,
+   "end": null,
+   "sitelinks": 13,
+   "name_match": false,
+   "type_ok": false
+  },
+  {
+   "qid": "Q37244720",
+   "en": "Bachi",
+   "he": "בָּקִי",
+   "desc": "family name",
+   "types": [
+    "family name"
+   ],
+   "born": null,
+   "died": null,
+   "start": null,
+   "end": null,
+   "sitelinks": 1,
+   "name_match": false,
+   "type_ok": false
+  }
+ ],
+ "ppl:georg-wilhelm-friedrich-hegel": [
+  {
+   "qid": "Q9235",
+   "en": "Georg Wilhelm Friedrich Hegel",
+   "he": "גאורג וילהלם פרידריך הגל",
+   "desc": "German philosopher and theologian (1770–1831)",
+   "types": [
+    "human"
+   ],
+   "born": 1770,
+   "died": 1831,
+   "start": null,
+   "end": null,
+   "sitelinks": 197,
+   "name_match": true,
+   "type_ok": false
+  },
+  {
+   "qid": "Q5535835",
+   "en": "Georg Wilhelm Friedrich Hegel bibliography",
+   "he": "",
+   "desc": "list of the works by German philosopher G. W. F. Hegel",
+   "types": [
+    "bibliography"
+   ],
+   "born": null,
+   "died": null,
+   "start": null,
+   "end": null,
+   "sitelinks": 2,
+   "name_match": false,
+   "type_ok": false
+  },
+  {
+   "qid": "Q104975819",
+   "en": "Georg Wilhelm Friedrich Hegel; (1770-1831)",
+   "he": "",
+   "desc": "object from Hunterian Art Gallery, Glasgow",
+   "types": [
+    "sculpture",
+    "relief sculpture"
+   ],
+   "born": null,
+   "died": null,
+   "start": 1803,
+   "end": null,
+   "sitelinks": 0,
+   "name_match": false,
+   "type_ok": false
+  },
+  {
+   "qid": "Q50119609",
+   "en": "The Philosopher Georg Friedrich Wilhelm Hegel",
+   "he": "",
+   "desc": "painting by Jakob Schlesinger",
+   "types": [
+    "painting"
+   ],
+   "born": null,
+   "died": null,
+   "start": 1831,
+   "end": null,
+   "sitelinks": 1,
+   "name_match": false,
+   "type_ok": false
+  },
+  {
+   "qid": "Q3129372",
+   "en": "Hegel-Archiv",
+   "he": "ארכיון הגל",
+   "desc": "collection of Hegel's works in North Rhine-Westphalia, Germany",
+   "types": [
+    "specialized archive"
+   ],
+   "born": null,
+   "died": null,
+   "start": 1958,
+   "end": null,
+   "sitelinks": 5,
+   "name_match": false,
+   "type_ok": false
+  }
+ ],
+ "ppl:shapira-alrash-hagalili": [],
+ "ppl:william-williams-immigration-commissioner": [
+  {
+   "qid": "Q110701577",
+   "en": "William Williams",
+   "he": "",
+   "desc": "Artist, England, active 1763-1800",
+   "types": [
+    "human"
+   ],
+   "born": null,
+   "died": null,
+   "start": null,
+   "end": null,
+   "sitelinks": 0,
+   "name_match": true,
+   "type_ok": true
+  },
+  {
+   "qid": "Q3397600",
+   "en": "William Williams Pantycelyn",
+   "he": "",
+   "desc": "Welsh hymnwriter (1717-1791)",
+   "types": [
+    "human"
+   ],
+   "born": 1717,
+   "died": 1791,
+   "start": null,
+   "end": null,
+   "sitelinks": 15,
+   "name_match": true,
+   "type_ok": false
+  },
+  {
+   "qid": "Q111383507",
+   "en": "William Williams",
+   "he": "",
+   "desc": "American printer and publisher (1787-1850)",
+   "types": [
+    "human"
+   ],
+   "born": 1787,
+   "died": 1850,
+   "start": null,
+   "end": null,
+   "sitelinks": 2,
+   "name_match": true,
+   "type_ok": true
+  },
+  {
+   "qid": "Q1436876",
+   "en": "William Williams",
+   "he": "",
+   "desc": "U.S. Representative from Indiana (1821-1896)",
+   "types": [
+    "human"
+   ],
+   "born": 1821,
+   "died": 1896,
+   "start": null,
+   "end": null,
+   "sitelinks": 4,
+   "name_match": true,
+   "type_ok": true
+  },
+  {
+   "qid": "Q1299993",
+   "en": "William B. Williams",
+   "he": "ויליאם ויליאמס",
+   "desc": "American judge and politician (1826–1905)",
+   "types": [
+    "human"
+   ],
+   "born": 1826,
+   "died": 1905,
+   "start": null,
+   "end": null,
+   "sitelinks": 4,
+   "name_match": true,
+   "type_ok": true
+  },
+  {
+   "qid": "Q8020386",
+   "en": "William Williams",
+   "he": "",
+   "desc": "Welsh recipient of the Victoria Cross, born 1890",
+   "types": [
+    "human"
+   ],
+   "born": 1890,
+   "died": 1965,
+   "start": null,
+   "end": null,
+   "sitelinks": 3,
+   "name_match": true,
+   "type_ok": true
+  }
+ ],
+ "ppl:mr-holker-london": [],
+ "ppl:y-hoft-saratov": [],
+ "ppl:albert-j-hopkins": [
+  {
+   "qid": "Q436348",
+   "en": "Albert J. Hopkins",
+   "he": "אלברט הופקינס",
+   "desc": "American politician (1846-1922)",
+   "types": [
+    "human"
+   ],
+   "born": 1846,
+   "died": 1922,
+   "start": null,
+   "end": null,
+   "sitelinks": 11,
+   "name_match": true,
+   "type_ok": true
+  }
+ ],
+ "ppl:chaim-dov-horowitz": [],
+ "ppl:alexander-horowitz-nancy": [
+  {
+   "qid": "Q116753854",
+   "en": "Alexander Horowitz",
+   "he": "",
+   "desc": "British composer born 1991",
+   "types": [
+    "human"
+   ],
+   "born": 1991,
+   "died": null,
+   "start": null,
+   "end": null,
+   "sitelinks": 2,
+   "name_match": true,
+   "type_ok": false
+  }
+ ],
+ "ppl:david-horowitz-odessa": [
+  {
+   "qid": "Q722462",
+   "en": "David Horowitz",
+   "he": "דייוויד הורוביץ",
+   "desc": "Neoconservative activist, writer",
+   "types": [
+    "human"
+   ],
+   "born": 1939,
+   "died": 2025,
+   "start": null,
+   "end": null,
+   "sitelinks": 19,
+   "name_match": true,
+   "type_ok": false
+  },
+  {
+   "qid": "Q104808343",
+   "en": "David Horowitz",
+   "he": "",
+   "desc": "Holocaust victim (born 1861)",
+   "types": [
+    "human"
+   ],
+   "born": 1861,
+   "died": 1942,
+   "start": null,
+   "end": null,
+   "sitelinks": 0,
+   "name_match": true,
+   "type_ok": true
+  },
+  {
+   "qid": "Q3018086",
+   "en": "David Horowitz",
+   "he": "דייוויד הורוביץ",
+   "desc": "Wikimedia disambiguation page",
+   "types": [
+    "Wikimedia human name disambiguation page"
+   ],
+   "born": null,
+   "died": null,
+   "start": null,
+   "end": null,
+   "sitelinks": 4,
+   "name_match": true,
+   "type_ok": false
+  },
+  {
+   "qid": "Q7192465",
+   "en": "David Horowitz",
+   "he": "דוד הורוביץ",
+   "desc": "Israeli economist (1899–1979)",
+   "types": [
+    "human"
+   ],
+   "born": 1899,
+   "died": 1979,
+   "start": null,
+   "end": null,
+   "sitelinks": 9,
+   "name_match": true,
+   "type_ok": true
+  },
+  {
+   "qid": "Q3370177",
+   "en": "David Horowitz Freedom Center",
+   "he": "",
+   "desc": "conservative anti-Islam non-profit foundation",
+   "types": [
+    "think tank",
+    "nonprofit organization"
+   ],
+   "born": null,
+   "died": null,
+   "start": 1988,
+   "end": null,
+   "sitelinks": 5,
+   "name_match": false,
+   "type_ok": false
+  },
+  {
+   "qid": "Q5235149",
+   "en": "David Horowitz",
+   "he": "",
+   "desc": "American journalist",
+   "types": [
+    "human"
+   ],
+   "born": 1937,
+   "died": 2019,
+   "start": null,
+   "end": null,
+   "sitelinks": 4,
+   "name_match": true,
+   "type_ok": false
+  }
+ ],
+ "ppl:s-l-horowitz": [],
+ "ppl:shai-ish-hurwitz": [],
+ "ppl:john-hyrcanus": [
+  {
+   "qid": "Q319043",
+   "en": "John Hyrcanus",
+   "he": "יוחנן הורקנוס הראשון",
+   "desc": "Hasmonean ruler",
+   "types": [
+    "human"
+   ],
+   "born": -200,
+   "died": -103,
+   "start": null,
+   "end": null,
+   "sitelinks": 35,
+   "name_match": true,
+   "type_ok": false
+  }
+ ],
+ "ppl:muniyebey-ottoman-consul-new-york": [],
+ "ppl:dr-abel-heim-satire": [],
+ "ppl:s-heyman": [
+  {
+   "qid": "Q56256035",
+   "en": "Sophie Heymann",
+   "he": "",
+   "desc": "Dutch singer (1874-1943)",
+   "types": [
+    "human"
+   ],
+   "born": 1875,
+   "died": 1943,
+   "start": null,
+   "end": null,
+   "sitelinks": 3,
+   "name_match": false,
+   "type_ok": true
+  },
+  {
+   "qid": "Q61467430",
+   "en": "Salomon Heymann",
+   "he": "",
+   "desc": "French publisher",
+   "types": [
+    "human"
+   ],
+   "born": 1847,
+   "died": null,
+   "start": null,
+   "end": null,
+   "sitelinks": 0,
+   "name_match": false,
+   "type_ok": true
+  }
+ ],
+ "ppl:heinrich-heine": [
+  {
+   "qid": "Q44403",
+   "en": "Heinrich Heine",
+   "he": "היינריך היינה",
+   "desc": "German poet, writer and literary critic (1797–1856)",
+   "types": [
+    "human"
+   ],
+   "born": 1797,
+   "died": 1856,
+   "start": null,
+   "end": null,
+   "sitelinks": 169,
+   "name_match": true,
+   "type_ok": true
+  },
+  {
+   "qid": "Q317032",
+   "en": "University of Düsseldorf",
+   "he": "אוניברסיטת דיסלדורף",
+   "desc": "university in Germany",
+   "types": [
+    "public university",
+    "comprehensive university"
+   ],
+   "born": null,
+   "died": null,
+   "start": 1965,
+   "end": null,
+   "sitelinks": 36,
+   "name_match": false,
+   "type_ok": false
+  },
+  {
+   "qid": "Q2465929",
+   "en": "Heinrich-Heine-Allee",
+   "he": "",
+   "desc": "Rhine-Ruhr Stadtbahn station",
+   "types": [
+    "interchange station",
+    "tram stop",
+    "underground station"
+   ],
+   "born": null,
+   "died": null,
+   "start": null,
+   "end": null,
+   "sitelinks": 3,
+   "name_match": false,
+   "type_ok": false
+  },
+  {
+   "qid": "Q52316102",
+   "en": "IMO 7383140",
+   "he": "",
+   "desc": "scrapped reefer",
+   "types": [
+    "reefer ship"
+   ],
+   "born": null,
+   "died": null,
+   "start": null,
+   "end": null,
+   "sitelinks": 1,
+   "name_match": true,
+   "type_ok": false
+  },
+  {
+   "qid": "Q1597558",
+   "en": "",
+   "he": "",
+   "desc": "river cruise ship built in 1991",
+   "types": [
+    "ship"
+   ],
+   "born": null,
+   "died": null,
+   "start": null,
+   "end": null,
+   "sitelinks": 2,
+   "name_match": true,
+   "type_ok": false
+  },
+  {
+   "qid": "Q100159804",
+   "en": "Heinrich-Heine-Ring",
+   "he": "",
+   "desc": "street in the city district of Misburg-Nord in Hanover, Germany",
+   "types": [
+    "street"
+   ],
+   "born": null,
+   "died": null,
+   "start": 1959,
+   "end": null,
+   "sitelinks": 1,
+   "name_match": false,
+   "type_ok": false
+  }
+ ],
+ "ppl:pyotr-geiden": [
+  {
+   "qid": "Q4134806",
+   "en": "Pyotr Heyden",
+   "he": "",
+   "desc": "Baltic German politician (1840-1907)",
+   "types": [
+    "human"
+   ],
+   "born": 1840,
+   "died": 1907,
+   "start": null,
+   "end": null,
+   "sitelinks": 2,
+   "name_match": true,
+   "type_ok": true
+  }
+ ],
+ "ppl:clement-hill": [
+  {
+   "qid": "Q21297494",
+   "en": "Clement Delves Hill",
+   "he": "",
+   "desc": "British Army officer",
+   "types": [
+    "human"
+   ],
+   "born": 1781,
+   "died": 1845,
+   "start": null,
+   "end": null,
+   "sitelinks": 1,
+   "name_match": true,
+   "type_ok": true
+  },
+  {
+   "qid": "Q26248622",
+   "en": "Clement Hill",
+   "he": "",
+   "desc": "British politician",
+   "types": [
+    "human"
+   ],
+   "born": 1845,
+   "died": 1913,
+   "start": null,
+   "end": null,
+   "sitelinks": 1,
+   "name_match": true,
+   "type_ok": true
+  },
+  {
+   "qid": "Q2498007",
+   "en": "Clem Hill",
+   "he": "",
+   "desc": "Australian cricketer (1877-1945)",
+   "types": [
+    "human"
+   ],
+   "born": 1877,
+   "died": 1945,
+   "start": null,
+   "end": null,
+   "sitelinks": 14,
+   "name_match": true,
+   "type_ok": true
+  },
+  {
+   "qid": "Q107061776",
+   "en": "Clement Hugh Hill",
+   "he": "",
+   "desc": "politician in Massachusetts, US (1836-1898)",
+   "types": [
+    "human"
+   ],
+   "born": 1836,
+   "died": 1898,
+   "start": null,
+   "end": null,
+   "sitelinks": 0,
+   "name_match": true,
+   "type_ok": true
+  },
+  {
+   "qid": "Q115487004",
+   "en": "Clem Hill",
+   "he": "",
+   "desc": "first professor of education at Massey University",
+   "types": [
+    "human"
+   ],
+   "born": 1927,
+   "died": 1980,
+   "start": null,
+   "end": null,
+   "sitelinks": 0,
+   "name_match": true,
+   "type_ok": false
+  },
+  {
+   "qid": "Q1100278",
+   "en": "Clement S. Hill",
+   "he": "קלמנט היל",
+   "desc": "American politician (1813-1892)",
+   "types": [
+    "human"
+   ],
+   "born": 1813,
+   "died": 1892,
+   "start": null,
+   "end": null,
+   "sitelinks": 5,
+   "name_match": true,
+   "type_ok": true
+  }
+ ],
+ "ppl:hirsch-hildesheimer": [
+  {
+   "qid": "Q1620342",
+   "en": "Hirsch Hildesheimer",
+   "he": "נפתלי צבי הילדסהימר",
+   "desc": "German opinion journalist (1855-1910)",
+   "types": [
+    "human"
+   ],
+   "born": 1855,
+   "died": 1910,
+   "start": null,
+   "end": null,
+   "sitelinks": 3,
+   "name_match": true,
+   "type_ok": true
+  }
+ ],
+ "ppl:ben-zion-z-hersch": [],
+ "ppl:emil-g-hirsch": [
+  {
+   "qid": "Q5371246",
+   "en": "Emil G. Hirsch",
+   "he": "אמיל ג'. הירש",
+   "desc": "American Reform movement rabbi (1851-1923)",
+   "types": [
+    "human"
+   ],
+   "born": 1851,
+   "died": 1923,
+   "start": null,
+   "end": null,
+   "sitelinks": 9,
+   "name_match": true,
+   "type_ok": true
+  }
+ ],
+ "ppl:peretz-hirschbein": [
+  {
+   "qid": "Q444009",
+   "en": "Peretz Hirschbein",
+   "he": "פרץ הירשביין",
+   "desc": "Yiddish writer (1880–1948)",
+   "types": [
+    "human"
+   ],
+   "born": 1880,
+   "died": 1948,
+   "start": null,
+   "end": null,
+   "sitelinks": 10,
+   "name_match": true,
+   "type_ok": true
+  }
+ ],
+ "ppl:dov-ber-hirschbein": [],
+ "ppl:samuel-hirszenberg": [
+  {
+   "qid": "Q594345",
+   "en": "Samuel Hirszenberg",
+   "he": "שמואל הירשנברג",
+   "desc": "Polish artist (1865-1908)",
+   "types": [
+    "human"
+   ],
+   "born": 1865,
+   "died": 1908,
+   "start": null,
+   "end": null,
+   "sitelinks": 12,
+   "name_match": true,
+   "type_ok": true
+  }
+ ],
+ "ppl:mordechai-ben-hillel-hacohen": [
+  {
+   "qid": "Q12409484",
+   "en": "Mordecai ben Hillel Hacohen",
+   "he": "מרדכי בן הלל הכהן",
+   "desc": "(1856-1936)",
+   "types": [
+    "human"
+   ],
+   "born": 1856,
+   "died": 1936,
+   "start": null,
+   "end": null,
+   "sitelinks": 3,
+   "name_match": false,
+   "type_ok": true
+  }
+ ],
+ "ppl:pesach-hacohen-composer": [],
+ "ppl:shlomo-hakohen-of-vilna": [],
+ "ppl:hermann-adler": [
+  {
+   "qid": "Q1610503",
+   "en": "Hermann Adler",
+   "he": "",
+   "desc": "German author (1911-2001)",
+   "types": [
+    "human"
+   ],
+   "born": 1911,
+   "died": 2001,
+   "start": null,
+   "end": null,
+   "sitelinks": 2,
+   "name_match": true,
+   "type_ok": false
+  },
+  {
+   "qid": "Q1610501",
+   "en": "Hermann Adler",
+   "he": "",
+   "desc": "German author (1890-1967)",
+   "types": [
+    "human"
+   ],
+   "born": 1890,
+   "died": 1967,
+   "start": null,
+   "end": null,
+   "sitelinks": 1,
+   "name_match": true,
+   "type_ok": true
+  },
+  {
+   "qid": "Q105354428",
+   "en": "Hermann Adler",
+   "he": "",
+   "desc": "Holocaust victim (born 1875)",
+   "types": [
+    "human"
+   ],
+   "born": 1875,
+   "died": 1943,
+   "start": null,
+   "end": null,
+   "sitelinks": 0,
+   "name_match": true,
+   "type_ok": true
+  },
+  {
+   "qid": "Q1610507",
+   "en": "Hermann Adler",
+   "he": "נפתלי הרמן אדלר",
+   "desc": "Chief Rabbi of the British Empire from 1891 to 1911",
+   "types": [
+    "human"
+   ],
+   "born": 1839,
+   "died": 1911,
+   "start": null,
+   "end": null,
+   "sitelinks": 9,
+   "name_match": true,
+   "type_ok": true
+  },
+  {
+   "qid": "Q27973384",
+   "en": "Hermann Adler",
+   "he": "",
+   "desc": "German neurologist, entomologist, and naturalist (1841-1921)",
+   "types": [
+    "human"
+   ],
+   "born": 1841,
+   "died": 1921,
+   "start": null,
+   "end": null,
+   "sitelinks": 1,
+   "name_match": true,
+   "type_ok": true
+  },
+  {
+   "qid": "Q1610500",
+   "en": "Hermann Adler",
+   "he": "",
+   "desc": "Wikimedia disambiguation page",
+   "types": [
+    "Wikimedia human name disambiguation page"
+   ],
+   "born": null,
+   "died": null,
+   "start": null,
+   "end": null,
+   "sitelinks": 3,
+   "name_match": true,
+   "type_ok": false
+  }
+ ],
+ "ppl:y-l-correspondent-1903": [
+  {
+   "qid": "Q18044124",
+   "en": "Yasmin Hurd",
+   "he": "",
+   "desc": "American neuroscientist",
+   "types": [
+    "human"
+   ],
+   "born": 1953,
+   "died": null,
+   "start": null,
+   "end": null,
+   "sitelinks": 4,
+   "name_match": false,
+   "type_ok": false
+  },
+  {
+   "qid": "Q112436826",
+   "en": "Y. L. Xin",
+   "he": "",
+   "desc": "",
+   "types": [
+    "human"
+   ],
+   "born": 1943,
+   "died": null,
+   "start": null,
+   "end": null,
+   "sitelinks": 0,
+   "name_match": false,
+   "type_ok": false
+  },
+  {
+   "qid": "Q133196056",
+   "en": "Y. L. Teresa Ting",
+   "he": "",
+   "desc": "",
+   "types": [
+    "human"
+   ],
+   "born": 1964,
+   "died": null,
+   "start": null,
+   "end": null,
+   "sitelinks": 0,
+   "name_match": false,
+   "type_ok": false
+  },
+  {
+   "qid": "Q46966882",
+   "en": "Yi-Lin Wu",
+   "he": "",
+   "desc": "researcher",
+   "types": [
+    "human"
+   ],
+   "born": null,
+   "died": null,
+   "start": null,
+   "end": null,
+   "sitelinks": 0,
+   "name_match": false,
+   "type_ok": true
+  },
+  {
+   "qid": "Q77020740",
+   "en": "Yolanda L. Shea",
+   "he": "",
+   "desc": "Physical Research Scientist",
+   "types": [
+    "human"
+   ],
+   "born": null,
+   "died": null,
+   "start": null,
+   "end": null,
+   "sitelinks": 1,
+   "name_match": false,
+   "type_ok": true
+  },
+  {
+   "qid": "Q113093751",
+   "en": "Yiu-Leung Lee",
+   "he": "",
+   "desc": "",
+   "types": [
+    "human"
+   ],
+   "born": null,
+   "died": null,
+   "start": null,
+   "end": null,
+   "sitelinks": 0,
+   "name_match": false,
+   "type_ok": true
+  },
+  {
+   "qid": "Q425644",
+   "en": "Itzhak Peretz",
+   "he": "י\"ל פרץ",
+   "desc": "Yiddish language author and playwright (1852–1915)",
+   "types": [
+    "human"
+   ],
+   "born": 1852,
+   "died": 1915,
+   "start": null,
+   "end": null,
+   "sitelinks": 34,
+   "name_match": false,
+   "type_ok": true
+  },
+  {
+   "qid": "Q2382713",
+   "en": "Yehuda Leib Maimon",
+   "he": "יהודה לייב פישמן מימון",
+   "desc": "Israeli politician (1875–1962)",
+   "types": [
+    "human"
+   ],
+   "born": 1875,
+   "died": 1962,
+   "start": null,
+   "end": null,
+   "sitelinks": 13,
+   "name_match": false,
+   "type_ok": true
+  },
+  {
+   "qid": "Q1710862",
+   "en": "Judah Leon Magnes",
+   "he": "יהודה לייב מאגנס",
+   "desc": "American rabbi (1877-1948)",
+   "types": [
+    "human"
+   ],
+   "born": 1877,
+   "died": 1948,
+   "start": null,
+   "end": null,
+   "sitelinks": 11,
+   "name_match": false,
+   "type_ok": true
+  },
+  {
+   "qid": "Q12408264",
+   "en": "Isaac Leib Goldberg",
+   "he": "יצחק ליב גולדברג",
+   "desc": "Jewish philanthropist",
+   "types": [
+    "human"
+   ],
+   "born": 1860,
+   "died": 1935,
+   "start": null,
+   "end": null,
+   "sitelinks": 6,
+   "name_match": false,
+   "type_ok": true
+  }
+ ],
+ "ppl:n-n-correspondent-1907": [
+  {
+   "qid": "Q106714415",
+   "en": "N. N.",
+   "he": "",
+   "desc": "",
+   "types": [
+    "human"
+   ],
+   "born": null,
+   "died": null,
+   "start": null,
+   "end": null,
+   "sitelinks": 0,
+   "name_match": true,
+   "type_ok": true
+  },
+  {
+   "qid": "Q268449",
+   "en": "Normalnull",
+   "he": "האפס התקני",
+   "desc": "outdated official vertical datum used in Germany",
+   "types": [
+    "sea level",
+    "stream gauge",
+    "vertical datum",
+    "height reference system"
+   ],
+   "born": null,
+   "died": null,
+   "start": null,
+   "end": null,
+   "sitelinks": 16,
+   "name_match": true,
+   "type_ok": false
+  },
+  {
+   "qid": "Q124607009",
+   "en": "N. N.",
+   "he": "",
+   "desc": "Writer only known by the initials \"N. N.\"",
+   "types": [
+    "human"
+   ],
+   "born": null,
+   "died": null,
+   "start": null,
+   "end": null,
+   "sitelinks": 1,
+   "name_match": true,
+   "type_ok": true
+  },
+  {
+   "qid": "Q141510070",
+   "en": "N. N.",
+   "he": "",
+   "desc": "born circa 1127 Sweden",
+   "types": [
+    "human"
+   ],
+   "born": 1150,
+   "died": null,
+   "start": null,
+   "end": null,
+   "sitelinks": 0,
+   "name_match": true,
+   "type_ok": true
+  },
+  {
+   "qid": "Q141626747",
+   "en": "N. N.",
+   "he": "",
+   "desc": "Geni 6000000055391958909",
+   "types": [
+    "human"
+   ],
+   "born": null,
+   "died": null,
+   "start": null,
+   "end": null,
+   "sitelinks": 0,
+   "name_match": true,
+   "type_ok": true
+  },
+  {
+   "qid": "Q141672261",
+   "en": "N. N.",
+   "he": "",
+   "desc": "Geni 6000000009654071621",
+   "types": [
+    "human"
+   ],
+   "born": null,
+   "died": null,
+   "start": null,
+   "end": null,
+   "sitelinks": 0,
+   "name_match": true,
+   "type_ok": true
+  }
+ ],
+ "ppl:joseph-halevy": [
+  {
+   "qid": "Q601964",
+   "en": "Joseph Halévy",
+   "he": "יוסף הלוי",
+   "desc": "French orientalist (1827–1917)",
+   "types": [
+    "human"
+   ],
+   "born": 1827,
+   "died": 1917,
+   "start": null,
+   "end": null,
+   "sitelinks": 16,
+   "name_match": true,
+   "type_ok": true
+  }
+ ],
+ "ppl:mordechai-halevi-composer": [],
+ "ppl:hillel-the-elder": [
+  {
+   "qid": "Q319219",
+   "en": "Hillel the Elder",
+   "he": "הלל הזקן",
+   "desc": "Jewish religious leader of the 1st century",
+   "types": [
+    "human"
+   ],
+   "born": -100,
+   "died": 100,
+   "start": null,
+   "end": null,
+   "sitelinks": 44,
+   "name_match": true,
+   "type_ok": false
+  }
+ ],
+ "ppl:ari-shaag-pseudonym": [],
+ "ppl:judas-maccabeus": [
+  {
+   "qid": "Q111559",
+   "en": "Judah Maccabee",
+   "he": "יהודה המכבי",
+   "desc": "2nd century BCE Jewish priest and leader of Maccabean Revolt against the Seleucids",
+   "types": [
+    "human"
+   ],
+   "born": -500,
+   "died": -159,
+   "start": null,
+   "end": null,
+   "sitelinks": 52,
+   "name_match": true,
+   "type_ok": false
+  },
+  {
+   "qid": "Q29919242",
+   "en": "Judas Maccabeus",
+   "he": "",
+   "desc": "painting in the Residenz München by Andrea Vicentino",
+   "types": [
+    "painting"
+   ],
+   "born": null,
+   "died": null,
+   "start": 1576,
+   "end": null,
+   "sitelinks": 0,
+   "name_match": true,
+   "type_ok": false
+  },
+  {
+   "qid": "Q129582562",
+   "en": "Judas Maccabeus",
+   "he": "",
+   "desc": "mosaic by Coppo di Marcovaldo",
+   "types": [
+    "mosaic"
+   ],
+   "born": null,
+   "died": null,
+   "start": 1275,
+   "end": null,
+   "sitelinks": 0,
+   "name_match": true,
+   "type_ok": false
+  },
+  {
+   "qid": "Q113681355",
+   "en": "Judas Maccabeus",
+   "he": "",
+   "desc": "hymn tune adapted from George Frideric Handel's \"See, the Conquering Hero Comes,\" from Judas Maccabeus",
+   "types": [
+    "musical work/composition"
+   ],
+   "born": null,
+   "died": null,
+   "start": null,
+   "end": null,
+   "sitelinks": 0,
+   "name_match": true,
+   "type_ok": false
+  },
+  {
+   "qid": "Q87282812",
+   "en": "Judas Maccabeus",
+   "he": "",
+   "desc": "episode of In Our Time",
+   "types": [
+    "radio series episode"
+   ],
+   "born": null,
+   "died": null,
+   "start": null,
+   "end": null,
+   "sitelinks": 0,
+   "name_match": true,
+   "type_ok": false
+  },
+  {
+   "qid": "Q60636449",
+   "en": "The Triumph of Judas Maccabeus",
+   "he": "",
+   "desc": "painting by Peter Paul Rubens",
+   "types": [
+    "painting"
+   ],
+   "born": null,
+   "died": null,
+   "start": 1635,
+   "end": null,
+   "sitelinks": 1,
+   "name_match": false,
+   "type_ok": false
+  }
+ ],
+ "ppl:saul": [
+  {
+   "qid": "Q9302723",
+   "en": "Saul",
+   "he": "שאול",
+   "desc": "male given name",
+   "types": [
+    "male given name"
+   ],
+   "born": null,
+   "died": null,
+   "start": null,
+   "end": null,
+   "sitelinks": 8,
+   "name_match": true,
+   "type_ok": false
+  },
+  {
+   "qid": "Q23779110",
+   "en": "Saul",
+   "he": "שאול",
+   "desc": "family name",
+   "types": [
+    "family name"
+   ],
+   "born": null,
+   "died": null,
+   "start": null,
+   "end": null,
+   "sitelinks": 3,
+   "name_match": true,
+   "type_ok": false
+  },
+  {
+   "qid": "Q9200",
+   "en": "Paul the Apostle",
+   "he": "פאולוס",
+   "desc": "Early Christian apostle and missionary (c. AD 5 – c. 64/65)",
+   "types": [
+    "human"
+   ],
+   "born": 5,
+   "died": 66,
+   "start": null,
+   "end": null,
+   "sitelinks": 197,
+   "name_match": true,
+   "type_ok": false
+  },
+  {
+   "qid": "Q6122271",
+   "en": "Saúl",
+   "he": "סאול",
+   "desc": "male given name",
+   "types": [
+    "male given name"
+   ],
+   "born": null,
+   "died": null,
+   "start": null,
+   "end": null,
+   "sitelinks": 3,
+   "name_match": false,
+   "type_ok": false
+  },
+  {
+   "qid": "Q912172",
+   "en": "Saúl Ñíguez",
+   "he": "סאול ניגס",
+   "desc": "Spanish association football player",
+   "types": [
+    "human"
+   ],
+   "born": 1994,
+   "died": null,
+   "start": null,
+   "end": null,
+   "sitelinks": 51,
+   "name_match": true,
+   "type_ok": false
+  },
+  {
+   "qid": "Q106949",
+   "en": "Saul Perlmutter",
+   "he": "סול פרלמוטר",
+   "desc": "American astrophysicist and Nobel laureate",
+   "types": [
+    "human"
+   ],
+   "born": 1959,
+   "died": null,
+   "start": null,
+   "end": null,
+   "sitelinks": 74,
+   "name_match": false,
+   "type_ok": false
+  }
+ ],
+ "ppl:haman": [
+  {
+   "qid": "Q650680",
+   "en": "Haman",
+   "he": "המן האגגי",
+   "desc": "Biblical figure (Book of Esther)",
+   "types": [
+    "human biblical figure"
+   ],
+   "born": null,
+   "died": null,
+   "start": null,
+   "end": null,
+   "sitelinks": 34,
+   "name_match": true,
+   "type_ok": false
+  },
+  {
+   "qid": "Q60619109",
+   "en": "Hámán",
+   "he": "",
+   "desc": "family name",
+   "types": [
+    "family name"
+   ],
+   "born": null,
+   "died": null,
+   "start": null,
+   "end": null,
+   "sitelinks": 1,
+   "name_match": false,
+   "type_ok": false
+  },
+  {
+   "qid": "Q125699708",
+   "en": "Haman",
+   "he": "",
+   "desc": "unisex name",
+   "types": [
+    "unisex given name"
+   ],
+   "born": null,
+   "died": null,
+   "start": null,
+   "end": null,
+   "sitelinks": 0,
+   "name_match": true,
+   "type_ok": false
+  },
+  {
+   "qid": "Q21509823",
+   "en": "Hamann",
+   "he": "",
+   "desc": "family name",
+   "types": [
+    "family name",
+    "locational surname",
+    "occupational surname",
+    "toponymic surname"
+   ],
+   "born": null,
+   "died": null,
+   "start": null,
+   "end": null,
+   "sitelinks": 4,
+   "name_match": false,
+   "type_ok": false
+  },
+  {
+   "qid": "Q21488973",
+   "en": "Haman",
+   "he": "",
+   "desc": "family name",
+   "types": [
+    "family name"
+   ],
+   "born": null,
+   "died": null,
+   "start": null,
+   "end": null,
+   "sitelinks": 2,
+   "name_match": true,
+   "type_ok": false
+  },
+  {
+   "qid": "Q314355",
+   "en": "Diori Hamani",
+   "he": "המאני דיורי",
+   "desc": "President of Niger from 1958 to 1974 (1916-1989)",
+   "types": [
+    "human"
+   ],
+   "born": 1916,
+   "died": 1989,
+   "start": null,
+   "end": null,
+   "sitelinks": 41,
+   "name_match": false,
+   "type_ok": false
+  }
+ ],
+ "ppl:honi-ha-meagel": [
+  {
+   "qid": "Q2553579",
+   "en": "Honi ha-M'agel",
+   "he": "חוני המעגל",
+   "desc": "tanna",
+   "types": [
+    "human"
+   ],
+   "born": -100,
+   "died": -62,
+   "start": null,
+   "end": null,
+   "sitelinks": 14,
+   "name_match": true,
+   "type_ok": false
+  }
+ ],
+ "ppl:suleiman-the-magnificent": [
+  {
+   "qid": "Q8474",
+   "en": "Suleiman the Magnificent",
+   "he": "סולימאן הראשון",
+   "desc": "the tenth and greatest Sultan of Ottoman Empire (1520–1566)",
+   "types": [
+    "human"
+   ],
+   "born": 1494,
+   "died": 1566,
+   "start": null,
+   "end": null,
+   "sitelinks": 154,
+   "name_match": true,
+   "type_ok": false
+  },
+  {
+   "qid": "Q123734882",
+   "en": "Suleiman the Magnificent",
+   "he": "",
+   "desc": "Book by Harold Lamb",
+   "types": [
+    "literary work"
+   ],
+   "born": null,
+   "died": null,
+   "start": null,
+   "end": null,
+   "sitelinks": 0,
+   "name_match": true,
+   "type_ok": false
+  },
+  {
+   "qid": "Q135437612",
+   "en": "Suleiman the Magnificent's Letter to the king of France 1526",
+   "he": "",
+   "desc": "",
+   "types": [
+    "letter"
+   ],
+   "born": null,
+   "died": null,
+   "start": null,
+   "end": null,
+   "sitelinks": 2,
+   "name_match": false,
+   "type_ok": false
+  },
+  {
+   "qid": "Q136749558",
+   "en": "Suleiman the Magnificent's Letter to Shah Tahmasp I 1554",
+   "he": "",
+   "desc": "",
+   "types": [
+    "letter"
+   ],
+   "born": null,
+   "died": null,
+   "start": null,
+   "end": null,
+   "sitelinks": 1,
+   "name_match": false,
+   "type_ok": false
+  },
+  {
+   "qid": "Q137478633",
+   "en": "Suleiman the Magnificent's Letter to Emir of Mecca on the occasion of his accession to the throne in 1520",
+   "he": "",
+   "desc": "",
+   "types": [
+    "letter"
+   ],
+   "born": null,
+   "died": null,
+   "start": null,
+   "end": null,
+   "sitelinks": 1,
+   "name_match": false,
+   "type_ok": false
+  },
+  {
+   "qid": "Q136827891",
+   "en": "Suleiman the Magnificent's Letter to Shah Tahmasp I 1555",
+   "he": "",
+   "desc": "",
+   "types": [
+    "letter"
+   ],
+   "born": null,
+   "died": null,
+   "start": null,
+   "end": null,
+   "sitelinks": 1,
+   "name_match": false,
+   "type_ok": false
+  }
+ ],
+ "ppl:ezekiel": [
+  {
+   "qid": "Q19271130",
+   "en": "Ezekiel",
+   "he": "יחזקאל",
+   "desc": "male given name",
+   "types": [
+    "male given name"
+   ],
+   "born": null,
+   "died": null,
+   "start": null,
+   "end": null,
+   "sitelinks": 1,
+   "name_match": true,
+   "type_ok": false
+  },
+  {
+   "qid": "Q37557845",
+   "en": "Ezekiel",
+   "he": "יחזקאל",
+   "desc": "family name",
+   "types": [
+    "family name"
+   ],
+   "born": null,
+   "died": null,
+   "start": null,
+   "end": null,
+   "sitelinks": 3,
+   "name_match": true,
+   "type_ok": false
+  },
+  {
+   "qid": "Q178390",
+   "en": "Ezekiel",
+   "he": "ספר יחזקאל",
+   "desc": "book of the Hebrew Bible",
+   "types": [
+    "religious text",
+    "book of the Bible"
+   ],
+   "born": null,
+   "died": null,
+   "start": null,
+   "end": null,
+   "sitelinks": 102,
+   "name_match": true,
+   "type_ok": false
+  },
+  {
+   "qid": "Q194064",
+   "en": "Ezekiel",
+   "he": "יחזקאל",
+   "desc": "biblical prophet and main figure of the Book of Ezekiel",
+   "types": [
+    "human biblical figure"
+   ],
+   "born": -620,
+   "died": -570,
+   "start": null,
+   "end": null,
+   "sitelinks": 64,
+   "name_match": true,
+   "type_ok": false
+  },
+  {
+   "qid": "Q115091604",
+   "en": "Ezékiel",
+   "he": "",
+   "desc": "male given name",
+   "types": [
+    "male given name"
+   ],
+   "born": null,
+   "died": null,
+   "start": null,
+   "end": null,
+   "sitelinks": 1,
+   "name_match": false,
+   "type_ok": false
+  },
+  {
+   "qid": "Q113386173",
+   "en": "Ezekiel Nathaniel",
+   "he": "",
+   "desc": "Nigerian athlete",
+   "types": [
+    "human"
+   ],
+   "born": 2003,
+   "died": null,
+   "start": null,
+   "end": null,
+   "sitelinks": 10,
+   "name_match": true,
+   "type_ok": false
+  }
+ ],
+ "ppl:isaiah": [
+  {
+   "qid": "Q920209",
+   "en": "",
+   "he": "ישעיהו",
+   "desc": "male given name",
+   "types": [
+    "male given name"
+   ],
+   "born": null,
+   "died": null,
+   "start": null,
+   "end": null,
+   "sitelinks": 5,
+   "name_match": false,
+   "type_ok": false
+  },
+  {
+   "qid": "Q28452819",
+   "en": "Isaiah",
+   "he": "",
+   "desc": "2016 studio album by Isaiah Firebrace",
+   "types": [
+    "album"
+   ],
+   "born": null,
+   "died": null,
+   "start": null,
+   "end": null,
+   "sitelinks": 1,
+   "name_match": true,
+   "type_ok": false
+  },
+  {
+   "qid": "Q131458",
+   "en": "Isaiah",
+   "he": "ספר ישעיהו",
+   "desc": "book of the Bible",
+   "types": [
+    "religious text",
+    "book of the Bible"
+   ],
+   "born": null,
+   "died": null,
+   "start": null,
+   "end": null,
+   "sitelinks": 107,
+   "name_match": true,
+   "type_ok": false
+  },
+  {
+   "qid": "Q188794",
+   "en": "Isaiah",
+   "he": "ישעיהו",
+   "desc": "biblical character",
+   "types": [
+    "human biblical figure"
+   ],
+   "born": -765,
+   "died": -685,
+   "start": null,
+   "end": null,
+   "sitelinks": 81,
+   "name_match": true,
+   "type_ok": false
+  },
+  {
+   "qid": "Q205162",
+   "en": "Isaiah Berlin",
+   "he": "ישעיה ברלין",
+   "desc": "Russo-British-Latvian Jewish social and political theorist, philosopher and historian of ideas (1909–1997)",
+   "types": [
+    "human"
+   ],
+   "born": 1909,
+   "died": 1997,
+   "start": null,
+   "end": null,
+   "sitelinks": 80,
+   "name_match": false,
+   "type_ok": false
+  },
+  {
+   "qid": "Q40048",
+   "en": "Isaiah Washington",
+   "he": "איזאיה וושינגטון",
+   "desc": "American actor (born 1963)",
+   "types": [
+    "human"
+   ],
+   "born": 1963,
+   "died": null,
+   "start": null,
+   "end": null,
+   "sitelinks": 35,
+   "name_match": false,
+   "type_ok": false
+  }
+ ],
+ "ppl:m-hennem": [],
+ "ppl:rabbi-meir": [
+  {
+   "qid": "Q1621623",
+   "en": "Rabbi Meir",
+   "he": "רבי מאיר",
+   "desc": "2nd century Jewish sage",
+   "types": [
+    "human"
+   ],
+   "born": 101,
+   "died": 200,
+   "start": null,
+   "end": null,
+   "sitelinks": 14,
+   "name_match": true,
+   "type_ok": false
+  },
+  {
+   "qid": "Q72163",
+   "en": "Meir ben Baruch",
+   "he": "מהר\"ם מרוטנבורג",
+   "desc": "German rabbi and poet (c.1215–1293)",
+   "types": [
+    "human"
+   ],
+   "born": 1215,
+   "died": 1293,
+   "start": null,
+   "end": null,
+   "sitelinks": 11,
+   "name_match": false,
+   "type_ok": false
+  },
+  {
+   "qid": "Q1918196",
+   "en": "Meir Auerbach",
+   "he": "מאיר אוירבך",
+   "desc": "President:Jewish court/Koło/author of \"Imrei Bina\"",
+   "types": [
+    "human"
+   ],
+   "born": 1815,
+   "died": 1878,
+   "start": null,
+   "end": null,
+   "sitelinks": 6,
+   "name_match": false,
+   "type_ok": true
+  },
+  {
+   "qid": "Q3304735",
+   "en": "Meir Shlomo Yanovsky",
+   "he": "מאיר שלמה ינובסקי",
+   "desc": "Rabbi (1850–1933)",
+   "types": [
+    "human"
+   ],
+   "born": 1850,
+   "died": 1933,
+   "start": null,
+   "end": null,
+   "sitelinks": 4,
+   "name_match": false,
+   "type_ok": true
+  },
+  {
+   "qid": "Q2910090",
+   "en": "Meir Simcha of Dvinsk",
+   "he": "מאיר שמחה הכהן",
+   "desc": "Lithuanian rabbi (1843-1926)",
+   "types": [
+    "human"
+   ],
+   "born": 1843,
+   "died": 1926,
+   "start": null,
+   "end": null,
+   "sitelinks": 8,
+   "name_match": false,
+   "type_ok": true
+  },
+  {
+   "qid": "Q12408755",
+   "en": "Meir Chadash",
+   "he": "מאיר חדש",
+   "desc": "Mashgiach of the Hebron Yeshiva and a leading mussar disseminator in the 20th century",
+   "types": [
+    "human"
+   ],
+   "born": 1898,
+   "died": 1989,
+   "start": null,
+   "end": null,
+   "sitelinks": 3,
+   "name_match": false,
+   "type_ok": true
+  },
+  {
+   "qid": "Q3307786",
+   "en": "Rabbi Meir Baal Haness",
+   "he": "רבי מאיר בעל הנס",
+   "desc": "",
+   "types": [
+    "human"
+   ],
+   "born": null,
+   "died": null,
+   "start": null,
+   "end": null,
+   "sitelinks": 3,
+   "name_match": false,
+   "type_ok": true
+  }
+ ],
+ "ppl:moses-hess": [
+  {
+   "qid": "Q213565",
+   "en": "Moses Hess",
+   "he": "משה הס",
+   "desc": "German philosopher (1812–1875)",
+   "types": [
+    "human"
+   ],
+   "born": 1812,
+   "died": 1875,
+   "start": null,
+   "end": null,
+   "sitelinks": 43,
+   "name_match": true,
+   "type_ok": true
+  },
+  {
+   "qid": "Q104702271",
+   "en": "Moses Hess",
+   "he": "",
+   "desc": "Holocaust victim (born 1875)",
+   "types": [
+    "human"
+   ],
+   "born": 1875,
+   "died": 1942,
+   "start": null,
+   "end": null,
+   "sitelinks": 0,
+   "name_match": true,
+   "type_ok": true
+  },
+  {
+   "qid": "Q139775362",
+   "en": "Moses Hess. Geschichte seines Lebens",
+   "he": "",
+   "desc": "",
+   "types": [
+    "monograph"
+   ],
+   "born": null,
+   "died": null,
+   "start": null,
+   "end": null,
+   "sitelinks": 0,
+   "name_match": false,
+   "type_ok": false
+  },
+  {
+   "qid": "Q115934112",
+   "en": "Moses-Heß-Straße",
+   "he": "",
+   "desc": "street in district Stammheim, Cologne, NRW, Germany",
+   "types": [
+    "street"
+   ],
+   "born": null,
+   "died": null,
+   "start": null,
+   "end": null,
+   "sitelinks": 1,
+   "name_match": false,
+   "type_ok": false
+  },
+  {
+   "qid": "Q58356084",
+   "en": "",
+   "he": "",
+   "desc": "",
+   "types": [],
+   "born": null,
+   "died": null,
+   "start": null,
+   "end": null,
+   "sitelinks": 0,
+   "name_match": false,
+   "type_ok": false
+  },
+  {
+   "qid": "Q11344810",
+   "en": "",
+   "he": "",
+   "desc": "",
+   "types": [],
+   "born": null,
+   "died": null,
+   "start": null,
+   "end": null,
+   "sitelinks": 1,
+   "name_match": false,
+   "type_ok": false
+  }
+ ],
+ "ppl:professor-hessel-coffee": [],
+ "ppl:alexander-i-of-yugoslavia": [
+  {
+   "qid": "Q207384",
+   "en": "Alexander I of Yugoslavia",
+   "he": "אלכסנדר הראשון",
+   "desc": "Prince regent of Kingdom of Serbia and later King of Yugoslavia 1921–34",
+   "types": [
+    "human"
+   ],
+   "born": 1888,
+   "died": 1934,
+   "start": null,
+   "end": null,
+   "sitelinks": 59,
+   "name_match": true,
+   "type_ok": true
+  },
+  {
+   "qid": "Q141357587",
+   "en": "",
+   "he": "",
+   "desc": "",
+   "types": [],
+   "born": null,
+   "died": null,
+   "start": null,
+   "end": null,
+   "sitelinks": 0,
+   "name_match": false,
+   "type_ok": false
+  }
+ ],
+ "ppl:gershon-sirota": [
+  {
+   "qid": "Q2915432",
+   "en": "Gershon Sirota",
+   "he": "גרשון סירוטה",
+   "desc": "Polish hazzan (1874–1943)",
+   "types": [
+    "human"
+   ],
+   "born": 1874,
+   "died": 1943,
+   "start": null,
+   "end": null,
+   "sitelinks": 9,
+   "name_match": true,
+   "type_ok": true
+  }
+ ],
+ "ppl:yerucham-hakatan-pseudonym": [
+  {
+   "qid": "Q20606535",
+   "en": "Yeruhem Blindman",
+   "he": "ירוחם בלינדמן",
+   "desc": "hazzan",
+   "types": [
+    "human"
+   ],
+   "born": 1798,
+   "died": 1891,
+   "start": null,
+   "end": null,
+   "sitelinks": 3,
+   "name_match": false,
+   "type_ok": true
+  }
+ ],
+ "ppl:ernst-haeckel": [
+  {
+   "qid": "Q48246",
+   "en": "Ernst Haeckel",
+   "he": "ארנסט הקל",
+   "desc": "German zoologist (1834-1919)",
+   "types": [
+    "human"
+   ],
+   "born": 1834,
+   "died": 1919,
+   "start": null,
+   "end": null,
+   "sitelinks": 106,
+   "name_match": true,
+   "type_ok": true
+  },
+  {
+   "qid": "Q75135701",
+   "en": "Ernst Häckel",
+   "he": "ארנסט הקל",
+   "desc": "German officer (1890-1967)",
+   "types": [
+    "human"
+   ],
+   "born": 1890,
+   "died": 1967,
+   "start": null,
+   "end": null,
+   "sitelinks": 4,
+   "name_match": true,
+   "type_ok": true
+  },
+  {
+   "qid": "Q1358451",
+   "en": "Ernst Haeckel",
+   "he": "",
+   "desc": "Wikimedia disambiguation page",
+   "types": [
+    "Wikimedia human name disambiguation page"
+   ],
+   "born": null,
+   "died": null,
+   "start": null,
+   "end": null,
+   "sitelinks": 2,
+   "name_match": true,
+   "type_ok": false
+  },
+  {
+   "qid": "Q115431125",
+   "en": "Ernst-Haeckel Award",
+   "he": "",
+   "desc": "",
+   "types": [
+    "award"
+   ],
+   "born": null,
+   "died": null,
+   "start": null,
+   "end": null,
+   "sitelinks": 0,
+   "name_match": false,
+   "type_ok": false
+  },
+  {
+   "qid": "Q75267831",
+   "en": "Ernst-Haeckel-Haus",
+   "he": "",
+   "desc": "museum and archive",
+   "types": [
+    "museum",
+    "archives"
+   ],
+   "born": null,
+   "died": null,
+   "start": null,
+   "end": null,
+   "sitelinks": 0,
+   "name_match": false,
+   "type_ok": false
+  },
+  {
+   "qid": "Q100551109",
+   "en": "Ernst-Haeckel-Platz",
+   "he": "",
+   "desc": "street in Jena, Thuringia, Germany",
+   "types": [
+    "street"
+   ],
+   "born": null,
+   "died": null,
+   "start": null,
+   "end": null,
+   "sitelinks": 1,
+   "name_match": false,
+   "type_ok": false
+  }
+ ],
+ "ppl:david-reubeni": [
+  {
+   "qid": "Q722259",
+   "en": "David Reubeni",
+   "he": "דוד הראובני",
+   "desc": "Jewish mystic-adventurer",
+   "types": [
+    "human"
+   ],
+   "born": 1485,
+   "died": 1538,
+   "start": null,
+   "end": null,
+   "sitelinks": 8,
+   "name_match": true,
+   "type_ok": false
+  },
+  {
+   "qid": "Q3409273",
+   "en": "Jewish Messiah claimants",
+   "he": "משיח שקר יהודיים",
+   "desc": "List article",
+   "types": [
+    "Wikimedia list article"
+   ],
+   "born": null,
+   "died": null,
+   "start": null,
+   "end": null,
+   "sitelinks": 0,
+   "name_match": false,
+   "type_ok": false
+  },
+  {
+   "qid": "Q139708667",
+   "en": "",
+   "he": "",
+   "desc": "",
+   "types": [],
+   "born": null,
+   "died": null,
+   "start": null,
+   "end": null,
+   "sitelinks": 0,
+   "name_match": false,
+   "type_ok": false
+  },
+  {
+   "qid": "Q139705773",
+   "en": "",
+   "he": "",
+   "desc": "",
+   "types": [],
+   "born": null,
+   "died": null,
+   "start": null,
+   "end": null,
+   "sitelinks": 0,
+   "name_match": false,
+   "type_ok": false
+  },
+  {
+   "qid": "Q126542332",
+   "en": "",
+   "he": "",
+   "desc": "",
+   "types": [],
+   "born": null,
+   "died": null,
+   "start": null,
+   "end": null,
+   "sitelinks": 0,
+   "name_match": false,
+   "type_ok": false
+  }
+ ],
+ "ppl:wilhelm-i": [
+  {
+   "qid": "Q150652",
+   "en": "Wilhelm I",
+   "he": "וילהלם הראשון, קיסר גרמניה",
+   "desc": "19th-century German Emperor and King of Prussia (1797–1888)",
+   "types": [
+    "human"
+   ],
+   "born": 1797,
+   "died": 1888,
+   "start": null,
+   "end": null,
+   "sitelinks": 92,
+   "name_match": true,
+   "type_ok": true
+  },
+  {
+   "qid": "Q64742",
+   "en": "William I",
+   "he": "",
+   "desc": "Margrave of Meissen",
+   "types": [
+    "human"
+   ],
+   "born": 1343,
+   "died": 1407,
+   "start": null,
+   "end": null,
+   "sitelinks": 17,
+   "name_match": true,
+   "type_ok": false
+  },
+  {
+   "qid": "Q1281013",
+   "en": "Wilhelm I",
+   "he": "",
+   "desc": "Rhenish noble",
+   "types": [
+    "human"
+   ],
+   "born": 1270,
+   "died": 1331,
+   "start": null,
+   "end": null,
+   "sitelinks": 3,
+   "name_match": true,
+   "type_ok": false
+  },
+  {
+   "qid": "Q506216",
+   "en": "William I, Elector of Hesse",
+   "he": "וילהלם הראשון, הנסיך הבוחר מהסן",
+   "desc": "Landgrave of Hesse-Kassel 1785 – 1821",
+   "types": [
+    "human"
+   ],
+   "born": 1743,
+   "died": 1821,
+   "start": null,
+   "end": null,
+   "sitelinks": 29,
+   "name_match": false,
+   "type_ok": false
+  },
+  {
+   "qid": "Q2677",
+   "en": "Wilhelm II",
+   "he": "וילהלם השני, קיסר גרמניה",
+   "desc": "as King of Prussia last German Emperor from 1888 to 1918 (1859–1941)",
+   "types": [
+    "human"
+   ],
+   "born": 1859,
+   "died": 1941,
+   "start": null,
+   "end": null,
+   "sitelinks": 130,
+   "name_match": false,
+   "type_ok": true
+  },
+  {
+   "qid": "Q77244",
+   "en": "William I, Duke of Bavaria",
+   "he": "וילהלם הראשון, דוכס בוואריה",
+   "desc": "second son of Emperor Louis IV and Margaret II of Hainaut",
+   "types": [
+    "human"
+   ],
+   "born": 1330,
+   "died": 1389,
+   "start": null,
+   "end": null,
+   "sitelinks": 25,
+   "name_match": false,
+   "type_ok": false
+  }
+ ],
+ "ppl:nicholas-i-of-russia": [
+  {
+   "qid": "Q130734",
+   "en": "Nicholas I of Russia",
+   "he": "ניקולאי הראשון, קיסר רוסיה",
+   "desc": "The 11th Emperor of Russia, 1825–1855 (lived 1796-1855)",
+   "types": [
+    "human"
+   ],
+   "born": 1796,
+   "died": 1855,
+   "start": null,
+   "end": null,
+   "sitelinks": 106,
+   "name_match": true,
+   "type_ok": true
+  },
+  {
+   "qid": "Q137908730",
+   "en": "Nicholas I of Russia",
+   "he": "",
+   "desc": "1849 portrait painting by Horace Vernet",
+   "types": [
+    "painting"
+   ],
+   "born": null,
+   "died": null,
+   "start": 1849,
+   "end": null,
+   "sitelinks": 0,
+   "name_match": true,
+   "type_ok": false
+  }
+ ],
+ "ppl:otto-warburg-botanist": [
+  {
+   "qid": "Q62822",
+   "en": "Otto Warburg",
+   "he": "אוטו ורבורג",
+   "desc": "German botanist (1859-1938)",
+   "types": [
+    "human"
+   ],
+   "born": 1859,
+   "died": 1938,
+   "start": null,
+   "end": null,
+   "sitelinks": 24,
+   "name_match": false,
+   "type_ok": true
+  }
+ ],
+ "grp:rothschild-family": [
+  {
+   "qid": "Q159386",
+   "en": "Rothschild family",
+   "he": "משפחת רוטשילד",
+   "desc": "family descending from Mayer Amschel Rothschild",
+   "types": [
+    "family",
+    "noble family",
+    "Jewish family"
+   ],
+   "born": null,
+   "died": null,
+   "start": null,
+   "end": null,
+   "sitelinks": 65,
+   "name_match": true,
+   "type_ok": true
+  },
+  {
+   "qid": "Q63171071",
+   "en": "Rothschild family steps in to rescue Beit Hanassi",
+   "he": "",
+   "desc": "",
+   "types": [
+    "article"
+   ],
+   "born": null,
+   "died": null,
+   "start": null,
+   "end": null,
+   "sitelinks": 0,
+   "name_match": false,
+   "type_ok": true
+  },
+  {
+   "qid": "Q130377193",
+   "en": "Rothschild family residences",
+   "he": "",
+   "desc": "Places occupied by members of the Rothschild family",
+   "types": [],
+   "born": null,
+   "died": null,
+   "start": null,
+   "end": null,
+   "sitelinks": 1,
+   "name_match": false,
+   "type_ok": true
+  },
+  {
+   "qid": "Q96991612",
+   "en": "Rothschild Family Treasures Find a Resting Place in Boston",
+   "he": "",
+   "desc": "News article, NYT",
+   "types": [
+    "news article"
+   ],
+   "born": null,
+   "died": null,
+   "start": null,
+   "end": null,
+   "sitelinks": 0,
+   "name_match": false,
+   "type_ok": true
+  }
+ ],
+ "ppl:isidore-harris": [],
+ "ppl:arkady-harting": [
+  {
+   "qid": "Q4133950",
+   "en": "Arkady Harting",
+   "he": "",
+   "desc": "Russian Empire spy",
+   "types": [
+    "human"
+   ],
+   "born": 1861,
+   "died": null,
+   "start": null,
+   "end": null,
+   "sitelinks": 5,
+   "name_match": true,
+   "type_ok": true
+  }
+ ],
+ "ppl:boris-hertz": [],
+ "ppl:dr-hertz-warsaw": [],
+ "ppl:joseph-h-hertz": [
+  {
+   "qid": "Q549535",
+   "en": "Joseph Hertz",
+   "he": "יוסף צבי הרץ",
+   "desc": "British rabbi and biblical scholar, Chief Rabbi of the United Kingdom (1872-1946)",
+   "types": [
+    "human"
+   ],
+   "born": 1872,
+   "died": 1946,
+   "start": null,
+   "end": null,
+   "sitelinks": 11,
+   "name_match": false,
+   "type_ok": true
+  },
+  {
+   "qid": "Q25999307",
+   "en": "Joseph Herz",
+   "he": "יוסף הרץ",
+   "desc": "",
+   "types": [
+    "human"
+   ],
+   "born": 1776,
+   "died": 1828,
+   "start": null,
+   "end": null,
+   "sitelinks": 1,
+   "name_match": false,
+   "type_ok": false
+  }
+ ],
+ "ppl:jacob-hertz-lodz": [
+  {
+   "qid": "Q94857506",
+   "en": "Jacob Hertz",
+   "he": "",
+   "desc": "",
+   "types": [
+    "human"
+   ],
+   "born": 1752,
+   "died": 1833,
+   "start": null,
+   "end": null,
+   "sitelinks": 0,
+   "name_match": true,
+   "type_ok": false
+  },
+  {
+   "qid": "Q98618216",
+   "en": "Jacob Hertz Martinsen",
+   "he": "",
+   "desc": "researcher",
+   "types": [
+    "human"
+   ],
+   "born": null,
+   "died": null,
+   "start": null,
+   "end": null,
+   "sitelinks": 0,
+   "name_match": false,
+   "type_ok": true
+  },
+  {
+   "qid": "Q142335",
+   "en": "",
+   "he": "",
+   "desc": "American priest",
+   "types": [
+    "human"
+   ],
+   "born": 1703,
+   "died": 1786,
+   "start": null,
+   "end": null,
+   "sitelinks": 2,
+   "name_match": false,
+   "type_ok": false
+  },
+  {
+   "qid": "Q473756",
+   "en": "Jacob Emden",
+   "he": "יעקב עמדין",
+   "desc": "German rabbi and talmudist (1697–1776)",
+   "types": [
+    "human"
+   ],
+   "born": 1697,
+   "died": 1776,
+   "start": null,
+   "end": null,
+   "sitelinks": 14,
+   "name_match": false,
+   "type_ok": false
+  },
+  {
+   "qid": "Q55848354",
+   "en": "Jacob Herz Beer",
+   "he": "יעקב הרץ בר",
+   "desc": "(1769-1825)",
+   "types": [
+    "human"
+   ],
+   "born": 1769,
+   "died": 1825,
+   "start": null,
+   "end": null,
+   "sitelinks": 1,
+   "name_match": false,
+   "type_ok": false
+  }
+ ],
+ "ppl:julie-herzl": [
+  {
+   "qid": "Q24259302",
+   "en": "Julie Naschauer",
+   "he": "",
+   "desc": "",
+   "types": [
+    "human"
+   ],
+   "born": 1868,
+   "died": 1907,
+   "start": null,
+   "end": null,
+   "sitelinks": 2,
+   "name_match": true,
+   "type_ok": true
+  }
+ ],
+ "ppl:jeanette-herzl": [
+  {
+   "qid": "Q98639307",
+   "en": "Jeanette Herzl",
+   "he": "",
+   "desc": "",
+   "types": [
+    "human"
+   ],
+   "born": 1836,
+   "died": 1911,
+   "start": null,
+   "end": null,
+   "sitelinks": 1,
+   "name_match": true,
+   "type_ok": true
+  }
+ ],
+ "ppl:hans-herzl": [
+  {
+   "qid": "Q109728726",
+   "en": "Hans Herzl",
+   "he": "הנס הרצל",
+   "desc": "",
+   "types": [
+    "human"
+   ],
+   "born": 1891,
+   "died": 1930,
+   "start": null,
+   "end": null,
+   "sitelinks": 0,
+   "name_match": true,
+   "type_ok": true
+  }
+ ],
+ "ppl:theodor-herzl": [
+  {
+   "qid": "Q44003",
+   "en": "Theodor Herzl",
+   "he": "בנימין זאב הרצל",
+   "desc": "Austro-Hungarian journalist, writer, and father of modern political Zionism (1860–1904)",
+   "types": [
+    "human"
+   ],
+   "born": 1860,
+   "died": 1904,
+   "start": null,
+   "end": null,
+   "sitelinks": 104,
+   "name_match": true,
+   "type_ok": true
+  },
+  {
+   "qid": "Q2417692",
+   "en": "Theodor Hartwig",
+   "he": "",
+   "desc": "Austrian author (1872–1958)",
+   "types": [
+    "human"
+   ],
+   "born": 1872,
+   "died": 1958,
+   "start": null,
+   "end": null,
+   "sitelinks": 2,
+   "name_match": true,
+   "type_ok": true
+  },
+  {
+   "qid": "Q15254432",
+   "en": "Theodor Herzl",
+   "he": "",
+   "desc": "1921 film by Otto Kreisler",
+   "types": [
+    "film"
+   ],
+   "born": null,
+   "died": null,
+   "start": null,
+   "end": null,
+   "sitelinks": 4,
+   "name_match": true,
+   "type_ok": false
+  },
+  {
+   "qid": "Q7781585",
+   "en": "Theodor Gaster",
+   "he": "תאודור הרצל גאסטר",
+   "desc": "American biblical scholar (1906–1992)",
+   "types": [
+    "human"
+   ],
+   "born": 1906,
+   "died": 1992,
+   "start": null,
+   "end": null,
+   "sitelinks": 7,
+   "name_match": false,
+   "type_ok": false
+  },
+  {
+   "qid": "Q56696312",
+   "en": "Theodor Herzl Meeting with the German Emperor",
+   "he": "פגישת הרצל עם קיסר גרמניה",
+   "desc": "sculpture by Motti Mizrachi",
+   "types": [
+    "sculpture"
+   ],
+   "born": null,
+   "died": null,
+   "start": 2012,
+   "end": null,
+   "sitelinks": 0,
+   "name_match": false,
+   "type_ok": false
+  },
+  {
+   "qid": "Q30526689",
+   "en": "Theodor Herzl : a new reading",
+   "he": "הרצל - קריאה חדשה",
+   "desc": "2008 book",
+   "types": [
+    "literary work"
+   ],
+   "born": null,
+   "died": null,
+   "start": null,
+   "end": null,
+   "sitelinks": 2,
+   "name_match": false,
+   "type_ok": false
+  }
+ ],
+ "ppl:pauline-herzl": [
+  {
+   "qid": "Q125218182",
+   "en": "Pauline Herzl",
+   "he": "",
+   "desc": "",
+   "types": [
+    "human"
+   ],
+   "born": 1859,
+   "died": 1878,
+   "start": null,
+   "end": null,
+   "sitelinks": 0,
+   "name_match": true,
+   "type_ok": true
+  }
+ ],
+ "ppl:trude-herzl": [
+  {
+   "qid": "Q105454559",
+   "en": "Margarethe Neumann",
+   "he": "",
+   "desc": "Holocaust victim (born 1879)",
+   "types": [
+    "human"
+   ],
+   "born": 1879,
+   "died": 1944,
+   "start": null,
+   "end": null,
+   "sitelinks": 0,
+   "name_match": true,
+   "type_ok": true
+  },
+  {
+   "qid": "Q95746907",
+   "en": "Margarethe Neumann",
+   "he": "",
+   "desc": "",
+   "types": [
+    "human"
+   ],
+   "born": null,
+   "died": null,
+   "start": null,
+   "end": null,
+   "sitelinks": 0,
+   "name_match": true,
+   "type_ok": true
+  }
+ ],
+ "ppl:jacob-naschauer": [],
+ "ppl:k-i-hertzman": [],
+ "ppl:abraham-harkavy": [
+  {
+   "qid": "Q330063",
+   "en": "Abraham Harkavy",
+   "he": "אברהם אליהו הרכבי",
+   "desc": "Russian historian (1835–1919)",
+   "types": [
+    "human"
+   ],
+   "born": 1835,
+   "died": 1919,
+   "start": null,
+   "end": null,
+   "sitelinks": 15,
+   "name_match": true,
+   "type_ok": true
+  }
+ ],
+ "ppl:edward-vii": [
+  {
+   "qid": "Q20875",
+   "en": "Edward VII",
+   "he": "אדוארד השביעי",
+   "desc": "King of the United Kingdom from 1901 to 1910",
+   "types": [
+    "human"
+   ],
+   "born": 1841,
+   "died": 1910,
+   "start": null,
+   "end": null,
+   "sitelinks": 108,
+   "name_match": true,
+   "type_ok": true
+  },
+  {
+   "qid": "Q590227",
+   "en": "Edward VIII",
+   "he": "אדוארד השמיני, מלך הממלכה המאוחדת",
+   "desc": "King of the United Kingdom in 1936",
+   "types": [
+    "human"
+   ],
+   "born": 1894,
+   "died": 1972,
+   "start": null,
+   "end": null,
+   "sitelinks": 109,
+   "name_match": false,
+   "type_ok": true
+  },
+  {
+   "qid": "Q19092469",
+   "en": "Edward VII (DNB12)",
+   "he": "",
+   "desc": "entry in Dictionary of National Biography",
+   "types": [
+    "biographical article"
+   ],
+   "born": null,
+   "died": null,
+   "start": null,
+   "end": null,
+   "sitelinks": 1,
+   "name_match": false,
+   "type_ok": false
+  },
+  {
+   "qid": "Q41776677",
+   "en": "Edward VII",
+   "he": "",
+   "desc": "apple cultivar",
+   "types": [
+    "apple cultivar"
+   ],
+   "born": null,
+   "died": null,
+   "start": null,
+   "end": null,
+   "sitelinks": 2,
+   "name_match": true,
+   "type_ok": false
+  },
+  {
+   "qid": "Q103776846",
+   "en": "Edward Vii",
+   "he": "",
+   "desc": "shipwreck off the Scottish coast",
+   "types": [
+    "ship",
+    "shipwreck"
+   ],
+   "born": null,
+   "died": null,
+   "start": null,
+   "end": null,
+   "sitelinks": 0,
+   "name_match": true,
+   "type_ok": false
+  },
+  {
+   "qid": "Q139504141",
+   "en": "Edward VII",
+   "he": "",
+   "desc": "pub in Guilden Morden, South Cambridgeshire, England",
+   "types": [
+    "pub"
+   ],
+   "born": null,
+   "died": null,
+   "start": null,
+   "end": null,
+   "sitelinks": 1,
+   "name_match": true,
+   "type_ok": false
+  }
+ ],
+ "ppl:judah-leib-gordon": [
+  {
+   "qid": "Q1376036",
+   "en": "Judah Leib Gordon",
+   "he": "יהודה לייב גורדון",
+   "desc": "Lithuanian poet (1830–1892)",
+   "types": [
+    "human"
+   ],
+   "born": 1830,
+   "died": 1892,
+   "start": null,
+   "end": null,
+   "sitelinks": 14,
+   "name_match": true,
+   "type_ok": true
+  },
+  {
+   "qid": "Q52427345",
+   "en": "",
+   "he": "",
+   "desc": "",
+   "types": [],
+   "born": null,
+   "died": null,
+   "start": null,
+   "end": null,
+   "sitelinks": 0,
+   "name_match": false,
+   "type_ok": false
+  }
+ ],
+ "ppl:abdul-hamid-ii": [
+  {
+   "qid": "Q134817",
+   "en": "Abdul Hamid II",
+   "he": "עבדול חמיד השני",
+   "desc": "34th Sultan of the Ottoman Empire (1876–1909)",
+   "types": [
+    "human"
+   ],
+   "born": 1842,
+   "died": 1918,
+   "start": null,
+   "end": null,
+   "sitelinks": 104,
+   "name_match": true,
+   "type_ok": true
+  },
+  {
+   "qid": "Q1573366",
+   "en": "Abdul Hamid II",
+   "he": "",
+   "desc": "Pakistani field hockey player (born 1942)",
+   "types": [
+    "human"
+   ],
+   "born": 1942,
+   "died": null,
+   "start": null,
+   "end": null,
+   "sitelinks": 6,
+   "name_match": true,
+   "type_ok": false
+  },
+  {
+   "qid": "Q111978995",
+   "en": "Haydarpaşa Breakwater",
+   "he": "",
+   "desc": "breakwater in Haydarpaşa, İstanbul",
+   "types": [
+    "obelisk",
+    "breakwater",
+    "monument"
+   ],
+   "born": null,
+   "died": null,
+   "start": 1902,
+   "end": null,
+   "sitelinks": 4,
+   "name_match": false,
+   "type_ok": false
+  },
+  {
+   "qid": "Q115998946",
+   "en": "Abdul-Hamid II., Sultan of Turkey",
+   "he": "",
+   "desc": "entry in Men of the Time, eleventh edition",
+   "types": [
+    "biographical article"
+   ],
+   "born": null,
+   "died": null,
+   "start": null,
+   "end": null,
+   "sitelinks": 1,
+   "name_match": false,
+   "type_ok": false
+  }
+ ],
+ "ppl:alexander-ii-of-russia": [
+  {
+   "qid": "Q83171",
+   "en": "Alexander II of Russia",
+   "he": "אלכסנדר השני",
+   "desc": "The 12th Emperor of Russia (1855–1881)",
+   "types": [
+    "human"
+   ],
+   "born": 1818,
+   "died": 1881,
+   "start": null,
+   "end": null,
+   "sitelinks": 106,
+   "name_match": true,
+   "type_ok": true
+  },
+  {
+   "qid": "Q106465718",
+   "en": "La civilisation Russe",
+   "he": "",
+   "desc": "Vanity Fair caricature of Alexander II of Russia by Coïdé",
+   "types": [
+    "print",
+    "work with multiple executions"
+   ],
+   "born": null,
+   "died": null,
+   "start": null,
+   "end": null,
+   "sitelinks": 0,
+   "name_match": true,
+   "type_ok": false
+  },
+  {
+   "qid": "Q124651988",
+   "en": "Alexander II of Russia",
+   "he": "",
+   "desc": "painting by Konstantin Makovsky",
+   "types": [
+    "painting"
+   ],
+   "born": null,
+   "died": null,
+   "start": 1881,
+   "end": null,
+   "sitelinks": 0,
+   "name_match": true,
+   "type_ok": false
+  },
+  {
+   "qid": "Q10858948",
+   "en": "assassination of Alexander II of Russia",
+   "he": "",
+   "desc": "Regicide",
+   "types": [
+    "political murder",
+    "regicide",
+    "bomb attack"
+   ],
+   "born": null,
+   "died": null,
+   "start": 1881,
+   "end": null,
+   "sitelinks": 20,
+   "name_match": false,
+   "type_ok": false
+  },
+  {
+   "qid": "Q124630480",
+   "en": "Alexander II of Russia (1818-1881)",
+   "he": "",
+   "desc": "painting by Nikolay Lavrov",
+   "types": [
+    "painting"
+   ],
+   "born": null,
+   "died": null,
+   "start": 1860,
+   "end": null,
+   "sitelinks": 0,
+   "name_match": false,
+   "type_ok": false
+  }
+ ],
+ "ppl:nicholas-ii-of-russia": [
+  {
+   "qid": "Q40787",
+   "en": "Nicholas II of Russia",
+   "he": "ניקולאי השני",
+   "desc": "14th and last Emperor of Russia (1894–1917)",
+   "types": [
+    "human"
+   ],
+   "born": 1868,
+   "died": 1918,
+   "start": null,
+   "end": null,
+   "sitelinks": 137,
+   "name_match": true,
+   "type_ok": true
+  },
+  {
+   "qid": "Q118497628",
+   "en": "Nicholas II of Russia",
+   "he": "",
+   "desc": "1900 portrait painting by Valentin Serov, in the Tretyakov Gallery",
+   "types": [
+    "painting"
+   ],
+   "born": null,
+   "died": null,
+   "start": 1900,
+   "end": null,
+   "sitelinks": 1,
+   "name_match": true,
+   "type_ok": false
+  },
+  {
+   "qid": "Q140059032",
+   "en": "Nicholas II of Russia",
+   "he": "",
+   "desc": "1905 portrait painting by Genrikh Maniser",
+   "types": [
+    "painting"
+   ],
+   "born": null,
+   "died": null,
+   "start": 1905,
+   "end": null,
+   "sitelinks": 0,
+   "name_match": true,
+   "type_ok": false
+  },
+  {
+   "qid": "Q4340040",
+   "en": "Nicholas II of Russia's abdication",
+   "he": "",
+   "desc": "manifesto of the abdication of Nicholas II of Russia",
+   "types": [
+    "manifesto",
+    "manifesto of Russian emperors"
+   ],
+   "born": null,
+   "died": null,
+   "start": 1917,
+   "end": null,
+   "sitelinks": 9,
+   "name_match": false,
+   "type_ok": false
+  },
+  {
+   "qid": "Q20437069",
+   "en": "Nicholas II of Russia in sculpture",
+   "he": "",
+   "desc": "monument in Serbia",
+   "types": [
+    "monument"
+   ],
+   "born": null,
+   "died": null,
+   "start": null,
+   "end": null,
+   "sitelinks": 4,
+   "name_match": false,
+   "type_ok": false
+  }
+ ],
+ "ppl:y-h-n-correspondent": [],
+ "ppl:armin-vambery": [
+  {
+   "qid": "Q557360",
+   "en": "Ármin Vámbéry",
+   "he": "ארמין ומברי",
+   "desc": "Hungarian orientalist, academic (1832–1913)",
+   "types": [
+    "human"
+   ],
+   "born": 1832,
+   "died": 1913,
+   "start": null,
+   "end": null,
+   "sitelinks": 34,
+   "name_match": true,
+   "type_ok": true
+  },
+  {
+   "qid": "Q18011822",
+   "en": "Jules Belin de Launay",
+   "he": "",
+   "desc": "",
+   "types": [
+    "human"
+   ],
+   "born": 1814,
+   "died": 1883,
+   "start": null,
+   "end": null,
+   "sitelinks": 2,
+   "name_match": false,
+   "type_ok": true
+  }
+ ],
+ "ppl:rafael-merry-del-val": [
+  {
+   "qid": "Q507540",
+   "en": "Rafael Merry del Val",
+   "he": "רפאל מרי דל וואל",
+   "desc": "Spanish cardinal and diplomat. (1865–1930)",
+   "types": [
+    "human"
+   ],
+   "born": 1865,
+   "died": 1930,
+   "start": null,
+   "end": null,
+   "sitelinks": 22,
+   "name_match": true,
+   "type_ok": true
+  },
+  {
+   "qid": "Q27661920",
+   "en": "Rafael Carlos Merry del Val",
+   "he": "",
+   "desc": "Spanish diplomat",
+   "types": [
+    "human"
+   ],
+   "born": 1831,
+   "died": 1917,
+   "start": null,
+   "end": null,
+   "sitelinks": 2,
+   "name_match": true,
+   "type_ok": true
+  }
+ ],
+ "ppl:dr-wartsman": [],
+ "ppl:richard-wagner": [
+  {
+   "qid": "Q1511",
+   "en": "Richard Wagner",
+   "he": "ריכרד וגנר",
+   "desc": "German composer (1813–1883)",
+   "types": [
+    "human"
+   ],
+   "born": 1813,
+   "died": 1883,
+   "start": null,
+   "end": null,
+   "sitelinks": 207,
+   "name_match": true,
+   "type_ok": true
+  },
+  {
+   "qid": "Q62559",
+   "en": "Richard Wagner",
+   "he": "ריכרד וגנר (סופר ועיתונאי)",
+   "desc": "German-Romanian writer (1952–2023)",
+   "types": [
+    "human"
+   ],
+   "born": 1952,
+   "died": 2023,
+   "start": null,
+   "end": null,
+   "sitelinks": 16,
+   "name_match": true,
+   "type_ok": false
+  },
+  {
+   "qid": "Q102122393",
+   "en": "Richard Wagner",
+   "he": "",
+   "desc": "Ph.D. Friedrich-Schiller-Universität Jena 1954",
+   "types": [
+    "human"
+   ],
+   "born": null,
+   "died": null,
+   "start": null,
+   "end": null,
+   "sitelinks": 0,
+   "name_match": true,
+   "type_ok": true
+  },
+  {
+   "qid": "Q2150846",
+   "en": "Richard Wagner",
+   "he": "",
+   "desc": "physiologist (1893–1970)",
+   "types": [
+    "human"
+   ],
+   "born": 1893,
+   "died": 1970,
+   "start": null,
+   "end": null,
+   "sitelinks": 1,
+   "name_match": true,
+   "type_ok": true
+  },
+  {
+   "qid": "Q2150841",
+   "en": "Richard Wagner",
+   "he": "",
+   "desc": "German politician (1902-1973)",
+   "types": [
+    "human"
+   ],
+   "born": 1902,
+   "died": 1973,
+   "start": null,
+   "end": null,
+   "sitelinks": 2,
+   "name_match": true,
+   "type_ok": true
+  },
+  {
+   "qid": "Q1329005",
+   "en": "Richard Wagner",
+   "he": "",
+   "desc": "German politician (1861-2000)",
+   "types": [
+    "human"
+   ],
+   "born": 1861,
+   "died": 1925,
+   "start": null,
+   "end": null,
+   "sitelinks": 1,
+   "name_match": true,
+   "type_ok": true
+  }
+ ],
+ "ppl:lina-wagner": [
+  {
+   "qid": "Q95648345",
+   "en": "Lina Wagner",
+   "he": "",
+   "desc": "",
+   "types": [
+    "human"
+   ],
+   "born": null,
+   "died": null,
+   "start": null,
+   "end": null,
+   "sitelinks": 0,
+   "name_match": true,
+   "type_ok": true
+  },
+  {
+   "qid": "Q131826282",
+   "en": "",
+   "he": "",
+   "desc": "",
+   "types": [
+    "human"
+   ],
+   "born": null,
+   "died": null,
+   "start": null,
+   "end": null,
+   "sitelinks": 0,
+   "name_match": false,
+   "type_ok": true
+  }
+ ],
+ "ppl:woshlafsky": [],
+ "ppl:stepan-voevodsky": [
+  {
+   "qid": "Q3498410",
+   "en": "Stepan Voyevodsky",
+   "he": "",
+   "desc": "",
+   "types": [
+    "human"
+   ],
+   "born": 1859,
+   "died": 1937,
+   "start": null,
+   "end": null,
+   "sitelinks": 5,
+   "name_match": true,
+   "type_ok": true
+  },
+  {
+   "qid": "Q4114298",
+   "en": "Stepan Vasilyevich Voyevodsky",
+   "he": "",
+   "desc": "Imperial Russian Navy admiral",
+   "types": [
+    "human"
+   ],
+   "born": 1805,
+   "died": 1884,
+   "start": null,
+   "end": null,
+   "sitelinks": 2,
+   "name_match": true,
+   "type_ok": true
+  }
+ ],
+ "ppl:sergei-witte": [
+  {
+   "qid": "Q155329",
+   "en": "Sergei Witte",
+   "he": "סרגיי ויטה",
+   "desc": "Russian statesman and first Prime Minister of the Russian Empire (1849-1915)",
+   "types": [
+    "human"
+   ],
+   "born": 1849,
+   "died": 1915,
+   "start": null,
+   "end": null,
+   "sitelinks": 56,
+   "name_match": true,
+   "type_ok": true
+  },
+  {
+   "qid": "Q25063072",
+   "en": "Sergei Witte's Cabinet",
+   "he": "",
+   "desc": "",
+   "types": [
+    "cabinet"
+   ],
+   "born": null,
+   "died": null,
+   "start": 1905,
+   "end": null,
+   "sitelinks": 5,
+   "name_match": false,
+   "type_ok": false
+  }
+ ],
+ "ppl:arnold-white": [
+  {
+   "qid": "Q4795304",
+   "en": "Arnold White",
+   "he": "ארנולד וייט",
+   "desc": "British politician and antisemite",
+   "types": [
+    "human"
+   ],
+   "born": 1848,
+   "died": 1925,
+   "start": null,
+   "end": null,
+   "sitelinks": 1,
+   "name_match": true,
+   "type_ok": true
+  },
+  {
+   "qid": "Q4795305",
+   "en": "Arnold Whiteside",
+   "he": "",
+   "desc": "English footballer (1911-1994)",
+   "types": [
+    "human"
+   ],
+   "born": 1911,
+   "died": 1994,
+   "start": null,
+   "end": null,
+   "sitelinks": 2,
+   "name_match": false,
+   "type_ok": false
+  }
+ ],
+ "ppl:oscar-wilde": [
+  {
+   "qid": "Q30875",
+   "en": "Oscar Wilde",
+   "he": "אוסקר ויילד",
+   "desc": "Irish poet, playwright, and aesthete (1854-1900)",
+   "types": [
+    "human"
+   ],
+   "born": 1854,
+   "died": 1900,
+   "start": null,
+   "end": null,
+   "sitelinks": 225,
+   "name_match": true,
+   "type_ok": true
+  },
+  {
+   "qid": "Q83533338",
+   "en": "Oscar Wilde",
+   "he": "",
+   "desc": "1987 biography",
+   "types": [
+    "written work"
+   ],
+   "born": null,
+   "died": null,
+   "start": null,
+   "end": null,
+   "sitelinks": 0,
+   "name_match": true,
+   "type_ok": false
+  },
+  {
+   "qid": "Q454609",
+   "en": "Oscar Underwood",
+   "he": "אוסקר אנדרווד",
+   "desc": "American politician (1862–1929)",
+   "types": [
+    "human"
+   ],
+   "born": 1862,
+   "died": 1929,
+   "start": null,
+   "end": null,
+   "sitelinks": 13,
+   "name_match": false,
+   "type_ok": true
+  },
+  {
+   "qid": "Q133606",
+   "en": "Oscar Wilde",
+   "he": "",
+   "desc": "ship built in 2007",
+   "types": [
+    "roll-on/roll-off passenger ship"
+   ],
+   "born": null,
+   "died": null,
+   "start": null,
+   "end": null,
+   "sitelinks": 12,
+   "name_match": true,
+   "type_ok": false
+  },
+  {
+   "qid": "Q1416874",
+   "en": "Oscar Wilde",
+   "he": "אוסקר ויילד",
+   "desc": "1960 film by Gregory Ratoff",
+   "types": [
+    "film"
+   ],
+   "born": null,
+   "died": null,
+   "start": null,
+   "end": null,
+   "sitelinks": 8,
+   "name_match": true,
+   "type_ok": false
+  },
+  {
+   "qid": "Q63486821",
+   "en": "Oscar Wilde",
+   "he": "",
+   "desc": "operatic character in the opera Oscar",
+   "types": [
+    "fictional human",
+    "operatic character"
+   ],
+   "born": null,
+   "died": null,
+   "start": null,
+   "end": null,
+   "sitelinks": 0,
+   "name_match": true,
+   "type_ok": false
+  }
+ ],
+ "ppl:chaim-weizmann": [
+  {
+   "qid": "Q172183",
+   "en": "Chaim Weizmann",
+   "he": "חיים ויצמן",
+   "desc": "Israeli statesman and British chemist (1874–1952)",
+   "types": [
+    "human"
+   ],
+   "born": 1874,
+   "died": 1952,
+   "start": null,
+   "end": null,
+   "sitelinks": 70,
+   "name_match": true,
+   "type_ok": true
+  },
+  {
+   "qid": "Q76625911",
+   "en": "Chaim Weizmann",
+   "he": "חיים וייצמן",
+   "desc": "sculpture by Jacob Epstein",
+   "types": [
+    "sculpture"
+   ],
+   "born": null,
+   "died": null,
+   "start": 1933,
+   "end": null,
+   "sitelinks": 0,
+   "name_match": true,
+   "type_ok": false
+  },
+  {
+   "qid": "Q130360417",
+   "en": "Weizmann Boulevard",
+   "he": "שדרות ויצמן",
+   "desc": "Boulevard in Ashdod",
+   "types": [
+    "boulevard"
+   ],
+   "born": null,
+   "died": null,
+   "start": null,
+   "end": null,
+   "sitelinks": 1,
+   "name_match": false,
+   "type_ok": false
+  },
+  {
+   "qid": "Q136114214",
+   "en": "",
+   "he": "",
+   "desc": "book 2009",
+   "types": [
+    "version, edition or translation"
+   ],
+   "born": null,
+   "died": null,
+   "start": null,
+   "end": null,
+   "sitelinks": 0,
+   "name_match": false,
+   "type_ok": false
+  },
+  {
+   "qid": "Q136163704",
+   "en": "",
+   "he": "",
+   "desc": "book 2024",
+   "types": [
+    "version, edition or translation"
+   ],
+   "born": null,
+   "died": null,
+   "start": null,
+   "end": null,
+   "sitelinks": 0,
+   "name_match": false,
+   "type_ok": false
+  },
+  {
+   "qid": "Q52412749",
+   "en": "",
+   "he": "",
+   "desc": "",
+   "types": [],
+   "born": null,
+   "died": null,
+   "start": null,
+   "end": null,
+   "sitelinks": 0,
+   "name_match": false,
+   "type_ok": false
+  }
+ ],
+ "ppl:maxim-vinaver": [
+  {
+   "qid": "Q4111461",
+   "en": "Maxime Vinaver",
+   "he": "מקסים וינוור",
+   "desc": "Russian lawyer and politician (1863-1926)",
+   "types": [
+    "human"
+   ],
+   "born": 1863,
+   "died": 1926,
+   "start": null,
+   "end": null,
+   "sitelinks": 8,
+   "name_match": true,
+   "type_ok": true
+  }
+ ],
+ "ppl:dr-wunderlich-ito": [],
+ "ppl:m-weintraub": [
+  {
+   "qid": "Q124400055",
+   "en": "Marvin Weintraub",
+   "he": "",
+   "desc": "plant virologist",
+   "types": [
+    "human"
+   ],
+   "born": 1924,
+   "died": 2021,
+   "start": null,
+   "end": null,
+   "sitelinks": 1,
+   "name_match": false,
+   "type_ok": false
+  }
+ ],
+ "ppl:general-vallabregue": [],
+ "ppl:vladimir-tiomkin": [
+  {
+   "qid": "Q4468052",
+   "en": "Vladimir Tyomkin",
+   "he": "זאב טיומקין",
+   "desc": "Russian politician",
+   "types": [
+    "human"
+   ],
+   "born": 1861,
+   "died": 1927,
+   "start": null,
+   "end": null,
+   "sitelinks": 6,
+   "name_match": true,
+   "type_ok": true
+  }
+ ],
+ "ppl:shlomo-wermel": [],
+ "ppl:dr-wolf-zionist-1903": [
+  {
+   "qid": "Q2125645",
+   "en": "Wolfgang Schüssel",
+   "he": "וולפגנג שיסל",
+   "desc": "Chancellor of Austria from 2000 to 2007",
+   "types": [
+    "human"
+   ],
+   "born": 1945,
+   "died": null,
+   "start": null,
+   "end": null,
+   "sitelinks": 51,
+   "name_match": false,
+   "type_ok": false
+  },
+  {
+   "qid": "Q105389260",
+   "en": "Dr. Wolf Sachs",
+   "he": "",
+   "desc": "Holocaust victim (born 1862)",
+   "types": [
+    "human"
+   ],
+   "born": 1862,
+   "died": 1942,
+   "start": null,
+   "end": null,
+   "sitelinks": 0,
+   "name_match": false,
+   "type_ok": true
+  },
+  {
+   "qid": "Q2592191",
+   "en": "",
+   "he": "",
+   "desc": "German politician and publisher",
+   "types": [
+    "human"
+   ],
+   "born": 1964,
+   "died": null,
+   "start": null,
+   "end": null,
+   "sitelinks": 6,
+   "name_match": false,
+   "type_ok": false
+  },
+  {
+   "qid": "Q64261635",
+   "en": "Wolfgang Peschorn",
+   "he": "",
+   "desc": "Austrian minister of the Interior",
+   "types": [
+    "human"
+   ],
+   "born": 1965,
+   "died": null,
+   "start": null,
+   "end": null,
+   "sitelinks": 6,
+   "name_match": false,
+   "type_ok": false
+  },
+  {
+   "qid": "Q112891",
+   "en": "Wolfgang Petritsch",
+   "he": "",
+   "desc": "Austrian diplomat",
+   "types": [
+    "human"
+   ],
+   "born": 1947,
+   "died": null,
+   "start": null,
+   "end": null,
+   "sitelinks": 17,
+   "name_match": false,
+   "type_ok": false
+  },
+  {
+   "qid": "Q76228262",
+   "en": "Wolfgang Leopold Walter Prätorius von Richthofen",
+   "he": "",
+   "desc": "(born 1942)",
+   "types": [
+    "human"
+   ],
+   "born": 1942,
+   "died": null,
+   "start": null,
+   "end": null,
+   "sitelinks": 0,
+   "name_match": false,
+   "type_ok": false
+  }
+ ],
+ "ppl:lucien-wolf": [
+  {
+   "qid": "Q6697145",
+   "en": "Lucien Wolf",
+   "he": "לוסיין וולף",
+   "desc": "British-Jewish journalist, historian, advocate of Jewish rights",
+   "types": [
+    "human"
+   ],
+   "born": 1857,
+   "died": 1930,
+   "start": null,
+   "end": null,
+   "sitelinks": 9,
+   "name_match": true,
+   "type_ok": true
+  },
+  {
+   "qid": "Q106476970",
+   "en": "Diplomaticus",
+   "he": "",
+   "desc": "Vanity Fair caricature of Lucien Wolf by Ritchie",
+   "types": [
+    "print",
+    "work with multiple executions"
+   ],
+   "born": null,
+   "died": null,
+   "start": null,
+   "end": null,
+   "sitelinks": 0,
+   "name_match": true,
+   "type_ok": false
+  },
+  {
+   "qid": "Q134522586",
+   "en": "Lucien Wolf",
+   "he": "",
+   "desc": "French journalist",
+   "types": [
+    "human"
+   ],
+   "born": 1861,
+   "died": 1918,
+   "start": null,
+   "end": null,
+   "sitelinks": 0,
+   "name_match": true,
+   "type_ok": true
+  },
+  {
+   "qid": "Q136435263",
+   "en": "",
+   "he": "",
+   "desc": "sentenced to death in France",
+   "types": [
+    "human"
+   ],
+   "born": null,
+   "died": null,
+   "start": null,
+   "end": null,
+   "sitelinks": 0,
+   "name_match": false,
+   "type_ok": true
+  },
+  {
+   "qid": "Q139733452",
+   "en": "LUCIEN WOLF AND THE MAKING OF POLAND:",
+   "he": "",
+   "desc": "",
+   "types": [
+    "chapter"
+   ],
+   "born": null,
+   "died": null,
+   "start": null,
+   "end": null,
+   "sitelinks": 0,
+   "name_match": false,
+   "type_ok": false
+  },
+  {
+   "qid": "Q55636759",
+   "en": "Lucien Wolff",
+   "he": "",
+   "desc": "",
+   "types": [
+    "human"
+   ],
+   "born": null,
+   "died": null,
+   "start": null,
+   "end": null,
+   "sitelinks": 0,
+   "name_match": false,
+   "type_ok": true
+  }
+ ],
+ "ppl:david-wolffsohn": [
+  {
+   "qid": "Q1177243",
+   "en": "David Wolffsohn",
+   "he": "דוד וולפסון",
+   "desc": "German Jewish businessman (1855-1914)",
+   "types": [
+    "human"
+   ],
+   "born": 1855,
+   "died": 1914,
+   "start": null,
+   "end": null,
+   "sitelinks": 14,
+   "name_match": true,
+   "type_ok": true
+  }
+ ],
+ "ppl:mrs-wolffsohn": [],
+ "ppl:leon-m-wolpert": [],
+ "ppl:mr-z-voskhod": [
+  {
+   "qid": "Q203279",
+   "en": "Fuzzy Zoeller",
+   "he": "",
+   "desc": "American professional golfer",
+   "types": [
+    "human"
+   ],
+   "born": 1951,
+   "died": 2025,
+   "start": null,
+   "end": null,
+   "sitelinks": 17,
+   "name_match": true,
+   "type_ok": false
+  },
+  {
+   "qid": "Q102290895",
+   "en": "Mr. Z",
+   "he": "",
+   "desc": "Thoroughbred racehorse",
+   "types": [
+    "horse"
+   ],
+   "born": 2012,
+   "died": null,
+   "start": null,
+   "end": null,
+   "sitelinks": 0,
+   "name_match": true,
+   "type_ok": false
+  },
+  {
+   "qid": "Q206032",
+   "en": "",
+   "he": "גוצ'י מיין",
+   "desc": "American rapper and music executive (born 1980)",
+   "types": [
+    "human"
+   ],
+   "born": 1980,
+   "died": null,
+   "start": null,
+   "end": null,
+   "sitelinks": 40,
+   "name_match": false,
+   "type_ok": false
+  },
+  {
+   "qid": "Q374111",
+   "en": "Antonio Zucchi",
+   "he": "אנטוניו זוקי",
+   "desc": "Italian painter (1726-1795)",
+   "types": [
+    "human"
+   ],
+   "born": 1726,
+   "died": 1795,
+   "start": null,
+   "end": null,
+   "sitelinks": 11,
+   "name_match": false,
+   "type_ok": false
+  },
+  {
+   "qid": "Q11786345",
+   "en": "Mr. Zoob",
+   "he": "",
+   "desc": "Polish alternative rock band",
+   "types": [
+    "musical group"
+   ],
+   "born": null,
+   "died": null,
+   "start": null,
+   "end": null,
+   "sitelinks": 4,
+   "name_match": false,
+   "type_ok": false
+  },
+  {
+   "qid": "Q557584",
+   "en": "Mr. Freeze",
+   "he": "מיסטר פריז",
+   "desc": "fictional character throughout the DC Universe",
+   "types": [
+    "video game character",
+    "comics character",
+    "metahuman",
+    "fictional human"
+   ],
+   "born": null,
+   "died": null,
+   "start": null,
+   "end": null,
+   "sitelinks": 30,
+   "name_match": false,
+   "type_ok": false
+  }
+ ],
+ "ppl:david-farbstein": [
+  {
+   "qid": "Q1174397",
+   "en": "David Farbstein",
+   "he": "",
+   "desc": "Swiss politician (1868-1953)",
+   "types": [
+    "human"
+   ],
+   "born": 1868,
+   "died": 1953,
+   "start": null,
+   "end": null,
+   "sitelinks": 4,
+   "name_match": true,
+   "type_ok": true
+  }
+ ],
+ "ppl:christiaan-de-wet": [
+  {
+   "qid": "Q547828",
+   "en": "Christiaan de Wet",
+   "he": "",
+   "desc": "Boer general, rebel and politician (1854-1922)",
+   "types": [
+    "human"
+   ],
+   "born": 1854,
+   "died": 1922,
+   "start": null,
+   "end": null,
+   "sitelinks": 24,
+   "name_match": true,
+   "type_ok": true
+  },
+  {
+   "qid": "Q102343263",
+   "en": "Christiaan de Wet van Schoor",
+   "he": "",
+   "desc": "Ph.D. University of Pretoria 2005",
+   "types": [
+    "human"
+   ],
+   "born": null,
+   "died": null,
+   "start": null,
+   "end": null,
+   "sitelinks": 0,
+   "name_match": false,
+   "type_ok": true
+  },
+  {
+   "qid": "Q18979632",
+   "en": "Christiaan de Wetstraat",
+   "he": "",
+   "desc": "street in Rotterdam, the Netherlands",
+   "types": [
+    "street"
+   ],
+   "born": null,
+   "died": null,
+   "start": 1902,
+   "end": null,
+   "sitelinks": 1,
+   "name_match": false,
+   "type_ok": false
+  },
+  {
+   "qid": "Q18979624",
+   "en": "Christiaan de Wetstraat",
+   "he": "",
+   "desc": "street in Dordrecht, the Netherlands",
+   "types": [
+    "street"
+   ],
+   "born": null,
+   "died": null,
+   "start": null,
+   "end": null,
+   "sitelinks": 0,
+   "name_match": false,
+   "type_ok": false
+  },
+  {
+   "qid": "Q18979635",
+   "en": "Christiaan de Wetstraat",
+   "he": "",
+   "desc": "street in Den Haag, the Netherlands",
+   "types": [
+    "street"
+   ],
+   "born": null,
+   "died": null,
+   "start": null,
+   "end": null,
+   "sitelinks": 0,
+   "name_match": false,
+   "type_ok": false
+  },
+  {
+   "qid": "Q18979621",
+   "en": "Christiaan de Wetstraat",
+   "he": "",
+   "desc": "street in Amsterdam, the Netherlands",
+   "types": [
+    "street"
+   ],
+   "born": null,
+   "died": null,
+   "start": 1904,
+   "end": null,
+   "sitelinks": 0,
+   "name_match": false,
+   "type_ok": false
+  }
+ ],
+ "ppl:dr-witkowski-berlin": [],
+ "ppl:moshe-weinstein-sugar": [],
+ "ppl:mikhail-weisblum": [],
+ "ppl:rudolf-virchow": [
+  {
+   "qid": "Q76432",
+   "en": "Rudolf Virchow",
+   "he": "רודולף וירכו",
+   "desc": "German doctor, anthropologist, public health activist, pathologist, prehistorian, biologist and politician (1821-1902)",
+   "types": [
+    "human"
+   ],
+   "born": 1821,
+   "died": 1902,
+   "start": null,
+   "end": null,
+   "sitelinks": 78,
+   "name_match": true,
+   "type_ok": true
+  },
+  {
+   "qid": "Q2172276",
+   "en": "Rudolf-Virchow-Förderpreis",
+   "he": "פרס רודולף וירכו",
+   "desc": "prize for outstanding final theses in the fields of anthropology, ethnology and archaeology at Berlin and Brandenburg universities (2000-)",
+   "types": [
+    "archaeological award"
+   ],
+   "born": null,
+   "died": null,
+   "start": 2000,
+   "end": null,
+   "sitelinks": 1,
+   "name_match": false,
+   "type_ok": false
+  },
+  {
+   "qid": "Q2172281",
+   "en": "Rudolf-Virchow-Medal",
+   "he": "מדליית רודולף וירכו",
+   "desc": "",
+   "types": [
+    "award"
+   ],
+   "born": null,
+   "died": null,
+   "start": 1981,
+   "end": null,
+   "sitelinks": 1,
+   "name_match": false,
+   "type_ok": false
+  },
+  {
+   "qid": "Q108322796",
+   "en": "Rudolf-Virchow-Oberschule",
+   "he": "",
+   "desc": "secondary school in Berlin-Marzahn, Germany",
+   "types": [
+    "secondary school",
+    "school grounds"
+   ],
+   "born": null,
+   "died": null,
+   "start": 1994,
+   "end": null,
+   "sitelinks": 2,
+   "name_match": false,
+   "type_ok": false
+  },
+  {
+   "qid": "Q23308153",
+   "en": "Rudolf-Virchow-Klinikum Glauchau",
+   "he": "",
+   "desc": "hospital in Germany",
+   "types": [
+    "hospital"
+   ],
+   "born": null,
+   "died": null,
+   "start": null,
+   "end": null,
+   "sitelinks": 2,
+   "name_match": false,
+   "type_ok": false
+  },
+  {
+   "qid": "Q2172285",
+   "en": "Rudolf Virchow Prize",
+   "he": "פרס רודולף וירכו",
+   "desc": "science award of the GDR",
+   "types": [
+    "science award"
+   ],
+   "born": null,
+   "died": null,
+   "start": null,
+   "end": null,
+   "sitelinks": 1,
+   "name_match": false,
+   "type_ok": false
+  }
+ ],
+ "ppl:wilk-vilna-1903": [
+  {
+   "qid": "Q412179",
+   "en": "Wilk",
+   "he": "ווילק",
+   "desc": "family name",
+   "types": [
+    "family name"
+   ],
+   "born": null,
+   "died": null,
+   "start": null,
+   "end": null,
+   "sitelinks": 6,
+   "name_match": true,
+   "type_ok": false
+  },
+  {
+   "qid": "Q347929",
+   "en": "Wilkinson",
+   "he": "וילקינסון",
+   "desc": "family name",
+   "types": [
+    "family name"
+   ],
+   "born": null,
+   "died": null,
+   "start": null,
+   "end": null,
+   "sitelinks": 6,
+   "name_match": false,
+   "type_ok": false
+  },
+  {
+   "qid": "Q10856697",
+   "en": "Wilkins",
+   "he": "וילקינס",
+   "desc": "family name",
+   "types": [
+    "family name"
+   ],
+   "born": null,
+   "died": null,
+   "start": null,
+   "end": null,
+   "sitelinks": 4,
+   "name_match": false,
+   "type_ok": false
+  },
+  {
+   "qid": "Q210740",
+   "en": "Wilkie Collins",
+   "he": "וילקי קולינס",
+   "desc": "British writer (1824–1889)",
+   "types": [
+    "human"
+   ],
+   "born": 1824,
+   "died": 1889,
+   "start": null,
+   "end": null,
+   "sitelinks": 69,
+   "name_match": false,
+   "type_ok": true
+  },
+  {
+   "qid": "Q593218",
+   "en": "Wilkerson",
+   "he": "",
+   "desc": "family name",
+   "types": [
+    "family name"
+   ],
+   "born": null,
+   "died": null,
+   "start": null,
+   "end": null,
+   "sitelinks": 8,
+   "name_match": false,
+   "type_ok": false
+  },
+  {
+   "qid": "Q21506604",
+   "en": "Wilkes",
+   "he": "",
+   "desc": "family name",
+   "types": [
+    "family name"
+   ],
+   "born": null,
+   "died": null,
+   "start": null,
+   "end": null,
+   "sitelinks": 2,
+   "name_match": false,
+   "type_ok": false
+  }
+ ],
+ "ppl:ernst-winter-konitz": [
+  {
+   "qid": "Q95105003",
+   "en": "Ernst Winter",
+   "he": "",
+   "desc": "Austrian writer and jurist",
+   "types": [
+    "human"
+   ],
+   "born": 1861,
+   "died": 1927,
+   "start": null,
+   "end": null,
+   "sitelinks": 0,
+   "name_match": true,
+   "type_ok": true
+  },
+  {
+   "qid": "Q1360652",
+   "en": "Ernst Winter",
+   "he": "",
+   "desc": "German politician (1888-1954)",
+   "types": [
+    "human"
+   ],
+   "born": 1888,
+   "died": 1954,
+   "start": null,
+   "end": null,
+   "sitelinks": 2,
+   "name_match": true,
+   "type_ok": true
+  },
+  {
+   "qid": "Q1360649",
+   "en": "Ernst Winter",
+   "he": "",
+   "desc": "Austrian politician",
+   "types": [
+    "human"
+   ],
+   "born": 1958,
+   "died": null,
+   "start": null,
+   "end": null,
+   "sitelinks": 1,
+   "name_match": true,
+   "type_ok": false
+  },
+  {
+   "qid": "Q101111234",
+   "en": "Ernst Winterhalter",
+   "he": "",
+   "desc": "",
+   "types": [
+    "human"
+   ],
+   "born": 1944,
+   "died": 2019,
+   "start": null,
+   "end": null,
+   "sitelinks": 1,
+   "name_match": false,
+   "type_ok": false
+  },
+  {
+   "qid": "Q824054",
+   "en": "Ernst Winter",
+   "he": "",
+   "desc": "gymnast (1907–1943)",
+   "types": [
+    "human"
+   ],
+   "born": 1907,
+   "died": 1943,
+   "start": null,
+   "end": null,
+   "sitelinks": 13,
+   "name_match": true,
+   "type_ok": false
+  },
+  {
+   "qid": "Q41988013",
+   "en": "Ernst Winter",
+   "he": "",
+   "desc": "",
+   "types": [
+    "human"
+   ],
+   "born": 1893,
+   "died": 1958,
+   "start": null,
+   "end": null,
+   "sitelinks": 1,
+   "name_match": true,
+   "type_ok": true
+  }
+ ],
+ "ppl:kalonymus-ze-ev-wissotzky": [
+  {
+   "qid": "Q1376364",
+   "en": "Kalonimus Wolf Wissotzky",
+   "he": "קלונימוס זאב ויסוצקי",
+   "desc": "Russo-Jewish philanthropist (1824–1904)",
+   "types": [
+    "human"
+   ],
+   "born": 1824,
+   "died": 1904,
+   "start": null,
+   "end": null,
+   "sitelinks": 8,
+   "name_match": false,
+   "type_ok": true
+  }
+ ],
+ "ppl:queen-victoria": [
+  {
+   "qid": "Q9439",
+   "en": "Victoria",
+   "he": "ויקטוריה, מלכת הממלכה המאוחדת",
+   "desc": "Queen of the United Kingdom from 1837 to 1901 (1819–1901)",
+   "types": [
+    "human"
+   ],
+   "born": 1819,
+   "died": 1901,
+   "start": null,
+   "end": null,
+   "sitelinks": 178,
+   "name_match": true,
+   "type_ok": true
+  },
+  {
+   "qid": "Q20169527",
+   "en": "Queen Victoria",
+   "he": "",
+   "desc": "painting by Thomas Sully",
+   "types": [
+    "painting"
+   ],
+   "born": null,
+   "died": null,
+   "start": 1838,
+   "end": null,
+   "sitelinks": 1,
+   "name_match": true,
+   "type_ok": false
+  },
+  {
+   "qid": "Q1333411",
+   "en": "Victoria Memorial",
+   "he": "אנדרטת ויקטוריה",
+   "desc": "memorial to Queen Victoria in London, England, UK",
+   "types": [
+    "monument",
+    "memorial"
+   ],
+   "born": null,
+   "died": null,
+   "start": 1901,
+   "end": null,
+   "sitelinks": 27,
+   "name_match": false,
+   "type_ok": false
+  },
+  {
+   "qid": "Q28027883",
+   "en": "Queen Victoria",
+   "he": "המלכה ויקטוריה (וינטרהאלטר)",
+   "desc": "painting by Franz Xaver Winterhalter (Royal Collection RCIN 406010)",
+   "types": [
+    "painting"
+   ],
+   "born": null,
+   "died": null,
+   "start": 1843,
+   "end": null,
+   "sitelinks": 7,
+   "name_match": true,
+   "type_ok": false
+  },
+  {
+   "qid": "Q7270538",
+   "en": "Queen Victoria Museum and Art Gallery",
+   "he": "",
+   "desc": "museum and art gallery in Launceston, Tasmania",
+   "types": [
+    "museum",
+    "art museum"
+   ],
+   "born": null,
+   "died": null,
+   "start": 1891,
+   "end": null,
+   "sitelinks": 2,
+   "name_match": false,
+   "type_ok": false
+  },
+  {
+   "qid": "Q20173952",
+   "en": "Queen Victoria",
+   "he": "",
+   "desc": "painting by Thomas Sully (MET, L.1993.45)",
+   "types": [
+    "painting"
+   ],
+   "born": null,
+   "died": null,
+   "start": 1838,
+   "end": null,
+   "sitelinks": 3,
+   "name_match": true,
+   "type_ok": false
+  }
+ ],
+ "ppl:charles-hallgarten": [
+  {
+   "qid": "Q97738",
+   "en": "Charles Hallgarten",
+   "he": "",
+   "desc": "German banker (1838–1908)",
+   "types": [
+    "human"
+   ],
+   "born": 1838,
+   "died": 1908,
+   "start": null,
+   "end": null,
+   "sitelinks": 3,
+   "name_match": true,
+   "type_ok": true
+  },
+  {
+   "qid": "Q1732726",
+   "en": "Karl Rolf Seufert",
+   "he": "",
+   "desc": "German writer",
+   "types": [
+    "human"
+   ],
+   "born": 1923,
+   "died": 1992,
+   "start": null,
+   "end": null,
+   "sitelinks": 2,
+   "name_match": false,
+   "type_ok": false
+  },
+  {
+   "qid": "Q1063396",
+   "en": "Hallgartenschule",
+   "he": "",
+   "desc": "architectural structure",
+   "types": [
+    "school"
+   ],
+   "born": null,
+   "died": null,
+   "start": 1913,
+   "end": null,
+   "sitelinks": 2,
+   "name_match": false,
+   "type_ok": false
+  }
+ ],
+ "ppl:rudolf-von-valentini": [
+  {
+   "qid": "Q2174290",
+   "en": "Rudolf Valentini",
+   "he": "",
+   "desc": "",
+   "types": [
+    "human"
+   ],
+   "born": 1855,
+   "died": 1925,
+   "start": null,
+   "end": null,
+   "sitelinks": 3,
+   "name_match": false,
+   "type_ok": true
+  }
+ ],
+ "ppl:nikolai-khomyakov": [
+  {
+   "qid": "Q525797",
+   "en": "Nikolai Khomyakov",
+   "he": "",
+   "desc": "Russian politician (1850-1925)",
+   "types": [
+    "human"
+   ],
+   "born": 1850,
+   "died": 1925,
+   "start": null,
+   "end": null,
+   "sitelinks": 7,
+   "name_match": true,
+   "type_ok": true
+  }
+ ],
+ "ppl:humphreys-el-arish-1903": [
+  {
+   "qid": "Q107321394",
+   "en": "Humphreys",
+   "he": "",
+   "desc": "given name",
+   "types": [
+    "given name"
+   ],
+   "born": null,
+   "died": null,
+   "start": null,
+   "end": null,
+   "sitelinks": 0,
+   "name_match": true,
+   "type_ok": false
+  },
+  {
+   "qid": "Q16870922",
+   "en": "",
+   "he": "",
+   "desc": "family name",
+   "types": [
+    "family name"
+   ],
+   "born": null,
+   "died": null,
+   "start": null,
+   "end": null,
+   "sitelinks": 5,
+   "name_match": false,
+   "type_ok": false
+  },
+  {
+   "qid": "Q5145217",
+   "en": "Colin Humphreys",
+   "he": "",
+   "desc": "British physicist",
+   "types": [
+    "human"
+   ],
+   "born": 1941,
+   "died": null,
+   "start": null,
+   "end": null,
+   "sitelinks": 8,
+   "name_match": true,
+   "type_ok": false
+  },
+  {
+   "qid": "Q22112330",
+   "en": "William F. Humphreys",
+   "he": "",
+   "desc": "Australian zoologist",
+   "types": [
+    "human"
+   ],
+   "born": 1944,
+   "died": 2026,
+   "start": null,
+   "end": null,
+   "sitelinks": 1,
+   "name_match": true,
+   "type_ok": false
+  },
+  {
+   "qid": "Q1413495",
+   "en": "Ozias Humphry",
+   "he": "אוזיאס האמפרי",
+   "desc": "British artist (1742-1810)",
+   "types": [
+    "human"
+   ],
+   "born": 1742,
+   "died": 1810,
+   "start": null,
+   "end": null,
+   "sitelinks": 12,
+   "name_match": true,
+   "type_ok": false
+  },
+  {
+   "qid": "Q1088834",
+   "en": "10172 Humphreys",
+   "he": "",
+   "desc": "asteroid",
+   "types": [
+    "asteroid"
+   ],
+   "born": null,
+   "died": null,
+   "start": null,
+   "end": null,
+   "sitelinks": 19,
+   "name_match": true,
+   "type_ok": false
+  }
+ ],
+ "ppl:vasilevsky-journalist": [
+  {
+   "qid": "Q112585266",
+   "en": "Vasilevsky",
+   "he": "",
+   "desc": "family name (Василевский)",
+   "types": [
+    "masculine family name"
+   ],
+   "born": null,
+   "died": null,
+   "start": null,
+   "end": null,
+   "sitelinks": 1,
+   "name_match": true,
+   "type_ok": false
+  },
+  {
+   "qid": "Q18769630",
+   "en": "Vasilyevskoye",
+   "he": "",
+   "desc": "village in Yurinsky District, Russia",
+   "types": [
+    "village"
+   ],
+   "born": null,
+   "died": null,
+   "start": null,
+   "end": null,
+   "sitelinks": 5,
+   "name_match": true,
+   "type_ok": false
+  },
+  {
+   "qid": "Q4104867",
+   "en": "Vasilevsky Selsoviet",
+   "he": "",
+   "desc": "human settlement in Uzhursky District, Krasnoyarsk Krai, Russia",
+   "types": [
+    "rural settlement in Russia"
+   ],
+   "born": null,
+   "died": null,
+   "start": null,
+   "end": null,
+   "sitelinks": 2,
+   "name_match": false,
+   "type_ok": false
+  },
+  {
+   "qid": "Q150894",
+   "en": "Aleksandr Michajlovič Vasilevskij",
+   "he": "אלכסנדר ואסילבסקי",
+   "desc": "Marshal of the Soviet Union (1895-1977)",
+   "types": [
+    "human"
+   ],
+   "born": 1895,
+   "died": 1977,
+   "start": null,
+   "end": null,
+   "sitelinks": 59,
+   "name_match": false,
+   "type_ok": true
+  },
+  {
+   "qid": "Q4365510",
+   "en": "Vasilevsky spusk",
+   "he": "",
+   "desc": "urban square in Moscow, Russia",
+   "types": [
+    "square"
+   ],
+   "born": null,
+   "died": null,
+   "start": null,
+   "end": null,
+   "sitelinks": 2,
+   "name_match": false,
+   "type_ok": false
+  },
+  {
+   "qid": "Q27600",
+   "en": "Vasilyevsky Island",
+   "he": "סנקט פטרבורג/האי ווסיליבסקי",
+   "desc": "island in St. Petersburg, Russia",
+   "types": [
+    "island",
+    "historic district"
+   ],
+   "born": null,
+   "died": null,
+   "start": null,
+   "end": null,
+   "sitelinks": 35,
+   "name_match": false,
+   "type_ok": false
+  }
+ ],
+ "ppl:siegmund-werner": [
+  {
+   "qid": "Q109413829",
+   "en": "Siegmund Werner",
+   "he": "",
+   "desc": "",
+   "types": [
+    "human"
+   ],
+   "born": 1875,
+   "died": 1923,
+   "start": null,
+   "end": null,
+   "sitelinks": 0,
+   "name_match": true,
+   "type_ok": true
+  },
+  {
+   "qid": "Q20751045",
+   "en": "Siegmund Werner",
+   "he": "",
+   "desc": "",
+   "types": [
+    "human"
+   ],
+   "born": 1867,
+   "died": 1928,
+   "start": null,
+   "end": null,
+   "sitelinks": 2,
+   "name_match": true,
+   "type_ok": true
+  }
+ ],
+ "ppl:dr-yaakov-zahn-paris": [],
+ "ppl:zeev-jabotinsky": [
+  {
+   "qid": "Q319896",
+   "en": "Ze'ev Jabotinsky",
+   "he": "זאב ז'בוטינסקי",
+   "desc": "Russian Jewish poet, founder of Revisionist Zionist movement (1880–1940)",
+   "types": [
+    "human"
+   ],
+   "born": 1880,
+   "died": 1940,
+   "start": null,
+   "end": null,
+   "sitelinks": 44,
+   "name_match": true,
+   "type_ok": true
+  },
+  {
+   "qid": "Q135820803",
+   "en": "Ze'ev Jabotinsky [Num331057]",
+   "he": "",
+   "desc": "Commemorative medals › Personality medals - Milled - Israel",
+   "types": [
+    "coin type"
+   ],
+   "born": null,
+   "died": null,
+   "start": null,
+   "end": null,
+   "sitelinks": 0,
+   "name_match": false,
+   "type_ok": false
+  },
+  {
+   "qid": "Q56696240",
+   "en": "Monument Portrait of Ze'ev Jabotinsky",
+   "he": "",
+   "desc": "sculpture by Itzhak Danziger",
+   "types": [
+    "sculpture"
+   ],
+   "born": null,
+   "died": null,
+   "start": 1967,
+   "end": null,
+   "sitelinks": 0,
+   "name_match": false,
+   "type_ok": false
+  },
+  {
+   "qid": "Q58551251",
+   "en": "",
+   "he": "",
+   "desc": "",
+   "types": [],
+   "born": null,
+   "died": null,
+   "start": null,
+   "end": null,
+   "sitelinks": 0,
+   "name_match": false,
+   "type_ok": false
+  }
+ ],
+ "ppl:zebulun": [
+  {
+   "qid": "Q614575",
+   "en": "Zebulun",
+   "he": "זבולון",
+   "desc": "son of Jacob in Genesis",
+   "types": [
+    "human biblical figure"
+   ],
+   "born": null,
+   "died": null,
+   "start": null,
+   "end": null,
+   "sitelinks": 44,
+   "name_match": true,
+   "type_ok": false
+  },
+  {
+   "qid": "Q40825687",
+   "en": "Zebulun",
+   "he": "",
+   "desc": "painting by Francisco de Zurbarán",
+   "types": [
+    "painting"
+   ],
+   "born": null,
+   "died": null,
+   "start": 1645,
+   "end": null,
+   "sitelinks": 0,
+   "name_match": true,
+   "type_ok": false
+  },
+  {
+   "qid": "Q63882531",
+   "en": "Zebulun",
+   "he": "",
+   "desc": "musical character in the musical Joseph and the Amazing Technicolor Dreamcoat by Andrew Lloyd Webber; tenth son of Jacob.",
+   "types": [
+    "fictional human",
+    "musical theatre character"
+   ],
+   "born": null,
+   "died": null,
+   "start": null,
+   "end": null,
+   "sitelinks": 0,
+   "name_match": true,
+   "type_ok": false
+  },
+  {
+   "qid": "Q8068336",
+   "en": "Zebulun",
+   "he": "",
+   "desc": "king of Khazaria",
+   "types": [
+    "human"
+   ],
+   "born": null,
+   "died": null,
+   "start": null,
+   "end": null,
+   "sitelinks": 4,
+   "name_match": true,
+   "type_ok": true
+  },
+  {
+   "qid": "Q3575053",
+   "en": "Zeb Cope",
+   "he": "",
+   "desc": "American professional basketball player",
+   "types": [
+    "human"
+   ],
+   "born": 1982,
+   "died": null,
+   "start": null,
+   "end": null,
+   "sitelinks": 3,
+   "name_match": false,
+   "type_ok": false
+  },
+  {
+   "qid": "Q98504673",
+   "en": "Zebulun S Cope",
+   "he": "",
+   "desc": "researcher",
+   "types": [
+    "human"
+   ],
+   "born": null,
+   "died": null,
+   "start": null,
+   "end": null,
+   "sitelinks": 0,
+   "name_match": false,
+   "type_ok": true
+  }
+ ],
+ "ppl:arthur-gundaccar-von-suttner": [
+  {
+   "qid": "Q87553",
+   "en": "Arthur Gundaccar von Suttner",
+   "he": "",
+   "desc": "Austrian writer (1850-1902)",
+   "types": [
+    "human"
+   ],
+   "born": 1850,
+   "died": 1902,
+   "start": null,
+   "end": null,
+   "sitelinks": 7,
+   "name_match": true,
+   "type_ok": true
+  }
+ ],
+ "ppl:bertha-von-suttner": [
+  {
+   "qid": "Q18456",
+   "en": "Bertha von Suttner",
+   "he": "ברטה פון זוטנר",
+   "desc": "Austrian novelist, radical (organizational) pacifist, editor",
+   "types": [
+    "human"
+   ],
+   "born": 1843,
+   "died": 1914,
+   "start": null,
+   "end": null,
+   "sitelinks": 108,
+   "name_match": true,
+   "type_ok": true
+  },
+  {
+   "qid": "Q100535396",
+   "en": "Bertha-von-Suttner-Straße",
+   "he": "",
+   "desc": "street in Gotha, Thuringia, Germany",
+   "types": [
+    "street"
+   ],
+   "born": null,
+   "died": null,
+   "start": null,
+   "end": null,
+   "sitelinks": 1,
+   "name_match": false,
+   "type_ok": false
+  },
+  {
+   "qid": "Q100535395",
+   "en": "Bertha-von-Suttner-Platz",
+   "he": "",
+   "desc": "street in Gotha, Thuringia, Germany",
+   "types": [
+    "street",
+    "Landesstraße"
+   ],
+   "born": null,
+   "died": null,
+   "start": null,
+   "end": null,
+   "sitelinks": 1,
+   "name_match": false,
+   "type_ok": false
+  },
+  {
+   "qid": "Q72569150",
+   "en": "Bertha-von-Suttner-Platz",
+   "he": "",
+   "desc": "square in Hannover",
+   "types": [
+    "square"
+   ],
+   "born": null,
+   "died": null,
+   "start": 1916,
+   "end": null,
+   "sitelinks": 2,
+   "name_match": false,
+   "type_ok": false
+  },
+  {
+   "qid": "Q131411590",
+   "en": "Bertha-von-Suttner-Platz",
+   "he": "",
+   "desc": "tram stop in Gotha, Thuringia, Germany",
+   "types": [
+    "tram stop"
+   ],
+   "born": null,
+   "died": null,
+   "start": null,
+   "end": null,
+   "sitelinks": 0,
+   "name_match": false,
+   "type_ok": false
+  },
+  {
+   "qid": "Q132083083",
+   "en": "Bertha-von-Suttner-Straße 3",
+   "he": "",
+   "desc": "Residential block",
+   "types": [
+    "residential building"
+   ],
+   "born": null,
+   "died": null,
+   "start": null,
+   "end": null,
+   "sitelinks": 0,
+   "name_match": false,
+   "type_ok": false
+  }
+ ],
+ "ppl:emile-zola": [
+  {
+   "qid": "Q504",
+   "en": "Émile Zola",
+   "he": "אמיל זולא",
+   "desc": "French novelist, journalist, playwright, and poet (1840–1902)",
+   "types": [
+    "human"
+   ],
+   "born": 1840,
+   "died": 1902,
+   "start": null,
+   "end": null,
+   "sitelinks": 167,
+   "name_match": true,
+   "type_ok": true
+  },
+  {
+   "qid": "Q2529703",
+   "en": "Emile Zola",
+   "he": "דיוקן אמיל זולא",
+   "desc": "painting by Édouard Manet",
+   "types": [
+    "painting"
+   ],
+   "born": null,
+   "died": null,
+   "start": 1868,
+   "end": null,
+   "sitelinks": 17,
+   "name_match": false,
+   "type_ok": false
+  },
+  {
+   "qid": "Q115596753",
+   "en": "",
+   "he": "",
+   "desc": "painting by Félix Vallotton",
+   "types": [
+    "painting"
+   ],
+   "born": null,
+   "died": null,
+   "start": 1902,
+   "end": null,
+   "sitelinks": 1,
+   "name_match": false,
+   "type_ok": false
+  },
+  {
+   "qid": "Q28910521",
+   "en": "Emile Zola",
+   "he": "",
+   "desc": "French art exhibition",
+   "types": [
+    "temporary art exhibition"
+   ],
+   "born": null,
+   "died": null,
+   "start": 2002,
+   "end": 2003,
+   "sitelinks": 0,
+   "name_match": false,
+   "type_ok": false
+  },
+  {
+   "qid": "Q56741270",
+   "en": "Émile Zola bus stop",
+   "he": "",
+   "desc": "",
+   "types": [
+    "bus stop"
+   ],
+   "born": null,
+   "died": null,
+   "start": null,
+   "end": null,
+   "sitelinks": 1,
+   "name_match": false,
+   "type_ok": false
+  },
+  {
+   "qid": "Q3588804",
+   "en": "Émile Zola",
+   "he": "",
+   "desc": "1954 French film directed by Jean Vidal",
+   "types": [
+    "short film"
+   ],
+   "born": null,
+   "died": null,
+   "start": null,
+   "end": null,
+   "sitelinks": 1,
+   "name_match": true,
+   "type_ok": false
+  }
+ ],
+ "ppl:sommersprenkel-satire": [],
+ "ppl:m-r-zusmanovich": [],
+ "ppl:noe-zhordania": [
+  {
+   "qid": "Q379627",
+   "en": "Noe Zhordania",
+   "he": "נואה ז'ורדניה",
+   "desc": "Georgian Social Democratic politician, chairman of the Government of the Democratic Republic of Georgia (1918–1921)",
+   "types": [
+    "human"
+   ],
+   "born": 1868,
+   "died": 1953,
+   "start": null,
+   "end": null,
+   "sitelinks": 30,
+   "name_match": true,
+   "type_ok": true
+  },
+  {
+   "qid": "Q136338778",
+   "en": "Noe Zhordania Embankment",
+   "he": "",
+   "desc": "street in Tbilisi",
+   "types": [
+    "street",
+    "thoroughfare embankment"
+   ],
+   "born": null,
+   "died": null,
+   "start": null,
+   "end": null,
+   "sitelinks": 0,
+   "name_match": false,
+   "type_ok": false
+  }
+ ],
+ "ppl:gabriel-sudfeld": [
+  {
+   "qid": "Q55894625",
+   "en": "Gabriel ben Asser Südfeld",
+   "he": "גבריאל זידפלד",
+   "desc": "",
+   "types": [
+    "human"
+   ],
+   "born": 1799,
+   "died": 1872,
+   "start": null,
+   "end": null,
+   "sitelinks": 0,
+   "name_match": true,
+   "type_ok": true
+  }
+ ],
+ "ppl:chaim-zhitlowsky": [
+  {
+   "qid": "Q982059",
+   "en": "Chaim Zhitlowsky",
+   "he": "חיים ז'יטלובסקי",
+   "desc": "Russian Jewish socialist and political thinker, philosopher and theoretician of Jewish socialism, diaspora nationalism, and Yiddish culture (1865–1943)",
+   "types": [
+    "human"
+   ],
+   "born": 1865,
+   "died": 1943,
+   "start": null,
+   "end": null,
+   "sitelinks": 8,
+   "name_match": true,
+   "type_ok": true
+  }
+ ],
+ "ppl:m-p-seidman": [],
+ "ppl:julius-simon": [
+  {
+   "qid": "Q1438728",
+   "en": "Július Šimon",
+   "he": "",
+   "desc": "Slovak soccer player",
+   "types": [
+    "human"
+   ],
+   "born": 1965,
+   "died": null,
+   "start": null,
+   "end": null,
+   "sitelinks": 8,
+   "name_match": true,
+   "type_ok": false
+  },
+  {
+   "qid": "Q105392813",
+   "en": "Julius Simon",
+   "he": "",
+   "desc": "holocaust victim, b. 1883-01-22",
+   "types": [
+    "human"
+   ],
+   "born": 1883,
+   "died": 1944,
+   "start": null,
+   "end": null,
+   "sitelinks": 0,
+   "name_match": true,
+   "type_ok": true
+  },
+  {
+   "qid": "Q106471569",
+   "en": "Julius Simon",
+   "he": "",
+   "desc": "Holocaust victim, born 1894-06-19",
+   "types": [
+    "human"
+   ],
+   "born": 1894,
+   "died": 1940,
+   "start": null,
+   "end": null,
+   "sitelinks": 0,
+   "name_match": true,
+   "type_ok": true
+  },
+  {
+   "qid": "Q6922530",
+   "en": "Julius Simon",
+   "he": "יוליוס סימון",
+   "desc": "(1875-1969)",
+   "types": [
+    "human"
+   ],
+   "born": 1875,
+   "died": 1969,
+   "start": null,
+   "end": null,
+   "sitelinks": 1,
+   "name_match": true,
+   "type_ok": true
+  },
+  {
+   "qid": "Q105392814",
+   "en": "Simon",
+   "he": "",
+   "desc": "holocaust victim, b. 1891-05-12",
+   "types": [
+    "human"
+   ],
+   "born": 1891,
+   "died": 1940,
+   "start": null,
+   "end": null,
+   "sitelinks": 0,
+   "name_match": true,
+   "type_ok": true
+  },
+  {
+   "qid": "Q95340593",
+   "en": "Julius Simonsen",
+   "he": "",
+   "desc": "German photographer and postcard publisher in Oldenburg in Holstein",
+   "types": [
+    "human"
+   ],
+   "born": 1876,
+   "died": 1943,
+   "start": null,
+   "end": null,
+   "sitelinks": 2,
+   "name_match": false,
+   "type_ok": true
+  }
+ ],
+ "ppl:georg-simmel": [
+  {
+   "qid": "Q76849",
+   "en": "Georg Simmel",
+   "he": "גאורג זימל",
+   "desc": "German sociologist, philosopher, and critic (1858–1918)",
+   "types": [
+    "human"
+   ],
+   "born": 1858,
+   "died": 1918,
+   "start": null,
+   "end": null,
+   "sitelinks": 76,
+   "name_match": true,
+   "type_ok": true
+  },
+  {
+   "qid": "Q139874572",
+   "en": "Georg Simmel",
+   "he": "",
+   "desc": "",
+   "types": [
+    "literary work"
+   ],
+   "born": null,
+   "died": null,
+   "start": null,
+   "end": null,
+   "sitelinks": 0,
+   "name_match": true,
+   "type_ok": false
+  },
+  {
+   "qid": "Q139867059",
+   "en": "Georg Simmel and German Culture",
+   "he": "",
+   "desc": "",
+   "types": [
+    "monograph"
+   ],
+   "born": null,
+   "died": null,
+   "start": null,
+   "end": null,
+   "sitelinks": 0,
+   "name_match": false,
+   "type_ok": false
+  },
+  {
+   "qid": "Q140139171",
+   "en": "Georg Simmel on Individuality and Social Forms",
+   "he": "",
+   "desc": "monograph published by University of Chicago Press (1971)",
+   "types": [
+    "monograph"
+   ],
+   "born": null,
+   "died": null,
+   "start": null,
+   "end": null,
+   "sitelinks": 0,
+   "name_match": false,
+   "type_ok": false
+  },
+  {
+   "qid": "Q139866333",
+   "en": "Georg Simmel and Contemporary Sociology",
+   "he": "",
+   "desc": "",
+   "types": [
+    "literary work"
+   ],
+   "born": null,
+   "died": null,
+   "start": null,
+   "end": null,
+   "sitelinks": 0,
+   "name_match": false,
+   "type_ok": false
+  },
+  {
+   "qid": "Q139866337",
+   "en": "Georg Simmel and the Study of Modernity",
+   "he": "",
+   "desc": "",
+   "types": [
+    "chapter"
+   ],
+   "born": null,
+   "died": null,
+   "start": null,
+   "end": null,
+   "sitelinks": 0,
+   "name_match": false,
+   "type_ok": false
+  }
+ ],
+ "ppl:simeon-singer": [
+  {
+   "qid": "Q7517652",
+   "en": "Simeon Singer",
+   "he": "סימאון סינגר",
+   "desc": "British rabbi",
+   "types": [
+    "human"
+   ],
+   "born": 1846,
+   "died": 1906,
+   "start": null,
+   "end": null,
+   "sitelinks": 3,
+   "name_match": true,
+   "type_ok": true
+  }
+ ],
+ "ppl:isidor-jasinowski": [
+  {
+   "qid": "Q6915130",
+   "en": "Israel Isidore Jasinowski",
+   "he": "ישראל יסינובסקי",
+   "desc": "",
+   "types": [
+    "human"
+   ],
+   "born": 1842,
+   "died": 1917,
+   "start": null,
+   "end": null,
+   "sitelinks": 2,
+   "name_match": false,
+   "type_ok": true
+  }
+ ],
+ "ppl:yohanan-ben-zakkai": [
+  {
+   "qid": "Q733660",
+   "en": "Johanan ben Zakai",
+   "he": "רבן יוחנן בן זכאי",
+   "desc": "1st-century rabbi and an important Jewish sage",
+   "types": [
+    "human"
+   ],
+   "born": -50,
+   "died": 70,
+   "start": null,
+   "end": null,
+   "sitelinks": 25,
+   "name_match": false,
+   "type_ok": false
+  },
+  {
+   "qid": "Q25416669",
+   "en": "Yohanan ben Zakkai Synagogue (Jerusalem)",
+   "he": "בית הכנסת יוחנן בן זכאי",
+   "desc": "",
+   "types": [
+    "synagogue",
+    "esnoga"
+   ],
+   "born": null,
+   "died": null,
+   "start": 1610,
+   "end": null,
+   "sitelinks": 4,
+   "name_match": false,
+   "type_ok": false
+  }
+ ],
+ "ppl:andrei-zhelyabov": [
+  {
+   "qid": "Q502130",
+   "en": "Andrei Zhelyabov",
+   "he": "אנדריי ז'ליאבוב",
+   "desc": "Russian revolutionary (1851-1881)",
+   "types": [
+    "human"
+   ],
+   "born": 1851,
+   "died": 1881,
+   "start": null,
+   "end": null,
+   "sitelinks": 19,
+   "name_match": true,
+   "type_ok": true
+  }
+ ],
+ "ppl:hillel-zlatopolsky": [
+  {
+   "qid": "Q6742524",
+   "en": "Hillel Zlatopolsky",
+   "he": "הלל זלטופולסקי",
+   "desc": "",
+   "types": [
+    "human"
+   ],
+   "born": 1868,
+   "died": 1932,
+   "start": null,
+   "end": null,
+   "sitelinks": 1,
+   "name_match": true,
+   "type_ok": true
+  }
+ ],
+ "ppl:zelmanovich-playwright": [
+  {
+   "qid": "Q109087615",
+   "en": "Zelmanovich",
+   "he": "",
+   "desc": "Wikimedia disambiguation page",
+   "types": [
+    "Wikimedia disambiguation page"
+   ],
+   "born": null,
+   "died": null,
+   "start": null,
+   "end": null,
+   "sitelinks": 2,
+   "name_match": true,
+   "type_ok": false
+  }
+ ],
+ "ppl:yitzhak-shlomo-zaltsman": [],
+ "ppl:l-l-zamenhof": [
+  {
+   "qid": "Q11758",
+   "en": "L. L. Zamenhof",
+   "he": "אליעזר לודוויג זמנהוף",
+   "desc": "Polish-Jewish physician and inventor of Esperanto (1859-1917)",
+   "types": [
+    "human"
+   ],
+   "born": 1859,
+   "died": 1917,
+   "start": null,
+   "end": null,
+   "sitelinks": 141,
+   "name_match": true,
+   "type_ok": true
+  },
+  {
+   "qid": "Q78825043",
+   "en": "",
+   "he": "",
+   "desc": "",
+   "types": [],
+   "born": null,
+   "died": null,
+   "start": null,
+   "end": null,
+   "sitelinks": 0,
+   "name_match": false,
+   "type_ok": false
+  }
+ ]
+}

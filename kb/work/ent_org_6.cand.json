@@ -1,0 +1,2571 @@
+{
+ "org:german-consulate": [
+  {
+   "qid": "Q29025227",
+   "en": "Tarantella Night Club",
+   "he": "",
+   "desc": "building in Fremantle, Western Australia",
+   "types": [
+    "heritage site",
+    "building"
+   ],
+   "born": null,
+   "died": null,
+   "start": 1903,
+   "end": null,
+   "sitelinks": 3,
+   "name_match": true,
+   "type_ok": false
+  },
+  {
+   "qid": "Q11071570",
+   "en": "German Consulate, Qingdao",
+   "he": "",
+   "desc": "",
+   "types": [
+    "building",
+    "cultural heritage of China"
+   ],
+   "born": null,
+   "died": null,
+   "start": null,
+   "end": null,
+   "sitelinks": 2,
+   "name_match": false,
+   "type_ok": false
+  },
+  {
+   "qid": "Q115644072",
+   "en": "Consulate General of Germany, New York",
+   "he": "",
+   "desc": "consular office in New York, USA",
+   "types": [
+    "consulate general"
+   ],
+   "born": null,
+   "died": null,
+   "start": null,
+   "end": null,
+   "sitelinks": 2,
+   "name_match": false,
+   "type_ok": true
+  },
+  {
+   "qid": "Q19852562",
+   "en": "German Consulate, Wuhan",
+   "he": "",
+   "desc": "building in China",
+   "types": [
+    "building",
+    "cultural heritage of China"
+   ],
+   "born": null,
+   "died": null,
+   "start": null,
+   "end": null,
+   "sitelinks": 2,
+   "name_match": false,
+   "type_ok": false
+  },
+  {
+   "qid": "Q30171332",
+   "en": "German Consulate General in Kraków",
+   "he": "",
+   "desc": "",
+   "types": [
+    "kamienica"
+   ],
+   "born": null,
+   "died": null,
+   "start": 1500,
+   "end": null,
+   "sitelinks": 2,
+   "name_match": false,
+   "type_ok": false
+  },
+  {
+   "qid": "Q9556653",
+   "en": "German Consulate Opole",
+   "he": "",
+   "desc": "consular representation in Opole, Poland",
+   "types": [
+    "consulate"
+   ],
+   "born": null,
+   "died": null,
+   "start": 1992,
+   "end": null,
+   "sitelinks": 2,
+   "name_match": false,
+   "type_ok": false
+  }
+ ],
+ "org:french-consulate": [
+  {
+   "qid": "Q877619",
+   "en": "French Consulate",
+   "he": "קונסול",
+   "desc": "former government of France",
+   "types": [
+    "time interval",
+    "historical country",
+    "regime"
+   ],
+   "born": null,
+   "died": null,
+   "start": 1799,
+   "end": 1804,
+   "sitelinks": 50,
+   "name_match": true,
+   "type_ok": true
+  },
+  {
+   "qid": "Q108074510",
+   "en": "French consulate",
+   "he": "בניין הקונסוליה הצרפתית",
+   "desc": "",
+   "types": [
+    "former building or structure"
+   ],
+   "born": null,
+   "died": null,
+   "start": 1895,
+   "end": 1989,
+   "sitelinks": 1,
+   "name_match": true,
+   "type_ok": false
+  },
+  {
+   "qid": "Q2995340",
+   "en": "Consulate General of France in Krakow",
+   "he": "",
+   "desc": "",
+   "types": [
+    "consulate general"
+   ],
+   "born": null,
+   "died": null,
+   "start": 1945,
+   "end": null,
+   "sitelinks": 4,
+   "name_match": false,
+   "type_ok": true
+  },
+  {
+   "qid": "Q2995346",
+   "en": "French Consulate General, San Francisco",
+   "he": "",
+   "desc": "consular representation of the French Republic in the United States",
+   "types": [
+    "consulate general"
+   ],
+   "born": null,
+   "died": null,
+   "start": null,
+   "end": null,
+   "sitelinks": 3,
+   "name_match": false,
+   "type_ok": true
+  },
+  {
+   "qid": "Q73397022",
+   "en": "French Consulate General in Istanbul, Turkey",
+   "he": "",
+   "desc": "",
+   "types": [
+    "consulate general"
+   ],
+   "born": null,
+   "died": null,
+   "start": 1535,
+   "end": null,
+   "sitelinks": 3,
+   "name_match": false,
+   "type_ok": true
+  },
+  {
+   "qid": "Q16507533",
+   "en": "consulate general of France, Cape Town",
+   "he": "",
+   "desc": "consular representation of the French Republic in South Africa",
+   "types": [
+    "consulate general"
+   ],
+   "born": null,
+   "died": null,
+   "start": null,
+   "end": null,
+   "sitelinks": 3,
+   "name_match": false,
+   "type_ok": true
+  }
+ ],
+ "org:saint-petersburg-conservatory": [
+  {
+   "qid": "Q178416",
+   "en": "Saint Petersburg Conservatory",
+   "he": "הקונסרבטריון של סנקט פטרבורג",
+   "desc": "music school in Saint Petersburg",
+   "types": [
+    "conservatory",
+    "educational institution"
+   ],
+   "born": null,
+   "died": null,
+   "start": 1862,
+   "end": null,
+   "sitelinks": 36,
+   "name_match": true,
+   "type_ok": true
+  }
+ ],
+ "org:hilfsverein-der-deutschen-juden": [
+  {
+   "qid": "Q11322497",
+   "en": "Hilfsverein der Deutschen Juden",
+   "he": "חברת עזרה של יהודי גרמניה",
+   "desc": "",
+   "types": [
+    "voluntary association"
+   ],
+   "born": null,
+   "died": null,
+   "start": 1901,
+   "end": 1939,
+   "sitelinks": 4,
+   "name_match": true,
+   "type_ok": true
+  }
+ ],
+ "org:neue-preussische-zeitung": [
+  {
+   "qid": "Q212478",
+   "en": "Kreuzzeitung",
+   "he": "",
+   "desc": "periodical literature",
+   "types": [
+    "daily newspaper"
+   ],
+   "born": null,
+   "died": null,
+   "start": 1848,
+   "end": 1939,
+   "sitelinks": 8,
+   "name_match": false,
+   "type_ok": true
+  }
+ ],
+ "org:jewish-national-fund": [
+  {
+   "qid": "Q696658",
+   "en": "Jewish National Fund",
+   "he": "קרן קיימת לישראל",
+   "desc": "Jewish organization founded in 1901",
+   "types": [
+    "voluntary association",
+    "nonprofit organization",
+    "Jewish organization"
+   ],
+   "born": null,
+   "died": null,
+   "start": 1901,
+   "end": null,
+   "sitelinks": 37,
+   "name_match": true,
+   "type_ok": true
+  },
+  {
+   "qid": "Q6189894",
+   "en": "Jewish National Fund Tree of Life Award",
+   "he": "פרס עץ החיים של קרן קיימת לישראל",
+   "desc": "",
+   "types": [
+    "award"
+   ],
+   "born": null,
+   "died": null,
+   "start": null,
+   "end": null,
+   "sitelinks": 2,
+   "name_match": false,
+   "type_ok": true
+  },
+  {
+   "qid": "Q12404274",
+   "en": "Jewish National Fund archive",
+   "he": "ארכיון התצלומים של קק\"ל",
+   "desc": "",
+   "types": [
+    "photo archive"
+   ],
+   "born": null,
+   "died": null,
+   "start": 1920,
+   "end": null,
+   "sitelinks": 2,
+   "name_match": false,
+   "type_ok": false
+  },
+  {
+   "qid": "Q106152609",
+   "en": "Jewish National Fund - Am veAdmato Exhibition",
+   "he": "עם ואדמתו",
+   "desc": "",
+   "types": [
+    "exhibition"
+   ],
+   "born": null,
+   "died": null,
+   "start": null,
+   "end": null,
+   "sitelinks": 2,
+   "name_match": false,
+   "type_ok": true
+  },
+  {
+   "qid": "Q131348750",
+   "en": "Jewish National Fund Collection",
+   "he": "אוסף על שם קרן קיימת לישראל",
+   "desc": "Collection in the Ashdod Archive",
+   "types": [
+    "photo archive"
+   ],
+   "born": null,
+   "died": null,
+   "start": null,
+   "end": null,
+   "sitelinks": 1,
+   "name_match": false,
+   "type_ok": true
+  },
+  {
+   "qid": "Q130365853",
+   "en": "JNF Garden",
+   "he": "גן קק\"ל",
+   "desc": "Park in Ashdod",
+   "types": [
+    "urban park"
+   ],
+   "born": null,
+   "died": null,
+   "start": null,
+   "end": null,
+   "sitelinks": 1,
+   "name_match": false,
+   "type_ok": false
+  }
+ ],
+ "org:jewish-colonial-trust": [
+  {
+   "qid": "Q2911482",
+   "en": "Jewish Colonial Trust",
+   "he": "אוצר התיישבות היהודים",
+   "desc": "",
+   "types": [
+    "holding company"
+   ],
+   "born": null,
+   "died": null,
+   "start": 1899,
+   "end": null,
+   "sitelinks": 7,
+   "name_match": true,
+   "type_ok": true
+  },
+  {
+   "qid": "Q806641",
+   "en": "Bank Leumi Le- Israel B.m.",
+   "he": "בנק לאומי לישראל",
+   "desc": "Israeli commercial bank",
+   "types": [
+    "bank",
+    "enterprise",
+    "business",
+    "public company"
+   ],
+   "born": null,
+   "died": null,
+   "start": 1902,
+   "end": null,
+   "sitelinks": 23,
+   "name_match": false,
+   "type_ok": true
+  }
+ ],
+ "org:rossiya-newspaper": [],
+ "org:rus-newspaper": [],
+ "org:russkoye-slovo": [
+  {
+   "qid": "Q4401039",
+   "en": "Russkoye Slovo",
+   "he": "רוסקי סלובו",
+   "desc": "Russian weekly magazine published from 1859 to 1866",
+   "types": [
+    "magazine"
+   ],
+   "born": null,
+   "died": null,
+   "start": 1859,
+   "end": 1866,
+   "sitelinks": 5,
+   "name_match": true,
+   "type_ok": true
+  }
+ ],
+ "org:russkoye-bogatstvo": [
+  {
+   "qid": "Q918215",
+   "en": "Russkoye Bogatstvo",
+   "he": "",
+   "desc": "magazine",
+   "types": [
+    "magazine"
+   ],
+   "born": null,
+   "died": null,
+   "start": 1876,
+   "end": 1918,
+   "sitelinks": 9,
+   "name_match": true,
+   "type_ok": true
+  }
+ ],
+ "org:russkiye-vedomosti": [
+  {
+   "qid": "Q2028759",
+   "en": "Russkiye Vedomosti",
+   "he": "",
+   "desc": "Russian periodical (1863-1918)",
+   "types": [
+    "newspaper",
+    "periodical"
+   ],
+   "born": null,
+   "died": null,
+   "start": 1863,
+   "end": 1918,
+   "sitelinks": 9,
+   "name_match": true,
+   "type_ok": true
+  }
+ ],
+ "org:rech-newspaper": [
+  {
+   "qid": "Q40244",
+   "en": "marathon",
+   "he": "ריצת מרתון",
+   "desc": "long-distance running event with an official distance of 42.195 km",
+   "types": [
+    "sports discipline"
+   ],
+   "born": null,
+   "died": null,
+   "start": null,
+   "end": null,
+   "sitelinks": 128,
+   "name_match": false,
+   "type_ok": true
+  },
+  {
+   "qid": "Q912985",
+   "en": "running back",
+   "he": "רץ אחורי",
+   "desc": "position in American and Canadian football",
+   "types": [
+    "American football position"
+   ],
+   "born": null,
+   "died": null,
+   "start": null,
+   "end": null,
+   "sitelinks": 25,
+   "name_match": false,
+   "type_ok": true
+  },
+  {
+   "qid": "Q13382460",
+   "en": "marathon runner",
+   "he": "רץ מרתון",
+   "desc": "sportsperson taking part in a marathon",
+   "types": [
+    "profession"
+   ],
+   "born": null,
+   "died": null,
+   "start": null,
+   "end": null,
+   "sitelinks": 9,
+   "name_match": false,
+   "type_ok": true
+  },
+  {
+   "qid": "Q4439155",
+   "en": "long-distance runner",
+   "he": "רץ למרחקים ארוכים",
+   "desc": "sportsperson who runs for distances longer than 3000 metres",
+   "types": [
+    "profession"
+   ],
+   "born": null,
+   "died": null,
+   "start": null,
+   "end": null,
+   "sitelinks": 7,
+   "name_match": false,
+   "type_ok": true
+  }
+ ],
+ "org:reichstag-german-empire": [
+  {
+   "qid": "Q151897",
+   "en": "Reichstag",
+   "he": "בניין הרייכסטאג",
+   "desc": "seat of the German Bundestag and, before 1945, the eponymous parliament of the Weimar Republic",
+   "types": [
+    "parliament building",
+    "government building"
+   ],
+   "born": null,
+   "died": null,
+   "start": 1894,
+   "end": null,
+   "sitelinks": 75,
+   "name_match": false,
+   "type_ok": true
+  },
+  {
+   "qid": "Q2757553",
+   "en": "Diet of Speyer",
+   "he": "הרייכסטאג של שפייר",
+   "desc": "Meeting of the deliberative body of the Holy Roman Empire",
+   "types": [
+    "Diet of Speyer"
+   ],
+   "born": null,
+   "died": null,
+   "start": 1529,
+   "end": null,
+   "sitelinks": 7,
+   "name_match": false,
+   "type_ok": true
+  },
+  {
+   "qid": "Q134546057",
+   "en": "Diet of Speyer",
+   "he": "הרייכסטאג של שפייר",
+   "desc": "",
+   "types": [
+    "diet"
+   ],
+   "born": null,
+   "died": null,
+   "start": 838,
+   "end": 1570,
+   "sitelinks": 7,
+   "name_match": false,
+   "type_ok": true
+  }
+ ],
+ "org:warsaw-vienna-railway": [
+  {
+   "qid": "Q1548361",
+   "en": "Warsaw–Vienna railway",
+   "he": "",
+   "desc": "railway line in Poland",
+   "types": [
+    "railway line",
+    "company"
+   ],
+   "born": null,
+   "died": null,
+   "start": 1840,
+   "end": null,
+   "sitelinks": 7,
+   "name_match": true,
+   "type_ok": true
+  }
+ ],
+ "org:british-embassy": [
+  {
+   "qid": "Q4373983",
+   "en": "Embassy of the United Kingdom, Washington, D.C.",
+   "he": "שגרירות הממלכה המאוחדת בוושינגטון די. סי.",
+   "desc": "diplomatic mission to the United States",
+   "types": [
+    "embassy"
+   ],
+   "born": null,
+   "died": null,
+   "start": null,
+   "end": null,
+   "sitelinks": 10,
+   "name_match": false,
+   "type_ok": true
+  },
+  {
+   "qid": "Q24089693",
+   "en": "Embassy of the United Kingdom, Tashkent",
+   "he": "שגרירות הממלכה המאוחדת בטשקנט",
+   "desc": "diplomatic mission of United Kingdom In Uzbekistan",
+   "types": [
+    "embassy"
+   ],
+   "born": null,
+   "died": null,
+   "start": null,
+   "end": null,
+   "sitelinks": 4,
+   "name_match": true,
+   "type_ok": true
+  },
+  {
+   "qid": "Q18794353",
+   "en": "Embassy of the United Kingdom, Paris",
+   "he": "שגרירות הממלכה המאוחדת בפריז",
+   "desc": "British embassy",
+   "types": [
+    "embassy"
+   ],
+   "born": null,
+   "died": null,
+   "start": null,
+   "end": null,
+   "sitelinks": 8,
+   "name_match": false,
+   "type_ok": true
+  },
+  {
+   "qid": "Q475584",
+   "en": "Embassy of the United Kingdom, Berlin",
+   "he": "שגרירות הממלכה המאוחדת בברלין",
+   "desc": "diplomatic mission of the United Kingdom of Great Britain and Northern Ireland in Germany",
+   "types": [
+    "embassy"
+   ],
+   "born": null,
+   "died": null,
+   "start": null,
+   "end": null,
+   "sitelinks": 15,
+   "name_match": false,
+   "type_ok": true
+  },
+  {
+   "qid": "Q18712931",
+   "en": "Embassy of the United Kingdom, Rome",
+   "he": "שגרירות הממלכה המאוחדת ברומא",
+   "desc": "British embassy in Italy",
+   "types": [
+    "embassy"
+   ],
+   "born": null,
+   "died": null,
+   "start": null,
+   "end": null,
+   "sitelinks": 6,
+   "name_match": false,
+   "type_ok": true
+  },
+  {
+   "qid": "Q4373981",
+   "en": "Embassy of the United Kingdom, Moscow",
+   "he": "שגרירות הממלכה המאוחדת במוסקבה",
+   "desc": "",
+   "types": [
+    "embassy"
+   ],
+   "born": null,
+   "died": null,
+   "start": null,
+   "end": null,
+   "sitelinks": 11,
+   "name_match": false,
+   "type_ok": true
+  }
+ ],
+ "org:ottoman-embassy": [
+  {
+   "qid": "Q7109952",
+   "en": "Embassy of the Ottoman Empire, Paris (1533)",
+   "he": "",
+   "desc": "initial French-Ottoman diplomatic contact",
+   "types": [
+    "chancery",
+    "diplomatic mission"
+   ],
+   "born": null,
+   "died": null,
+   "start": 1533,
+   "end": null,
+   "sitelinks": 3,
+   "name_match": false,
+   "type_ok": true
+  },
+  {
+   "qid": "Q7109953",
+   "en": "Embassy of the Ottoman Empire, Paris (1534)",
+   "he": "",
+   "desc": "second French-Ottoman diplomatic contact",
+   "types": [
+    "chancery",
+    "diplomatic mission"
+   ],
+   "born": null,
+   "died": null,
+   "start": 1534,
+   "end": null,
+   "sitelinks": 3,
+   "name_match": false,
+   "type_ok": true
+  }
+ ],
+ "org:elysium-theatre": [
+  {
+   "qid": "Q44874660",
+   "en": "Elysium Theatre",
+   "he": "",
+   "desc": "former movie theater in Oceanside, California, United States",
+   "types": [
+    "movie theater",
+    "destroyed building or structure"
+   ],
+   "born": null,
+   "died": null,
+   "start": null,
+   "end": null,
+   "sitelinks": 0,
+   "name_match": true,
+   "type_ok": true
+  },
+  {
+   "qid": "Q42669157",
+   "en": "Paris Theatre",
+   "he": "",
+   "desc": "former movie theater in New Orleans, Louisiana, United States",
+   "types": [
+    "movie theater",
+    "destroyed building or structure"
+   ],
+   "born": null,
+   "died": null,
+   "start": null,
+   "end": null,
+   "sitelinks": 0,
+   "name_match": true,
+   "type_ok": false
+  }
+ ],
+ "org:hermitage-theatre-warsaw": [],
+ "org:mariinsky-theatre": [
+  {
+   "qid": "Q207028",
+   "en": "Mariinsky Theatre",
+   "he": "תיאטרון מרינסקי",
+   "desc": "opera company in Saint Petersburg, Russia",
+   "types": [
+    "opera house"
+   ],
+   "born": null,
+   "died": null,
+   "start": 1783,
+   "end": null,
+   "sitelinks": 53,
+   "name_match": true,
+   "type_ok": false
+  },
+  {
+   "qid": "Q48673896",
+   "en": "Mariinsky Theatre",
+   "he": "",
+   "desc": "2008 film directed by Margy Kinmonth",
+   "types": [
+    "film"
+   ],
+   "born": null,
+   "died": null,
+   "start": null,
+   "end": null,
+   "sitelinks": 1,
+   "name_match": true,
+   "type_ok": true
+  },
+  {
+   "qid": "Q4419936",
+   "en": "Mariinsky Theatre Orchestra",
+   "he": "",
+   "desc": "orchestra based in Saint Petersburg, Russia",
+   "types": [
+    "orchestra",
+    "symphony orchestra"
+   ],
+   "born": null,
+   "died": null,
+   "start": 1783,
+   "end": null,
+   "sitelinks": 9,
+   "name_match": false,
+   "type_ok": true
+  },
+  {
+   "qid": "Q113621221",
+   "en": "Mariinsky Theatre website",
+   "he": "",
+   "desc": "website run by Mariinsky Theatre",
+   "types": [
+    "website"
+   ],
+   "born": null,
+   "died": null,
+   "start": null,
+   "end": null,
+   "sitelinks": 0,
+   "name_match": false,
+   "type_ok": true
+  },
+  {
+   "qid": "Q4127964",
+   "en": "Mariinsky Theatre Second Stage",
+   "he": "",
+   "desc": "Stage at a theatre complex",
+   "types": [
+    "theatre building"
+   ],
+   "born": null,
+   "died": null,
+   "start": null,
+   "end": null,
+   "sitelinks": 3,
+   "name_match": false,
+   "type_ok": false
+  },
+  {
+   "qid": "Q4231897",
+   "en": "Mariinsky Theatre Concert hall",
+   "he": "",
+   "desc": "theatre building, music venue in Saint Petersburg, Russia",
+   "types": [
+    "theatre building",
+    "music venue"
+   ],
+   "born": null,
+   "died": null,
+   "start": null,
+   "end": null,
+   "sitelinks": 3,
+   "name_match": false,
+   "type_ok": false
+  }
+ ],
+ "org:haynt": [
+  {
+   "qid": "Q2919549",
+   "en": "Haynt",
+   "he": "היינט",
+   "desc": "Yiddish daily newspaper",
+   "types": [
+    "periodical"
+   ],
+   "born": null,
+   "died": null,
+   "start": 1908,
+   "end": 1939,
+   "sitelinks": 6,
+   "name_match": true,
+   "type_ok": true
+  },
+  {
+   "qid": "Q70560",
+   "en": "Heinz Guderian",
+   "he": "היינץ גודריאן",
+   "desc": "German general (1888–1954)",
+   "types": [
+    "human"
+   ],
+   "born": 1888,
+   "died": 1954,
+   "start": null,
+   "end": null,
+   "sitelinks": 73,
+   "name_match": false,
+   "type_ok": false
+  },
+  {
+   "qid": "Q1391370",
+   "en": "Heinz Pagels",
+   "he": "היינץ פייגלס",
+   "desc": "American physicist (1939–1988)",
+   "types": [
+    "human"
+   ],
+   "born": 1939,
+   "died": 1988,
+   "start": null,
+   "end": null,
+   "sitelinks": 13,
+   "name_match": false,
+   "type_ok": false
+  }
+ ],
+ "ev:zionist-congress": [
+  {
+   "qid": "Q694415",
+   "en": "World Zionist Congress",
+   "he": "הקונגרס הציוני העולמי",
+   "desc": "global Zionist legislature (1897-)",
+   "types": [
+    "congress",
+    "event sequence"
+   ],
+   "born": null,
+   "died": null,
+   "start": 1897,
+   "end": null,
+   "sitelinks": 20,
+   "name_match": true,
+   "type_ok": true
+  }
+ ],
+ "org:palestine-fund-russian-zionists": [],
+ "org:herzl-memorial-fund": [],
+ "org:palestine-culture-fund": [],
+ "org:baron-hirsch-foundation": [],
+ "org:fund-for-jewish-artisans-and-farmers": [],
+ "org:rabbi-meir-baal-haness-charity": [],
+ "org:jewish-student-support-fund-kothen": [],
+ "org:brest-litovsk-savings-and-loan-association": [],
+ "org:teachers-pension-fund-russia": [],
+ "org:peddlers-fund-1905": [],
+ "org:zionist-evening-courses-for-girls-virbalis": [],
+ "org:hatehiya-zionist-youth": [
+  {
+   "qid": "Q430293",
+   "en": "The Resurrection",
+   "he": "התחייה",
+   "desc": "fresco by Piero della Francesca",
+   "types": [
+    "fresco"
+   ],
+   "born": null,
+   "died": null,
+   "start": 1463,
+   "end": null,
+   "sitelinks": 18,
+   "name_match": false,
+   "type_ok": true
+  },
+  {
+   "qid": "Q28943121",
+   "en": "Revival",
+   "he": "התחייה",
+   "desc": "Bulgarian political party",
+   "types": [
+    "political party"
+   ],
+   "born": null,
+   "died": null,
+   "start": 2014,
+   "end": null,
+   "sitelinks": 20,
+   "name_match": false,
+   "type_ok": true
+  },
+  {
+   "qid": "Q186363",
+   "en": "Gothic Revival",
+   "he": "התחייה הגותית",
+   "desc": "architectural movement",
+   "types": [
+    "architectural style"
+   ],
+   "born": null,
+   "died": null,
+   "start": null,
+   "end": null,
+   "sitelinks": 61,
+   "name_match": false,
+   "type_ok": true
+  },
+  {
+   "qid": "Q1513688",
+   "en": "Greek Revival architecture",
+   "he": "התחייה היוונית",
+   "desc": "architectural movement of the late 18th and early 19th centuries",
+   "types": [
+    "architectural style"
+   ],
+   "born": null,
+   "died": null,
+   "start": null,
+   "end": null,
+   "sitelinks": 19,
+   "name_match": false,
+   "type_ok": true
+  }
+ ],
+ "org:shocharei-zion-libau": [],
+ "org:tiferet-zion-pittsburgh": [],
+ "org:tiferet-israel-1910": [
+  {
+   "qid": "Q20202377",
+   "en": "Tiferet Israel Yeshiva",
+   "he": "ישיבת תפארת ישראל",
+   "desc": "Yeshiva in Haifa",
+   "types": [
+    "yeshiva"
+   ],
+   "born": null,
+   "died": null,
+   "start": 1925,
+   "end": null,
+   "sitelinks": 2,
+   "name_match": false,
+   "type_ok": false
+  },
+  {
+   "qid": "Q9077667",
+   "en": "Tiféret Israel Synagogue",
+   "he": "בית הכנסת תפארת ישראל (ונצואלה)",
+   "desc": "orthodox synagogue in Caracas, Venezuela",
+   "types": [
+    "synagogue"
+   ],
+   "born": null,
+   "died": null,
+   "start": null,
+   "end": null,
+   "sitelinks": 7,
+   "name_match": false,
+   "type_ok": false
+  },
+  {
+   "qid": "Q7801167",
+   "en": "Tiferet Israel Congregation",
+   "he": "",
+   "desc": "sephardic Orthodox synagogue in Toronto, Canada",
+   "types": [
+    "synagogue"
+   ],
+   "born": null,
+   "died": null,
+   "start": null,
+   "end": null,
+   "sitelinks": 1,
+   "name_match": false,
+   "type_ok": false
+  },
+  {
+   "qid": "Q117590611",
+   "en": "Tiferet Israel-Agudas Achim Cemetery",
+   "he": "",
+   "desc": "cemetery in Dallas County, Texas, United States",
+   "types": [
+    "cemetery"
+   ],
+   "born": null,
+   "died": null,
+   "start": null,
+   "end": null,
+   "sitelinks": 0,
+   "name_match": false,
+   "type_ok": false
+  },
+  {
+   "qid": "Q3404711",
+   "en": "Yeniköy Synagogue",
+   "he": "בית הכנסת יניקיי",
+   "desc": "synagogue in Istanbul, Turkey",
+   "types": [
+    "synagogue"
+   ],
+   "born": null,
+   "died": null,
+   "start": null,
+   "end": null,
+   "sitelinks": 8,
+   "name_match": false,
+   "type_ok": false
+  },
+  {
+   "qid": "Q2358203",
+   "en": "Israel Lipschitz",
+   "he": "ישראל ליפשיץ",
+   "desc": "German rabbi",
+   "types": [
+    "human"
+   ],
+   "born": 1782,
+   "died": 1860,
+   "start": null,
+   "end": null,
+   "sitelinks": 6,
+   "name_match": false,
+   "type_ok": false
+  },
+  {
+   "qid": "Q7801168",
+   "en": "Tiferet Yisrael",
+   "he": "תפארת ישראל",
+   "desc": "commentary on the Mishnah",
+   "types": [
+    "literary work"
+   ],
+   "born": null,
+   "died": null,
+   "start": null,
+   "end": null,
+   "sitelinks": 1,
+   "name_match": false,
+   "type_ok": true
+  },
+  {
+   "qid": "Q107561177",
+   "en": "Clymer Street Synagogue",
+   "he": "בית הכנסת של רח' קליימר",
+   "desc": "Synagogue on Clymer Street in Williamsburg NY",
+   "types": [
+    "synagogue"
+   ],
+   "born": null,
+   "died": null,
+   "start": 1876,
+   "end": null,
+   "sitelinks": 0,
+   "name_match": false,
+   "type_ok": true
+  },
+  {
+   "qid": "Q12412159",
+   "en": "Tiferet Yisrael",
+   "he": "תפארת ישראל (מהר\"ל)",
+   "desc": "",
+   "types": [
+    "literary work"
+   ],
+   "born": null,
+   "died": null,
+   "start": null,
+   "end": null,
+   "sitelinks": 2,
+   "name_match": false,
+   "type_ok": true
+  }
+ ],
+ "org:shomrei-shabbat-chelm": [],
+ "org:shomrei-shabbat-london": [],
+ "org:tomchei-aniyim-warsaw": [],
+ "org:kiryat-sefer-1909": [
+  {
+   "qid": "Q1743472",
+   "en": "Kiryat Sefer",
+   "he": "קרית ספר",
+   "desc": "",
+   "types": [
+    "periodical"
+   ],
+   "born": null,
+   "died": null,
+   "start": null,
+   "end": null,
+   "sitelinks": 2,
+   "name_match": true,
+   "type_ok": true
+  },
+  {
+   "qid": "Q99984142",
+   "en": "קרית ספר = Bibliotheca hebraica post-Mendelssohniana",
+   "he": "קרית ספר = Bibliotheca hebraica post-Mendelssohniana",
+   "desc": "Bibliography of Modern Hebrew literature",
+   "types": [
+    "literary work"
+   ],
+   "born": null,
+   "died": null,
+   "start": null,
+   "end": null,
+   "sitelinks": 0,
+   "name_match": true,
+   "type_ok": true
+  },
+  {
+   "qid": "Q104776937",
+   "en": "Qiryat Sefer",
+   "he": "מכון משך חכמה (קרית ספר)",
+   "desc": "defunct Israeli publisher",
+   "types": [
+    "publishing house"
+   ],
+   "born": null,
+   "died": null,
+   "start": 2014,
+   "end": null,
+   "sitelinks": 0,
+   "name_match": true,
+   "type_ok": true
+  },
+  {
+   "qid": "Q7063959",
+   "en": "Kiryat Sefer Publishing House",
+   "he": "קריית ספר (הוצאת ספרים)",
+   "desc": "",
+   "types": [
+    "publishing house"
+   ],
+   "born": null,
+   "died": null,
+   "start": 1933,
+   "end": null,
+   "sitelinks": 1,
+   "name_match": false,
+   "type_ok": true
+  },
+  {
+   "qid": "Q168140",
+   "en": "GANEY MODIIN",
+   "he": "מודיעין עילית",
+   "desc": "Israeli settlement in the West Bank",
+   "types": [
+    "city",
+    "Israeli settlement"
+   ],
+   "born": null,
+   "died": null,
+   "start": 1933,
+   "end": 1993,
+   "sitelinks": 36,
+   "name_match": false,
+   "type_ok": false
+  }
+ ],
+ "org:warsaw-rabbinate": [],
+ "org:jewish-community-of-constantinople": [],
+ "org:consistoire-israelite-de-paris": [
+  {
+   "qid": "Q48929906",
+   "en": "Consistoire israélite de Paris",
+   "he": "קונסיסטוריית פריז",
+   "desc": "",
+   "types": [
+    "Jewish regional consistory"
+   ],
+   "born": null,
+   "died": null,
+   "start": 1808,
+   "end": null,
+   "sitelinks": 1,
+   "name_match": true,
+   "type_ok": true
+  }
+ ],
+ "org:minsk-spiritual-consistory": [],
+ "org:kishinev-spiritual-consistory": [],
+ "org:talmud-torah-orgeyev": [],
+ "org:talmud-torah-griva": [],
+ "org:talmud-torah-gomel": [],
+ "org:talmud-torah-vilna": [],
+ "org:talmud-torah-vitebsk": [],
+ "org:talmud-torah-zvenigorodka": [],
+ "org:talmud-torah-st-petersburg": [],
+ "org:talmud-torah-proskurov": [],
+ "org:talmud-torah-rokitno": [],
+ "org:talmud-torah-radomyshl": [],
+ "org:talmud-torah-lodz": [],
+ "org:hashiloach": [
+  {
+   "qid": "Q50578287",
+   "en": "Hashiloach",
+   "he": "השילוח",
+   "desc": "Israeli journal for thought and policy",
+   "types": [
+    "magazine"
+   ],
+   "born": null,
+   "died": null,
+   "start": 2016,
+   "end": null,
+   "sitelinks": 2,
+   "name_match": true,
+   "type_ok": true
+  },
+  {
+   "qid": "Q6989952",
+   "en": "Ha-Shiloaḥ",
+   "he": "השילוח",
+   "desc": "literary, scientific and socio-political monthly in Hebrew (1896-1926)",
+   "types": [
+    "periodical",
+    "monthly magazine"
+   ],
+   "born": null,
+   "died": null,
+   "start": 1896,
+   "end": 1926,
+   "sitelinks": 2,
+   "name_match": true,
+   "type_ok": true
+  },
+  {
+   "qid": "Q3128085",
+   "en": "",
+   "he": "",
+   "desc": "",
+   "types": [],
+   "born": null,
+   "died": null,
+   "start": null,
+   "end": null,
+   "sitelinks": 1,
+   "name_match": false,
+   "type_ok": true
+  }
+ ],
+ "org:hashkafa": [
+  {
+   "qid": "Q4271277",
+   "en": "Hashkafa",
+   "he": "השקפה",
+   "desc": "",
+   "types": [
+    "magazine"
+   ],
+   "born": null,
+   "died": null,
+   "start": null,
+   "end": null,
+   "sitelinks": 3,
+   "name_match": true,
+   "type_ok": true
+  },
+  {
+   "qid": "Q3125475",
+   "en": "Hashkafa",
+   "he": "",
+   "desc": "worldview and guiding philosophy, used almost exclusively within Orthodox Jewish communities",
+   "types": [],
+   "born": null,
+   "died": null,
+   "start": null,
+   "end": null,
+   "sitelinks": 2,
+   "name_match": true,
+   "type_ok": true
+  }
+ ],
+ "org:hashahar": [
+  {
+   "qid": "Q20645725",
+   "en": "HaShahar Tower",
+   "he": "מגדל השחר",
+   "desc": "skyscraper in Giv'atayim, Israel",
+   "types": [
+    "skyscraper"
+   ],
+   "born": null,
+   "died": null,
+   "start": 2017,
+   "end": null,
+   "sitelinks": 6,
+   "name_match": false,
+   "type_ok": false
+  },
+  {
+   "qid": "Q3737094",
+   "en": "Hashachar Ha'ole",
+   "he": "ממרח שוקולד השחר העולה",
+   "desc": "Israeli chocolate spread",
+   "types": [
+    "trademark"
+   ],
+   "born": null,
+   "died": null,
+   "start": null,
+   "end": null,
+   "sitelinks": 4,
+   "name_match": false,
+   "type_ok": true
+  },
+  {
+   "qid": "Q6690543",
+   "en": "HaShachar Program",
+   "he": "תוכנית השחר",
+   "desc": "",
+   "types": [],
+   "born": null,
+   "died": null,
+   "start": null,
+   "end": null,
+   "sitelinks": 1,
+   "name_match": false,
+   "type_ok": true
+  },
+  {
+   "qid": "Q1588150",
+   "en": "HaShakhar",
+   "he": "השחר",
+   "desc": "Hebrew-language monthly magazine",
+   "types": [
+    "magazine"
+   ],
+   "born": null,
+   "died": null,
+   "start": 1868,
+   "end": 1884,
+   "sitelinks": 4,
+   "name_match": false,
+   "type_ok": true
+  },
+  {
+   "qid": "Q82256",
+   "en": "Golden Dawn",
+   "he": "השחר הזהוב",
+   "desc": "Greek neo-Nazi criminal organisation",
+   "types": [
+    "political party",
+    "criminal organization"
+   ],
+   "born": null,
+   "died": null,
+   "start": 1985,
+   "end": null,
+   "sitelinks": 44,
+   "name_match": false,
+   "type_ok": true
+  },
+  {
+   "qid": "Q368173",
+   "en": "Hermetic Order of the Golden Dawn",
+   "he": "השחר המוזהב",
+   "desc": "magical order active in Great Britain",
+   "types": [
+    "organization",
+    "estates of the realm"
+   ],
+   "born": null,
+   "died": null,
+   "start": 1888,
+   "end": null,
+   "sitelinks": 43,
+   "name_match": false,
+   "type_ok": true
+  },
+  {
+   "qid": "Q174436",
+   "en": "Liberation",
+   "he": "השחרור",
+   "desc": "1969–1972 war film series about the Soviet victory over Nazi Germany",
+   "types": [
+    "film series"
+   ],
+   "born": null,
+   "died": null,
+   "start": null,
+   "end": null,
+   "sitelinks": 28,
+   "name_match": false,
+   "type_ok": true
+  }
+ ],
+ "org:tushiya": [
+  {
+   "qid": "Q6638196",
+   "en": "Tushiya Publishing House",
+   "he": "הוצאת תושיה",
+   "desc": "",
+   "types": [
+    "publishing house"
+   ],
+   "born": null,
+   "died": null,
+   "start": 1896,
+   "end": null,
+   "sitelinks": 3,
+   "name_match": true,
+   "type_ok": true
+  },
+  {
+   "qid": "Q7856768",
+   "en": "Tushiyah United Hebrew School – Scott Memorial Methodist Episcopal Church",
+   "he": "",
+   "desc": "church building in Detroit, United States of America",
+   "types": [
+    "church building"
+   ],
+   "born": null,
+   "died": null,
+   "start": 1922,
+   "end": null,
+   "sitelinks": 2,
+   "name_match": false,
+   "type_ok": true
+  }
+ ],
+ "org:rassvet": [
+  {
+   "qid": "Q4390346",
+   "en": "Rassvet (magazine, 1879-1883)",
+   "he": "ראזסווייט",
+   "desc": "Russian-Jewish magazine",
+   "types": [
+    "magazine"
+   ],
+   "born": null,
+   "died": null,
+   "start": 1879,
+   "end": 1883,
+   "sitelinks": 2,
+   "name_match": false,
+   "type_ok": true
+  }
+ ],
+ "org:hazman": [
+  {
+   "qid": "Q110349132",
+   "en": "Zeydl Shmuel-Yehuda Helman",
+   "he": "שמואל-יהודה הלמן",
+   "desc": "Romanian-Jewish journalist and playwright",
+   "types": [
+    "human"
+   ],
+   "born": 1855,
+   "died": 1938,
+   "start": null,
+   "end": null,
+   "sitelinks": 2,
+   "name_match": true,
+   "type_ok": false
+  },
+  {
+   "qid": "Q140852137",
+   "en": "Hazman",
+   "he": "",
+   "desc": "family name",
+   "types": [
+    "family name"
+   ],
+   "born": null,
+   "died": null,
+   "start": null,
+   "end": null,
+   "sitelinks": 1,
+   "name_match": true,
+   "type_ok": true
+  },
+  {
+   "qid": "Q6961721",
+   "en": "Ha-Zman",
+   "he": "הזמן",
+   "desc": "",
+   "types": [
+    "newspaper"
+   ],
+   "born": null,
+   "died": null,
+   "start": null,
+   "end": null,
+   "sitelinks": 1,
+   "name_match": true,
+   "type_ok": true
+  },
+  {
+   "qid": "Q61116204",
+   "en": "Hazman Al-Idrus",
+   "he": "",
+   "desc": "Malaysian male actress and singer (born 1988)",
+   "types": [
+    "human"
+   ],
+   "born": 1988,
+   "died": null,
+   "start": null,
+   "end": null,
+   "sitelinks": 1,
+   "name_match": false,
+   "type_ok": false
+  },
+  {
+   "qid": "Q1057278",
+   "en": "Ferenc Házmán",
+   "he": "",
+   "desc": "Hungarian politician (1810-1894)",
+   "types": [
+    "human"
+   ],
+   "born": 1810,
+   "died": 1894,
+   "start": null,
+   "end": null,
+   "sitelinks": 2,
+   "name_match": false,
+   "type_ok": false
+  }
+ ],
+ "org:hashavua-1903": [
+  {
+   "qid": "Q7223098",
+   "en": "",
+   "he": "שעה טובה",
+   "desc": "",
+   "types": [
+    "periodical"
+   ],
+   "born": null,
+   "died": null,
+   "start": null,
+   "end": null,
+   "sitelinks": 2,
+   "name_match": false,
+   "type_ok": true
+  },
+  {
+   "qid": "Q70776881",
+   "en": "",
+   "he": "השבוע",
+   "desc": "",
+   "types": [
+    "television program"
+   ],
+   "born": null,
+   "died": null,
+   "start": 2010,
+   "end": 2012,
+   "sitelinks": 1,
+   "name_match": false,
+   "type_ok": true
+  },
+  {
+   "qid": "Q86001898",
+   "en": "",
+   "he": "השבוע",
+   "desc": "",
+   "types": [],
+   "born": null,
+   "died": null,
+   "start": 2019,
+   "end": null,
+   "sitelinks": 1,
+   "name_match": false,
+   "type_ok": true
+  },
+  {
+   "qid": "Q131080",
+   "en": "Holy Week",
+   "he": "השבוע הקדוש",
+   "desc": "annual weeklong Christian religious observance preceding Easter",
+   "types": [
+    "religious holiday",
+    "liturgical season"
+   ],
+   "born": null,
+   "died": null,
+   "start": null,
+   "end": null,
+   "sitelinks": 95,
+   "name_match": false,
+   "type_ok": true
+  }
+ ],
+ "org:tarshish-1908": [
+  {
+   "qid": "Q321475",
+   "en": "Kollam",
+   "he": "וקולאם",
+   "desc": "city in Kerala, India",
+   "types": [
+    "city",
+    "urban area",
+    "big city"
+   ],
+   "born": null,
+   "died": null,
+   "start": null,
+   "end": null,
+   "sitelinks": 70,
+   "name_match": true,
+   "type_ok": false
+  },
+  {
+   "qid": "Q44826",
+   "en": "Tarshish",
+   "he": "תרשיש",
+   "desc": "a land mentioned in the bible",
+   "types": [
+    "historical country",
+    "biblical place"
+   ],
+   "born": null,
+   "died": null,
+   "start": null,
+   "end": null,
+   "sitelinks": 28,
+   "name_match": true,
+   "type_ok": true
+  },
+  {
+   "qid": "Q6581058",
+   "en": "Tarshish",
+   "he": "תרשיש",
+   "desc": "Israeli publishing house",
+   "types": [
+    "publishing house"
+   ],
+   "born": null,
+   "died": null,
+   "start": 1939,
+   "end": 1980,
+   "sitelinks": 1,
+   "name_match": true,
+   "type_ok": true
+  },
+  {
+   "qid": "Q6847466",
+   "en": "tarshish",
+   "he": "תרשיש",
+   "desc": "",
+   "types": [],
+   "born": null,
+   "died": null,
+   "start": null,
+   "end": null,
+   "sitelinks": 1,
+   "name_match": true,
+   "type_ok": true
+  },
+  {
+   "qid": "Q125487467",
+   "en": "Tarshish",
+   "he": "תרשיש",
+   "desc": "son of Javan",
+   "types": [
+    "human biblical figure"
+   ],
+   "born": null,
+   "died": null,
+   "start": null,
+   "end": null,
+   "sitelinks": 1,
+   "name_match": true,
+   "type_ok": true
+  },
+  {
+   "qid": "Q123569643",
+   "en": "Tarshish",
+   "he": "תרשיש (מגילת אסתר)",
+   "desc": "Biblical figure, advisor to Xerxes",
+   "types": [
+    "human biblical figure"
+   ],
+   "born": null,
+   "died": null,
+   "start": null,
+   "end": null,
+   "sitelinks": 1,
+   "name_match": true,
+   "type_ok": true
+  }
+ ],
+ "org:kurier-warszawski": [
+  {
+   "qid": "Q6446001",
+   "en": "Kurier Warszawski",
+   "he": "קורייר ורשבסקי",
+   "desc": "newspaper (Warsaw, Poland; 1821–1939)",
+   "types": [
+    "periodical"
+   ],
+   "born": null,
+   "died": null,
+   "start": 1821,
+   "end": 1939,
+   "sitelinks": 8,
+   "name_match": true,
+   "type_ok": true
+  },
+  {
+   "qid": "Q11751241",
+   "en": "",
+   "he": "",
+   "desc": "",
+   "types": [
+    "periodical"
+   ],
+   "born": null,
+   "died": null,
+   "start": null,
+   "end": null,
+   "sitelinks": 1,
+   "name_match": false,
+   "type_ok": true
+  },
+  {
+   "qid": "Q11751238",
+   "en": "Kurier Warszawski",
+   "he": "",
+   "desc": "Wikimedia disambiguation page",
+   "types": [
+    "Wikimedia disambiguation page"
+   ],
+   "born": null,
+   "died": null,
+   "start": null,
+   "end": null,
+   "sitelinks": 1,
+   "name_match": true,
+   "type_ok": true
+  }
+ ],
+ "org:kurier-poranny": [
+  {
+   "qid": "Q3847887",
+   "en": "Kurier Poranny",
+   "he": "",
+   "desc": "Polish daily newspaper",
+   "types": [
+    "periodical"
+   ],
+   "born": null,
+   "died": null,
+   "start": 1990,
+   "end": null,
+   "sitelinks": 4,
+   "name_match": true,
+   "type_ok": true
+  },
+  {
+   "qid": "Q11751229",
+   "en": "",
+   "he": "",
+   "desc": "",
+   "types": [
+    "periodical"
+   ],
+   "born": null,
+   "died": null,
+   "start": 1877,
+   "end": 1939,
+   "sitelinks": 1,
+   "name_match": false,
+   "type_ok": true
+  },
+  {
+   "qid": "Q6445998",
+   "en": "Kurier Poranny",
+   "he": "",
+   "desc": "Wikimedia disambiguation page",
+   "types": [
+    "Wikimedia disambiguation page"
+   ],
+   "born": null,
+   "died": null,
+   "start": null,
+   "end": null,
+   "sitelinks": 2,
+   "name_match": true,
+   "type_ok": true
+  }
+ ],
+ "org:courrier-republicain-1908": [],
+ "org:kievskie-otkliki": [],
+ "org:kievskaya-gazeta": [],
+ "org:kraj-weekly": [
+  {
+   "qid": "Q3030283",
+   "en": "",
+   "he": "קראי",
+   "desc": "fictional character in Teenage Mutant Ninja Turtles",
+   "types": [
+    "animated character",
+    "television character",
+    "film character",
+    "Teenage Mutant Ninja Turtles character"
+   ],
+   "born": null,
+   "died": null,
+   "start": null,
+   "end": null,
+   "sitelinks": 11,
+   "name_match": false,
+   "type_ok": true
+  },
+  {
+   "qid": "Q168057",
+   "en": "Craiova",
+   "he": "קראיובה",
+   "desc": "city in Dolj County, Romania",
+   "types": [
+    "big city",
+    "municipality of Romania",
+    "college town",
+    "county seat in Romania"
+   ],
+   "born": null,
+   "died": null,
+   "start": 1475,
+   "end": null,
+   "sitelinks": 94,
+   "name_match": false,
+   "type_ok": false
+  },
+  {
+   "qid": "Q831740",
+   "en": "krai of Russia",
+   "he": "מחוזות (קראיה) של רוסיה",
+   "desc": "administrative subdivision of Russia",
+   "types": [
+    "designation for an administrative territorial entity of a single country"
+   ],
+   "born": null,
+   "died": null,
+   "start": null,
+   "end": null,
+   "sitelinks": 65,
+   "name_match": false,
+   "type_ok": true
+  },
+  {
+   "qid": "Q530780",
+   "en": "Krailling",
+   "he": "קראילין",
+   "desc": "municipality of Germany",
+   "types": [
+    "municipality without town privileges in Germany"
+   ],
+   "born": null,
+   "died": null,
+   "start": null,
+   "end": null,
+   "sitelinks": 41,
+   "name_match": false,
+   "type_ok": false
+  }
+ ],
+ "org:krymsky-vestnik": [],
+ "org:konigsberger-hartungsche-zeitung": [
+  {
+   "qid": "Q1587693",
+   "en": "Königsberger Hartungsche Zeitung",
+   "he": "",
+   "desc": "periodical literature",
+   "types": [
+    "periodical"
+   ],
+   "born": null,
+   "died": null,
+   "start": null,
+   "end": null,
+   "sitelinks": 4,
+   "name_match": true,
+   "type_ok": true
+  }
+ ],
+ "org:russkaya-zemlya": [
+  {
+   "qid": "Q55659278",
+   "en": "Rus land",
+   "he": "",
+   "desc": "name from Rus chronicles",
+   "types": [],
+   "born": null,
+   "died": null,
+   "start": null,
+   "end": null,
+   "sitelinks": 2,
+   "name_match": true,
+   "type_ok": true
+  }
+ ],
+ "org:russky-invalid": [
+  {
+   "qid": "Q4400770",
+   "en": "Russky Invalid",
+   "he": "",
+   "desc": "military newspaper published in St. Petersburg, the official newspaper of the War Ministry in 1862-1917",
+   "types": [
+    "military newspaper"
+   ],
+   "born": null,
+   "died": null,
+   "start": 1813,
+   "end": 1917,
+   "sitelinks": 6,
+   "name_match": true,
+   "type_ok": true
+  }
+ ],
+ "org:russky-vrach": [],
+ "org:jewish-morning-journal": [
+  {
+   "qid": "Q6189884",
+   "en": "Jewish Morning Journal",
+   "he": "דער מארגען זשורנאל",
+   "desc": "defunct Yiddish newspaper",
+   "types": [
+    "newspaper"
+   ],
+   "born": null,
+   "died": null,
+   "start": 1901,
+   "end": 1971,
+   "sitelinks": 6,
+   "name_match": true,
+   "type_ok": true
+  }
+ ],
+ "org:russky-listok": [],
+ "org:russkaya-rech-odessa": [],
+ "org:robotnik": [
+  {
+   "qid": "Q106454791",
+   "en": "Robotnik",
+   "he": "",
+   "desc": "family name",
+   "types": [
+    "family name"
+   ],
+   "born": null,
+   "died": null,
+   "start": null,
+   "end": null,
+   "sitelinks": 0,
+   "name_match": true,
+   "type_ok": true
+  },
+  {
+   "qid": "Q1996763",
+   "en": "Dr. Eggman",
+   "he": "דוקטור אגמן",
+   "desc": "fictional character from the Sonic franchise",
+   "types": [
+    "comics character",
+    "fictional human",
+    "video game character",
+    "animated character"
+   ],
+   "born": 1990,
+   "died": null,
+   "start": 1991,
+   "end": null,
+   "sitelinks": 38,
+   "name_match": true,
+   "type_ok": true
+  },
+  {
+   "qid": "Q12713481",
+   "en": "laborer",
+   "he": "פועל שחור",
+   "desc": "low-skilled or unskilled worker in manual-labour occupations and industrial work, usually for a wage",
+   "types": [
+    "occupation"
+   ],
+   "born": null,
+   "died": null,
+   "start": null,
+   "end": null,
+   "sitelinks": 36,
+   "name_match": false,
+   "type_ok": true
+  },
+  {
+   "qid": "Q327055",
+   "en": "worker",
+   "he": "פועל",
+   "desc": "person who works",
+   "types": [
+    "class of person"
+   ],
+   "born": null,
+   "died": null,
+   "start": null,
+   "end": null,
+   "sitelinks": 48,
+   "name_match": false,
+   "type_ok": true
+  },
+  {
+   "qid": "Q7353452",
+   "en": "Robotnik (newspaper)",
+   "he": "",
+   "desc": "Polish socialist newspaper",
+   "types": [
+    "newspaper",
+    "socialist newspaper"
+   ],
+   "born": null,
+   "died": null,
+   "start": 1894,
+   "end": 2003,
+   "sitelinks": 5,
+   "name_match": false,
+   "type_ok": true
+  },
+  {
+   "qid": "Q7353447",
+   "en": "Robotnik",
+   "he": "",
+   "desc": "published by the left wing of the Solidarity movement and later by the reborn Polish Socialist Party",
+   "types": [
+    "periodical"
+   ],
+   "born": null,
+   "died": null,
+   "start": 1983,
+   "end": null,
+   "sitelinks": 2,
+   "name_match": true,
+   "type_ok": true
+  }
+ ],
+ "org:der-shrekn-1908": [],
+ "org:osterreichische-wochenschrift": [
+  {
+   "qid": "Q66486105",
+   "en": "",
+   "he": "",
+   "desc": "Wikimedia disambiguation page",
+   "types": [
+    "Wikimedia disambiguation page"
+   ],
+   "born": null,
+   "died": null,
+   "start": null,
+   "end": null,
+   "sitelinks": 1,
+   "name_match": false,
+   "type_ok": true
+  }
+ ],
+ "org:new-yorker-staats-zeitung": [
+  {
+   "qid": "Q1711033",
+   "en": "New Yorker Staats-Zeitung",
+   "he": "",
+   "desc": "newspaper in Sarasota, Florida",
+   "types": [
+    "newspaper"
+   ],
+   "born": null,
+   "died": null,
+   "start": 1834,
+   "end": null,
+   "sitelinks": 5,
+   "name_match": true,
+   "type_ok": true
+  }
+ ],
+ "org:staatsburger-zeitung": [
+  {
+   "qid": "Q120729847",
+   "en": "Staatsbürger-Zeitung",
+   "he": "",
+   "desc": "German newspaper in Berlin (1865–1926)",
+   "types": [
+    "newspaper"
+   ],
+   "born": null,
+   "died": null,
+   "start": 1852,
+   "end": 1853,
+   "sitelinks": 1,
+   "name_match": true,
+   "type_ok": true
+  }
+ ],
+ "org:ethische-kultur": [
+  {
+   "qid": "Q88568792",
+   "en": "Ethische Kultur",
+   "he": "",
+   "desc": "periodical",
+   "types": [
+    "periodical"
+   ],
+   "born": null,
+   "died": null,
+   "start": 1895,
+   "end": null,
+   "sitelinks": 0,
+   "name_match": true,
+   "type_ok": true
+  }
+ ],
+ "org:odeon-theatre-warsaw": [],
+ "org:muranow-theatre": [],
+ "org:yiddish-theatre": [
+  {
+   "qid": "Q494383",
+   "en": "Yiddish theatre",
+   "he": "תיאטרון יידיש",
+   "desc": "genre in theater",
+   "types": [
+    "theatrical genre"
+   ],
+   "born": null,
+   "died": null,
+   "start": null,
+   "end": null,
+   "sitelinks": 14,
+   "name_match": true,
+   "type_ok": true
+  },
+  {
+   "qid": "Q42767654",
+   "en": "Dunbar Theatre",
+   "he": "",
+   "desc": "former movie theater in Detroit, Michigan, United States",
+   "types": [
+    "movie theater",
+    "destroyed building or structure"
+   ],
+   "born": null,
+   "died": null,
+   "start": null,
+   "end": null,
+   "sitelinks": 0,
+   "name_match": true,
+   "type_ok": false
+  },
+  {
+   "qid": "Q131576441",
+   "en": "Yiddish Theatre in London",
+   "he": "",
+   "desc": "online exhibition from Jewish Museum (London, England)",
+   "types": [
+    "online exhibition"
+   ],
+   "born": null,
+   "died": null,
+   "start": null,
+   "end": null,
+   "sitelinks": 0,
+   "name_match": false,
+   "type_ok": true
+  },
+  {
+   "qid": "Q8053526",
+   "en": "Yiddish Theater District",
+   "he": "",
+   "desc": "district",
+   "types": [
+    "neighborhood"
+   ],
+   "born": null,
+   "died": null,
+   "start": null,
+   "end": null,
+   "sitelinks": 3,
+   "name_match": false,
+   "type_ok": true
+  },
+  {
+   "qid": "Q3527580",
+   "en": "Dora Wasserman Yiddish Theatre",
+   "he": "",
+   "desc": "Yiddish theatre troupe in Montreal",
+   "types": [
+    "theatre company"
+   ],
+   "born": null,
+   "died": null,
+   "start": 1958,
+   "end": null,
+   "sitelinks": 4,
+   "name_match": false,
+   "type_ok": true
+  }
+ ],
+ "org:aleksandrinsky-yiddish-theatre-warsaw": [],
+ "org:warsaw-dramatic-theatre": [],
+ "org:teatr-maly-warsaw": [],
+ "org:russian-theatre-warsaw": [],
+ "org:wasser-theatre-warsaw": [],
+ "org:vilna-city-theatre": [],
+ "org:komediya-theatre-st-petersburg": [],
+ "org:bijou-theatre-pittsburgh": [],
+ "org:grand-theatre-new-york": [],
+ "org:stadtcasino-basel": [
+  {
+   "qid": "Q2327045",
+   "en": "Stadtcasino Basel",
+   "he": "",
+   "desc": "concert hall in Basel, Switzerland",
+   "types": [
+    "concert hall"
+   ],
+   "born": null,
+   "died": null,
+   "start": null,
+   "end": null,
+   "sitelinks": 8,
+   "name_match": true,
+   "type_ok": false
+  }
+ ],
+ "org:casino-hall-leipzig": [],
+ "org:keller-und-reiner": [],
+ "org:cooper-union": [
+  {
+   "qid": "Q130981",
+   "en": "Cooper Union",
+   "he": "קופר יוניון",
+   "desc": "private college in New York City",
+   "types": [
+    "college",
+    "private not-for-profit educational institution"
+   ],
+   "born": null,
+   "died": null,
+   "start": 1859,
+   "end": null,
+   "sitelinks": 24,
+   "name_match": true,
+   "type_ok": true
+  },
+  {
+   "qid": "Q1129820",
+   "en": "Cooper Hewitt, Smithsonian Design Museum",
+   "he": "מוזיאון קופר יואיט לעיצוב",
+   "desc": "design museum in Manhattan, New York; a division of the Smithsonian Institution",
+   "types": [
+    "museum",
+    "built structure"
+   ],
+   "born": null,
+   "died": null,
+   "start": 1896,
+   "end": null,
+   "sitelinks": 19,
+   "name_match": false,
+   "type_ok": false
+  },
+  {
+   "qid": "Q89803514",
+   "en": "Cooper Union Foundation Building",
+   "he": "",
+   "desc": "",
+   "types": [
+    "university building"
+   ],
+   "born": null,
+   "died": null,
+   "start": null,
+   "end": null,
+   "sitelinks": 1,
+   "name_match": false,
+   "type_ok": true
+  },
+  {
+   "qid": "Q110280558",
+   "en": "",
+   "he": "",
+   "desc": "art school in New York",
+   "types": [
+    "organization",
+    "educational institution",
+    "art academy"
+   ],
+   "born": null,
+   "died": null,
+   "start": null,
+   "end": null,
+   "sitelinks": 0,
+   "name_match": false,
+   "type_ok": true
+  },
+  {
+   "qid": "Q5167832",
+   "en": "Cooper Union speech",
+   "he": "",
+   "desc": "speech by Abraham Lincoln in New York City during his 1860 campaign for US President",
+   "types": [
+    "oration"
+   ],
+   "born": null,
+   "died": null,
+   "start": 1860,
+   "end": null,
+   "sitelinks": 4,
+   "name_match": false,
+   "type_ok": true
+  },
+  {
+   "qid": "Q19061946",
+   "en": "Cooper Union Speech",
+   "he": "",
+   "desc": "",
+   "types": [
+    "version, edition or translation",
+    "oration"
+   ],
+   "born": null,
+   "died": null,
+   "start": null,
+   "end": null,
+   "sitelinks": 1,
+   "name_match": false,
+   "type_ok": true
+  }
+ ],
+ "ev:bezalel-exhibition-1910": [],
+ "org:bristol-confectionery-warsaw": [],
+ "org:koffonelli": [],
+ "org:korngold-and-solnicki": [],
+ "org:krongold-and-glikson": [],
+ "org:volchenok-accounting-courses": [],
+ "org:wagnerova-feldsher-courses": [],
+ "org:livanon-company": [],
+ "org:rabotnik-company": [],
+ "org:n-m-rothschild-sons": [
+  {
+   "qid": "Q1961890",
+   "en": "N M Rothschild & Sons",
+   "he": "רוטשילד ובניו",
+   "desc": "investment company",
+   "types": [
+    "credit institution",
+    "business",
+    "enterprise"
+   ],
+   "born": null,
+   "died": null,
+   "start": 1811,
+   "end": null,
+   "sitelinks": 13,
+   "name_match": true,
+   "type_ok": true
+  }
+ ],
+ "org:south-african-constabulary": [
+  {
+   "qid": "Q18166379",
+   "en": "South African Constabulary",
+   "he": "",
+   "desc": "military unit",
+   "types": [
+    "military unit"
+   ],
+   "born": null,
+   "died": null,
+   "start": null,
+   "end": null,
+   "sitelinks": 1,
+   "name_match": true,
+   "type_ok": true
+  }
+ ],
+ "org:polish-club-austria": [
+  {
+   "qid": "Q21296288",
+   "en": "Polish Circle in the Council of State (Austria-Hungary)",
+   "he": "",
+   "desc": "parliamentary club uniting Poles sitting in the Chamber of Deputies",
+   "types": [
+    "political party"
+   ],
+   "born": null,
+   "died": null,
+   "start": null,
+   "end": null,
+   "sitelinks": 2,
+   "name_match": false,
+   "type_ok": true
+  },
+  {
+   "qid": "Q4371267",
+   "en": "Polish Kolo",
+   "he": "",
+   "desc": "Polish parliamentary group in the State Duma",
+   "types": [
+    "deputy group",
+    "parliamentary group"
+   ],
+   "born": null,
+   "died": null,
+   "start": 1906,
+   "end": 1917,
+   "sitelinks": 3,
+   "name_match": true,
+   "type_ok": true
+  },
+  {
+   "qid": "Q11744715",
+   "en": "Koło Polskiego Towarzystwa Historycznego",
+   "he": "",
+   "desc": "organization",
+   "types": [
+    "organization"
+   ],
+   "born": null,
+   "died": null,
+   "start": 1955,
+   "end": null,
+   "sitelinks": 1,
+   "name_match": false,
+   "type_ok": true
+  },
+  {
+   "qid": "Q76389044",
+   "en": "",
+   "he": "",
+   "desc": "",
+   "types": [],
+   "born": null,
+   "died": null,
+   "start": null,
+   "end": null,
+   "sitelinks": 1,
+   "name_match": false,
+   "type_ok": true
+  },
+  {
+   "qid": "Q2102435",
+   "en": "Polish Party",
+   "he": "המפלגה הפולנית",
+   "desc": "German political party",
+   "types": [
+    "political party"
+   ],
+   "born": null,
+   "died": null,
+   "start": 1871,
+   "end": null,
+   "sitelinks": 10,
+   "name_match": false,
+   "type_ok": true
+  },
+  {
+   "qid": "Q97644501",
+   "en": "",
+   "he": "",
+   "desc": "",
+   "types": [],
+   "born": null,
+   "died": null,
+   "start": null,
+   "end": null,
+   "sitelinks": 1,
+   "name_match": false,
+   "type_ok": true
+  }
+ ],
+ "top:korobka-tax": [],
+ "org:south-western-railways": [],
+ "org:vistula-railway": [],
+ "org:warsaw-terespol-railway": [],
+ "org:saint-petersburg-warsaw-railway": [],
+ "org:warsaw-kalisz-railway": [
+  {
+   "qid": "Q7970925",
+   "en": "Warsaw–Kalisz Railway",
+   "he": "",
+   "desc": "railway line in Poland",
+   "types": [
+    "railway line"
+   ],
+   "born": null,
+   "died": null,
+   "start": null,
+   "end": null,
+   "sitelinks": 3,
+   "name_match": true,
+   "type_ok": true
+  }
+ ]
+}

@@ -4633,5 +4633,1234 @@
    "type_ok": true
   }
  ],
- "ev:brussels-exposition-1910": []
+ "ev:brussels-exposition-1910": [],
+ "ev:first-zionist-congress": [
+  {
+   "qid": "Q2470656",
+   "en": "First Zionist Congress",
+   "he": "הקונגרס הציוני העולמי הראשון",
+   "desc": "1st congress of the World Zionist Organization",
+   "types": [
+    "congress"
+   ],
+   "born": null,
+   "died": null,
+   "start": 1897,
+   "end": 1897,
+   "sitelinks": 23,
+   "name_match": true,
+   "type_ok": true
+  },
+  {
+   "qid": "Q14748650",
+   "en": "Basel Program",
+   "he": "תוכנית בזל",
+   "desc": "ideological platform of the Zionist movement",
+   "types": [
+    "manifesto"
+   ],
+   "born": null,
+   "died": null,
+   "start": null,
+   "end": null,
+   "sitelinks": 13,
+   "name_match": true,
+   "type_ok": true
+  },
+  {
+   "qid": "Q130343811",
+   "en": "Basel Programme",
+   "he": "",
+   "desc": "Serbian translation",
+   "types": [
+    "version, edition or translation"
+   ],
+   "born": null,
+   "died": null,
+   "start": null,
+   "end": null,
+   "sitelinks": 1,
+   "name_match": true,
+   "type_ok": true
+  }
+ ],
+ "ev:fifth-zionist-congress": [
+  {
+   "qid": "Q16129956",
+   "en": "Fifth Zionist Congress",
+   "he": "הקונגרס הציוני העולמי החמישי",
+   "desc": "5th congress of the World Zionist Organization",
+   "types": [
+    "congress"
+   ],
+   "born": null,
+   "died": null,
+   "start": 1901,
+   "end": 1901,
+   "sitelinks": 4,
+   "name_match": true,
+   "type_ok": true
+  }
+ ],
+ "ev:sixth-zionist-congress": [
+  {
+   "qid": "Q16129975",
+   "en": "Sixth Zionist Congress",
+   "he": "הקונגרס הציוני העולמי השישי",
+   "desc": "6th congress of the World Zionist Organization",
+   "types": [
+    "congress"
+   ],
+   "born": null,
+   "died": null,
+   "start": 1903,
+   "end": 1903,
+   "sitelinks": 5,
+   "name_match": true,
+   "type_ok": true
+  }
+ ],
+ "ev:seventh-zionist-congress": [
+  {
+   "qid": "Q108321762",
+   "en": "Seventh Zionist Congress",
+   "he": "הקונגרס הציוני העולמי השביעי",
+   "desc": "7th congress of the World Zionist Organization",
+   "types": [
+    "congress"
+   ],
+   "born": null,
+   "died": null,
+   "start": 1905,
+   "end": 1905,
+   "sitelinks": 4,
+   "name_match": true,
+   "type_ok": true
+  }
+ ],
+ "ev:eighth-zionist-congress": [
+  {
+   "qid": "Q108324374",
+   "en": "Eighth Zionist Congress",
+   "he": "הקונגרס הציוני העולמי השמיני",
+   "desc": "8th congress of the World Zionist Organization",
+   "types": [
+    "congress"
+   ],
+   "born": null,
+   "died": null,
+   "start": 1907,
+   "end": 1907,
+   "sitelinks": 3,
+   "name_match": true,
+   "type_ok": true
+  }
+ ],
+ "ev:ninth-zionist-congress": [
+  {
+   "qid": "Q108324395",
+   "en": "Ninth Zionist Congress",
+   "he": "הקונגרס הציוני העולמי התשיעי",
+   "desc": "9th congress of the World Zionist Organization",
+   "types": [
+    "congress"
+   ],
+   "born": null,
+   "died": null,
+   "start": 1909,
+   "end": 1909,
+   "sitelinks": 3,
+   "name_match": true,
+   "type_ok": true
+  }
+ ],
+ "ev:el-arish-scheme": [
+  {
+   "qid": "Q36755",
+   "en": "Sinai Peninsula",
+   "he": "סיני",
+   "desc": "peninsula in the Red Sea",
+   "types": [
+    "desert",
+    "peninsula"
+   ],
+   "born": null,
+   "died": null,
+   "start": null,
+   "end": null,
+   "sitelinks": 134,
+   "name_match": true,
+   "type_ok": true
+  }
+ ],
+ "ev:east-africa-survey-commission-1905": [
+  {
+   "qid": "Q664588",
+   "en": "Uganda Scheme",
+   "he": "תוכנית אוגנדה",
+   "desc": "plan in the early 1900s to give a portion of British East Africa to the Jewish people as a homeland",
+   "types": [
+    "proposed country",
+    "political Zionism",
+    "political migration"
+   ],
+   "born": null,
+   "died": null,
+   "start": null,
+   "end": null,
+   "sitelinks": 31,
+   "name_match": true,
+   "type_ok": true
+  }
+ ],
+ "ev:kharkov-conference-1903": [
+  {
+   "qid": "Q1361819",
+   "en": "Menachem Ussishkin",
+   "he": "מנחם אוסישקין",
+   "desc": "Jewish politician (1863–1941)",
+   "types": [
+    "human"
+   ],
+   "born": 1863,
+   "died": 1941,
+   "start": null,
+   "end": null,
+   "sitelinks": 17,
+   "name_match": true,
+   "type_ok": false
+  },
+  {
+   "qid": "Q113662815",
+   "en": "Menachem Ussishkin Literature Awards",
+   "he": "טקס הענקת פרס מנחם אוסישקין לספרות",
+   "desc": "newsreel",
+   "types": [
+    "short film"
+   ],
+   "born": null,
+   "died": null,
+   "start": null,
+   "end": null,
+   "sitelinks": 0,
+   "name_match": false,
+   "type_ok": true
+  }
+ ],
+ "ev:nordau-assassination-attempt-1903": [
+  {
+   "qid": "Q472270",
+   "en": "Max Nordau",
+   "he": "מקס נורדאו",
+   "desc": "Hungarian Zionist leader, physician, author, and social critic (1849–1923)",
+   "types": [
+    "human"
+   ],
+   "born": 1849,
+   "died": 1923,
+   "start": null,
+   "end": null,
+   "sitelinks": 43,
+   "name_match": true,
+   "type_ok": false
+  },
+  {
+   "qid": "Q6637818",
+   "en": "Max Nordau",
+   "he": "מקס נורדאו",
+   "desc": "1907 ship",
+   "types": [
+    "Jewish immigrant ship"
+   ],
+   "born": null,
+   "died": null,
+   "start": null,
+   "end": null,
+   "sitelinks": 3,
+   "name_match": true,
+   "type_ok": true
+  },
+  {
+   "qid": "Q129684996",
+   "en": "Max Nordau Street",
+   "he": "רחוב מקס נורדאו",
+   "desc": "street in Ashdod",
+   "types": [
+    "street"
+   ],
+   "born": null,
+   "died": null,
+   "start": null,
+   "end": null,
+   "sitelinks": 1,
+   "name_match": false,
+   "type_ok": true
+  },
+  {
+   "qid": "Q6794910",
+   "en": "Max Julius",
+   "he": "",
+   "desc": "Australian barrister (1916-1963)",
+   "types": [
+    "human"
+   ],
+   "born": 1916,
+   "died": 1963,
+   "start": null,
+   "end": null,
+   "sitelinks": 1,
+   "name_match": false,
+   "type_ok": false
+  },
+  {
+   "qid": "Q117226097",
+   "en": "Max Nordau (1849-1923). : Critique de la dégénérescence, médiateur franco-allemand, père fondateur du sionisme",
+   "he": "",
+   "desc": "1996 paperback edition",
+   "types": [
+    "version, edition or translation"
+   ],
+   "born": null,
+   "died": null,
+   "start": null,
+   "end": null,
+   "sitelinks": 0,
+   "name_match": false,
+   "type_ok": true
+  },
+  {
+   "qid": "Q126483288",
+   "en": "",
+   "he": "",
+   "desc": "",
+   "types": [],
+   "born": null,
+   "died": null,
+   "start": null,
+   "end": null,
+   "sitelinks": 0,
+   "name_match": false,
+   "type_ok": true
+  }
+ ],
+ "ev:herzl-palestine-journey-1898": [
+  {
+   "qid": "Q44003",
+   "en": "Theodor Herzl",
+   "he": "בנימין זאב הרצל",
+   "desc": "Austro-Hungarian journalist, writer, and father of modern political Zionism (1860–1904)",
+   "types": [
+    "human"
+   ],
+   "born": 1860,
+   "died": 1904,
+   "start": null,
+   "end": null,
+   "sitelinks": 104,
+   "name_match": true,
+   "type_ok": false
+  },
+  {
+   "qid": "Q2417692",
+   "en": "Theodor Hartwig",
+   "he": "",
+   "desc": "Austrian author (1872–1958)",
+   "types": [
+    "human"
+   ],
+   "born": 1872,
+   "died": 1958,
+   "start": null,
+   "end": null,
+   "sitelinks": 2,
+   "name_match": true,
+   "type_ok": false
+  },
+  {
+   "qid": "Q15254432",
+   "en": "Theodor Herzl",
+   "he": "",
+   "desc": "1921 film by Otto Kreisler",
+   "types": [
+    "film"
+   ],
+   "born": null,
+   "died": null,
+   "start": null,
+   "end": null,
+   "sitelinks": 4,
+   "name_match": true,
+   "type_ok": true
+  },
+  {
+   "qid": "Q7781585",
+   "en": "Theodor Gaster",
+   "he": "תאודור הרצל גאסטר",
+   "desc": "American biblical scholar (1906–1992)",
+   "types": [
+    "human"
+   ],
+   "born": 1906,
+   "died": 1992,
+   "start": null,
+   "end": null,
+   "sitelinks": 7,
+   "name_match": false,
+   "type_ok": false
+  },
+  {
+   "qid": "Q56696312",
+   "en": "Theodor Herzl Meeting with the German Emperor",
+   "he": "פגישת הרצל עם קיסר גרמניה",
+   "desc": "sculpture by Motti Mizrachi",
+   "types": [
+    "sculpture"
+   ],
+   "born": null,
+   "died": null,
+   "start": 2012,
+   "end": null,
+   "sitelinks": 0,
+   "name_match": false,
+   "type_ok": true
+  },
+  {
+   "qid": "Q30526689",
+   "en": "Theodor Herzl : a new reading",
+   "he": "הרצל - קריאה חדשה",
+   "desc": "2008 book",
+   "types": [
+    "literary work"
+   ],
+   "born": null,
+   "died": null,
+   "start": null,
+   "end": null,
+   "sitelinks": 2,
+   "name_match": false,
+   "type_ok": true
+  },
+  {
+   "qid": "Q2677",
+   "en": "Wilhelm II",
+   "he": "וילהלם השני, קיסר גרמניה",
+   "desc": "as King of Prussia last German Emperor from 1888 to 1918 (1859–1941)",
+   "types": [
+    "human"
+   ],
+   "born": 1859,
+   "died": 1941,
+   "start": null,
+   "end": null,
+   "sitelinks": 130,
+   "name_match": false,
+   "type_ok": false
+  },
+  {
+   "qid": "Q28034591",
+   "en": "Wilhelm II, Emperor of Germany (1859-1941)",
+   "he": "",
+   "desc": "painting by Arthur Stockdale Cope",
+   "types": [
+    "painting"
+   ],
+   "born": null,
+   "died": null,
+   "start": 1905,
+   "end": null,
+   "sitelinks": 0,
+   "name_match": false,
+   "type_ok": true
+  }
+ ],
+ "ev:herzl-visit-to-russia-1903": [
+  {
+   "qid": "Q44003",
+   "en": "Theodor Herzl",
+   "he": "בנימין זאב הרצל",
+   "desc": "Austro-Hungarian journalist, writer, and father of modern political Zionism (1860–1904)",
+   "types": [
+    "human"
+   ],
+   "born": 1860,
+   "died": 1904,
+   "start": null,
+   "end": null,
+   "sitelinks": 104,
+   "name_match": true,
+   "type_ok": false
+  },
+  {
+   "qid": "Q2417692",
+   "en": "Theodor Hartwig",
+   "he": "",
+   "desc": "Austrian author (1872–1958)",
+   "types": [
+    "human"
+   ],
+   "born": 1872,
+   "died": 1958,
+   "start": null,
+   "end": null,
+   "sitelinks": 2,
+   "name_match": true,
+   "type_ok": false
+  },
+  {
+   "qid": "Q15254432",
+   "en": "Theodor Herzl",
+   "he": "",
+   "desc": "1921 film by Otto Kreisler",
+   "types": [
+    "film"
+   ],
+   "born": null,
+   "died": null,
+   "start": null,
+   "end": null,
+   "sitelinks": 4,
+   "name_match": true,
+   "type_ok": true
+  },
+  {
+   "qid": "Q7781585",
+   "en": "Theodor Gaster",
+   "he": "תאודור הרצל גאסטר",
+   "desc": "American biblical scholar (1906–1992)",
+   "types": [
+    "human"
+   ],
+   "born": 1906,
+   "died": 1992,
+   "start": null,
+   "end": null,
+   "sitelinks": 7,
+   "name_match": false,
+   "type_ok": false
+  },
+  {
+   "qid": "Q56696312",
+   "en": "Theodor Herzl Meeting with the German Emperor",
+   "he": "פגישת הרצל עם קיסר גרמניה",
+   "desc": "sculpture by Motti Mizrachi",
+   "types": [
+    "sculpture"
+   ],
+   "born": null,
+   "died": null,
+   "start": 2012,
+   "end": null,
+   "sitelinks": 0,
+   "name_match": false,
+   "type_ok": true
+  },
+  {
+   "qid": "Q30526689",
+   "en": "Theodor Herzl : a new reading",
+   "he": "הרצל - קריאה חדשה",
+   "desc": "2008 book",
+   "types": [
+    "literary work"
+   ],
+   "born": null,
+   "died": null,
+   "start": null,
+   "end": null,
+   "sitelinks": 2,
+   "name_match": false,
+   "type_ok": true
+  },
+  {
+   "qid": "Q351927",
+   "en": "Vyacheslav von Plehve",
+   "he": "ויאצ'סלב פלבה",
+   "desc": "Russian politician (1846-1904)",
+   "types": [
+    "human"
+   ],
+   "born": 1846,
+   "died": 1904,
+   "start": null,
+   "end": null,
+   "sitelinks": 26,
+   "name_match": true,
+   "type_ok": false
+  }
+ ],
+ "ev:herzl-visit-to-rome-1904": [
+  {
+   "qid": "Q44003",
+   "en": "Theodor Herzl",
+   "he": "בנימין זאב הרצל",
+   "desc": "Austro-Hungarian journalist, writer, and father of modern political Zionism (1860–1904)",
+   "types": [
+    "human"
+   ],
+   "born": 1860,
+   "died": 1904,
+   "start": null,
+   "end": null,
+   "sitelinks": 104,
+   "name_match": true,
+   "type_ok": false
+  },
+  {
+   "qid": "Q2417692",
+   "en": "Theodor Hartwig",
+   "he": "",
+   "desc": "Austrian author (1872–1958)",
+   "types": [
+    "human"
+   ],
+   "born": 1872,
+   "died": 1958,
+   "start": null,
+   "end": null,
+   "sitelinks": 2,
+   "name_match": true,
+   "type_ok": false
+  },
+  {
+   "qid": "Q15254432",
+   "en": "Theodor Herzl",
+   "he": "",
+   "desc": "1921 film by Otto Kreisler",
+   "types": [
+    "film"
+   ],
+   "born": null,
+   "died": null,
+   "start": null,
+   "end": null,
+   "sitelinks": 4,
+   "name_match": true,
+   "type_ok": true
+  },
+  {
+   "qid": "Q7781585",
+   "en": "Theodor Gaster",
+   "he": "תאודור הרצל גאסטר",
+   "desc": "American biblical scholar (1906–1992)",
+   "types": [
+    "human"
+   ],
+   "born": 1906,
+   "died": 1992,
+   "start": null,
+   "end": null,
+   "sitelinks": 7,
+   "name_match": false,
+   "type_ok": false
+  },
+  {
+   "qid": "Q56696312",
+   "en": "Theodor Herzl Meeting with the German Emperor",
+   "he": "פגישת הרצל עם קיסר גרמניה",
+   "desc": "sculpture by Motti Mizrachi",
+   "types": [
+    "sculpture"
+   ],
+   "born": null,
+   "died": null,
+   "start": 2012,
+   "end": null,
+   "sitelinks": 0,
+   "name_match": false,
+   "type_ok": true
+  },
+  {
+   "qid": "Q30526689",
+   "en": "Theodor Herzl : a new reading",
+   "he": "הרצל - קריאה חדשה",
+   "desc": "2008 book",
+   "types": [
+    "literary work"
+   ],
+   "born": null,
+   "died": null,
+   "start": null,
+   "end": null,
+   "sitelinks": 2,
+   "name_match": false,
+   "type_ok": true
+  },
+  {
+   "qid": "Q43739",
+   "en": "Pius X",
+   "he": "פיוס העשירי",
+   "desc": "Pope of the Catholic Church from 1903 to 1914, saint",
+   "types": [
+    "human"
+   ],
+   "born": 1835,
+   "died": 1914,
+   "start": null,
+   "end": null,
+   "sitelinks": 118,
+   "name_match": false,
+   "type_ok": false
+  },
+  {
+   "qid": "Q2604",
+   "en": "Pius XII",
+   "he": "פיוס השנים עשר",
+   "desc": "pope of the Catholic Church from 1939 to 1958",
+   "types": [
+    "human"
+   ],
+   "born": 1876,
+   "died": 1958,
+   "start": null,
+   "end": null,
+   "sitelinks": 122,
+   "name_match": false,
+   "type_ok": false
+  },
+  {
+   "qid": "Q42323",
+   "en": "Pius XI",
+   "he": "פיוס האחד עשר",
+   "desc": "pope of the Catholic Church from 1922 to 1939",
+   "types": [
+    "human"
+   ],
+   "born": 1857,
+   "died": 1939,
+   "start": null,
+   "end": null,
+   "sitelinks": 121,
+   "name_match": false,
+   "type_ok": false
+  },
+  {
+   "qid": "Q30076033",
+   "en": "Pope Pius X",
+   "he": "",
+   "desc": "painting by Otto Hierl-Deronco",
+   "types": [
+    "painting"
+   ],
+   "born": null,
+   "died": null,
+   "start": 1907,
+   "end": null,
+   "sitelinks": 0,
+   "name_match": true,
+   "type_ok": true
+  },
+  {
+   "qid": "Q3848020",
+   "en": "Pope Pius XII and the Holocaust",
+   "he": "פיוס השניים עשר והשואה",
+   "desc": "",
+   "types": [
+    "aspect of history"
+   ],
+   "born": null,
+   "died": null,
+   "start": null,
+   "end": null,
+   "sitelinks": 11,
+   "name_match": false,
+   "type_ok": true
+  },
+  {
+   "qid": "Q113955389",
+   "en": "His Holiness Pope Pius XII",
+   "he": "",
+   "desc": "painting by Peter McIntyre",
+   "types": [
+    "painting"
+   ],
+   "born": null,
+   "died": null,
+   "start": 1943,
+   "end": null,
+   "sitelinks": 0,
+   "name_match": false,
+   "type_ok": true
+  },
+  {
+   "qid": "Q150642",
+   "en": "Victor Emmanuel III of Italy",
+   "he": "ויטוריו אמנואלה השלישי",
+   "desc": "King of Italy from 1900 to 1946",
+   "types": [
+    "human"
+   ],
+   "born": 1869,
+   "died": 1947,
+   "start": null,
+   "end": null,
+   "sitelinks": 77,
+   "name_match": true,
+   "type_ok": false
+  },
+  {
+   "qid": "Q85089014",
+   "en": "Avenue Victor-Emmanuel III - Victor-Emmanuel III-laan",
+   "he": "",
+   "desc": "street in Uccle, Belgium",
+   "types": [
+    "street"
+   ],
+   "born": null,
+   "died": null,
+   "start": null,
+   "end": null,
+   "sitelinks": 0,
+   "name_match": false,
+   "type_ok": true
+  },
+  {
+   "qid": "Q63195449",
+   "en": "Victor Emmanuel III of Italy and Queen Elena",
+   "he": "",
+   "desc": "",
+   "types": [
+    "married couple",
+    "royal couple"
+   ],
+   "born": null,
+   "died": null,
+   "start": null,
+   "end": null,
+   "sitelinks": 1,
+   "name_match": false,
+   "type_ok": true
+  },
+  {
+   "qid": "Q24935237",
+   "en": "Victor Emmanuel III of Italy assassination attempt",
+   "he": "",
+   "desc": "terrorist attack in Milan",
+   "types": [
+    "terrorist attack"
+   ],
+   "born": null,
+   "died": null,
+   "start": 1928,
+   "end": null,
+   "sitelinks": 3,
+   "name_match": false,
+   "type_ok": true
+  },
+  {
+   "qid": "Q140884326",
+   "en": "Victor Emmanuel III of Italy's visit to Pius XI",
+   "he": "",
+   "desc": "historic visit to the pontiff, following their reconciliation under the Lateran Pacts (1929)",
+   "types": [
+    "official act"
+   ],
+   "born": null,
+   "died": null,
+   "start": 1929,
+   "end": null,
+   "sitelinks": 2,
+   "name_match": false,
+   "type_ok": true
+  },
+  {
+   "qid": "Q135730087",
+   "en": "Victor Emmanuel III of Italy. The Cunning of a King",
+   "he": "",
+   "desc": "1990 historical non-fiction work by Antonio Spinosa",
+   "types": [
+    "literary work"
+   ],
+   "born": null,
+   "died": null,
+   "start": null,
+   "end": null,
+   "sitelinks": 0,
+   "name_match": false,
+   "type_ok": true
+  }
+ ],
+ "ev:death-of-herzl": [
+  {
+   "qid": "Q44003",
+   "en": "Theodor Herzl",
+   "he": "בנימין זאב הרצל",
+   "desc": "Austro-Hungarian journalist, writer, and father of modern political Zionism (1860–1904)",
+   "types": [
+    "human"
+   ],
+   "born": 1860,
+   "died": 1904,
+   "start": null,
+   "end": null,
+   "sitelinks": 104,
+   "name_match": true,
+   "type_ok": false
+  },
+  {
+   "qid": "Q2417692",
+   "en": "Theodor Hartwig",
+   "he": "",
+   "desc": "Austrian author (1872–1958)",
+   "types": [
+    "human"
+   ],
+   "born": 1872,
+   "died": 1958,
+   "start": null,
+   "end": null,
+   "sitelinks": 2,
+   "name_match": true,
+   "type_ok": false
+  },
+  {
+   "qid": "Q15254432",
+   "en": "Theodor Herzl",
+   "he": "",
+   "desc": "1921 film by Otto Kreisler",
+   "types": [
+    "film"
+   ],
+   "born": null,
+   "died": null,
+   "start": null,
+   "end": null,
+   "sitelinks": 4,
+   "name_match": true,
+   "type_ok": true
+  },
+  {
+   "qid": "Q7781585",
+   "en": "Theodor Gaster",
+   "he": "תאודור הרצל גאסטר",
+   "desc": "American biblical scholar (1906–1992)",
+   "types": [
+    "human"
+   ],
+   "born": 1906,
+   "died": 1992,
+   "start": null,
+   "end": null,
+   "sitelinks": 7,
+   "name_match": false,
+   "type_ok": false
+  },
+  {
+   "qid": "Q56696312",
+   "en": "Theodor Herzl Meeting with the German Emperor",
+   "he": "פגישת הרצל עם קיסר גרמניה",
+   "desc": "sculpture by Motti Mizrachi",
+   "types": [
+    "sculpture"
+   ],
+   "born": null,
+   "died": null,
+   "start": 2012,
+   "end": null,
+   "sitelinks": 0,
+   "name_match": false,
+   "type_ok": true
+  },
+  {
+   "qid": "Q30526689",
+   "en": "Theodor Herzl : a new reading",
+   "he": "הרצל - קריאה חדשה",
+   "desc": "2008 book",
+   "types": [
+    "literary work"
+   ],
+   "born": null,
+   "died": null,
+   "start": null,
+   "end": null,
+   "sitelinks": 2,
+   "name_match": false,
+   "type_ok": true
+  }
+ ],
+ "ev:wolffsohn-visit-st-petersburg-1908": [
+  {
+   "qid": "Q1177243",
+   "en": "David Wolffsohn",
+   "he": "דוד וולפסון",
+   "desc": "German Jewish businessman (1855-1914)",
+   "types": [
+    "human"
+   ],
+   "born": 1855,
+   "died": 1914,
+   "start": null,
+   "end": null,
+   "sitelinks": 14,
+   "name_match": true,
+   "type_ok": false
+  }
+ ],
+ "ev:helsingfors-conference-1906": [
+  {
+   "qid": "Q6874779",
+   "en": "Helsingfors Congress",
+   "he": "ועידת הלסינגפורס",
+   "desc": "Zionist Congress",
+   "types": [
+    "congress"
+   ],
+   "born": null,
+   "died": null,
+   "start": 1906,
+   "end": null,
+   "sitelinks": 2,
+   "name_match": false,
+   "type_ok": true
+  }
+ ],
+ "ev:ito-founding-1905": [
+  {
+   "qid": "Q113681",
+   "en": "Israel Zangwill",
+   "he": "ישראל זנגוויל",
+   "desc": "British Zionist author (1864–1926)",
+   "types": [
+    "human"
+   ],
+   "born": 1864,
+   "died": 1926,
+   "start": null,
+   "end": null,
+   "sitelinks": 37,
+   "name_match": true,
+   "type_ok": false
+  },
+  {
+   "qid": "Q28051082",
+   "en": "Israel Zangwill",
+   "he": "",
+   "desc": "painting by Charles Ezekiel Polowetski",
+   "types": [
+    "painting"
+   ],
+   "born": null,
+   "died": null,
+   "start": 1909,
+   "end": null,
+   "sitelinks": 0,
+   "name_match": true,
+   "type_ok": true
+  }
+ ],
+ "ev:ito-conference-london-1909": [],
+ "ev:gomel-pogrom-1903": [
+  {
+   "qid": "Q108001130",
+   "en": "Gomel pogrom",
+   "he": "פרעות גומל",
+   "desc": "1903 pogrom in Gomel under the Russian Empire",
+   "types": [
+    "pogrom"
+   ],
+   "born": null,
+   "died": null,
+   "start": 1903,
+   "end": 1903,
+   "sitelinks": 3,
+   "name_match": true,
+   "type_ok": true
+  }
+ ],
+ "ev:dreyfus-affair": [
+  {
+   "qid": "Q173457",
+   "en": "Dreyfus affair",
+   "he": "פרשת דרייפוס",
+   "desc": "1894–1906 political scandal in France",
+   "types": [
+    "controversy",
+    "political scandal"
+   ],
+   "born": null,
+   "died": null,
+   "start": 1894,
+   "end": 1906,
+   "sitelinks": 65,
+   "name_match": true,
+   "type_ok": true
+  },
+  {
+   "qid": "Q425730",
+   "en": "The Dreyfus Affair",
+   "he": "",
+   "desc": "1899 film directed by Georges Méliès",
+   "types": [
+    "short film"
+   ],
+   "born": null,
+   "died": null,
+   "start": null,
+   "end": null,
+   "sitelinks": 16,
+   "name_match": true,
+   "type_ok": true
+  },
+  {
+   "qid": "Q98137083",
+   "en": "Dreyfus affair",
+   "he": "",
+   "desc": "play written by Manolis Skouloudis",
+   "types": [
+    "literary work"
+   ],
+   "born": null,
+   "died": null,
+   "start": null,
+   "end": null,
+   "sitelinks": 0,
+   "name_match": true,
+   "type_ok": true
+  },
+  {
+   "qid": "Q98137352",
+   "en": "Dreyfus affair",
+   "he": "",
+   "desc": "Greek stage production of Manolis Skouloudis' play, 1959/60",
+   "types": [
+    "theatrical production"
+   ],
+   "born": null,
+   "died": null,
+   "start": null,
+   "end": null,
+   "sitelinks": 0,
+   "name_match": true,
+   "type_ok": true
+  },
+  {
+   "qid": "Q123467023",
+   "en": "Dreyfus Affair periodicals collection",
+   "he": "",
+   "desc": "archival collection held at the John Hay Library, Brown University",
+   "types": [
+    "archival collection"
+   ],
+   "born": null,
+   "died": null,
+   "start": null,
+   "end": null,
+   "sitelinks": 0,
+   "name_match": false,
+   "type_ok": true
+  },
+  {
+   "qid": "Q171826",
+   "en": "Alfred Dreyfus",
+   "he": "אלפרד דרייפוס",
+   "desc": "French artillery officer (1859–1935)",
+   "types": [
+    "human"
+   ],
+   "born": 1859,
+   "died": 1935,
+   "start": null,
+   "end": null,
+   "sitelinks": 72,
+   "name_match": true,
+   "type_ok": false
+  },
+  {
+   "qid": "Q139851169",
+   "en": "Alfred Dreyfus",
+   "he": "",
+   "desc": "Holocaust survivor and electrical engineer who founded ECPI University",
+   "types": [
+    "human"
+   ],
+   "born": null,
+   "died": null,
+   "start": null,
+   "end": null,
+   "sitelinks": 0,
+   "name_match": true,
+   "type_ok": false
+  },
+  {
+   "qid": "Q136182580",
+   "en": "",
+   "he": "",
+   "desc": "book 2024",
+   "types": [
+    "version, edition or translation"
+   ],
+   "born": null,
+   "died": null,
+   "start": null,
+   "end": null,
+   "sitelinks": 0,
+   "name_match": false,
+   "type_ok": true
+  },
+  {
+   "qid": "Q136138516",
+   "en": "",
+   "he": "",
+   "desc": "book 2012",
+   "types": [
+    "version, edition or translation"
+   ],
+   "born": null,
+   "died": null,
+   "start": null,
+   "end": null,
+   "sitelinks": 0,
+   "name_match": false,
+   "type_ok": true
+  },
+  {
+   "qid": "Q7839951",
+   "en": "trial and conviction of Alfred Dreyfus",
+   "he": "",
+   "desc": "initial trial of Alfred Dreyfus in the Dreyfus affair",
+   "types": [
+    "miscarriage of justice",
+    "trial"
+   ],
+   "born": null,
+   "died": null,
+   "start": null,
+   "end": null,
+   "sitelinks": 2,
+   "name_match": false,
+   "type_ok": true
+  },
+  {
+   "qid": "Q6060666",
+   "en": "investigation and arrest of Alfred Dreyfus",
+   "he": "",
+   "desc": "anti-espionage investigation that began the Dreyfus affair",
+   "types": [
+    "criminal investigation"
+   ],
+   "born": null,
+   "died": null,
+   "start": null,
+   "end": null,
+   "sitelinks": 2,
+   "name_match": false,
+   "type_ok": true
+  }
+ ],
+ "ev:czernowitz-conference-1908": [
+  {
+   "qid": "Q1781356",
+   "en": "Czernowitz Conference",
+   "he": "ועידת צ'רנוביץ",
+   "desc": "",
+   "types": [
+    "convention"
+   ],
+   "born": null,
+   "died": null,
+   "start": null,
+   "end": null,
+   "sitelinks": 7,
+   "name_match": true,
+   "type_ok": true
+  }
+ ]
 }

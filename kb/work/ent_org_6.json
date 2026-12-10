@@ -6,7 +6,9 @@
    "en": "German consulate",
    "keys": [
     "קונסול הגרמני"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": null
   },
   {
    "id": "org:french-consulate",
@@ -14,7 +16,9 @@
    "en": "French consulate",
    "keys": [
     "קונסולייה הצרפתית"
-   ]
+   ],
+   "qid_auto": "Q877619",
+   "qid": null
   },
   {
    "id": "org:saint-petersburg-conservatory",
@@ -23,7 +27,9 @@
    "keys": [
     "קונסרבטוריון",
     "קונסרבטוריון בפטרבורג"
-   ]
+   ],
+   "qid_auto": "Q178416",
+   "qid": "Q178416"
   },
   {
    "id": "org:hilfsverein-der-deutschen-juden",
@@ -31,7 +37,9 @@
    "en": "Hilfsverein der deutschen Juden",
    "keys": [
     "קופת העזרה של יהודי גרמניה"
-   ]
+   ],
+   "qid_auto": "Q11322497",
+   "qid": "Q11322497"
   },
   {
    "id": "org:neue-preussische-zeitung",
@@ -39,7 +47,9 @@
    "en": "Neue Preußische Zeitung",
    "keys": [
     "קרויץ צייטונג"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": "Q212478"
   },
   {
    "id": "org:jewish-national-fund",
@@ -54,7 +64,9 @@
     "קרן הקיימת לישראל",
     "קרן הקיימת לישראל (הקרן הלאומית היהודית)",
     "קרן היהודית"
-   ]
+   ],
+   "qid_auto": "Q696658",
+   "qid": "Q696658"
   },
   {
    "id": "org:jewish-colonial-trust",
@@ -62,7 +74,9 @@
    "en": "Jewish Colonial Trust",
    "keys": [
     "קרן הקולוניאלית (בנק קולוניאלי)"
-   ]
+   ],
+   "qid_auto": "Q2911482",
+   "qid": "Q2911482"
   },
   {
    "id": "org:rossiya-newspaper",
@@ -71,7 +85,9 @@
    "keys": [
     "ראסיה (עיתון)",
     "רוסיה (עיתון ממשלתי)"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": null
   },
   {
    "id": "org:rus-newspaper",
@@ -79,7 +95,9 @@
    "en": "Rus' (newspaper)",
    "keys": [
     "רוס (עיתון)"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": null
   },
   {
    "id": "org:russkoye-slovo",
@@ -88,7 +106,9 @@
    "keys": [
     "רוסקoe סלובו",
     "רוסקאיה סלובו"
-   ]
+   ],
+   "qid_auto": "Q4401039",
+   "qid": null
   },
   {
    "id": "org:russkoye-bogatstvo",
@@ -97,7 +117,9 @@
    "keys": [
     "רוסקאיה בוגטסטבו",
     "רוסקויה בוגאטסטבו"
-   ]
+   ],
+   "qid_auto": "Q918215",
+   "qid": "Q918215"
   },
   {
    "id": "org:russkiye-vedomosti",
@@ -106,7 +128,9 @@
    "keys": [
     "רוסקי וידומוסטי",
     "רוסקיה ודומוסטי"
-   ]
+   ],
+   "qid_auto": "Q2028759",
+   "qid": "Q2028759"
   },
   {
    "id": "org:rech-newspaper",
@@ -114,7 +138,9 @@
    "en": "Rech (newspaper)",
    "keys": [
     "רעץ"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": null
   },
   {
    "id": "org:reichstag-german-empire",
@@ -122,7 +148,9 @@
    "en": "Reichstag (German Empire)",
    "keys": [
     "רייכסטאג הגרמני"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": null
   },
   {
    "id": "org:warsaw-vienna-railway",
@@ -130,7 +158,9 @@
    "en": "Warsaw–Vienna railway",
    "keys": [
     "רכבת ורשה וינה"
-   ]
+   ],
+   "qid_auto": "Q1548361",
+   "qid": "Q1548361"
   },
   {
    "id": "org:british-embassy",
@@ -138,7 +168,9 @@
    "en": "Embassy of the United Kingdom",
    "keys": [
     "שגרירות הבריטית בפטרבורג"
-   ]
+   ],
+   "qid_auto": "Q24089693",
+   "qid": null
   },
   {
    "id": "org:ottoman-embassy",
@@ -146,7 +178,9 @@
    "en": "Embassy of the Ottoman Empire",
    "keys": [
     "שגרירות העותמאנית"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": null
   },
   {
    "id": "org:elysium-theatre",
@@ -158,7 +192,9 @@
     "תיאטרון אליזיום",
     "תיאטרון היהודי „אליזאום",
     "תיאטרון עליאום"
-   ]
+   ],
+   "qid_auto": "Q44874660",
+   "qid": null
   },
   {
    "id": "org:hermitage-theatre-warsaw",
@@ -168,7 +204,9 @@
     "תיאטרון העם ארמיטאז",
     "תיאטרון הרמיטאז",
     "תיאטרון העממי ארמטוביץ"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": null
   },
   {
    "id": "org:mariinsky-theatre",
@@ -176,7 +214,9 @@
    "en": "Mariinsky Theatre",
    "keys": [
     "תיאטרון מארינסקי"
-   ]
+   ],
+   "qid_auto": "Q48673896",
+   "qid": null
   },
   {
    "id": "org:haynt",
@@ -184,7 +224,9 @@
    "en": "Haynt",
    "keys": [
     "ײַנט"
-   ]
+   ],
+   "qid_auto": "Q2919549",
+   "qid": "Q2919549"
   },
   {
    "id": "ev:zionist-congress",
@@ -195,7 +237,9 @@
    "parent": "org:world-zionist-organization",
    "keys": [
     "קונגרסים הציוניים"
-   ]
+   ],
+   "qid_auto": "Q694415",
+   "qid": "Q694415"
   },
   {
    "id": "org:palestine-fund-russian-zionists",
@@ -206,7 +250,9 @@
    "country": "pl:russian-empire",
    "keys": [
     "קופת ארץ ישראל"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": null
   },
   {
    "id": "org:herzl-memorial-fund",
@@ -216,7 +262,9 @@
    "kind": "fund",
    "keys": [
     "קרן הרצל"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": null
   },
   {
    "id": "org:palestine-culture-fund",
@@ -227,7 +275,9 @@
    "parent": "org:world-zionist-organization",
    "keys": [
     "קרן התרבות לפלשתינה"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": null
   },
   {
    "id": "org:baron-hirsch-foundation",
@@ -241,7 +291,9 @@
    "country": "pl:austria-hungary",
    "keys": [
     "קרן הברון הירש"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": null
   },
   {
    "id": "org:fund-for-jewish-artisans-and-farmers",
@@ -252,7 +304,9 @@
    "country": "pl:russian-empire",
    "keys": [
     "קרן לתמיכה בבעלי מלאכה וחקלאים יהודים"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": null
   },
   {
    "id": "org:rabbi-meir-baal-haness-charity",
@@ -262,7 +316,9 @@
    "kind": "charity",
    "keys": [
     "קופת רבי מאיר בעל הנס (קופת רמבהן)"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": null
   },
   {
    "id": "org:jewish-student-support-fund-kothen",
@@ -273,7 +329,9 @@
    "country": "pl:germany",
    "keys": [
     "קופת תמיכה יהודית"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": null
   },
   {
    "id": "org:brest-litovsk-savings-and-loan-association",
@@ -285,7 +343,9 @@
    "parent": "pl:brest-belarus",
    "keys": [
     "קופת הלוואה וחיסכון בבריסק"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": null
   },
   {
    "id": "org:teachers-pension-fund-russia",
@@ -296,7 +356,9 @@
    "country": "pl:russian-empire",
    "keys": [
     "קופת הפנסיה של המורים"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": null
   },
   {
    "id": "org:peddlers-fund-1905",
@@ -306,7 +368,9 @@
    "kind": "fund",
    "keys": [
     "קופת הרוכלים"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": null
   },
   {
    "id": "org:zionist-evening-courses-for-girls-virbalis",
@@ -317,7 +381,9 @@
    "country": "pl:russian-empire",
    "keys": [
     "קורסי הערב הציוניים לבנות"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": null
   },
   {
    "id": "org:hatehiya-zionist-youth",
@@ -328,7 +394,9 @@
    "country": "pl:russian-empire",
    "keys": [
     "תחייה"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": null
   },
   {
    "id": "org:shocharei-zion-libau",
@@ -340,7 +408,9 @@
    "parent": "pl:liepaja",
    "keys": [
     "שוחרי ציון"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": null
   },
   {
    "id": "org:tiferet-zion-pittsburgh",
@@ -352,7 +422,9 @@
    "parent": "pl:pittsburgh",
    "keys": [
     "תפארת ציון"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": null
   },
   {
    "id": "org:tiferet-israel-1910",
@@ -362,7 +434,9 @@
    "kind": "society",
    "keys": [
     "תפארת ישראל"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": null
   },
   {
    "id": "org:shomrei-shabbat-chelm",
@@ -371,7 +445,9 @@
    "desc": "Orthodox Sabbath-observance society in Chełm, opposing Zionists (1903)",
    "kind": "religious society",
    "country": "pl:russian-empire",
-   "keys": []
+   "keys": [],
+   "qid_auto": null,
+   "qid": null
   },
   {
    "id": "org:shomrei-shabbat-london",
@@ -381,7 +457,9 @@
    "kind": "religious society",
    "country": "pl:united-kingdom",
    "parent": "pl:london",
-   "keys": []
+   "keys": [],
+   "qid_auto": null,
+   "qid": null
   },
   {
    "id": "org:shaar-hashamayim-1910",
@@ -391,7 +469,8 @@
    "kind": "congregation",
    "keys": [
     "שער השמים"
-   ]
+   ],
+   "qid": null
   },
   {
    "id": "org:tomchei-aniyim-warsaw",
@@ -403,7 +482,9 @@
    "parent": "pl:warsaw",
    "keys": [
     "תומכי עניים"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": null
   },
   {
    "id": "org:kiryat-sefer-1909",
@@ -414,7 +495,9 @@
    "country": "pl:ottoman-palestine",
    "keys": [
     "קרית ספר"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": null
   },
   {
    "id": "org:warsaw-rabbinate",
@@ -426,7 +509,9 @@
    "parent": "pl:warsaw",
    "keys": [
     "רבנות של ורשה"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": null
   },
   {
    "id": "org:jewish-community-of-constantinople",
@@ -438,7 +523,9 @@
    "parent": "pl:istanbul",
    "keys": [
     "קונסיסטוריה היהודית של קונסטנטינופול"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": null
   },
   {
    "id": "org:consistoire-israelite-de-paris",
@@ -450,7 +537,9 @@
    "parent": "pl:paris",
    "keys": [
     "קונסיסטוריון של פריז"
-   ]
+   ],
+   "qid_auto": "Q48929906",
+   "qid": "Q48929906"
   },
   {
    "id": "org:minsk-spiritual-consistory",
@@ -462,7 +551,9 @@
    "parent": "pl:minsk",
    "keys": [
     "קונסיסטוריה במינסק"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": null
   },
   {
    "id": "org:kishinev-spiritual-consistory",
@@ -474,7 +565,9 @@
    "parent": "pl:chisinau",
    "keys": [
     "קונסיסטוריה בקישינב"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": null
   },
   {
    "id": "org:talmud-torah-orgeyev",
@@ -485,7 +578,9 @@
    "country": "pl:russian-empire",
    "keys": [
     "תלמוד תורה בארגייב"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": null
   },
   {
    "id": "org:talmud-torah-griva",
@@ -496,7 +591,9 @@
    "country": "pl:russian-empire",
    "keys": [
     "תלמוד תורה בגריווה"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": null
   },
   {
    "id": "org:talmud-torah-gomel",
@@ -508,7 +605,9 @@
    "parent": "pl:gomel",
    "keys": [
     "תלמוד תורה בהומל"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": null
   },
   {
    "id": "org:talmud-torah-vilna",
@@ -520,7 +619,9 @@
    "parent": "pl:vilnius",
    "keys": [
     "תלמוד תורה בווילנה"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": null
   },
   {
    "id": "org:talmud-torah-vitebsk",
@@ -532,7 +633,9 @@
    "parent": "pl:vitebsk",
    "keys": [
     "תלמוד תורה בויטבסק"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": null
   },
   {
    "id": "org:talmud-torah-zvenigorodka",
@@ -543,7 +646,9 @@
    "country": "pl:russian-empire",
    "keys": [
     "תלמוד תורה בזווניגורודקה"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": null
   },
   {
    "id": "org:talmud-torah-st-petersburg",
@@ -555,7 +660,9 @@
    "parent": "pl:saint-petersburg",
    "keys": [
     "תלמוד תורה בפטרבורג"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": null
   },
   {
    "id": "org:talmud-torah-proskurov",
@@ -566,7 +673,9 @@
    "country": "pl:russian-empire",
    "keys": [
     "תלמוד תורה בפרוסקורוב"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": null
   },
   {
    "id": "org:talmud-torah-rokitno",
@@ -577,7 +686,9 @@
    "country": "pl:russian-empire",
    "keys": [
     "תלמוד תורה בראקיטנה"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": null
   },
   {
    "id": "org:talmud-torah-radomyshl",
@@ -588,7 +699,9 @@
    "country": "pl:russian-empire",
    "keys": [
     "תלמוד תורה ראדומישל"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": null
   },
   {
    "id": "org:talmud-torah-lodz",
@@ -600,7 +713,9 @@
    "parent": "pl:lodz",
    "keys": [
     "תלמוד תורה של לודז"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": null
   },
   {
    "id": "org:hashiloach",
@@ -613,7 +728,9 @@
    "kind": "periodical",
    "keys": [
     "שלח"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": "Q6989952"
   },
   {
    "id": "org:hashkafa",
@@ -625,7 +742,9 @@
    "keys": [
     "שקפה",
     "שקפה (עיתון)"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": "Q4271277"
   },
   {
    "id": "org:hashahar",
@@ -636,7 +755,9 @@
    ],
    "desc": "Hebrew monthly edited by Peretz Smolenskin in Vienna (1868–1884)",
    "kind": "periodical",
-   "keys": []
+   "keys": [],
+   "qid_auto": null,
+   "qid": "Q1588150"
   },
   {
    "id": "org:hashahar-bookstore-warsaw",
@@ -646,7 +767,8 @@
    "kind": "bookstore",
    "country": "pl:russian-empire",
    "parent": "pl:warsaw",
-   "keys": []
+   "keys": [],
+   "qid": null
   },
   {
    "id": "org:tushiya",
@@ -658,7 +780,9 @@
    "parent": "pl:warsaw",
    "keys": [
     "תושיה"
-   ]
+   ],
+   "qid_auto": "Q6638196",
+   "qid": "Q6638196"
   },
   {
    "id": "org:rassvet",
@@ -674,7 +798,9 @@
     "רזסבט",
     "רזסביט",
     "רזסוויט"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": null
   },
   {
    "id": "org:hazman",
@@ -685,7 +811,9 @@
    "country": "pl:russian-empire",
    "keys": [
     "ר הזמן"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": "Q6961721"
   },
   {
    "id": "org:hashavua-1903",
@@ -695,7 +823,9 @@
    "kind": "periodical",
    "keys": [
     "שבוע"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": null
   },
   {
    "id": "org:tarshish-1908",
@@ -706,7 +836,9 @@
    "country": "pl:russian-empire",
    "keys": [
     "תרשיש"
-   ]
+   ],
+   "qid_auto": "Q44826",
+   "qid": null
   },
   {
    "id": "org:kurier-warszawski",
@@ -719,7 +851,9 @@
    "keys": [
     "קורייר ורשבסקי",
     "קוריר ורשבסקי"
-   ]
+   ],
+   "qid_auto": "Q6446001",
+   "qid": "Q6446001"
   },
   {
    "id": "org:kurier-poranny",
@@ -731,7 +865,9 @@
    "parent": "pl:warsaw",
    "keys": [
     "קוריר פראני"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": "Q11751229"
   },
   {
    "id": "org:courrier-republicain-1908",
@@ -741,7 +877,9 @@
    "kind": "newspaper",
    "keys": [
     "קורייר רפובליק"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": null
   },
   {
    "id": "org:kievskie-otkliki",
@@ -753,7 +891,9 @@
    "parent": "pl:kyiv",
    "keys": [
     "קייבסקיה אוטקליקי"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": null
   },
   {
    "id": "org:kievskaya-gazeta",
@@ -766,7 +906,9 @@
    "keys": [
     "קייבסקיה גזטה",
     "קיעווסקאיא גאזעטא"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": null
   },
   {
    "id": "org:kraj-weekly",
@@ -778,7 +920,9 @@
    "parent": "pl:saint-petersburg",
    "keys": [
     "קראי"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": null
   },
   {
    "id": "org:krymsky-vestnik",
@@ -789,7 +933,9 @@
    "country": "pl:russian-empire",
    "keys": [
     "קרימסקי וסטניק"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": null
   },
   {
    "id": "org:konigsberger-hartungsche-zeitung",
@@ -801,7 +947,9 @@
    "parent": "pl:konigsberg",
    "keys": [
     "קניגסברגר הארטונגשע צייטונג"
-   ]
+   ],
+   "qid_auto": "Q1587693",
+   "qid": "Q1587693"
   },
   {
    "id": "org:russkaya-zemlya",
@@ -812,7 +960,9 @@
    "country": "pl:russian-empire",
    "keys": [
     "רוסקאיה זמליה"
-   ]
+   ],
+   "qid_auto": "Q55659278",
+   "qid": null
   },
   {
    "id": "org:russky-invalid",
@@ -824,7 +974,9 @@
    "keys": [
     "רוסקי אינוואליד",
     "רוסקי ינוולוד"
-   ]
+   ],
+   "qid_auto": "Q4400770",
+   "qid": "Q4400770"
   },
   {
    "id": "org:russky-vrach",
@@ -835,7 +987,9 @@
    "country": "pl:russian-empire",
    "keys": [
     "רוסקי ורץ"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": null
   },
   {
    "id": "org:jewish-morning-journal",
@@ -850,7 +1004,9 @@
    "parent": "pl:new-york-city",
    "keys": [
     "רוסקי זורנל"
-   ]
+   ],
+   "qid_auto": "Q6189884",
+   "qid": "Q6189884"
   },
   {
    "id": "org:russky-listok",
@@ -862,7 +1018,9 @@
    "parent": "pl:moscow",
    "keys": [
     "רוסקי ליסטוק"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": null
   },
   {
    "id": "org:russkaya-rech-odessa",
@@ -873,7 +1031,9 @@
    "country": "pl:russian-empire",
    "keys": [
     "רוסקיה רץ"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": null
   },
   {
    "id": "org:robotnik",
@@ -884,7 +1044,9 @@
    "country": "pl:russian-empire",
    "keys": [
     "רבוטניק"
-   ]
+   ],
+   "qid_auto": "Q1996763",
+   "qid": "Q7353452"
   },
   {
    "id": "org:der-shrekn-1908",
@@ -895,7 +1057,9 @@
    "country": "pl:russian-empire",
    "keys": [
     "שבועון דער שרכן"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": null
   },
   {
    "id": "org:osterreichische-wochenschrift",
@@ -908,7 +1072,9 @@
    "keys": [
     "שבועון האוסטרי",
     "שבועון האוסטרי (עסטרייכישע ווכנשריפט)"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": null
   },
   {
    "id": "org:new-yorker-staats-zeitung",
@@ -920,7 +1086,9 @@
    "parent": "pl:new-york-city",
    "keys": [
     "שטאטס צייטונג (New Yorker Staats Zeitung)"
-   ]
+   ],
+   "qid_auto": "Q1711033",
+   "qid": "Q1711033"
   },
   {
    "id": "org:staatsburger-zeitung",
@@ -932,7 +1100,9 @@
    "parent": "pl:berlin",
    "keys": [
     "שטאטסבירגער צייטונג"
-   ]
+   ],
+   "qid_auto": "Q120729847",
+   "qid": "Q120729847"
   },
   {
    "id": "org:ethische-kultur",
@@ -943,7 +1113,9 @@
    "country": "pl:germany",
    "keys": [
     "תרבות האתית (Ethische Kultur)"
-   ]
+   ],
+   "qid_auto": "Q88568792",
+   "qid": "Q88568792"
   },
   {
    "id": "org:odeon-theatre-warsaw",
@@ -955,7 +1127,9 @@
    "parent": "pl:warsaw",
    "keys": [
     "תיאטרון אודיאון"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": null
   },
   {
    "id": "org:muranow-theatre",
@@ -973,7 +1147,9 @@
     "תיאטרון היהודי במורנובסקי",
     "תיאטרון מוראנוב",
     "תיאטרון מורנובר"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": null
   },
   {
    "id": "org:yiddish-theatre",
@@ -983,7 +1159,9 @@
    "kind": "theatre",
    "keys": [
     "תיאטרון היהודי"
-   ]
+   ],
+   "qid_auto": "Q494383",
+   "qid": null
   },
   {
    "id": "org:aleksandrinsky-yiddish-theatre-warsaw",
@@ -995,7 +1173,9 @@
    "parent": "pl:warsaw",
    "keys": [
     "תיאטרון היהודי אלכסנדרינסקי"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": null
   },
   {
    "id": "org:warsaw-dramatic-theatre",
@@ -1007,7 +1187,9 @@
    "parent": "pl:warsaw",
    "keys": [
     "תיאטרון הדרמטי (ורשה)"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": null
   },
   {
    "id": "org:teatr-maly-warsaw",
@@ -1019,7 +1201,9 @@
    "parent": "pl:warsaw",
    "keys": [
     "תיאטרון הקטן"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": null
   },
   {
    "id": "org:russian-theatre-warsaw",
@@ -1031,7 +1215,9 @@
    "parent": "pl:warsaw",
    "keys": [
     "תיאטרון הרוסי"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": null
   },
   {
    "id": "org:wasser-theatre-warsaw",
@@ -1043,7 +1229,9 @@
    "parent": "pl:warsaw",
    "keys": [
     "תיאטרון וסר"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": null
   },
   {
    "id": "org:vilna-city-theatre",
@@ -1055,7 +1243,9 @@
    "parent": "pl:vilnius",
    "keys": [
     "תיאטרון בווילנה"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": null
   },
   {
    "id": "org:komediya-theatre-st-petersburg",
@@ -1067,7 +1257,9 @@
    "parent": "pl:saint-petersburg",
    "keys": [
     "תיאטרון קומדיה"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": null
   },
   {
    "id": "org:bijou-theatre-pittsburgh",
@@ -1079,7 +1271,9 @@
    "parent": "pl:pittsburgh",
    "keys": [
     "תיאטרון בידזו"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": null
   },
   {
    "id": "org:grand-theatre-new-york",
@@ -1091,7 +1285,9 @@
    "parent": "pl:new-york-city",
    "keys": [
     "תיאטרון גרנד"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": null
   },
   {
    "id": "org:stadtcasino-basel",
@@ -1104,7 +1300,9 @@
    "keys": [
     "קזינו (בזל)",
     "קזינו של בזל"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": "Q2327045"
   },
   {
    "id": "org:casino-hall-leipzig",
@@ -1116,7 +1314,9 @@
    "parent": "pl:leipzig",
    "keys": [
     "קזינו זאל"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": null
   },
   {
    "id": "org:keller-und-reiner",
@@ -1129,7 +1329,9 @@
    "keys": [
     "קלר ורייכר (אולם)",
     "קלר ורײנר (בית אמנות)"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": null
   },
   {
    "id": "org:cooper-union",
@@ -1141,7 +1343,9 @@
    "parent": "pl:new-york-city",
    "keys": [
     "קופר יוניון"
-   ]
+   ],
+   "qid_auto": "Q130981",
+   "qid": "Q130981"
   },
   {
    "id": "ev:bezalel-exhibition-1910",
@@ -1152,7 +1356,9 @@
    "keys": [
     "תערוכת בצלאל"
    ],
-   "broader": "top:arts-entertainment"
+   "broader": "top:arts-entertainment",
+   "qid_auto": null,
+   "qid": null
   },
   {
    "id": "org:bristol-confectionery-warsaw",
@@ -1164,7 +1370,9 @@
    "parent": "pl:warsaw",
    "keys": [
     "קונדיטוריית בריסטול"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": null
   },
   {
    "id": "org:koffonelli",
@@ -1176,7 +1384,9 @@
    "parent": "pl:warsaw",
    "keys": [
     "קופונלי"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": null
   },
   {
    "id": "org:korngold-and-solnicki",
@@ -1187,7 +1397,9 @@
    "country": "pl:russian-empire",
    "keys": [
     "קורנגולד וסולניצקי"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": null
   },
   {
    "id": "org:krongold-and-glikson",
@@ -1198,7 +1410,9 @@
    "country": "pl:russian-empire",
    "keys": [
     "קרונגולד וגליקסון"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": null
   },
   {
    "id": "org:volchenok-accounting-courses",
@@ -1209,7 +1423,9 @@
    "country": "pl:russian-empire",
    "keys": [
     "קורסי הנהלת חשבונות של וולצנקו"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": null
   },
   {
    "id": "org:wagnerova-feldsher-courses",
@@ -1221,7 +1437,9 @@
    "parent": "pl:saint-petersburg",
    "keys": [
     "קורסי הפלדשרים של ז. י. וגנרובה"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": null
   },
   {
    "id": "org:livanon-company",
@@ -1232,7 +1450,9 @@
    "country": "pl:russian-empire",
    "keys": [
     "שותפות ליבנון"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": null
   },
   {
    "id": "org:rabotnik-company",
@@ -1243,7 +1463,9 @@
    "country": "pl:russian-empire",
    "keys": [
     "שותפות רבוטניק"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": null
   },
   {
    "id": "org:warsaw-university-clinic",
@@ -1255,7 +1477,8 @@
    "parent": "pl:warsaw",
    "keys": [
     "קליניקת האוניברסיטה"
-   ]
+   ],
+   "qid": null
   },
   {
    "id": "org:n-m-rothschild-sons",
@@ -1267,7 +1490,9 @@
    "parent": "pl:london",
    "keys": [
     "רוטשילד ובניו"
-   ]
+   ],
+   "qid_auto": "Q1961890",
+   "qid": "Q1961890"
   },
   {
    "id": "org:south-african-constabulary",
@@ -1278,7 +1503,9 @@
    "country": "pl:south-africa",
    "keys": [
     "קונסטבולריה"
-   ]
+   ],
+   "qid_auto": "Q18166379",
+   "qid": "Q18166379"
   },
   {
    "id": "org:polish-club-austria",
@@ -1294,7 +1521,9 @@
    "keys": [
     "קלוב הפולני",
     "קלוב הפולני (קולו)"
-   ]
+   ],
+   "qid_auto": "Q4371267",
+   "qid": "Q21296288"
   },
   {
    "id": "top:korobka-tax",
@@ -1305,7 +1534,9 @@
    "country": "pl:russian-empire",
    "keys": [
     "קראבקה (מס הבשר הכשר)"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": null
   },
   {
    "id": "org:south-western-railways",
@@ -1316,7 +1547,9 @@
    "country": "pl:russian-empire",
    "keys": [
     "רכבת דרום מערב"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": null
   },
   {
    "id": "org:vistula-railway",
@@ -1328,7 +1561,9 @@
    "keys": [
     "רכבת הוויסלה",
     "רכבת ויסלה"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": null
   },
   {
    "id": "org:warsaw-terespol-railway",
@@ -1339,7 +1574,9 @@
    "country": "pl:russian-empire",
    "keys": [
     "רכבת טרספול"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": null
   },
   {
    "id": "org:saint-petersburg-warsaw-railway",
@@ -1350,7 +1587,9 @@
    "country": "pl:russian-empire",
    "keys": [
     "רכבת פטרבורג"
-   ]
+   ],
+   "qid_auto": null,
+   "qid": null
   },
   {
    "id": "org:warsaw-kalisz-railway",
@@ -1361,7 +1600,9 @@
    "country": "pl:russian-empire",
    "keys": [
     "רכבת קאליש"
-   ]
+   ],
+   "qid_auto": "Q7970925",
+   "qid": "Q7970925"
   }
  ],
  "contextual": [
