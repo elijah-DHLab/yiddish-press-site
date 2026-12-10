@@ -271,3 +271,41 @@ mark{background:#ffe58a;color:inherit;border-radius:3px;padding:0 1px}
   .searchrow{grid-template-columns:1fr}.brand h1{font-size:17px}.lablogo{height:36px}.brand .sep{display:none}
   .top-in{padding:8px 12px}.wrap{padding:14px 12px 40px}
 }
+
+/* ====== חקירת ישויות: מפה, ענן, רשת ====== */
+.xpviews{max-width:560px;margin:0 0 14px}
+.xphost{padding:16px}
+.xpfilters{display:flex;flex-wrap:wrap;gap:10px 22px;align-items:center;margin-bottom:10px}
+.xpp{display:flex;flex-wrap:wrap;gap:6px 14px}
+.xpchk{display:flex;align-items:center;gap:6px;font-size:14px;cursor:pointer}
+.xpy{display:flex;align-items:center;gap:6px}
+.xpsel{padding:6px 10px;border:1px solid var(--line);border-radius:8px;background:#fff}
+.xprow{display:flex;flex-wrap:wrap;gap:10px 14px;align-items:center;margin-bottom:8px}
+.xpseg{flex:0 1 auto}
+.xpseg button{padding:7px 12px;white-space:nowrap}
+.xptypes{flex-wrap:wrap}
+.xpnote{margin:2px 0 10px}
+.xpmaplay{display:grid;grid-template-columns:minmax(0,1fr) 280px;gap:16px;align-items:start}
+.xpmap{height:600px;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;background:var(--soft)}
+.xpmap .leaflet-tooltip{font:13px/1.4 var(--ui);direction:inherit}
+.xpside{font-size:14px}
+.xpinfo{border:1px solid var(--line);border-radius:10px;padding:10px 12px;margin-bottom:12px;min-height:60px}
+.xpinfo h4{font:700 17px/1.3 var(--serif);color:var(--navy);margin-bottom:2px}
+.xpkv{margin:8px 0 4px}
+.xph{font-size:12px;color:var(--muted);margin:4px 0 6px;font-weight:600}
+.xplist{list-style:none;margin:0;padding:0;max-height:420px;overflow:auto}
+.xpli{display:flex;justify-content:space-between;gap:8px;padding:5px 8px;border-radius:7px;cursor:pointer}
+.xpli:hover,.xpli:focus-visible,.xpli.on{background:var(--soft)}
+.xpli b{color:var(--muted);font-weight:600;font-variant-numeric:tabular-nums}
+.xpcloud{border:1px solid var(--line);border-radius:var(--radius);background:#fff;padding:6px}
+.xpword{cursor:pointer;transition:opacity .15s}
+.xpword:hover,.xpword:focus{opacity:.65;outline:none;text-decoration:underline}
+.netlay{display:grid;grid-template-columns:minmax(0,1fr) 250px;gap:14px;align-items:start}
+.netchart{border:1px solid var(--line);border-radius:var(--radius);background:#fbfcfd;overflow:hidden}
+.netsvg{cursor:grab;touch-action:none}
+.netsvg:active{cursor:grabbing}
+.netn{cursor:pointer}.netn circle,.netl{transition:opacity .15s}
+.netl{cursor:pointer}
+.netpanel{font-size:14px}
+.netpanel h4{font:700 17px/1.3 var(--serif);color:var(--navy)}
+@media (max-width:900px){.xpmaplay,.netlay{grid-template-columns:1fr}.xpmap{height:440px}}

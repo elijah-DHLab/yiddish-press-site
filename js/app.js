@@ -438,6 +438,12 @@ function buildEntities() {
   q.addEventListener('input', () => { E.q = q.value; E.shown = 120; drawEntTable(); });
   const left = h('div', {}, tabs, h('div', { style: { margin: '0 0 10px' } }, q), h('div', { class: 'panel', style: { padding: 0, overflow: 'hidden' }, id: 'etbl' }));
   const right = h('div', { class: 'detail panel', id: 'edetail' }, h('p', { class: 'muted' }, L('בחרו ישות מהרשימה.', 'Select an entity from the list.')));
+  /* תצוגות: רשימה, מפה, ענן מילים */
+  E.view = E.view || 'list';
+  const views = [['list', L('רשימה וכרטיס ישות', 'List and entity card')], ['map', L('מפת מקומות', 'Map of places')], ['cloud', L('ענן מילים', 'Word cloud')]];
+  v.append(h('div', { class: 'seg xpviews', role: 'tablist', 'aria-label': L('תצוגה', 'View') }, views.map(([k, l]) => h('button', { class: E.view === k ? 'on' : '', role: 'tab', 'aria-selected': E.view === k, onclick: () => { E.view = k; buildEntities(); } }, l))));
+  if (E.view === 'map') { const host = h('div', { class: 'panel xphost' }); v.append(host); H.xpMap(host); return; }
+  if (E.view === 'cloud') { const host = h('div', { class: 'panel xphost' }); v.append(host); setTimeout(() => H.xpCloud(host), 0); return; }
   v.append(h('div', { class: 'elayout' }, left, right));
   drawEntTable(); if (E.sel) drawEntDetail();
 }
@@ -529,7 +535,7 @@ function kbPanel(e) {
   return box;
 }
 H.showEntity = function (t, id) {
-  UI.ent.type = t; UI.ent.sel = id; UI.ent.q = '';
+  UI.ent.type = t; UI.ent.sel = id; UI.ent.q = ''; UI.ent.view = 'list';
   if (!built.entities) { built.entities = 1; H.showTab('entities'); buildEntities(); } else { H.showTab('entities'); buildEntities(); }
 };
 
@@ -696,7 +702,7 @@ function start() {
     else if ($('#modal').classList.contains('on') && !/INPUT|TEXTAREA|SELECT/.test(document.activeElement.tagName)) { const fwd = L('ArrowLeft', 'ArrowRight'), back = L('ArrowRight', 'ArrowLeft'); if (e.key === fwd) stepArticle(1); if (e.key === back) stepArticle(-1); }
   });
   addEventListener('hashchange', route);
-  let rz; addEventListener('resize', () => { clearTimeout(rz); rz = setTimeout(() => { if (UI.tab === 'timeline') drawTL(); else if (UI.tab === 'overview') H.relayoutOverview && H.relayoutOverview(); else if (UI.tab === 'search') renderMini(); else if (UI.tab === 'entities' && UI.ent.sel) drawEntDetail(); $('#togSide').style.display = innerWidth < 1100 ? '' : 'none'; }, 200); });
+  let rz; addEventListener('resize', () => { clearTimeout(rz); rz = setTimeout(() => { if (UI.tab === 'timeline') drawTL(); else if (UI.tab === 'overview') H.relayoutOverview && H.relayoutOverview(); else if (UI.tab === 'search') renderMini(); else if (UI.tab === 'entities' && UI.ent.view !== 'map' && UI.ent.view !== 'cloud' && UI.ent.sel) drawEntDetail(); $('#togSide').style.display = innerWidth < 1100 ? '' : 'none'; }, 200); });
   $('#togSide').style.display = innerWidth < 1100 ? '' : 'none';
   route();
 }

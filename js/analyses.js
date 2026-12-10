@@ -160,27 +160,12 @@ reg(L('אילו מוסדות וארגונים עולים?', 'Which institutions 
 reg(L('מי נמצא בכתבות? קבוצות אוכלוסייה', 'Who is in the articles? Population groups'), L('קבוצות האוכלוסייה המוזכרות בכתבות, בפילוח לפי עיתון.', 'The population groups mentioned in the articles, broken down by newspaper.'), entBars('grp', 18, t => { const j = H.entity('grp', 'grp:jews'); return L('בראש: ', 'At the top: ') + t.slice(0, 4).map(e => e.h).join(', ') + '.' + (j ? L(` "יהודים" מופיעים ב־${pct(j.count, H.A.length)}% מהכתבות.`, ` "Jews" appear in ${pct(j.count, H.A.length)}% of the articles.`) : ''); }));
 
 /* 12 */
-let netMin = 8;
-reg(L('רשת מקומות: אילו מקומות נזכרים יחד?', 'Network of places: which places are mentioned together?'), L('כל עיגול הוא מקום (גודל = מספר כתבות), וכל קו מציין כתבות שבהן שני המקומות נזכרים יחד (עובי = כמות). הזיזו את המחוון כדי להציג רק קשרים חזקים. לחיצה על עיגול או קו פותחת את הכתבות.', 'Each circle is a place (size = number of articles), and each line marks articles in which both places are mentioned together (thickness = count). Move the slider to show only strong links. Click a circle or a line to open the articles.'), (host, again) => {
-  const top = [...H.idx.pl.values()].sort((a, b) => b.count - a.count).slice(0, 38);
-  const set = new Set(top.map(e => e.key)), w = new Map();
-  for (const a of H.A) { const ks = a.k_pl.filter(k => set.has(k)); for (let i = 0; i < ks.length; i++) for (let j = i + 1; j < ks.length; j++) { const key = [ks[i], ks[j]].sort().join('|'); w.set(key, (w.get(key) || 0) + 1); } }
-  const sl = h('input', { type: 'range', min: 2, max: 40, value: netMin, 'aria-label': L('סף קשר', 'Link threshold'), style: { width: '200px' } });
-  const labT = () => L(`קשרים של ${netMin} כתבות משותפות לפחות`, `Links of at least ${netMin} shared articles`);
-  const lab = h('span', { class: 'small' }, labT());
-  const ch = h('div', { style: { direction: 'ltr' } });
-  host.append(h('div', { style: { display: 'flex', gap: '12px', alignItems: 'center', marginBottom: '8px' } }, sl, lab), ch);
-  const draw = () => {
-    const links = [...w.entries()].filter(([, n]) => n >= netMin).map(([k, n]) => ({ a: k.split('|')[0], b: k.split('|')[1], w: n }));
-    const used = new Set(links.flatMap(l => [l.a, l.b]));
-    const nodes = top.filter(e => used.has(e.key)).map(e => ({ key: e.key, label: e.h, count: e.count, color: searchPlaces().includes(e.key) ? '#d35400' : '#25485c' }));
-    H.network(ch, nodes, links, { height: 500, onNode: d => H.openList({ title: d.label, arts: entArts('pl', d.key), filter: { ents: [{ type: 'pl', key: d.key }] } }), onLink: (A, B) => H.openList({ title: `${A.label} + ${B.label}`, arts: entArts('pl', A.key).filter(a => a.k_pl.includes(B.key)), filter: { ents: [{ type: 'pl', key: A.key }, { type: 'pl', key: B.key }] } }) });
-    return links;
-  };
-  sl.addEventListener('input', () => { netMin = +sl.value; lab.textContent = labT(); draw(); });
-  const links = draw();
-  const best = [...w.entries()].sort((a, b) => b[1] - a[1]).slice(0, 5).map(([k, n]) => `${H.entity('pl', k.split('|')[0]).h}–${H.entity('pl', k.split('|')[1]).h} (${n})`);
-  return { read: L('הזוגות הנפוצים ביותר: ', 'Most common pairs: ') + best.join(', ') + L('. כתום = מקומות האיסוף.', '. Orange = the collection places.'), table: { head: [L('מקום א', 'Place A'), L('מקום ב', 'Place B'), L('כתבות משותפות', 'Shared articles')], rows: [...w.entries()].sort((a, b) => b[1] - a[1]).slice(0, 80).map(([k, n]) => [H.entity('pl', k.split('|')[0]).h, H.entity('pl', k.split('|')[1]).h, n]) } };
+reg(L('רשת מקומות: אילו מקומות נזכרים יחד?', 'Network of places: which places are mentioned together?'), L('כל עיגול הוא מקום (גודל = מספר כתבות, צבע = המדינה שבה הוא נמצא), וכל קו מחבר שני מקומות שנזכרים יחד באותן כתבות (עובי = מספר הכתבות המשותפות). רחפו מעל מקום כדי להדגיש את שכניו, ולחצו כדי לנעול אותו ולראות את רשימת הקשרים שלו. אפשר לבחור כמה מקומות להציג ומאיזה סף קשר; גלגלת העכבר מגדילה וגרירה מזיזה. לחיצה על קו פותחת את הכתבות המשותפות.', 'Each circle is a place (size = number of articles, colour = the country it lies in), and each line joins two places mentioned together in the same articles (thickness = number of shared articles). Hover over a place to highlight its neighbours; click it to lock it and see its list of links. You can choose how many places to show and the link threshold; the mouse wheel zooms and dragging pans. Click a line to open the shared articles.'), host => {
+  const { w } = H.placeNet(host, { height: 560 });
+  const nm = k => H.entity('pl', k).h;
+  const pairs = [...w.entries()].sort((a, b) => b[1] - a[1]);
+  const best = pairs.slice(0, 5).map(([k, n]) => `${nm(k.split('|')[0])}–${nm(k.split('|')[1])} (${n})`);
+  return { read: L('הזוגות הנפוצים ביותר: ', 'Most common pairs: ') + best.join(', ') + '.' + (searchPlaces().length ? L(' מסגרת כתומה = מקומות האיסוף.', ' Orange outline = the collection places.') : ''), table: { head: [L('מקום א', 'Place A'), L('מקום ב', 'Place B'), L('כתבות משותפות', 'Shared articles')], rows: pairs.slice(0, 80).map(([k, n]) => [nm(k.split('|')[0]), nm(k.split('|')[1]), n]) } };
 }, { wide: true });
 
 /* 13 */
