@@ -1,9 +1,13 @@
 {
  "id": "morocco",
  "title": "העיתונות היידית 1905–1917",
+ "title_en": "The Yiddish press 1905–1917",
  "subtitle": "דער פריינד · היינט · אונזר לעבן",
+ "subtitle_en": "Der Fraynd · Haynt · Unzer Leben",
  "description": "חיפוש, ציר זמן והשוואה בין עיתונים ביידיש: דער פריינד, היינט ואונזר לעבן.",
+ "description_en": "Search, timeline and comparison between Yiddish newspapers: Der Fraynd, Haynt and Unzer Leben.",
  "search_placeholder": "סלוניקי, אגאדיר, חינוך עברי, פוגרום…",
+ "search_placeholder_en": "Thessaloniki, Agadir, Hebrew education, pogrom…",
  "papers": {
   "dfr": {
    "he": "דער פריינד",
@@ -24,51 +28,63 @@
  "events": [
   [
    "1905-01-22",
-   "יום ראשון הדמים (רוסיה)"
+   "יום ראשון הדמים (רוסיה)",
+   "Bloody Sunday (Russia)"
   ],
   [
    "1905-03-31",
-   "ביקור הקייזר בטנג׳יר"
+   "ביקור הקייזר בטנג׳יר",
+   "The Kaiser's visit to Tangier"
   ],
   [
    "1906-01-16",
-   "ועידת אלג׳סיראס"
+   "ועידת אלג׳סיראס",
+   "Algeciras Conference"
   ],
   [
    "1907-08-05",
-   "הפצצת קזבלנקה"
+   "הפצצת קזבלנקה",
+   "Bombardment of Casablanca"
   ],
   [
    "1908-07-24",
-   "מהפכת התורכים הצעירים"
+   "מהפכת התורכים הצעירים",
+   "Young Turk Revolution"
   ],
   [
    "1911-07-01",
-   "משבר אגאדיר"
+   "משבר אגאדיר",
+   "Agadir Crisis"
   ],
   [
    "1911-09-29",
-   "המלחמה האיטלקית־טורקית"
+   "המלחמה האיטלקית־טורקית",
+   "Italo-Turkish War"
   ],
   [
    "1912-03-30",
-   "הסכם פאס"
+   "הסכם פאס",
+   "Treaty of Fez"
   ],
   [
    "1912-10-08",
-   "מלחמת הבלקן הראשונה"
+   "מלחמת הבלקן הראשונה",
+   "First Balkan War"
   ],
   [
    "1913-10-01",
-   "משפט בייליס"
+   "משפט בייליס",
+   "Beilis trial"
   ],
   [
    "1914-07-28",
-   "פרוץ מלחמת העולם הראשונה"
+   "פרוץ מלחמת העולם הראשונה",
+   "Outbreak of World War I"
   ],
   [
    "1917-03-15",
-   "מהפכת פברואר"
+   "מהפכת פברואר",
+   "February Revolution"
   ]
  ],
  "collection_places": [
@@ -107,14 +123,25 @@
   "key": "pl:morocco"
  },
  "collection_note": "מרוקו/פאס/מראכש בדער פריינד ובהיינט; דמשק וסלוניקי באונזר לעבן",
+ "collection_note_en": "Morocco/Fez/Marrakesh in Der Fraynd and Haynt; Damascus and Thessaloniki in Unzer Leben",
  "country_note": "פאס, קזבלנקה ומראכש נספרות תחת מרוקו",
+ "country_note_en": "Fez, Casablanca and Marrakesh are counted under Morocco",
  "hierarchy_note": "\"שאלת מרוקו\" כוללת את הסכם פאס ואת משבר אגאדיר; \"מרוקו\" כוללת את פאס.",
+ "hierarchy_note_en": "\"Moroccan question\" includes the Treaty of Fez and the Agadir Crisis; \"Morocco\" includes Fez.",
  "hierarchy_short": "מרוקו כוללת את פאס",
+ "hierarchy_short_en": "Morocco includes Fez",
  "compare_note": "למשל מרוקו בדער פריינד ובהיינט",
+ "compare_note_en": "for example Morocco in Der Fraynd and Haynt",
  "examples": {
   "forms": "למשל פאס / פס / פז, או \"מולאי חאפיד\" / \"עבד אל-חפיט\"",
   "ambiguous": "הסולטאן של מרוקו ב־1910 הוא עבד אל-חפיט",
   "topics": "למשל \"שאלת מרוקו\" › \"הפרוטקטורט הצרפתי\" › \"הסכם פאס, 30.3.1912\"",
   "ontology": "פאס › מרוקו; יהודי מרוקו › יהודים"
+ },
+ "examples_en": {
+  "forms": "for example פאס / פס / פז, or \"מולאי חאפיד\" / \"עבד אל-חפיט\"",
+  "ambiguous": "the Sultan of Morocco in 1910 is Abd al-Hafid",
+  "topics": "for example \"Moroccan question\" › \"The French protectorate\" › \"Treaty of Fez, 30.3.1912\"",
+  "ontology": "Fez › Morocco; Moroccan Jews › Jews"
  }
 }

@@ -5,7 +5,7 @@ function chartBase(host, o) {
   host.innerHTML = '';
   const W = Math.max(320, host.clientWidth || 800), Ht = o.height || 190;
   const m = { l: 44, r: 8, t: o.events ? 78 : 10, b: 24 };
-  const svg = S('svg', { viewBox: `0 0 ${W} ${Ht + m.t + m.b}`, width: '100%', role: 'img', 'aria-label': o.aria || 'גרף' });
+  const svg = S('svg', { viewBox: `0 0 ${W} ${Ht + m.t + m.b}`, width: '100%', role: 'img', 'aria-label': o.aria || L('גרף', 'Chart') });
   svg.style.height = (Ht + m.t + m.b) + 'px'; svg.style.direction = 'ltr';
   const nb = o.buckets.length, bw = (W - m.l - m.r) / nb;
   const X = bi => m.l + (bi + .5) * bw;
@@ -109,7 +109,7 @@ H.dotTimeline = function (host, rows, o = {}) {
   host.innerHTML = '';
   const W = Math.max(480, host.clientWidth || 800), rh = 26, m = { l: 8, r: 150, t: 8, b: 24 };
   const d0 = dayNum(H.minD), d1 = dayNum(H.maxD), Hh = rows.length * rh + m.t + m.b;
-  const svg = S('svg', { viewBox: `0 0 ${W} ${Hh}`, width: '100%', role: 'img', 'aria-label': 'ציר זמן' }); svg.style.height = Hh + 'px'; svg.style.direction = 'ltr';
+  const svg = S('svg', { viewBox: `0 0 ${W} ${Hh}`, width: '100%', role: 'img', 'aria-label': L('ציר זמן', 'Timeline') }); svg.style.height = Hh + 'px'; svg.style.direction = 'ltr';
   const X = d => m.l + (d - d0) / (d1 - d0) * (W - m.l - m.r);
   const g = S('g', { class: 'axis' });
   for (const y of H.years) { const x = X(dayNum(y + '-01-01')); g.append(S('line', { x1: x, x2: x, y1: m.t, y2: Hh - m.b, stroke: '#eef2f5' })); g.append(S('text', { x: x + 2, y: Hh - 8 }, y)); }
@@ -123,7 +123,7 @@ H.dotTimeline = function (host, rows, o = {}) {
       const a = arts[0], x = X(a._ts);
       const c = S('circle', { cx: x, cy: cy + (H.paperKeys.indexOf(a.p) - (H.paperKeys.length - 1) / 2) * 4, r: 3 + Math.min(4, arts.length - 1), fill: H.pcol(a.p), 'fill-opacity': .85, stroke: '#fff', 'stroke-width': .8, style: 'cursor:pointer' });
       c.addEventListener('click', () => o.onDot && o.onDot(arts, r));
-      H.tip(c, () => `<b>${esc(r.label)}</b><br>${esc(H.pname(a.p))} · ${esc(fmtMonth(a.d.slice(0, 7)))}<br>${arts.length} כתבות`);
+      H.tip(c, () => `<b>${esc(r.label)}</b><br>${esc(H.pname(a.p))} · ${esc(fmtMonth(a.d.slice(0, 7)))}<br>${L(arts.length + ' כתבות', arts.length + ' articles')}`);
       svg.append(c);
     }
     const t = S('text', { x: W - m.r + 8, y: cy + 4, style: 'font-size:13px;cursor:pointer;fill:#1d2d38' }, r.label.length > 22 ? r.label.slice(0, 21) + '…' : r.label);
@@ -163,7 +163,7 @@ H.stack100 = function (host, rows, cats, o = {}) {
       if (!arts.length) continue;
       const p = arts.length / total * 100;
       const seg = h('i', { style: { width: p + '%', background: c.color, color: '#fff', fontSize: '11px', display: 'flex', alignItems: 'center', justifyContent: 'center', overflow: 'hidden' }, onclick: () => o.onSeg && o.onSeg(r, c, arts) }, p > 9 ? Math.round(p) + '%' : '');
-      H.tip(seg, () => `<b>${esc(r.label)}</b><br>${esc(c.label)}: ${nf(arts.length)} מתוך ${nf(r.arts.length)} (${pct(arts.length, r.arts.length)}%)`);
+      H.tip(seg, () => `<b>${esc(r.label)}</b><br>${esc(c.label)}: ${nf(arts.length)} ${L('מתוך', 'of')} ${nf(r.arts.length)} (${pct(arts.length, r.arts.length)}%)`);
       tr.append(seg);
     }
     host.append(h('div', { class: 'hrow', style: { gridTemplateColumns: 'minmax(90px,140px) minmax(0,1fr) 40px' } }, h('div', { class: 'lb', title: r.label }, r.label), tr, h('div', { class: 'v' }, nf(r.arts.length))));
@@ -186,7 +186,7 @@ H.heat = function (host, rowL, colL, cell, o = {}) {
       const bg = `rgba(24,52,69,${(.06 + t * .88).toFixed(3)})`;
       const td = h('td', { style: { background: bg, color: t > .45 ? '#fff' : '#1d2d38' }, onclick: () => x.arts.length && o.onClick && o.onClick(rl, cl, x.arts) },
         o.pctFmt ? o.pctFmt(x) : Math.round(x.v * 1000) / 10 + '%', h('small', {}, nf(x.arts.length)));
-      H.tip(td, () => `<b>${esc(rl.label)}</b> × ${esc(cl.label)}<br>${nf(x.arts.length)} כתבות${x.extra ? '<br>' + x.extra : ''}`);
+      H.tip(td, () => `<b>${esc(rl.label)}</b> × ${esc(cl.label)}<br>${nf(x.arts.length)} ${L('כתבות', 'articles')}${x.extra ? '<br>' + x.extra : ''}`);
       tr.append(td);
     });
     body.append(tr);
@@ -208,14 +208,14 @@ H.network = function (host, nodes, links, o = {}) {
   const n = nodes.length;
   nodes.forEach((d, i) => { const a = i / n * 2 * Math.PI; d.x = W / 2 + Math.cos(a) * W * .3; d.y = Hh / 2 + Math.sin(a) * Hh * .3; d.vx = 0; d.vy = 0; d.r = 5 + Math.sqrt(d.count) * 1.5; });
   const idx = new Map(nodes.map((d, i) => [d.key, i]));
-  const L = links.map(l => ({ ...l, a: idx.get(l.a), b: idx.get(l.b) })).filter(l => l.a != null && l.b != null);
+  const LK = links.map(l => ({ ...l, a: idx.get(l.a), b: idx.get(l.b) })).filter(l => l.a != null && l.b != null);
   for (let it = 0; it < 320; it++) {
     const cool = 1 - it / 320;
     for (let i = 0; i < n; i++) for (let j = i + 1; j < n; j++) {
       const A = nodes[i], B = nodes[j]; let dx = A.x - B.x, dy = A.y - B.y; let d2 = dx * dx + dy * dy + .01; const d = Math.sqrt(d2);
       const f = 2600 / d2 * cool; dx /= d; dy /= d; A.vx += dx * f; A.vy += dy * f; B.vx -= dx * f; B.vy -= dy * f;
     }
-    for (const l of L) {
+    for (const l of LK) {
       const A = nodes[l.a], B = nodes[l.b]; const dx = B.x - A.x, dy = B.y - A.y; const d = Math.sqrt(dx * dx + dy * dy) + .01;
       const target = 70 + 120 / Math.sqrt(l.w); const f = (d - target) * .012 * Math.min(3, Math.sqrt(l.w) / 2);
       A.vx += dx / d * f; A.vy += dy / d * f; B.vx -= dx / d * f; B.vy -= dy / d * f;
@@ -226,13 +226,13 @@ H.network = function (host, nodes, links, o = {}) {
       d.x = Math.max(d.r + 6, Math.min(W - d.r - 6, d.x)); d.y = Math.max(d.r + 12, Math.min(Hh - d.r - 12, d.y));
     }
   }
-  const svg = S('svg', { viewBox: `0 0 ${W} ${Hh}`, width: '100%', role: 'img', 'aria-label': 'רשת' }); svg.style.height = Hh + 'px'; svg.style.direction = 'ltr';
-  const wmax = Math.max(1, ...L.map(l => l.w));
-  for (const l of L) {
+  const svg = S('svg', { viewBox: `0 0 ${W} ${Hh}`, width: '100%', role: 'img', 'aria-label': L('רשת', 'Network') }); svg.style.height = Hh + 'px'; svg.style.direction = 'ltr';
+  const wmax = Math.max(1, ...LK.map(l => l.w));
+  for (const l of LK) {
     const A = nodes[l.a], B = nodes[l.b];
     const ln = S('line', { x1: A.x, y1: A.y, x2: B.x, y2: B.y, stroke: '#7f98a6', 'stroke-opacity': .25 + .5 * l.w / wmax, 'stroke-width': .8 + 5 * l.w / wmax, style: 'cursor:pointer' });
     ln.addEventListener('click', () => o.onLink && o.onLink(A, B, l));
-    H.tip(ln, () => `<b>${esc(A.label)} + ${esc(B.label)}</b><br>${nf(l.w)} כתבות משותפות`);
+    H.tip(ln, () => `<b>${esc(A.label)} + ${esc(B.label)}</b><br>${nf(l.w)} ${L('כתבות משותפות', 'shared articles')}`);
     svg.append(ln);
   }
   for (const d of nodes) {
@@ -240,7 +240,7 @@ H.network = function (host, nodes, links, o = {}) {
     g.append(S('circle', { cx: d.x, cy: d.y, r: d.r, fill: d.color || '#25485c', 'fill-opacity': .88, stroke: '#fff', 'stroke-width': 1.5 }));
     g.append(S('text', { x: d.x, y: d.y - d.r - 4, 'text-anchor': 'middle', style: 'font-size:12.5px;fill:#1d2d38;paint-order:stroke;stroke:#fff;stroke-width:3px' }, d.label));
     g.addEventListener('click', () => o.onNode && o.onNode(d));
-    H.tip(g, () => `<b>${esc(d.label)}</b><br>${nf(d.count)} כתבות`);
+    H.tip(g, () => `<b>${esc(d.label)}</b><br>${nf(d.count)} ${L('כתבות', 'articles')}`);
     svg.append(g);
   }
   host.append(svg);

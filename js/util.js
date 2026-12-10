@@ -1,28 +1,58 @@
 'use strict';
 /* ====== כלי עזר, נרמול, אינדקסים וסינון ====== */
 const H = { A: [], byId: new Map(), ents: {}, idx: {}, meta: null, ocr: null, ocrN: null, cfg: {}, base: '', dsId: null, manifest: null };
+/* ====== שפת הממשק: ?lang=en|he בכתובת, אחרת localStorage 'jpress-lang', ברירת מחדל עברית ====== */
+H.lang = (() => {
+  const q = new URLSearchParams(location.search).get('lang');
+  if (q === 'en' || q === 'he') return q;
+  try { return localStorage.getItem('jpress-lang') === 'en' ? 'en' : 'he'; } catch (e) { return 'he'; }
+})();
+const L = (he, en) => H.lang === 'en' ? en : he;
+document.documentElement.lang = H.lang; document.documentElement.dir = L('rtl', 'ltr');
+/* תכנים שנשארים בעברית (סיכומים, הערות) מסומנים כך בממשק האנגלי */
+H.heAttrs = H.lang === 'en' ? { dir: 'rtl', lang: 'he' } : {};
+/* מעבר שפה: שומר את הבחירה וטוען מחדש עם ?lang=, שאר הפרמטרים וה-#hash */
+H.setLang = function (lang) {
+  try { localStorage.setItem('jpress-lang', lang); } catch (e) { }
+  const u = new URL(location.href); u.searchParams.set('lang', lang); location.href = u.href;
+};
+/* ערך בשדה _en של קובץ ההגדרות (באנגלית), ואם אין: העברית */
+H.cfgT = (o, k) => o ? (H.lang === 'en' && o[k + '_en'] != null ? o[k + '_en'] : o[k]) : undefined;
 const $ = (s, r = document) => r.querySelector(s);
 const $$ = (s, r = document) => [...r.querySelectorAll(s)];
 const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
 const ltr = s => `<bdi dir="ltr">${s}</bdi>`;
-const nf = n => Number(n).toLocaleString('he-IL');
+const nf = n => Number(n).toLocaleString(L('he-IL', 'en-US'));
 const pct = (a, b) => b ? Math.round(1000 * a / b) / 10 : 0;
 
 /* ====== הגדרות (אפשר לערוך) ====== */
 H.PAPERS = {};   // נטען מ-datasets/<id>/config.json
-H.TYPES = { top: 'נושאים', ev: 'אירועים', ppl: 'אנשים', pl: 'מקומות', org: 'ארגונים', grp: 'קבוצות אוכלוסייה' };
-H.TYPE1 = { top: 'נושא', ev: 'אירוע', ppl: 'אדם', pl: 'מקום', org: 'ארגון', grp: 'קבוצה' };
+H.TYPES = { top: L('נושאים', 'Topics'), ev: L('אירועים', 'Events'), ppl: L('אנשים', 'People'), pl: L('מקומות', 'Places'), org: L('ארגונים', 'Organizations'), grp: L('קבוצות אוכלוסייה', 'Population groups') };
+H.TYPE1 = { top: L('נושא', 'Topic'), ev: L('אירוע', 'Event'), ppl: L('אדם', 'Person'), pl: L('מקום', 'Place'), org: L('ארגון', 'Organization'), grp: L('קבוצה', 'Group') };
 /* שמות הקשרים באונטולוגיה: [יוצא, נכנס] */
 H.PRED = {
-  located_in: ['נמצא ב', 'מקומות בתוכו'], broader: ['תת־נושא / תת־קבוצה של', 'תתי־נושאים ותתי־קבוצות'], part_of: ['חלק מ', 'חלקים'],
-  country: ['מדינה', 'קשורים למדינה'], related: ['קשור ל', 'קשורים אליו'], location: ['מקום האירוע', 'אירועים במקום'],
-  participant: ['משתתפים', 'השתתף ב'], member_of: ['חבר ב', 'חברים']
+  located_in: [L('נמצא ב', 'Located in'), L('מקומות בתוכו', 'Places within it')], broader: [L('תת־נושא / תת־קבוצה של', 'Subtopic / subgroup of'), L('תתי־נושאים ותתי־קבוצות', 'Subtopics and subgroups')], part_of: [L('חלק מ', 'Part of'), L('חלקים', 'Parts')],
+  country: [L('מדינה', 'Country'), L('קשורים למדינה', 'Linked to this country')], related: [L('קשור ל', 'Related to'), L('קשורים אליו', 'Related to it')], location: [L('מקום האירוע', 'Location of the event'), L('אירועים במקום', 'Events at this place')],
+  participant: [L('משתתפים', 'Participants'), L('השתתף ב', 'Took part in')], member_of: [L('חבר ב', 'Member of'), L('חברים', 'Members')]
 };
 H.CEN = ['נושא הכתבה', 'ידיעה אחת מתוך כמה', 'אזכור אגבי', 'לא מוזכר'];
 H.REL = ['גבוהה', 'בינונית', 'נמוכה'];
+/* תרגום ערכים קטגוריאליים מהגיליון (סוגה, מרכזיות, רלוונטיות) לתצוגה באנגלית; ערך לא מוכר מוצג כמות שהוא */
+H.VAL = {
+  'חדשות': 'News', 'דעה': 'Opinion', 'התכתבות': 'Correspondence', 'ספרותי': 'Literary', 'ספרות מסע': 'Travel writing', 'אחר': 'Other',
+  'נושא הכתבה': 'Main subject', 'ידיעה אחת מתוך כמה': 'One item among several', 'אזכור אגבי': 'Passing mention', 'לא מוזכר': 'Not mentioned',
+  'גבוהה': 'High', 'בינונית': 'Medium', 'נמוכה': 'Low'
+};
+H.tv = v => H.lang === 'en' && v != null ? (H.VAL[v] || v) : v;
 H.EVENTS = [];   // אירועי רקע (ידע היסטורי כללי): נטענים מקובץ ההגדרות של המסד
 H.pcol = p => (H.PAPERS[p] || {}).color || '#888';
-H.pname = p => (H.PAPERS[p] || {}).he || p;
+H.pname = p => { const x = H.PAPERS[p] || {}; return (H.lang === 'en' ? x.en || x.he : x.he) || p; };
+/* שם תצוגה של ישות: באנגלית השדה en (ואם אין: העברית) */
+H.ename = e => e ? (H.lang === 'en' ? e.en || e.h : e.h) : '';
+/* האם המחרוזת כתובה בעברית / יידיש */
+H.isHeb = s => /[֐-׿]/.test(String(s || ''));
+/* תיאור ישות: באנגלית, כשהתיאור (ds) בעברית, התיאור הקצר באנגלית (k) */
+H.edesc = e => !e ? '' : H.lang === 'en' && H.isHeb(e.ds) && e.k ? e.k : (e.ds || (H.lang === 'en' ? e.k || '' : ''));
 
 /* ====== נרמול טקסט (עברית + יידיש) ====== */
 const FIN = { 'ך': 'כ', 'ם': 'מ', 'ן': 'נ', 'ף': 'פ', 'ץ': 'צ' };
@@ -72,8 +102,9 @@ function highlight(text, tokens) {
 }
 
 /* ====== תאריכים ====== */
-const MONTHS = ['ינואר', 'פברואר', 'מרץ', 'אפריל', 'מאי', 'יוני', 'יולי', 'אוגוסט', 'ספטמבר', 'אוקטובר', 'נובמבר', 'דצמבר'];
-function fmtDate(iso) { if (!iso) return ''; const [y, m, d] = iso.split('-').map(Number); return `${d} ב${MONTHS[m - 1]} ${y}`; }
+const MONTHS = L(['ינואר', 'פברואר', 'מרץ', 'אפריל', 'מאי', 'יוני', 'יולי', 'אוגוסט', 'ספטמבר', 'אוקטובר', 'נובמבר', 'דצמבר'],
+  ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December']);
+function fmtDate(iso) { if (!iso) return ''; const [y, m, d] = iso.split('-').map(Number); return L(`${d} ב${MONTHS[m - 1]} ${y}`, `${d} ${MONTHS[m - 1]} ${y}`); }
 function fmtMonth(k) { const [y, m] = k.split('-').map(Number); return `${MONTHS[m - 1]} ${y}`; }
 const dayNum = iso => { const [y, m, d] = iso.split('-').map(Number); return Date.UTC(y, m - 1, d) / 864e5; };
 
@@ -86,7 +117,7 @@ function bucketKey(iso, gran) {
 }
 function bucketLabel(k) {
   if (/^\d{4}$/.test(k)) return k;
-  if (/Q/.test(k)) { const [y, q] = k.split('-Q'); return `רבעון ${q} ${y}`; }
+  if (/Q/.test(k)) { const [y, q] = k.split('-Q'); return L(`רבעון ${q} ${y}`, `Q${q} ${y}`); }
   return fmtMonth(k);
 }
 function allBuckets(gran) {
@@ -125,7 +156,7 @@ H.load = async function () {
   if (!dr.ok) throw new Error(H.base + 'data.json: ' + dr.status);
   H.cfg = cr.ok ? await cr.json() : {};
   H.PAPERS = H.cfg.papers || {};
-  H.EVENTS = H.cfg.events || [];
+  H.EVENTS = (H.cfg.events || []).map(([d, he, en]) => [d, L(he, en || he)]); // [תאריך, עברית, אנגלית]
   return H.init(await dr.json());
 };
 H.init = function (D) {
@@ -133,7 +164,7 @@ H.init = function (D) {
   for (const t of Object.keys(H.TYPES)) H.ents[t] = H.ents[t] || {};
   H.typeOf = id => { const t = String(id).replace(/^\?/, '').split(':')[0]; return H.TYPES[t] ? t : null; };
   H.info = id => { const t = H.typeOf(id); return t ? H.ents[t][id] : null; };
-  H.label = id => { const e = H.info(id); return e ? e.h : id; };
+  H.label = id => { const e = H.info(id); return e ? H.ename(e) : id; };
   // היררכיה: אבות (נושא-אב, מקום מכיל, קבוצה רחבה) ותתי-ישויות
   const ancMemo = new Map();
   H.anc = id => {
@@ -149,7 +180,8 @@ H.init = function (D) {
     if (!H.relOut.has(s)) H.relOut.set(s, []); H.relOut.get(s).push([p, o, w]);
     if (!H.relIn.has(o)) H.relIn.set(o, []); H.relIn.get(o).push([p, s, w]);
   }
-  H.themeName = Object.fromEntries(D.meta.themes.map(t => [t.k, t.h]));
+  // שם נושא-על: באנגלית שם ה-en של ישות הנושא העליונה
+  H.themeName = Object.fromEntries(D.meta.themes.map(t => [t.k, H.lang === 'en' ? ((H.ents.top[t.k] || {}).en || (t.k === 'other' ? 'Other / unclassified' : t.h)) : t.h]));
   H.themeKeys = D.meta.themes.map(t => t.k);
   H.minD = H.A[0].d; H.maxD = H.A[H.A.length - 1].d;
   const nk = H.nk = h => { // זהה ל-norm_key בפייתון
@@ -162,7 +194,7 @@ H.init = function (D) {
     H.byId.set(a.id, a);
     for (const t of Object.keys(H.TYPES)) {
       a['k_' + t] = a[t] || [];                                   // מזהי ישויות
-      a[t] = a['k_' + t].map(id => { const e = H.ents[t][id] || { h: id, y: [] }; return [e.h, (e.y || [])[0] || '']; }); // לתצוגה
+      a[t] = a['k_' + t].map(id => { const e = H.ents[t][id] || { h: id, y: [] }; return [H.ename(e), (e.y || [])[0] || '']; }); // לתצוגה
     }
     a.tr = a.tr || []; a.cn = a.cn || [];
     const own = Object.keys(H.TYPES).flatMap(t => a['k_' + t]);
@@ -179,7 +211,7 @@ H.init = function (D) {
     const m = new Map();
     const get = (k, a) => {
       let e = m.get(k);
-      if (!e) { const info = H.ents[t][k] || { h: k, y: [] }; e = { key: k, type: t, h: info.h, y: info.y || [], info, arts: [], direct: 0, papers: {}, first: a.d, last: a.d, byYear: {}, _n: norm(entText(k)) }; m.set(k, e); }
+      if (!e) { const info = H.ents[t][k] || { h: k, y: [] }; e = { key: k, type: t, h: H.ename(info), y: info.y || [], info, arts: [], direct: 0, papers: {}, first: a.d, last: a.d, byYear: {}, _n: norm(entText(k)) }; m.set(k, e); }
       return e;
     };
     for (const a of H.A) {
@@ -277,8 +309,9 @@ H.download = function (name, text, type = 'text/csv;charset=utf-8') {
 };
 H.artsCSV = function (list, name = 'articles') {
   const names = x => x.map(([h]) => h).join(' ; ');
-  const head = ['מזהה', 'עיתון', 'תאריך', 'קישור לספרייה הלאומית', 'סוגה', 'מרכזיות המונח', 'רלוונטיות', 'נושא-על ראשי', 'סיכום', 'מה נאמר על המונח', 'נושאים', 'אירועים', 'אנשים', 'מקומות', 'ארגונים', 'קבוצות אוכלוסייה', 'מדינות', 'נושאים (ניסוח מקורי)', 'מזהי ישויות'];
-  const rows = list.map(a => [a.id, H.pname(a.p), a.d, a.u, a.g, a.m, a.r, H.themeName[a.pt], a.s, a.c, names(a.top), names(a.ev), names(a.ppl), names(a.pl), names(a.org), names(a.grp), a.cn.map(H.label).join(' ; '), a.tr.join(' ; '), Object.keys(H.TYPES).flatMap(t => a['k_' + t]).join(' ; ')]);
+  const head = L(['מזהה', 'עיתון', 'תאריך', 'קישור לספרייה הלאומית', 'סוגה', 'מרכזיות המונח', 'רלוונטיות', 'נושא-על ראשי', 'סיכום', 'מה נאמר על המונח', 'נושאים', 'אירועים', 'אנשים', 'מקומות', 'ארגונים', 'קבוצות אוכלוסייה', 'מדינות', 'נושאים (ניסוח מקורי)', 'מזהי ישויות'],
+    ['ID', 'Newspaper', 'Date', 'National Library link', 'Genre', 'Centrality of the term', 'Relevance', 'Main theme', 'Summary', 'What is said about the term', 'Topics', 'Events', 'People', 'Places', 'Organizations', 'Population groups', 'Countries', 'Topics (original wording)', 'Entity IDs']);
+  const rows = list.map(a => [a.id, H.pname(a.p), a.d, a.u, H.tv(a.g), H.tv(a.m), H.tv(a.r), H.themeName[a.pt], a.s, a.c, names(a.top), names(a.ev), names(a.ppl), names(a.pl), names(a.org), names(a.grp), a.cn.map(H.label).join(' ; '), a.tr.join(' ; '), Object.keys(H.TYPES).flatMap(t => a['k_' + t]).join(' ; ')]);
   H.download(name + '.csv', H.toCSV(head, rows));
 };
 

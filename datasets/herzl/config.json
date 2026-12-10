@@ -2,9 +2,13 @@
  "id": "herzl",
  "_note": "טיוטה. אירועי הרקע הם ידע היסטורי כללי שנכתב כאן ולא נגזר מהגיליון: יש לעבור עליהם. שם העיתון dmt חסר ב-papers (האתר יציג את הקוד עד שיושלם).",
  "title": "הרצל והציונות בעיתונות היידית",
+ "title_en": "Herzl and Zionism in the Yiddish press",
  "subtitle": "דער פריינד · היינט · אונזר לעבן · דער מאמענט",
+ "subtitle_en": "Der Fraynd · Haynt · Unzer Leben · Der Moment",
  "description": "חיפוש, ציר זמן והשוואה בין עיתונים ביידיש: הרצל, הציונות והטריטוריאליזם.",
+ "description_en": "Search, timeline and comparison between Yiddish newspapers: Herzl, Zionism and territorialism.",
  "search_placeholder": "אוגנדה, טריטוריאליזם, הקונגרס הציוני, תל־אביב…",
+ "search_placeholder_en": "Uganda, territorialism, the Zionist Congress, Tel Aviv…",
  "papers": {
   "dfr": {
    "he": "דער פריינד",
@@ -30,54 +34,67 @@
  "events": [
   [
    "1905-01-22",
-   "יום ראשון הדמים (רוסיה)"
+   "יום ראשון הדמים (רוסיה)",
+   "Bloody Sunday (Russia)"
   ],
   [
    "1905-07-27",
-   "הקונגרס הציוני השביעי (בזל)"
+   "הקונגרס הציוני השביעי (בזל)",
+   "Seventh Zionist Congress (Basel)"
   ],
   [
    "1907-08-14",
-   "הקונגרס הציוני השמיני (האג)"
+   "הקונגרס הציוני השמיני (האג)",
+   "Eighth Zionist Congress (The Hague)"
   ],
   [
    "1908-07-24",
-   "מהפכת התורכים הצעירים"
+   "מהפכת התורכים הצעירים",
+   "Young Turk Revolution"
   ],
   [
    "1909-04-11",
-   "הקמת תל־אביב (אחוזת בית)"
+   "הקמת תל־אביב (אחוזת בית)",
+   "Founding of Tel Aviv (Ahuzat Bayit)"
   ],
   [
    "1909-12-26",
-   "הקונגרס הציוני התשיעי (המבורג)"
+   "הקונגרס הציוני התשיעי (המבורג)",
+   "Ninth Zionist Congress (Hamburg)"
   ],
   [
    "1911-09-09",
-   "הקונגרס הציוני העשירי (בזל)"
+   "הקונגרס הציוני העשירי (בזל)",
+   "Tenth Zionist Congress (Basel)"
   ],
   [
    "1913-09-02",
-   "הקונגרס הציוני האחד־עשר (וינה)"
+   "הקונגרס הציוני האחד־עשר (וינה)",
+   "Eleventh Zionist Congress (Vienna)"
   ],
   [
    "1913-10-01",
-   "משפט בייליס"
+   "משפט בייליס",
+   "Beilis trial"
   ],
   [
    "1914-07-28",
-   "פרוץ מלחמת העולם הראשונה"
+   "פרוץ מלחמת העולם הראשונה",
+   "Outbreak of World War I"
   ],
   [
    "1917-11-02",
-   "הצהרת בלפור"
+   "הצהרת בלפור",
+   "Balfour Declaration"
   ]
  ],
  "collection_note": "הרצל; מדינת היהודים; אלטנוילנד; ציונות; תוכנית באזל; הבנק הקולוניאלי; אוגנדה; טריטוריאליזם",
+ "collection_note_en": "Herzl; The Jewish State; Altneuland; Zionism; Basel Program; Colonial Bank; Uganda; territorialism",
  "timeline_default": {
   "type": "ppl",
   "key": "ppl:theodor-herzl",
   "text": "הרצל"
  },
- "compare_note": "למשל הרצל בדער פריינד ובהיינט"
+ "compare_note": "למשל הרצל בדער פריינד ובהיינט",
+ "compare_note_en": "for example Herzl in Der Fraynd and Haynt"
 }
