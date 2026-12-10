@@ -1,6 +1,6 @@
 'use strict';
 /* ====== כלי עזר, נרמול, אינדקסים וסינון ====== */
-const H = { A: [], byId: new Map(), ents: {}, idx: {}, meta: null, ocr: null, ocrN: null };
+const H = { A: [], byId: new Map(), ents: {}, idx: {}, meta: null, ocr: null, ocrN: null, cfg: {}, base: '', dsId: null, manifest: null };
 const $ = (s, r = document) => r.querySelector(s);
 const $$ = (s, r = document) => [...r.querySelectorAll(s)];
 const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
@@ -9,11 +9,7 @@ const nf = n => Number(n).toLocaleString('he-IL');
 const pct = (a, b) => b ? Math.round(1000 * a / b) / 10 : 0;
 
 /* ====== הגדרות (אפשר לערוך) ====== */
-H.PAPERS = {
-  dfr:        { he: 'דער פריינד',   en: 'Der Fraynd', color: '#b4532a' },
-  hyt:        { he: 'היינט',        en: 'Haynt',      color: '#1b6ca8' },
-  unzerleben: { he: 'אונזר לעבן',   en: 'Unzer Leben', color: '#2f7d5b' }
-};
+H.PAPERS = {};   // נטען מ-datasets/<id>/config.json
 H.TYPES = { top: 'נושאים', ev: 'אירועים', ppl: 'אנשים', pl: 'מקומות', org: 'ארגונים', grp: 'קבוצות אוכלוסייה' };
 H.TYPE1 = { top: 'נושא', ev: 'אירוע', ppl: 'אדם', pl: 'מקום', org: 'ארגון', grp: 'קבוצה' };
 /* שמות הקשרים באונטולוגיה: [יוצא, נכנס] */
@@ -24,14 +20,7 @@ H.PRED = {
 };
 H.CEN = ['נושא הכתבה', 'ידיעה אחת מתוך כמה', 'אזכור אגבי', 'לא מוזכר'];
 H.REL = ['גבוהה', 'בינונית', 'נמוכה'];
-H.EVENTS = [ // אירועי רקע כלליים (ידע היסטורי כללי, לא נגזר מהגיליון)
-  ['1905-01-22', 'יום ראשון הדמים (רוסיה)'], ['1905-03-31', 'ביקור הקייזר בטנג׳יר'],
-  ['1906-01-16', 'ועידת אלג׳סיראס'], ['1907-08-05', 'הפצצת קזבלנקה'],
-  ['1908-07-24', 'מהפכת התורכים הצעירים'], ['1911-07-01', 'משבר אגאדיר'],
-  ['1911-09-29', 'המלחמה האיטלקית־טורקית'], ['1912-03-30', 'הסכם פאס'],
-  ['1912-10-08', 'מלחמת הבלקן הראשונה'], ['1913-10-01', 'משפט בייליס'],
-  ['1914-07-28', 'פרוץ מלחמת העולם הראשונה'], ['1917-03-15', 'מהפכת פברואר']
-];
+H.EVENTS = [];   // אירועי רקע (ידע היסטורי כללי): נטענים מקובץ ההגדרות של המסד
 H.pcol = p => (H.PAPERS[p] || {}).color || '#888';
 H.pname = p => (H.PAPERS[p] || {}).he || p;
 
@@ -122,10 +111,22 @@ function bucketRange(k) { // [from,to] כמחרוזות ISO
 }
 
 /* ====== טעינה ואינדקס ====== */
+/* ====== מסדי נתונים ======
+   datasets.json מפרט את המסדים. לכל מסד תיקייה datasets/<id>/ עם config.json, data.json, ocr.json ו-imgmap.json.
+   בחירת מסד: ?d=<id> בכתובת (ברירת מחדל: default ב-datasets.json). */
 H.load = async function () {
-  const r = await fetch('data.json', { cache: 'no-cache' });
-  if (!r.ok) throw new Error('data.json: ' + r.status);
-  return H.init(await r.json());
+  const mr = await fetch('datasets.json', { cache: 'no-cache' });
+  if (!mr.ok) throw new Error('datasets.json: ' + mr.status);
+  const man = H.manifest = await mr.json();
+  const want = new URLSearchParams(location.search).get('d');
+  H.dsId = (man.datasets.find(d => d.id === want) || man.datasets.find(d => d.id === man.default) || man.datasets[0]).id;
+  H.base = 'datasets/' + H.dsId + '/';
+  const [cr, dr] = await Promise.all([fetch(H.base + 'config.json', { cache: 'no-cache' }), fetch(H.base + 'data.json', { cache: 'no-cache' })]);
+  if (!dr.ok) throw new Error(H.base + 'data.json: ' + dr.status);
+  H.cfg = cr.ok ? await cr.json() : {};
+  H.PAPERS = H.cfg.papers || {};
+  H.EVENTS = H.cfg.events || [];
+  return H.init(await dr.json());
 };
 H.init = function (D) {
   H.meta = D.meta; H.ents = D.ents; H.A = D.arts; H.rels = D.rels || [];
@@ -196,6 +197,10 @@ H.init = function (D) {
   H.countries = [...new Set(H.A.flatMap(a => a.cn))].map(k => ({ k, h: H.label(k), n: H.A.filter(a => a.cn.includes(k)).length })).sort((a, b) => b.n - a.n);
   H.years = []; for (let y = +H.minD.slice(0, 4); y <= +H.maxD.slice(0, 4); y++) H.years.push(String(y));
   H.paperKeys = Object.keys(H.PAPERS).filter(p => H.A.some(a => a.p === p));
+  { // עיתון שמופיע בנתונים אך לא הוגדר ב-config.json: מוצג בקוד שלו ובצבע אוטומטי
+    const AUTO = ['#8e44ad', '#16a085', '#c0392b', '#7f8c8d', '#d4a017', '#2c3e50'];
+    for (const p of [...new Set(H.A.map(a => a.p))]) if (!H.PAPERS[p]) { H.PAPERS[p] = { he: p, en: p, color: AUTO[Object.keys(H.PAPERS).length % AUTO.length] }; H.paperKeys.push(p); }
+  }
   H.paperRange = {}; for (const p of H.paperKeys) { const l = H.A.filter(a => a.p === p); H.paperRange[p] = [l[0].d, l[l.length - 1].d]; }
   return H;
 };
@@ -204,7 +209,7 @@ H.entity = (t, k) => H.idx[t].get(k);
 /* OCR נטען לפי דרישה */
 H.loadOCR = async function (onprog) {
   if (H.ocr) return H.ocr;
-  if (!H._ocrP) H._ocrP = fetch('ocr.json').then(r => { if (!r.ok) throw new Error('ocr.json'); return r.json(); }).then(j => { H.ocr = j; return j; });
+  if (!H._ocrP) H._ocrP = fetch(H.base + 'ocr.json').then(r => { if (!r.ok) throw new Error('ocr.json'); return r.json(); }).then(j => { H.ocr = j; return j; });
   return H._ocrP;
 };
 H.ensureOcrNorm = async function (onprog) {

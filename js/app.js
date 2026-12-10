@@ -201,7 +201,7 @@ function buildSearch() {
 
   // סרגל חיפוש
   const scope = h('select', { id: 'scope', 'aria-label': 'היכן לחפש', onchange: e => { UI.F.scope = e.target.value; renderSearch(); } }, SCOPES.map(([k, l]) => h('option', { value: k }, l)));
-  const q = h('input', { id: 'q', type: 'search', placeholder: 'סלוניקי, אגאדיר, חינוך עברי, פוגרום…', 'aria-label': 'מילות חיפוש', autocomplete: 'off' });
+  const q = h('input', { id: 'q', type: 'search', placeholder: H.cfg.search_placeholder || 'חיפוש בכתבות…', 'aria-label': 'מילות חיפוש', autocomplete: 'off' });
   const mode = h('select', { id: 'mode', 'aria-label': 'אופן התאמה', onchange: e => { UI.F.mode = e.target.value; renderSearch(); } }, h('option', { value: 'all' }, 'כל המילים'), h('option', { value: 'any' }, 'אחת המילים'), h('option', { value: 'phrase' }, 'ביטוי מדויק'));
   const sr = h('div', { class: 'searchrow' }, scope, q, mode);
   main.append(sr);
@@ -244,10 +244,10 @@ function buildSide() {
   s.append(ts, h('p', { class: 'small muted', style: { marginTop: '6px' } }, 'ענפי השורש של אוצר המילים המבוקר. לבחירת נושא מפורט יותר הקלידו את שמו בתיבת החיפוש.'));
   s.append(h('h3', {}, 'מדינה / אזור'));
   s.append(h('select', { id: 'f-cn', 'aria-label': 'מדינה', onchange: e => { UI.F.cn = e.target.value; renderSearch(); } }, h('option', { value: '' }, 'כל המדינות'), H.countries.map(c => h('option', { value: c.k }, c.h))));
-  s.append(h('p', { class: 'small muted', style: { marginTop: '6px' } }, 'נגזר מהמקומות שבכתבה: פאס, קזבלנקה ומראכש נספרות תחת מרוקו.'));
+  s.append(h('p', { class: 'small muted', style: { marginTop: '6px' } }, 'נגזר מהמקומות שבכתבה' + (H.cfg.country_note ? ': ' + H.cfg.country_note : '') + '.'));
   s.append(h('h3', {}, 'היררכיה'));
   s.append(h('label', { class: 'fopt' }, h('input', { type: 'checkbox', id: 'f-deep', checked: true, onchange: e => { UI.F.deep = e.target.checked ? 1 : 0; renderSearch(); } }), 'ישות כוללת את תתי-הישויות שלה'));
-  s.append(h('p', { class: 'small muted' }, 'למשל: "שאלת מרוקו" כוללת את הסכם פאס ואת משבר אגאדיר; "מרוקו" כוללת את פאס.'));
+  s.append(h('p', { class: 'small muted' }, (H.cfg.hierarchy_note ? 'למשל: ' + H.cfg.hierarchy_note : 'חיפוש לפי ישות כולל את תתי-הישויות שלה.')));
 }
 function onFacet(e) {
   const f = e.target.dataset.f, v = e.target.value, F = UI.F, set = f === 'paper' ? F.papers : F[f];
@@ -347,7 +347,7 @@ H.subjFilter = s => s.kind === 'ent' ? { ents: [{ type: s.type, key: s.key }] } 
 
 function buildTimeline() {
   const v = $('#view-timeline'); v.innerHTML = '';
-  UI.tl = UI.tl || { subj: { kind: 'ent', type: 'pl', key: 'pl:morocco' }, gran: 'quarter', measure: 'count', view: 'lanes', events: true, papers: new Set(H.paperKeys), sel: null, shown: 25 };
+  UI.tl = UI.tl || { subj: H.defaultSubject(), gran: 'quarter', measure: 'count', view: 'lanes', events: true, papers: new Set(H.paperKeys), sel: null, shown: 25 };
   v.append(h('div', { class: 'hero' }, h('div', {}, h('h2', {}, 'ציר זמן והשוואה בין עיתונים'), h('p', {}, 'בחרו נושא, אדם, מקום, ארגון או קבוצה, וראו מתי כל עיתון עסק בהם. לחיצה על עמודה בוחרת תקופה, ומתחת מוצגות הכתבות של העיתונים זו לצד זו לאותה תקופה.'))));
   const T = UI.tl;
   const inp = h('input', { type: 'text', id: 'tlq', placeholder: 'חיפשו נושא, מקום, אדם, ארגון… (או טקסט חופשי עם Enter)', autocomplete: 'off', 'aria-label': 'נושא להשוואה' });
@@ -396,7 +396,7 @@ function drawTL() {
     host.prepend(h('div', { class: 'legend' }, series.map(s => h('span', {}, h('i', { class: 'dot', style: { background: s.color } }), s.label)), share ? h('span', { class: 'muted' }, 'אחוז הכתבות בנושא מתוך כלל הכתבות של העיתון בדגימה באותו פרק זמן. בפרקים עם מעט כתבות האחוזים תנודתיים.') : null));
   }
   const note = $('#tlnote'); note.innerHTML = '';
-  note.append(h('div', { class: 'note' }, 'האזורים האפורים בגרף הם תקופות שמחוץ לטווח הכתבות שנאספו מכל עיתון, ולא תקופות שבהן העיתון שתק. ' + 'שימו לב: הדגימה נאספה לפי מונחי חיפוש שונים בכל עיתון (מרוקו/פאס/מראכש בדער פריינד ובהיינט; דמשק וסלוניקי באונזר לעבן). לכן נפח הכתבות הכולל אינו משקף את היקף הכיסוי של העיתון. ההשוואה תקפה בעיקר לנושאים שמופיעים בכמה עיתונות, ולמגמות ולא לסכומים מוחלטים.'));
+  note.append(h('div', { class: 'note' }, 'האזורים האפורים בגרף הם תקופות שמחוץ לטווח הכתבות שנאספו מכל עיתון, ולא תקופות שבהן העיתון שתק. ' + 'שימו לב: הדגימה נאספה לפי מונחי חיפוש שונים בכל עיתון' + (H.cfg.collection_note ? ' (' + H.cfg.collection_note + ')' : '') + '. לכן נפח הכתבות הכולל אינו משקף את היקף הכיסוי של העיתון. ההשוואה תקפה בעיקר לנושאים שמופיעים בכמה עיתונות, ולמגמות ולא לסכומים מוחלטים.'));
   // עמודות
   const cols = $('#tlcols'); cols.innerHTML = '';
   const rng = T.sel ? bucketRange(T.sel) : null;
@@ -420,7 +420,7 @@ function drawTL() {
 function buildEntities() {
   const v = $('#view-entities'); v.innerHTML = '';
   const E = UI.ent;
-  v.append(h('div', { class: 'hero' }, h('div', {}, h('h2', {}, 'ישויות'), h('p', {}, 'מאגר הידע: נושאים ואירועים מאוצר מילים מבוקר, ואנשים, מקומות, ארגונים וקבוצות שאוחדו מכל הכתיבים ושויכו לוויקידאטה. ספירת הכתבות כוללת תתי-ישויות (מרוקו כוללת את פאס). בחרו ישות לראות תיאור, קשרים, התפלגות בין העיתונים ובזמן, ואילו ישויות מופיעות לצידה.'))));
+  v.append(h('div', { class: 'hero' }, h('div', {}, h('h2', {}, 'ישויות'), h('p', {}, 'מאגר הידע: נושאים ואירועים מאוצר מילים מבוקר, ואנשים, מקומות, ארגונים וקבוצות שאוחדו מכל הכתיבים ושויכו לוויקידאטה. ספירת הכתבות כוללת תתי-ישויות' + (H.cfg.hierarchy_short ? ' (' + H.cfg.hierarchy_short + ')' : '') + '. בחרו ישות לראות תיאור, קשרים, התפלגות בין העיתונים ובזמן, ואילו ישויות מופיעות לצידה.'))));
   const tabs = h('div', { class: 'etabs' }, Object.entries(H.TYPES).map(([k, l]) => h('button', { class: E.type === k ? 'on' : '', onclick: () => { E.type = k; E.sel = null; E.shown = 120; buildEntities(); } }, `${l} (${nf(H.idx[k].size)})`)));
   const q = h('input', { type: 'search', placeholder: 'סינון הרשימה: עברית, יידיש או אנגלית…', value: E.q, 'aria-label': 'סינון רשימת ישויות', style: { padding: '9px 12px', border: '1px solid var(--line)', borderRadius: '9px', minWidth: '260px' } });
   q.addEventListener('input', () => { E.q = q.value; E.shown = 120; drawEntTable(); });
@@ -522,13 +522,13 @@ function buildAbout() {
     <h3>מה בדגימה</h3>
     <table><tr><th>עיתון</th><th>כתבות</th><th>שנים</th><th>מונחי איסוף</th></tr>
     ${H.paperKeys.map(p => `<tr><td>${esc(H.pname(p))}</td><td>${nf(cnt(p))}</td><td>${ltr(rng(p))}</td><td>${esc(terms(p))}</td></tr>`).join('')}</table>
-    <div class="note"><b>חשוב לפרשנות:</b> מונחי האיסוף שונים בין העיתונים, ולכן ההבדלים בנפח בין עיתונים משקפים בעיקר את דגימת האיסוף ולא את חשיבות הנושא בעיתון. עדיף להשוות <i>מגמות</i> ו<i>הרכב</i> (אחוזים בתוך עיתון), ולהשוות בין עיתונים בנושאים שנאספו בכולם (למשל מרוקו בדער פריינד ובהיינט).</div>
+    <div class="note"><b>חשוב לפרשנות:</b> מונחי האיסוף שונים בין העיתונים, ולכן ההבדלים בנפח בין עיתונים משקפים בעיקר את דגימת האיסוף ולא את חשיבות הנושא בעיתון. עדיף להשוות <i>מגמות</i> ו<i>הרכב</i> (אחוזים בתוך עיתון), ולהשוות בין עיתונים בנושאים שנאספו בכולם${H.cfg.compare_note ? ' (' + H.cfg.compare_note + ')' : ''}.</div>
     <h3>מה מחושב אוטומטית ומה בא מהגיליון</h3>
     <ul>
       <li><b>מן הגיליון, כפי שהוא:</b> עיתון, תאריך, קישור, סיכום, "מה נאמר על המונח", מרכזיות, סוגה, רלוונטיות, והטקסט ביידיש. רשימות הישויות והנושאים בגיליון הן נקודת המוצא למאגר הידע.</li>
-      <li><b>מאגר ידע (${nf(H.meta.kb ? H.meta.kb.entities : 0)} ישויות, ${nf(H.meta.kb ? H.meta.kb.wikidata : 0)} מקושרות לוויקידאטה, ${nf(H.meta.kb ? H.meta.kb.relations : 0)} קשרים):</b> כל כתיב בגיליון (למשל פאס / פס / פז, או "מולאי חאפיד" / "עבד אל-חפיט") שויך לישות אחת עם מזהה קבוע. כינויים עמומים כמו "הסולטאן", "הקיסר" או "הפרלמנט" שויכו בכל כתבה לפי תאריכה והקשרה (הסולטאן של מרוקו ב־1910 הוא עבד אל-חפיט). השיוך נעשה בעזרת מודל שפה ונבדק מול ויקידאטה; הוא עשוי לטעות, וכל כתבה מציגה גם את הניסוח המקורי.</li>
-      <li><b>נושאים ואירועים:</b> במקום אלפי ניסוחים חופשיים (כמעט כל ניסוח הופיע פעם אחת), הנושאים מוינו לאוצר מילים מבוקר והיררכי: נושאי-על, תתי-נושאים ואירועים מתוארכים (למשל "שאלת מרוקו" › "הפרוטקטורט הצרפתי" › "הסכם פאס, 30.3.1912"). חיפוש לפי נושא כולל כברירת מחדל את כל תתי-הנושאים והאירועים שלו; אפשר לבטל זאת במסננים.</li>
-      <li><b>אונטולוגיה:</b> הקשרים בין הישויות: מקום נמצא במקום (פאס › מרוקו), תת-נושא של, תת-קבוצה של (יהודי מרוקו › יהודים), מדינה של אדם או ארגון, משתתפים ומקום של אירוע, וחברות בארגון. חלקם נקבעו במאגר וחלקם נגזרו מוויקידאטה. הם מוצגים בלשונית "ישויות".</li>
+      <li><b>מאגר ידע (${nf(H.meta.kb ? H.meta.kb.entities : 0)} ישויות, ${nf(H.meta.kb ? H.meta.kb.wikidata : 0)} מקושרות לוויקידאטה, ${nf(H.meta.kb ? H.meta.kb.relations : 0)} קשרים):</b> כל כתיב בגיליון ${(H.cfg.examples || {}).forms ? '(' + H.cfg.examples.forms + ')' : ''} שויך לישות אחת עם מזהה קבוע. כינויים עמומים כמו "הסולטאן", "הקיסר" או "הפרלמנט" שויכו בכל כתבה לפי תאריכה והקשרה ${(H.cfg.examples || {}).ambiguous ? '(' + H.cfg.examples.ambiguous + ')' : ''}. השיוך נעשה בעזרת מודל שפה ונבדק מול ויקידאטה; הוא עשוי לטעות, וכל כתבה מציגה גם את הניסוח המקורי.</li>
+      <li><b>נושאים ואירועים:</b> במקום אלפי ניסוחים חופשיים (כמעט כל ניסוח הופיע פעם אחת), הנושאים מוינו לאוצר מילים מבוקר והיררכי: נושאי-על, תתי-נושאים ואירועים מתוארכים${(H.cfg.examples || {}).topics ? ' (' + H.cfg.examples.topics + ')' : ''}. חיפוש לפי נושא כולל כברירת מחדל את כל תתי-הנושאים והאירועים שלו; אפשר לבטל זאת במסננים.</li>
+      <li><b>אונטולוגיה:</b> הקשרים בין הישויות: מקום נמצא במקום, תת-נושא של, תת-קבוצה של, מדינה של אדם או ארגון, משתתפים ומקום של אירוע, וחברות בארגון. חלקם נקבעו במאגר וחלקם נגזרו מוויקידאטה. הם מוצגים בלשונית "ישויות".${(H.cfg.examples || {}).ontology ? ' למשל: ' + H.cfg.examples.ontology + '.' : ''}</li>
       <li><b>מדינה / אזור:</b> נגזר מהמקומות שבכתבה דרך היררכיית המקומות.</li>
       <li><b>"הקשר יהודי":</b> כתבה שבה קבוצות האוכלוסייה כוללות יהודים (או תת-קבוצה שלהם), או שנושאיה שייכים לנושאים יהודיים (רדיפות, קהילות, ציונות, הגירה). היוריסטיקה, לצורך מגמות בלבד.</li>
       <li><b>אירועי רקע בגרפים:</b> ידע היסטורי כללי, לא נגזר מן הגיליון, ומיועד לעזור בקריאת פסגות בגרפים.</li>
@@ -538,9 +538,9 @@ function buildAbout() {
     <h3>תמונות</h3>
     <p>התמונות נטענות מתיקיית הכונן של המעבדה לפי מזהה הכתבה (שם התיקייה והקבצים). אם הקובץ אינו נגיש, או שאין תיקיה, מוצג הקישור לעמוד בספרייה הלאומית.</p>
     <h3>הורדות</h3>
-    <p><button class="btn" id="dlAll">כל הכתבות כ־CSV</button> <a class="btn" href="data.json" download>data.json</a></p>
+    <p><button class="btn" id="dlAll">כל הכתבות כ־CSV</button> <a class="btn" href="${H.base}data.json" download>data.json</a></p>
     <h3>עדכון הנתונים</h3>
-    <p>כשהגיליון גדל: מורידים אותו כ־xlsx או csv, מריצים <code>python build_data.py analysis.xlsx imgmap.json</code>, ומעלים את <code>data.json</code> ו־<code>ocr.json</code> החדשים לריפוזיטורי. כתיבים חדשים שאינם במאגר מסומנים במסגרת מקווקוות עד שישויכו (ראו <code>kb/README.md</code>).</p>
+    <p>כשהגיליון גדל: מורידים אותו כ־xlsx או csv, מריצים <code>python tools/build_dataset.py ${esc(H.dsId)} analysis.xlsx</code>, ומעלים את התיקייה <code>${esc(H.base)}</code> לריפוזיטורי. כתיבים חדשים שאינם במאגר מסומנים במסגרת מקווקוות עד שישויכו (ראו <code>kb/README.md</code>).</p>
     <p class="muted small">נבנה במעבדת אליהו, אוניברסיטת חיפה. נתונים נכון ל־${esc(H.meta.built)} · ${nf(H.A.length)} רשומות.</p>` }));
   $('#dlAll').onclick = () => H.artsCSV(H.A, 'all-articles');
 }
@@ -563,6 +563,29 @@ function route() {
   if (hs.startsWith('a/')) { const a = H.byId.get(decodeURIComponent(hs.slice(2))); if (a) { if (!built.search) { } H.openArticle(a, null); return; } }
   if (TABS[hs]) H.showTab(hs);
 }
+/* ====== מיתוג לפי המסד הפעיל + בורר מסדים ====== */
+H.brand = function () {
+  const cf = H.cfg || {}, man = H.manifest || {}, site = man.site || {};
+  const ds = man.datasets || [], me = ds.find(d => d.id === H.dsId) || {};
+  const dsName = me.title || cf.title || H.dsId, siteName = site.title || cf.title || '';
+  if (siteName) $('#siteTitle').textContent = siteName;
+  $('#siteSub').innerHTML = esc([dsName, cf.subtitle].filter(Boolean).join(' · ')).replace(/(\d{4}[–-]\d{4})/, '<bdi dir="ltr">$1</bdi>');
+  document.title = dsName + ' · ' + siteName + ' · מעבדת אליהו, אוניברסיטת חיפה';
+  if (cf.description) $('meta[name=description]').setAttribute('content', cf.description);
+  const sel = $('#dsSel');
+  if (ds.length > 1) {
+    sel.innerHTML = ''; ds.forEach(d => sel.append(h('option', { value: d.id }, d.title || d.id)));
+    sel.value = H.dsId; sel.classList.remove('hide');
+    sel.onchange = () => { location.href = location.pathname + '?d=' + encodeURIComponent(sel.value); };
+  }
+};
+/* נושא ברירת המחדל בציר הזמן: מה-config, ואם אינו קיים בנתונים, המקום המוזכר ביותר */
+H.defaultSubject = function () {
+  const td = H.cfg.timeline_default || {};
+  if (td.key && H.entity(td.type, td.key)) return { kind: 'ent', type: td.type, key: td.key };
+  const top = [...H.idx.pl.entries()].sort((x, y) => y[1].count - x[1].count)[0];
+  return top ? { kind: 'ent', type: 'pl', key: top[0] } : { kind: 'text', q: td.text || '' };
+};
 H.boot = async function () {
   const nav = $('#tabs');
   for (const [k, l] of Object.entries(TABS)) nav.append(h('button', { class: 'tab', role: 'tab', 'data-t': k, 'aria-selected': k === 'search', onclick: () => H.showTab(k) }, l));
@@ -572,6 +595,7 @@ H.boot = async function () {
     $('#pick').onchange = async ev => { H.init(JSON.parse(await ev.target.files[0].text())); start(); };
     return;
   }
+  H.brand();
   start();
 };
 function start() {

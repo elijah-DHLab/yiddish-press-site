@@ -1,0 +1,12 @@
+{
+ "site": {
+  "title": "JPRESS באידיש"
+ },
+ "default": "morocco",
+ "datasets": [
+  {
+   "id": "morocco",
+   "title": "מרוקו והמזרח הקרוב (1905–1917)"
+  }
+ ]
+}

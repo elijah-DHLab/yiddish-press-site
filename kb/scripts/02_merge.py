@@ -54,7 +54,7 @@ for p in sorted(glob.glob(os.path.join(WORK, 'ent_*_*.json'))):
         for k in rec.get('keys', []):
             if rec['id'] not in SF[src_t][k]: SF[src_t][k].append(rec['id'])
     for c in d.get('contextual', []):
-        CTX[src_t][c['key']] = dict(c.get('articles') or {})
+        CTX[src_t].setdefault(c['key'], {}).update(dict(c.get('articles') or {}))   # מיזוג בין אצוות/מסדים, לא דריסה
     for x in d.get('drop', []):
         k = x['key'] if isinstance(x, dict) else x
         DROP[src_t][k] = x.get('why', '') if isinstance(x, dict) else ''

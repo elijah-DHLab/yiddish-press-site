@@ -25,6 +25,8 @@ a{color:var(--navy2)}
 .brand .sep{width:1px;height:38px;background:var(--line)}
 .brand h1{font:700 21px/1.15 var(--serif);color:var(--navy);letter-spacing:-.2px}
 .brand small{display:block;color:var(--muted);font-size:12px;margin-top:2px}
+.dssel{margin-inline-start:auto;border:1px solid var(--line);border-radius:9px;padding:7px 12px;background:#fff;color:var(--navy);font-weight:600;max-width:260px}
+.dssel:not(.hide) + .tabs{margin-inline-start:0}
 .tabs{display:flex;gap:4px;margin-inline-start:auto;flex-wrap:wrap}
 .tab{border:0;background:transparent;padding:9px 15px;border-radius:9px;font-weight:500;color:var(--navy2)}
 .tab:hover{background:var(--soft)}

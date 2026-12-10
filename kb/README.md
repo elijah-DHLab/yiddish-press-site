@@ -32,20 +32,22 @@
 
 ## איך המאגר נבנה (אוטומטית)
 ```
-python kb/scripts/01_extract.py            # חילוץ כל הכתיבים + הקשר הכתבות → kb/work/
+python tools/new_forms.py <id> <גיליון>    # חילוץ הכתיבים שהמאגר עדיין לא מכיר + הקשר הכתבות → kb/work/  (kb/scripts/01_extract.py הוא הסקריפט המקורי של המסד הראשון)
    (איחוד ישויות לכל אצווה בעזרת מודל שפה → kb/work/ent_<type>_<n>.json, בדיקה: kb/scripts/validate.py)
    (אוצר מילים לנושאים ולאירועים → kb/work/vocab.json; מיפוי כל ניסוח נושא → kb/work/topicmap_<n>.json)
 python kb/scripts/wd.py candidates kb/work/ent_*.json   # מועמדי ויקידאטה מחיפוש אמיתי (לא מהזיכרון)
    (בחירת המועמד הנכון לכל ישות לפי שם, תאריכים וסוג → שדה qid)
 python kb/scripts/02_merge.py              # מיזוג → entities.json, surface_forms.json, redirects.json
 python kb/scripts/03_enrich.py             # ויקידאטה → wikidata.json, relations.json
-python build_data.py analysis_an-002.xlsx  # data.json לאתר
+python tools/build_dataset.py <id> <גיליון>   # datasets/<id>/data.json לאתר
 ```
+
+המאגר משותף לכל המסדים (datasets/): אותו אדם או מקום מקבל מזהה אחד בכולם. תהליך הוספת מסד: [ADD_DATASET.md](ADD_DATASET.md).
 
 ## תחזוקה
 - **תיקון שיוך**: לערוך את `kb/work/ent_*.json` (או `vocab.json` / `topicmap_*.json`) ולהריץ שוב 02 → 03 → build_data.
   דוגמה: להעביר כתיב לישות אחרת = להעביר אותו בין רשימות `keys`.
-- **שורות חדשות בגיליון**: `build_data.py` מדפיס כתיבים שאינם מוכרים למאגר, והם מוצגים באתר במסגרת מקווקוות.
+- **שורות חדשות בגיליון**: `tools/build_dataset.py` מדפיס כתיבים שאינם מוכרים למאגר, והם מוצגים באתר במסגרת מקווקוות.
   כדי לשייך אותם: להריץ שוב את 01 ולעבד רק את המפתחות החדשים (או להוסיף אותם ידנית ל-`keys` של ישות קיימת).
 - **כלי עזר**: `python kb/scripts/ctx.py ppl "סולטאן"` מציג את הכתבות של כתיב מסוים; `python kb/scripts/wd.py search "Jules Cambon"`
   מחפש בוויקידאטה.

@@ -4,7 +4,17 @@ const TH_PAL = ['#c0562c', '#7b4ea3', '#2a7f62', '#a83a4f', '#5b6770', '#2f6db5'
 const thCol = k => k === 'other' ? '#aaaaaa' : TH_PAL[Math.max(0, H.themeKeys.indexOf(k)) % TH_PAL.length];
 const CEN_COL = ['#183445', '#3b7ea1', '#9fc3d6', '#c9c9c9'];
 const GEN_COL = ['#25485c', '#c0562c', '#6aa84f', '#7b4ea3', '#d29a1f', '#aaaaaa'];
-const SEARCH_PLACES = ['pl:morocco', 'pl:fez', 'pl:marrakesh', 'pl:damascus', 'pl:thessaloniki'];
+/* מקומות לפי ה-config של המסד; אם לא הוגדרו (או אינם קיימים בנתונים), המקומות המוזכרים ביותר */
+const cfgPlaces = (list, n) => {
+  const ok = (list || []).map(x => typeof x === 'string' ? { id: x } : x).filter(x => H.entity('pl', x.id));
+  if (ok.length) return ok;
+  return [...H.idx.pl.entries()].sort((a, b) => b[1].count - a[1].count).slice(0, n).map(([id]) => ({ id }));
+};
+const PLACE_PAL = ['#d35400', '#6c3483', '#117a65', '#2f6db5', '#a83a4f', '#b3a037', '#16899e', '#8e6c4a'];
+const searchPlaces = () => (H.cfg.collection_places || []).filter(k => H.entity('pl', k));
+const featured = () => cfgPlaces(H.cfg.featured_places, 3).map((x, i) => ({ id: x.id, color: x.color || PLACE_PAL[i % PLACE_PAL.length] }));
+const peakPlaces = () => cfgPlaces(H.cfg.peak_places || H.cfg.featured_places, 8).map(x => x.id);
+const T = x => typeof x === 'function' ? x() : x;
 const pSeries = () => H.paperKeys.map(p => ({ key: p, label: H.pname(p), color: H.pcol(p) }));
 const ofP = p => H.A.filter(a => a.p === p);
 const yearOf = a => a.d.slice(0, 4);
@@ -28,8 +38,8 @@ reg('כמה נכתב, ומתי?', 'מספר הכתבות בדגימה לפי ח�
 }, { wide: true });
 
 /* 2 */
-reg('מרוקו, דמשק, סלוניקי: מתי כל מקום עלה?', 'כמה כתבות בכל רבעון מזכירות כל אחד משלושת המקומות (לפי שדה "מקומות"), בכל העיתונים יחד. לחיצה על נקודה פותחת את הכתבות.', host => {
-  const keys = ['pl:morocco', 'pl:damascus', 'pl:thessaloniki'].filter(k => H.entity('pl', k)), col = { 'pl:morocco': '#d35400', 'pl:damascus': '#6c3483', 'pl:thessaloniki': '#117a65' };
+reg(() => featured().map(f => H.label(f.id)).join(', ') + ': מתי כל מקום עלה?', () => `כמה כתבות בכל רבעון מזכירות כל אחד מ${featured().length === 1 ? 'המקום' : featured().length === 2 ? 'שני המקומות' : 'שלושת המקומות'} (לפי שדה "מקומות"), בכל העיתונים יחד. לחיצה על נקודה פותחת את הכתבות.`, host => {
+  const fp = featured(), keys = fp.map(f => f.id), col = Object.fromEntries(fp.map(f => [f.id, f.color]));
   const buckets = allBuckets('quarter'), idx = new Map(buckets.map((k, i) => [k, i]));
   const cell = keys.map(() => buckets.map(() => []));
   keys.forEach((k, ki) => { for (const a of entArts('pl', k)) { const i = idx.get(bucketKey(a.d, 'quarter')); if (i != null) cell[ki][i].push(a); } });
@@ -105,14 +115,14 @@ reg('אילו מילים חוזרות בנושאי הכתבות?', 'תדירות
 
 /* 8 */
 let placesAll = false;
-reg('אילו מקומות נכנסים לעולם של כל עיתון?', 'המקומות המוזכרים ביותר בכל עיתון (אזכור ישיר), כאחוז מכתבותיו. כברירת מחדל ללא מקומות האיסוף עצמם (מרוקו, פאס, מראכש, דמשק, סלוניקי).', (host, again) => {
+reg('אילו מקומות נכנסים לעולם של כל עיתון?', () => 'המקומות המוזכרים ביותר בכל עיתון (אזכור ישיר), כאחוז מכתבותיו.' + (searchPlaces().length ? ' כברירת מחדל ללא מקומות האיסוף עצמם (' + searchPlaces().map(H.label).join(', ') + ').' : ''), (host, again) => {
   const cb = h('label', { class: 'fopt', style: { marginBottom: '8px' } }, h('input', { type: 'checkbox', checked: placesAll, onchange: e => { placesAll = e.target.checked; again(); } }), 'כולל מקומות האיסוף');
   const grid = h('div', { style: { display: 'grid', gridTemplateColumns: 'repeat(auto-fit,minmax(260px,1fr))', gap: '16px' } });
-  host.append(cb, grid);
+  if (searchPlaces().length) host.append(cb); host.append(grid);
   const table = [];
   for (const p of H.paperKeys) {
     const arts = ofP(p), cnt = new Map();
-    for (const a of arts) for (const k of a.k_pl) { if (!placesAll && SEARCH_PLACES.includes(k)) continue; cnt.set(k, (cnt.get(k) || 0) + 1); }
+    for (const a of arts) for (const k of a.k_pl) { if (!placesAll && searchPlaces().includes(k)) continue; cnt.set(k, (cnt.get(k) || 0) + 1); }
     const top = [...cnt.entries()].sort((a, b) => b[1] - a[1]).slice(0, 12);
     const rows = top.map(([k, n]) => ({ label: H.entity('pl', k).h, k, total: n, denom: arts.length, segs: [{ key: p, label: H.pname(p), color: H.pcol(p), value: n }] }));
     const col = h('div', {}, h('div', { style: { display: 'flex', gap: '8px', borderBottom: '3px solid ' + H.pcol(p), paddingBottom: '4px', marginBottom: '6px', fontWeight: 700 } }, H.pname(p), h('span', { class: 'muted small' }, nf(arts.length) + ' כתבות')));
@@ -159,7 +169,7 @@ reg('רשת מקומות: אילו מקומות נזכרים יחד?', 'כל ע�
   const draw = () => {
     const links = [...w.entries()].filter(([, n]) => n >= netMin).map(([k, n]) => ({ a: k.split('|')[0], b: k.split('|')[1], w: n }));
     const used = new Set(links.flatMap(l => [l.a, l.b]));
-    const nodes = top.filter(e => used.has(e.key)).map(e => ({ key: e.key, label: e.h, count: e.count, color: SEARCH_PLACES.includes(e.key) ? '#d35400' : '#25485c' }));
+    const nodes = top.filter(e => used.has(e.key)).map(e => ({ key: e.key, label: e.h, count: e.count, color: searchPlaces().includes(e.key) ? '#d35400' : '#25485c' }));
     H.network(ch, nodes, links, { height: 500, onNode: d => H.openList({ title: d.label, arts: entArts('pl', d.key), filter: { ents: [{ type: 'pl', key: d.key }] } }), onLink: (A, B) => H.openList({ title: `${A.label} + ${B.label}`, arts: entArts('pl', A.key).filter(a => a.k_pl.includes(B.key)), filter: { ents: [{ type: 'pl', key: A.key }, { type: 'pl', key: B.key }] } }) });
     return links;
   };
@@ -170,9 +180,9 @@ reg('רשת מקומות: אילו מקומות נזכרים יחד?', 'כל ע�
 }, { wide: true });
 
 /* 13 */
-let peakSel = 'pl:morocco';
+let peakSel = null;
 reg('פסגות ואירועי רקע', 'כתבות לפי חודש שבהן מוזכר המקום שנבחר, ולצידן אירועים היסטוריים ידועים (כתום; ידע כללי ולא מן הגיליון). האם הפסגות מתיישבות עם האירועים?', (host, again) => {
-  const opts = ['pl:morocco', 'pl:damascus', 'pl:thessaloniki', 'pl:ottoman-empire', 'pl:russian-empire', 'pl:germany', 'pl:france', 'pl:jerusalem'].filter(k => H.entity('pl', k));
+  const opts = peakPlaces(); if (!opts.includes(peakSel)) peakSel = opts[0];
   const sel = h('select', { 'aria-label': 'מקום', onchange: e => { peakSel = e.target.value; again(); }, style: { padding: '6px 10px', border: '1px solid var(--line)', borderRadius: '8px', marginBottom: '8px' } }, opts.map(o => h('option', { value: o }, H.label(o))));
   sel.value = peakSel; const ch = h('div'); host.append(sel, ch);
   const buckets = allBuckets('month'), idx = new Map(buckets.map((k, i) => [k, i])), series = pSeries(), cell = buckets.map(() => ({}));
@@ -214,16 +224,16 @@ const ovCards = [];
 H.buildOverview = function () {
   const v = $('#view-overview'); v.innerHTML = '';
   v.append(h('div', { class: 'hero' }, h('div', {}, h('h2', {}, 'תמונה היסטורית רחבה'), h('p', {}, 'חמש־עשרה שאלות על הדאטה כולו. כל גרף הוא כניסה אל הכתבות עצמן: לחיצה על עמודה, תא, נקודה או עיגול פותחת מגירה עם הכתבות שמאחוריהן, ומשם אפשר להמשיך לחיפוש או לכתבה. מתחת לכל גרף יש טבלת נתונים והורדה.'))));
-  const nav = h('div', { class: 'anav' }, AN.map((a, i) => h('a', { href: 'javascript:void 0', onclick: () => document.getElementById('an' + (i + 1)).scrollIntoView({ behavior: 'smooth' }) }, `${i + 1}. ${a.title}`)));
+  const nav = h('div', { class: 'anav' }, AN.map((a, i) => h('a', { href: 'javascript:void 0', onclick: () => document.getElementById('an' + (i + 1)).scrollIntoView({ behavior: 'smooth' }) }, `${i + 1}. ${T(a.title)}`)));
   v.append(nav);
   const grid = h('div', { class: 'agrid' }); v.append(grid);
   ovCards.length = 0;
   AN.forEach((a, i) => {
     const body = h('div'), read = h('div', { class: 'read hide' }), tbl = h('div', { class: 'tbl hide' });
     let data = null;
-    const draw = () => { body.innerHTML = ''; try { data = a.draw(body, draw); } catch (e) { console.error(a.title, e); body.append(h('p', { class: 'muted' }, 'שגיאה בהצגת הגרף')); } read.classList.toggle('hide', !(data && data.read)); read.textContent = data && data.read || ''; tbl.innerHTML = ''; if (data && data.table) { tbl.append(h('table', {}, h('thead', {}, h('tr', {}, data.table.head.map(x => h('th', {}, x)))), h('tbody', {}, data.table.rows.map(r => h('tr', {}, r.map(c => h('td', {}, String(c)))))))); } };
+    const draw = () => { body.innerHTML = ''; try { data = a.draw(body, draw); } catch (e) { console.error(T(a.title), e); body.append(h('p', { class: 'muted' }, 'שגיאה בהצגת הגרף')); } read.classList.toggle('hide', !(data && data.read)); read.textContent = data && data.read || ''; tbl.innerHTML = ''; if (data && data.table) { tbl.append(h('table', {}, h('thead', {}, h('tr', {}, data.table.head.map(x => h('th', {}, x)))), h('tbody', {}, data.table.rows.map(r => h('tr', {}, r.map(c => h('td', {}, String(c)))))))); } };
     const card = h('section', { class: 'acard' + (a.wide ? ' wide' : ''), id: 'an' + (i + 1) },
-      h('div', { class: 'q' }, h('span', { class: 'num' }, i + 1), h('h3', {}, a.title)), h('p', { class: 'how' }, a.how), body, read,
+      h('div', { class: 'q' }, h('span', { class: 'num' }, i + 1), h('h3', {}, T(a.title))), h('p', { class: 'how' }, T(a.how)), body, read,
       h('div', { class: 'foot' }, h('button', { class: 'btn sm', onclick: () => tbl.classList.toggle('hide') }, 'טבלת נתונים'), h('button', { class: 'btn sm', onclick: () => data && data.table && H.download(`analysis-${i + 1}.csv`, H.toCSV(data.table.head, data.table.rows)) }, 'הורדת CSV')), tbl);
     grid.append(card); ovCards.push({ draw });
   });

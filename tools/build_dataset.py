@@ -1,27 +1,34 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
 """
-build_data.py — ממיר את גיליון הניתוח (xlsx או csv) ל-data.json שהאתר טוען,
-ומקשר כל כתבה לישויות של מאגר הידע (kb/): אנשים, מקומות, ארגונים, קבוצות, נושאים ואירועים.
+build_dataset.py — ממיר גיליון ניתוח (xlsx או csv) למסד נתונים של האתר: datasets/<id>/data.json + ocr.json,
+ומקשר כל כתבה לישויות של מאגר הידע המשותף (kb/): אנשים, מקומות, ארגונים, קבוצות, נושאים ואירועים.
 
-שימוש:
-    python build_data.py analysis_an-002.xlsx [imgmap.json]
+שימוש (מתוך שורש הריפוזיטורי):
+    python tools/build_dataset.py <id> <גיליון.xlsx|csv> [--imgmap קובץ.json]
 
-מאגר הידע (נבנה ע"י kb/scripts, ראו kb/README.md):
-    kb/entities.json       הישויות (שם, תיאור, היררכיה, מזהה ויקידאטה)
-    kb/surface_forms.json  כתיב בגיליון -> מזהי ישויות (+ זיהוי לפי הקשר בכתבה מסוימת)
-    kb/relations.json      הקשרים בין הישויות (אונטולוגיה)
-    kb/wikidata.json       ההעשרה מוויקידאטה
-כתיב שאינו מוכר למאגר (שורות חדשות בגיליון) נשמר כישות זמנית "?:" ומדווח בסוף הריצה —
-יש להריץ את kb/scripts כדי לשייך אותו.
+    <id>            שם תיקיית המסד תחת datasets/ (למשל morocco, herzl).
+    --imgmap        מיפוי כתבה -> קבצי תמונה בדרייב (ברירת מחדל: datasets/<id>/imgmap.json אם קיים; ראו tools/build_imgmap.py)
+
+פלט: datasets/<id>/data.json ו-ocr.json. אם המסד אינו רשום ב-datasets.json הוא מתווסף אליו, ואם אין לו config.json
+נוצרת טיוטה (עיתונים שזוהו בגיליון) שיש להשלים.
+כתיב שאינו מוכר למאגר הידע נשמר כישות זמנית "?:" ומדווח בסוף הריצה: להריץ tools/new_forms.py (ראו README).
 """
 import sys, re, json, csv, collections, os
-sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), 'kb', 'scripts'))
+ROOT = os.path.abspath(os.path.join(os.path.dirname(os.path.abspath(__file__)), '..'))
+sys.path.insert(0, os.path.join(ROOT, 'kb', 'scripts'))
 from kblib import parse_list, norm_key, load_json, KB
 
-SRC = sys.argv[1] if len(sys.argv) > 1 else 'analysis_an-002.xlsx'
-IMG = sys.argv[2] if len(sys.argv) > 2 else 'imgmap.json'
-OUT = 'data.json'
+_args = []
+for _i, _x in enumerate(sys.argv[1:], 1):
+    if not _x.startswith('--') and not (_i > 1 and sys.argv[_i - 1] == '--imgmap'): _args.append(_x)
+if len(_args) < 2:
+    raise SystemExit('שימוש: python tools/build_dataset.py <id> <גיליון.xlsx|csv> [--imgmap קובץ.json]')
+DS, SRC = _args[0], _args[1]
+DSDIR = os.path.join(ROOT, 'datasets', DS)
+os.makedirs(DSDIR, exist_ok=True)
+IMG = sys.argv[sys.argv.index('--imgmap') + 1] if '--imgmap' in sys.argv else os.path.join(DSDIR, 'imgmap.json')
+OUT = os.path.join(DSDIR, 'data.json')
 if hasattr(sys.stdout, 'reconfigure'): sys.stdout.reconfigure(encoding='utf-8')
 
 # ---------- קריאה ----------
@@ -176,15 +183,16 @@ for x in used:   # countries/ancestors referenced but typed elsewhere
     pass
 rels = [[s, p, o] + ([1] if src == 'wikidata' else []) for s, p, o, src in REL if s in used and o in used]
 
-themes = [dict(k=k, h=E[k]['he']) for k in top_roots] + [dict(k='other', h='אחר / לא מסווג')]
+_used_th = {t for a in arts for t in a['th']}
+themes = [dict(k=k, h=E[k]['he']) for k in top_roots if k in _used_th] + [dict(k='other', h='אחר / לא מסווג')]
 meta = dict(rows=len(arts), built=__import__('datetime').date.today().isoformat(), themes=themes,
             source=os.path.basename(SRC),
             kb=dict(entities=sum(len(v) for v in ents.values()), wikidata=sum(1 for t in ents.values() for o in t.values() if o.get('q')),
                     relations=len(rels), surface_forms=sum(len(v) for v in SF.values())))
 ocr = {a['id']: a.pop('o') for a in arts}
 json.dump(dict(meta=meta, ents=ents, rels=rels, arts=arts), open(OUT, 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))
-json.dump(ocr, open('ocr.json', 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))
-print('articles', len(arts), 'size KB', os.path.getsize(OUT) // 1024, ' ocr KB', os.path.getsize('ocr.json') // 1024)
+json.dump(ocr, open(os.path.join(DSDIR, 'ocr.json'), 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))
+print('articles', len(arts), 'size KB', os.path.getsize(OUT) // 1024, ' ocr KB', os.path.getsize(os.path.join(DSDIR, 'ocr.json')) // 1024)
 print('entities exported', {t: len(v) for t, v in ents.items()}, ' relations', len(rels))
 print('themes(any)', collections.Counter(t for a in arts for t in a['th']).most_common())
 print('themes(primary)', collections.Counter(a['pt'] for a in arts).most_common())
@@ -192,3 +200,21 @@ print('jewish', sum(a['jw'] for a in arts), ' no-topic', sum(1 for a in arts if 
 if unknown:
     print(f'!! {len(unknown)} surface forms unknown to the KB (run kb/scripts to resolve), e.g.:')
     for (t, k), n in unknown.most_common(15): print('   ', t, k, n)
+
+# ---------- רישום המסד ב-datasets.json ובקובץ הגדרות ----------
+MAN = os.path.join(ROOT, 'datasets.json')
+CFG = os.path.join(DSDIR, 'config.json')
+man = load_json(MAN, {'default': DS, 'datasets': []})
+if not any(d['id'] == DS for d in man['datasets']):
+    man['datasets'].append({'id': DS, 'title': (load_json(CFG, {}) or {}).get('title') or DS})
+    json.dump(man, open(MAN, 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
+    print('נוסף ל-datasets.json (אפשר לשנות שם את title שמופיע בבורר המסדים)')
+papers_seen = sorted({a['p'] for a in arts})
+if not os.path.exists(CFG):
+    json.dump({'id': DS, 'title': DS, 'subtitle': '', 'papers': {p: {'he': p, 'en': p, 'color': '#888888'} for p in papers_seen}, 'events': []},
+              open(CFG, 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
+    print('נוצר config.json ראשוני: להשלים כותרת, שמות וצבעי עיתונים ואירועי רקע')
+else:
+    cfg = load_json(CFG, {})
+    miss = [p for p in papers_seen if p not in (cfg.get('papers') or {})]
+    if miss: print('!! עיתונים שמופיעים בגיליון ואינם ב-config.json (יוצגו בקוד שלהם):', ', '.join(miss))

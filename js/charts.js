@@ -121,7 +121,7 @@ H.dotTimeline = function (host, rows, o = {}) {
     for (const a of r.arts) { const k = a.d.slice(0, 7) + a.p; (bucket[k] = bucket[k] || []).push(a); }
     for (const arts of Object.values(bucket)) {
       const a = arts[0], x = X(a._ts);
-      const c = S('circle', { cx: x, cy: cy + (['dfr', 'hyt', 'unzerleben'].indexOf(a.p) - 1) * 4, r: 3 + Math.min(4, arts.length - 1), fill: H.pcol(a.p), 'fill-opacity': .85, stroke: '#fff', 'stroke-width': .8, style: 'cursor:pointer' });
+      const c = S('circle', { cx: x, cy: cy + (H.paperKeys.indexOf(a.p) - (H.paperKeys.length - 1) / 2) * 4, r: 3 + Math.min(4, arts.length - 1), fill: H.pcol(a.p), 'fill-opacity': .85, stroke: '#fff', 'stroke-width': .8, style: 'cursor:pointer' });
       c.addEventListener('click', () => o.onDot && o.onDot(arts, r));
       H.tip(c, () => `<b>${esc(r.label)}</b><br>${esc(H.pname(a.p))} · ${esc(fmtMonth(a.d.slice(0, 7)))}<br>${arts.length} כתבות`);
       svg.append(c);
