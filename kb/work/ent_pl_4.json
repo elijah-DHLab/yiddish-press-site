@@ -208,7 +208,8 @@
     "פנמה"
    ],
    "qid_auto": null,
-   "qid": null
+   "qid": "Q804",
+   "kind": "country"
   },
   {
    "id": "pl:frankfurt",
@@ -391,7 +392,9 @@
     "רוסיה הלבנה"
    ],
    "qid_auto": "Q184",
-   "qid": null
+   "qid": "Q184",
+   "kind": "region",
+   "parent": "pl:russian-empire"
   },
   {
    "id": "pl:riga",

@@ -1526,16 +1526,12 @@
    "qid": "Q21296288"
   },
   {
-   "id": "top:korobka-tax",
-   "he": "מס הקורובקה",
-   "en": "Korobka tax",
-   "desc": "Russian-Jewish communal tax on kosher meat",
-   "kind": "tax",
-   "country": "pl:russian-empire",
+   "id": "top:russian-polish-jewry",
    "keys": [
     "קראבקה (מס הבשר הכשר)"
    ],
-   "qid_auto": null,
+   "he": "חיי הקהילה ביהדות רוסיה ופולין",
+   "en": "Jewish community life in Russia and Poland",
    "qid": null
   },
   {

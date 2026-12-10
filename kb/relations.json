@@ -18996,6 +18996,12 @@
   "kb"
  ],
  [
+  "pl:belarus",
+  "located_in",
+  "pl:russian-empire",
+  "kb"
+ ],
+ [
   "pl:belaya-river",
   "located_in",
   "pl:russian-empire",
@@ -41743,12 +41749,6 @@
  ],
  [
   "top:russian-polish-jewry",
-  "country",
-  "pl:russian-empire",
-  "kb"
- ],
- [
-  "top:russian-polish-jewry",
   "related",
   "pl:russian-empire",
   "kb"
@@ -43808,6 +43808,12 @@
  [
   "grp:ashkenazi-jews",
   "country",
+  "pl:belarus",
+  "wikidata"
+ ],
+ [
+  "grp:ashkenazi-jews",
+  "country",
   "pl:ukraine",
   "wikidata"
  ],
@@ -43821,6 +43827,12 @@
   "grp:bashkirs",
   "country",
   "pl:lithuania",
+  "wikidata"
+ ],
+ [
+  "grp:bashkirs",
+  "country",
+  "pl:belarus",
   "wikidata"
  ],
  [
@@ -43968,6 +43980,12 @@
   "wikidata"
  ],
  [
+  "grp:brazilians",
+  "country",
+  "pl:brazil",
+  "wikidata"
+ ],
+ [
   "grp:bukharan-jews",
   "country",
   "pl:canada",
@@ -44097,6 +44115,18 @@
   "grp:chabad",
   "country",
   "pl:france",
+  "wikidata"
+ ],
+ [
+  "grp:chabad",
+  "country",
+  "pl:brazil",
+  "wikidata"
+ ],
+ [
+  "grp:chabad",
+  "country",
+  "pl:belarus",
   "wikidata"
  ],
  [
@@ -44462,6 +44492,12 @@
  [
   "grp:italians",
   "country",
+  "pl:brazil",
+  "wikidata"
+ ],
+ [
+  "grp:italians",
+  "country",
   "pl:romania",
   "wikidata"
  ],
@@ -44529,6 +44565,12 @@
   "grp:jews",
   "country",
   "pl:france",
+  "wikidata"
+ ],
+ [
+  "grp:jews",
+  "country",
+  "pl:brazil",
   "wikidata"
  ],
  [
@@ -44624,6 +44666,12 @@
  [
   "grp:latvians",
   "country",
+  "pl:brazil",
+  "wikidata"
+ ],
+ [
+  "grp:latvians",
+  "country",
   "pl:ukraine",
   "wikidata"
  ],
@@ -44679,6 +44727,18 @@
   "grp:lithuanians",
   "country",
   "pl:poland",
+  "wikidata"
+ ],
+ [
+  "grp:lithuanians",
+  "country",
+  "pl:brazil",
+  "wikidata"
+ ],
+ [
+  "grp:lithuanians",
+  "country",
+  "pl:belarus",
   "wikidata"
  ],
  [
@@ -44828,6 +44888,12 @@
  [
   "grp:native-americans",
   "location",
+  "pl:brazil",
+  "wikidata"
+ ],
+ [
+  "grp:native-americans",
+  "location",
   "pl:cuba",
   "wikidata"
  ],
@@ -44859,6 +44925,12 @@
   "grp:native-americans",
   "location",
   "pl:colombia",
+  "wikidata"
+ ],
+ [
+  "grp:native-americans",
+  "location",
+  "pl:panama",
   "wikidata"
  ],
  [
@@ -44961,6 +45033,12 @@
   "grp:russians",
   "country",
   "pl:united-states",
+  "wikidata"
+ ],
+ [
+  "grp:russians",
+  "country",
+  "pl:belarus",
   "wikidata"
  ],
  [
@@ -47778,6 +47856,12 @@
   "wikidata"
  ],
  [
+  "ppl:bezalel-yaffe",
+  "country",
+  "pl:belarus",
+  "wikidata"
+ ],
+ [
   "ppl:bonar-law",
   "member_of",
   "org:conservative-party-uk",
@@ -49221,6 +49305,12 @@
   "ppl:menahem-mendel-beilis",
   "country",
   "pl:united-states",
+  "wikidata"
+ ],
+ [
+  "ppl:mendele-mocher-sforim",
+  "country",
+  "pl:belarus",
   "wikidata"
  ],
  [

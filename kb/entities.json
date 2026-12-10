@@ -44050,6 +44050,9 @@
   ],
   "he": "בלארוס",
   "en": "Belarus",
+  "qid": "Q184",
+  "kind": "region",
+  "parent": "pl:russian-empire",
   "aliases": [
    "רוסיה הלבנה"
   ]
@@ -45190,6 +45193,8 @@
   ],
   "he": "ברזיל",
   "en": "Brazil",
+  "qid": "Q155",
+  "kind": "country",
   "aliases": []
  },
  "pl:bremen": {
@@ -59286,6 +59291,8 @@
   ],
   "he": "פנמה",
   "en": "Panama",
+  "qid": "Q804",
+  "kind": "country",
   "aliases": []
  },
  "pl:panama-canal": {
@@ -129149,9 +129156,6 @@
    "pl:russian-empire",
    "pl:warsaw"
   ],
-  "desc": "Russian-Jewish communal tax on kosher meat",
-  "kind": "tax",
-  "country": "pl:russian-empire",
   "aliases": [
    "אגדת קמצא ובר קמצא כמשל לריבים פנימיים",
    "אדישות וחוסר אחדות בציבור היהודי",
